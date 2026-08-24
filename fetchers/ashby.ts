@@ -20,9 +20,12 @@ const ashby: Fetcher = async () => {
 
   for (const company of companies) {
     const companyName = company.companyName as string | undefined;
-    if (!companyName) continue;
+    // Some companies (e.g. Checkout.com) front Ashby with their own proxy at
+    // a custom domain instead of exposing the standard public board API.
+    const apiUrl = (company.apiUrl as string | undefined) ?? (companyName ? `https://api.ashbyhq.com/posting-api/job-board/${companyName}` : undefined);
+    if (!apiUrl) continue;
     try {
-      const res = await fetch(`https://api.ashbyhq.com/posting-api/job-board/${companyName}`);
+      const res = await fetch(apiUrl);
       if (!res.ok) {
         errors.push(`${company.name}: HTTP ${res.status}`);
         continue;
