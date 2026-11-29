@@ -2,14 +2,14 @@
   "slug": "hensoldt",
   "name": "HENSOLDT",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-01T11:04:08.160Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
@@ -21,6 +21,11 @@
     {
       "id": "biz",
       "label": "Business",
+      "count": 1
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
       "count": 1
     }
   ],
@@ -35,10 +40,17 @@
     0,
     0,
     0,
-    2,
+    3,
     0
   ],
   "recentPostings": [
+    {
+      "id": "2c73ad0e9cfe6502fd2a53a7b1d833680748dc62",
+      "title": "Werkstudent Embedded-Software (w/m/d)",
+      "url": "",
+      "location": "Oberkochen, DE, 73447",
+      "firstSeenAt": "2026-11-29T13:00:30.571Z"
+    },
     {
       "id": "ae556e9241aa7a15bc4672e9f867dbc9fc410648",
       "title": "Werkstudent im Bereich Software-Entwicklung in der Drohnenabwehr (w/m/d)",
