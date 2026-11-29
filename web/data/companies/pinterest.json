@@ -2,9 +2,9 @@
   "slug": "pinterest",
   "name": "Pinterest",
   "tier": "notable",
-  "currentOpenings": 8,
+  "currentOpenings": 9,
   "firstTrackedAt": "2026-10-03T09:43:01.413Z",
-  "totalPostings": 26,
+  "totalPostings": 27,
   "avgPostingDurationDays": 36.7,
   "topLocations": [
     {
@@ -37,7 +37,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 10
+      "count": 11
     },
     {
       "id": "design",
@@ -66,10 +66,17 @@
     0,
     0,
     18,
-    8,
+    9,
     0
   ],
   "recentPostings": [
+    {
+      "id": "ed5389a7a6716521906cd3be2dc86137d2af2848",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1M4",
+      "location": "United States",
+      "firstSeenAt": "2026-11-29T13:00:30.571Z"
+    },
     {
       "id": "8b41a69106d4fd5cc543a92cb7a1a54d5a21d70b",
       "title": "Machine Learning Intern 2027 (Dublin)",
@@ -132,13 +139,6 @@
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214788",
       "location": "San Francisco, CA, US; Remote, US",
       "firstSeenAt": "2026-10-09T11:10:10.640Z"
-    },
-    {
-      "id": "979aa7a4864ce3a49891eb80688ed21b9731d018",
-      "title": "Machine Learning Intern 2027 (Dublin)",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8244922&utm_source=freehire.me",
-      "location": "Dublin, IE",
-      "firstSeenAt": "2026-10-06T11:19:20.947Z"
     }
   ]
 }

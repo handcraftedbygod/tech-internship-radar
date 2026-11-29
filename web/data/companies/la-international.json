@@ -2,14 +2,14 @@
   "slug": "la-international",
   "name": "LA International",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-09-22T09:03:32.137Z",
-  "totalPostings": 7,
+  "totalPostings": 8,
   "avgPostingDurationDays": 10.9,
   "topLocations": [
     {
       "hub": "London",
-      "count": 5
+      "count": 6
     },
     {
       "hub": "Other",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 7
+      "count": 8
     }
   ],
   "hiringMonths": [
@@ -34,10 +34,17 @@
     0,
     4,
     0,
-    3,
+    4,
     0
   ],
   "recentPostings": [
+    {
+      "id": "28894f8c54e1a7ae15be4f903167c3330b223782",
+      "title": "Junior Mobile Developer",
+      "url": "",
+      "location": "London",
+      "firstSeenAt": "2026-11-29T13:00:30.571Z"
+    },
     {
       "id": "8c583e3af382e31edc5ccf74ad26ed45c60da316",
       "title": "Junior Mobile Developer",
