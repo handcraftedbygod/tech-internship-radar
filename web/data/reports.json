@@ -1,5 +1,249 @@
 [
   {
+    "weekOf": "2026-11-22",
+    "newCount": 952,
+    "prevWeekCount": 1284,
+    "pctChange": -25.9,
+    "totalTracked": 13881,
+    "topHubs": [
+      {
+        "hub": "Other",
+        "count": 579
+      },
+      {
+        "hub": "London",
+        "count": 82
+      },
+      {
+        "hub": "San Francisco",
+        "count": 35
+      },
+      {
+        "hub": "Paris",
+        "count": 24
+      },
+      {
+        "hub": "Munich",
+        "count": 20
+      }
+    ],
+    "topCompanies": [
+      {
+        "slug": "netcom-online-learning",
+        "name": "Netcom Online Learning",
+        "count": 24
+      },
+      {
+        "slug": "sambanova",
+        "name": "SambaNova",
+        "count": 9
+      },
+      {
+        "slug": "ericsson",
+        "name": "Ericsson AB",
+        "count": 8
+      },
+      {
+        "slug": "collectivework",
+        "name": "Collective.work",
+        "count": 7
+      },
+      {
+        "slug": "toyota-research-institute",
+        "name": "Toyota Research Institute",
+        "count": 6
+      }
+    ],
+    "newCompanies": {
+      "totalCount": 274,
+      "sample": [
+        {
+          "slug": "bkf-sp-z-oo",
+          "name": "\"BKF\" sp. z o.o."
+        },
+        {
+          "slug": "0050-us00-remote-us90",
+          "name": "0050 US00-REMOTE-US90"
+        },
+        {
+          "slug": "908000-motorola-solutions-uk",
+          "name": "908000 Motorola Solutions UK Limited"
+        },
+        {
+          "slug": "abylsen",
+          "name": "Abylsen"
+        },
+        {
+          "slug": "actalent",
+          "name": "Actalent"
+        }
+      ]
+    },
+    "fastestGrowingDiscipline": {
+      "id": "quant",
+      "label": "Quant",
+      "pctChange": 166.7
+    },
+    "notableHiring": [
+      {
+        "slug": "nvidia",
+        "name": "NVIDIA",
+        "badge": "FAANG",
+        "count": 5
+      },
+      {
+        "slug": "pinterest",
+        "name": "Pinterest",
+        "badge": "NOTABLE",
+        "count": 5
+      },
+      {
+        "slug": "qube-research-technologies",
+        "name": "Qube Research & Technologies",
+        "badge": "NOTABLE",
+        "count": 5
+      },
+      {
+        "slug": "amazon",
+        "name": "Amazon",
+        "badge": "FAANG",
+        "count": 4
+      },
+      {
+        "slug": "g-research",
+        "name": "G-Research",
+        "badge": "NOTABLE",
+        "count": 3
+      },
+      {
+        "slug": "databricks",
+        "name": "Databricks",
+        "badge": "FAANG",
+        "count": 2
+      },
+      {
+        "slug": "stripe",
+        "name": "Stripe",
+        "badge": "FAANG",
+        "count": 2
+      },
+      {
+        "slug": "palantir",
+        "name": "Palantir",
+        "badge": "FAANG",
+        "count": 2
+      },
+      {
+        "slug": "coinbase",
+        "name": "Coinbase",
+        "badge": "NOTABLE",
+        "count": 2
+      },
+      {
+        "slug": "apple",
+        "name": "Apple",
+        "badge": "FAANG",
+        "count": 2
+      },
+      {
+        "slug": "we-are-meta",
+        "name": "We Are Meta",
+        "badge": "FAANG",
+        "count": 2
+      },
+      {
+        "slug": "celonis",
+        "name": "Celonis",
+        "badge": "NOTABLE",
+        "count": 2
+      },
+      {
+        "slug": "old-mission-capital",
+        "name": "Old Mission Capital",
+        "badge": "NOTABLE",
+        "count": 1
+      },
+      {
+        "slug": "2100-nvidia-usa",
+        "name": "2100 NVIDIA USA",
+        "badge": "FAANG",
+        "count": 1
+      },
+      {
+        "slug": "drw",
+        "name": "DRW",
+        "badge": "NOTABLE",
+        "count": 1
+      },
+      {
+        "slug": "microsoft",
+        "name": "Microsoft",
+        "badge": "FAANG",
+        "count": 1
+      },
+      {
+        "slug": "scale-ai",
+        "name": "Scale AI",
+        "badge": "NOTABLE",
+        "count": 1
+      },
+      {
+        "slug": "snowflake",
+        "name": "Snowflake",
+        "badge": "NOTABLE",
+        "count": 1
+      },
+      {
+        "slug": "visa",
+        "name": "Visa",
+        "badge": "NOTABLE",
+        "count": 1
+      },
+      {
+        "slug": "two-sigma",
+        "name": "Two Sigma",
+        "badge": "NOTABLE",
+        "count": 1
+      },
+      {
+        "slug": "drw-holdings",
+        "name": "DRW Holdings",
+        "badge": "NOTABLE",
+        "count": 1
+      }
+    ],
+    "ycHiring": {
+      "europe": 30,
+      "northAmerica": 30
+    },
+    "topPay": {
+      "company": "Two Sigma",
+      "title": "Quantitative Trader",
+      "url": "https://go.vansh.nyc/1JI",
+      "hub": "New York",
+      "currency": "usd",
+      "low": 161,
+      "high": 201
+    },
+    "headline": {
+      "company": "NVIDIA",
+      "title": "Software Engineer Intern, Simulation Technology",
+      "url": "https://go.vansh.nyc/1LG",
+      "hub": "Other",
+      "badge": "FAANG",
+      "currency": "usd",
+      "low": 35,
+      "high": 51
+    },
+    "earlyPick": {
+      "company": "Cadence Design Systems",
+      "title": "Intern Software Engineer, Summer 2027, Three Month Duration",
+      "url": "",
+      "season": "Summer 2027",
+      "hub": "Other"
+    }
+  },
+  {
     "weekOf": "2026-11-15",
     "newCount": 1284,
     "prevWeekCount": 1111,
