@@ -2,14 +2,14 @@
   "slug": "squarepoint-capital",
   "name": "Squarepoint Capital",
   "tier": "trading",
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 17,
+  "totalPostings": 18,
   "avgPostingDurationDays": 45,
   "topLocations": [
     {
       "hub": "London",
-      "count": 15
+      "count": 16
     },
     {
       "hub": "Other",
@@ -24,7 +24,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 15
+      "count": 16
     },
     {
       "id": "quant",
@@ -43,10 +43,17 @@
     9,
     0,
     1,
-    7,
+    8,
     0
   ],
   "recentPostings": [
+    {
+      "id": "34598f705568756f679aceaee977028386604a46",
+      "title": "Junior Software Developer (Python)",
+      "url": "",
+      "location": "London, United Kingdom",
+      "firstSeenAt": "2026-11-30T14:59:26.802Z"
+    },
     {
       "id": "6084b2bb8cc0c6ceeb3449a745fd80f4ffa5cce0",
       "title": "Junior Software Developer (Python)",
@@ -108,13 +115,6 @@
       "title": "Junior Platform DevOps Engineer",
       "url": "https://uk.whatjobs.com/pub_api__cpl__505576378__7082?geoID=33051&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
       "location": "City of Westminster, United Kingdom",
-      "firstSeenAt": "2026-08-14T05:39:27.708Z"
-    },
-    {
-      "id": "9ec2a8cf3af746e758f2f7a3226504f296707bff",
-      "title": "Intern Software Developer - London - 2027",
-      "url": "https://www.adzuna.co.uk/jobs/details/5838474364?utm_medium=api&utm_source=freehire.me",
-      "location": "London, UK",
       "firstSeenAt": "2026-08-14T05:39:27.708Z"
     }
   ]

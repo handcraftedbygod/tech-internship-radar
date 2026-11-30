@@ -2,11 +2,15 @@
   "slug": "amaris-consulting-part-of-mantu",
   "name": "Amaris Consulting | Part of Mantu",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-12T11:42:11.675Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 9,
   "topLocations": [
+    {
+      "hub": "Lisbon",
+      "count": 2
+    },
     {
       "hub": "Barcelona",
       "count": 1
@@ -14,17 +18,13 @@
     {
       "hub": "Madrid",
       "count": 1
-    },
-    {
-      "hub": "Lisbon",
-      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     },
     {
       "id": "ai",
@@ -43,10 +43,17 @@
     0,
     0,
     1,
-    2,
+    3,
     0
   ],
   "recentPostings": [
+    {
+      "id": "3a12d758951b0b1d852b4d120292327805b4ca71",
+      "title": "Junior Manual QA Engineer",
+      "url": "",
+      "location": "Lisbon, Portugal",
+      "firstSeenAt": "2026-11-30T14:59:26.802Z"
+    },
     {
       "id": "46c8b3296f973349b2bda7ab32ed12301072f7b2",
       "title": "Junior Data Analyst",

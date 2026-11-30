@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 3,
   "firstTrackedAt": "2026-08-20T04:37:20.742Z",
-  "totalPostings": 36,
+  "totalPostings": 37,
   "avgPostingDurationDays": 11.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 29
+      "count": 30
     },
     {
       "hub": "San Francisco",
@@ -24,7 +24,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 12
+      "count": 13
     },
     {
       "id": "swe",
@@ -53,10 +53,17 @@
     1,
     0,
     18,
-    17,
+    18,
     0
   ],
   "recentPostings": [
+    {
+      "id": "a5b782451bc2582d75c5871f42642667df9a0639",
+      "title": "Product Development AI Intern",
+      "url": "https://go.vansh.nyc/1Ma",
+      "location": "Boise, ID",
+      "firstSeenAt": "2026-11-30T14:59:26.802Z"
+    },
     {
       "id": "9970f35a1565a7733ce60ea2e8c088c9947c00b9",
       "title": "Advanced Modeling and AI Solutions Intern",
@@ -119,13 +126,6 @@
       "url": "https://go.vansh.nyc/1h3",
       "location": "Boise, ID",
       "firstSeenAt": "2026-11-05T12:11:49.862Z"
-    },
-    {
-      "id": "e4141bc1752bd351c480862edf968e4cd6660e39",
-      "title": "Engineer, Edge Systems Architecture",
-      "url": "https://go.vansh.nyc/1dv",
-      "location": "Boise, ID",
-      "firstSeenAt": "2026-11-03T11:39:05.497Z"
     }
   ]
 }

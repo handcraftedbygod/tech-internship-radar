@@ -2,21 +2,21 @@
   "slug": "g-p",
   "name": "G-P",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-26T13:34:44.534Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -30,10 +30,17 @@
     0,
     0,
     0,
-    1,
+    2,
     0
   ],
   "recentPostings": [
+    {
+      "id": "983178c5cbd61e4432aa82650b5ed0325a64cac3",
+      "title": "Software Engineering Intern",
+      "url": "",
+      "location": "Europe",
+      "firstSeenAt": "2026-11-30T14:59:26.802Z"
+    },
     {
       "id": "2761665733d045aa1c6cf183605be74eb22bc9a5",
       "title": "Software Engineering Intern (6-Month Placement: January – June 2027)",

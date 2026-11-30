@@ -2,14 +2,14 @@
   "slug": "eada-business-school",
   "name": "EADA Business School",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-11-28T12:46:08.980Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Barcelona",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "swe",
       "label": "Software",
       "count": 2
+    },
+    {
+      "id": "biz",
+      "label": "Business",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -30,10 +35,17 @@
     0,
     0,
     0,
-    2,
+    3,
     0
   ],
   "recentPostings": [
+    {
+      "id": "3e161b84a25fdcd5c02bbefb682dcd44cf740788",
+      "title": "Junior Full Stack Developer - Hybrid Work & Growth",
+      "url": "",
+      "location": "Barcelona, Spain",
+      "firstSeenAt": "2026-11-30T14:59:26.802Z"
+    },
     {
       "id": "5093678336f90770a4905a3254d841019bb2bd5a",
       "title": "Junior Full Stack Developer",
