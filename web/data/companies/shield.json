@@ -2,14 +2,14 @@
   "slug": "shield",
   "name": "Shield",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-03T11:39:05.497Z",
-  "totalPostings": 10,
+  "totalPostings": 11,
   "avgPostingDurationDays": 13.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 9
+      "count": 10
     },
     {
       "hub": "Seattle",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 9
+      "count": 10
     },
     {
       "id": "hw",
@@ -39,10 +39,17 @@
     0,
     0,
     0,
-    10,
+    11,
     0
   ],
   "recentPostings": [
+    {
+      "id": "e056ecc97084567515d12490879e77b0a5765a75",
+      "title": "New Grad 2027: Engineer I, Software Test and Automation",
+      "url": "https://go.vansh.nyc/1Me",
+      "location": "San Diego, CA",
+      "firstSeenAt": "2026-11-30T14:59:26.802Z"
+    },
     {
       "id": "fb4a87db63532f1604abd4869f8efb1a2150b617",
       "title": "Software Engineering Intern",
@@ -104,13 +111,6 @@
       "title": "Software Engineer Intern",
       "url": "https://go.vansh.nyc/1bN",
       "location": "San Diego, CA",
-      "firstSeenAt": "2026-11-03T11:39:05.497Z"
-    },
-    {
-      "id": "efb8a55d876b4a4ccd0fbb001d378ed4b4f035f2",
-      "title": "Embedded Firmware Intern",
-      "url": "https://go.vansh.nyc/1bJ",
-      "location": "Dallas, TX",
       "firstSeenAt": "2026-11-03T11:39:05.497Z"
     }
   ]

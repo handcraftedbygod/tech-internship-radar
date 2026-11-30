@@ -2,21 +2,21 @@
   "slug": "deale",
   "name": "Deale",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-07T10:53:29.125Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 13.9,
   "topLocations": [
     {
       "hub": "Barcelona",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -30,10 +30,17 @@
     0,
     0,
     1,
-    0,
+    1,
     0
   ],
   "recentPostings": [
+    {
+      "id": "c2d79de2732b6c8c21dfef26cf62e6af41ae75d8",
+      "title": "Software Developer Intern — Frontend & Backend Builder",
+      "url": "",
+      "location": "Barcelona, Spain",
+      "firstSeenAt": "2026-11-30T14:59:26.802Z"
+    },
     {
       "id": "90c6699a24215eb533299924b2ff59e5eeee6cc3",
       "title": "Software Developer Intern",

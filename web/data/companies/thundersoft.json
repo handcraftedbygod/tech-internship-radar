@@ -2,21 +2,25 @@
   "slug": "thundersoft",
   "name": "ThunderSoft",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-10T05:27:06.486Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 13,
   "topLocations": [
     {
       "hub": "Paris",
       "count": 2
+    },
+    {
+      "hub": "London",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -30,10 +34,17 @@
     2,
     0,
     0,
-    0,
+    1,
     0
   ],
   "recentPostings": [
+    {
+      "id": "19e8d3ddf8b3d4c766871de2cfdfa9d7b48a7962",
+      "title": "Intern Software Road Tester - Chinese-speaking",
+      "url": "",
+      "location": "London Area, United Kingdom",
+      "firstSeenAt": "2026-11-30T14:59:26.802Z"
+    },
     {
       "id": "4a06452c71ffef652654512956aab94b1e25a014",
       "title": "Android Developer Intern — Hands-on in International Team",

@@ -2,17 +2,17 @@
   "slug": "dentsu",
   "name": "Dentsu",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-27T15:01:46.813Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 10,
   "topLocations": [
     {
-      "hub": "Amsterdam",
-      "count": 1
+      "hub": "Other",
+      "count": 2
     },
     {
-      "hub": "Other",
+      "hub": "Amsterdam",
       "count": 1
     }
   ],
@@ -25,6 +25,11 @@
     {
       "id": "biz",
       "label": "Business",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -39,10 +44,17 @@
     1,
     0,
     0,
-    1,
+    2,
     0
   ],
   "recentPostings": [
+    {
+      "id": "f3c2842747fb0a661c02b41819cda0308534dc7a",
+      "title": "Junior Java Developer",
+      "url": "",
+      "location": "Catalunya, Spain",
+      "firstSeenAt": "2026-11-30T14:59:26.802Z"
+    },
     {
       "id": "5a415395bef30408433812e816d65b91489dfd73",
       "title": "Junior Salesforce Developer",

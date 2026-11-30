@@ -2,13 +2,17 @@
   "slug": "fca",
   "name": "FCA",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-27T13:32:33.915Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
+      "count": 1
+    },
+    {
+      "hub": "London",
       "count": 1
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -30,10 +34,17 @@
     0,
     0,
     0,
-    1,
+    2,
     0
   ],
   "recentPostings": [
+    {
+      "id": "ce15a2098b1d7baef06fb9e706e4a8fe4498cff0",
+      "title": "Data Science Summer Internship",
+      "url": "https://www.adzuna.co.uk/jobs/details/5982701475?utm_medium=api&utm_source=aa2b179f",
+      "location": "London, UK",
+      "firstSeenAt": "2026-11-30T14:59:26.802Z"
+    },
     {
       "id": "15cced9248bd4a13ff289ec3d66dac0085637646",
       "title": "2027 Data, Digital & Technology, Data Science Summer Internship - London",

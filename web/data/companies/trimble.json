@@ -2,21 +2,21 @@
   "slug": "trimble",
   "name": "Trimble",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-10-24T08:40:19.613Z",
-  "totalPostings": 11,
+  "totalPostings": 12,
   "avgPostingDurationDays": 10.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 11
+      "count": 12
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 7
+      "count": 8
     },
     {
       "id": "ai",
@@ -35,10 +35,17 @@
     0,
     0,
     5,
-    6,
+    7,
     0
   ],
   "recentPostings": [
+    {
+      "id": "52a193d1453a830a70f6d6837c6401e9b331da90",
+      "title": "Software Engineering Intern",
+      "url": "https://go.vansh.nyc/1Mb",
+      "location": "Lake Oswego, OR",
+      "firstSeenAt": "2026-11-30T14:59:26.802Z"
+    },
     {
       "id": "0989dc828006a8b226629f362913ad05c3baceb4",
       "title": "AI Software Developer Engineer in Test Intern",
@@ -99,13 +106,6 @@
       "id": "2260679c325e5df5573eadae983134b2eb6f3220",
       "title": "Automated Test Engineering Intern",
       "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/Canada---Richmond-Hill-Ontario-Applanix/Automated-Test-Engineering-Intern--16-Month-Internship-_R58004",
-      "location": "Richmond Hill, Canada",
-      "firstSeenAt": "2026-10-24T08:40:19.613Z"
-    },
-    {
-      "id": "71b2adc462580cf40467389c1b9ede23e1979ac7",
-      "title": "Navigation & Machine Learning Engineering Intern",
-      "url": "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/Canada---Richmond-Hill-Ontario-Applanix/Navigation---Machine-Learning-Engineering-Intern--16-Months-_R57980",
       "location": "Richmond Hill, Canada",
       "firstSeenAt": "2026-10-24T08:40:19.613Z"
     }

@@ -2,21 +2,21 @@
   "slug": "nortal",
   "name": "Nortal",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-27T09:37:35.915Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 8.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -30,10 +30,17 @@
     0,
     0,
     1,
-    0,
+    1,
     0
   ],
   "recentPostings": [
+    {
+      "id": "ee6e2ee89e1821cd0f73d5cabd1262a0f12b2cc7",
+      "title": "Junior Software Engineer",
+      "url": "",
+      "location": "Turku, FI",
+      "firstSeenAt": "2026-11-30T14:59:26.802Z"
+    },
     {
       "id": "c81776de8a0479960944f516b007fd8fbae4cbfc",
       "title": "Junior Application Security Engineer",

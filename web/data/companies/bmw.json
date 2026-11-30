@@ -2,14 +2,14 @@
   "slug": "bmw",
   "name": "BMW AG",
   "tier": null,
-  "currentOpenings": 6,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 24,
+  "totalPostings": 25,
   "avgPostingDurationDays": 11.3,
   "topLocations": [
     {
       "hub": "Munich",
-      "count": 20
+      "count": 21
     },
     {
       "hub": "Other",
@@ -20,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 18
+      "count": 19
     },
     {
       "id": "swe",
@@ -39,10 +39,17 @@
     6,
     10,
     0,
-    8,
+    9,
     0
   ],
   "recentPostings": [
+    {
+      "id": "b1df4e0c6012d0f8f404fbb1ea70bc28f792d190",
+      "title": "Werkstudent Frontendentwicklung & Data Analytics für Zellabsicherung (w/m/x)",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1659205-1-S",
+      "location": "München",
+      "firstSeenAt": "2026-11-30T14:59:26.802Z"
+    },
     {
       "id": "1ca5a01e9758d532438c5687ae480d87cda68d16",
       "title": "Praktikant Predictive Maintenance und Data Analytics (w/m/x)",
@@ -103,13 +110,6 @@
       "id": "96c1ef986d913b32f2cb6104ea8663788e41b4be",
       "title": "Werkstudent Process Mining & Data Science im Entwicklungsbereich (w/m/x)",
       "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1636317-1-S",
-      "location": "München",
-      "firstSeenAt": "2026-09-25T09:25:18.654Z"
-    },
-    {
-      "id": "4a8fe01eda48f5582ab7547d5240b0629d50e5ac",
-      "title": "Praktikant Software-Integration Fahrzeug (w/m/x)",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1636318-1-S",
       "location": "München",
       "firstSeenAt": "2026-09-25T09:25:18.654Z"
     }

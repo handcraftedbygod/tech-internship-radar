@@ -2,14 +2,14 @@
   "slug": "boeing",
   "name": "Boeing",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-06T06:29:13.112Z",
-  "totalPostings": 13,
+  "totalPostings": 14,
   "avgPostingDurationDays": 10.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 12
+      "count": 13
     },
     {
       "hub": "Seattle",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 8
+      "count": 9
     },
     {
       "id": "design",
@@ -49,10 +49,17 @@
     1,
     0,
     6,
-    6,
+    7,
     0
   ],
   "recentPostings": [
+    {
+      "id": "351bb463e9442ab186d1ab63739e29e29cbe1502",
+      "title": "Intern Software Engineer",
+      "url": "",
+      "location": "Gdańsk, Województwo pomorskie, POL",
+      "firstSeenAt": "2026-11-30T14:59:26.802Z"
+    },
     {
       "id": "d2a719bdc45fedcafafb992920e26d374f95852d",
       "title": "ASIC/FPGA Design Verification Engineer",
@@ -115,13 +122,6 @@
       "url": "https://go.vansh.nyc/AW",
       "location": "Berkeley, MO",
       "firstSeenAt": "2026-10-25T08:58:32.015Z"
-    },
-    {
-      "id": "d4323086ae573b3820c1d53dca4870d0ae8565bb",
-      "title": "Entry-Level Software Engineer",
-      "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Maryland-Heights-MO/Entry-Level-Software-Engineer_JR2026526418-1",
-      "location": "Maryland Heights, MO",
-      "firstSeenAt": "2026-10-24T08:40:19.613Z"
     }
   ]
 }

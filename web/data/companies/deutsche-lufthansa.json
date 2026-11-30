@@ -2,18 +2,18 @@
   "slug": "deutsche-lufthansa",
   "name": "Deutsche Lufthansa AG",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-27T15:01:46.813Z",
-  "totalPostings": 3,
+  "totalPostings": 5,
   "avgPostingDurationDays": 10.9,
   "topLocations": [
     {
-      "hub": "Other",
-      "count": 2
+      "hub": "Frankfurt",
+      "count": 3
     },
     {
-      "hub": "Frankfurt",
-      "count": 1
+      "hub": "Other",
+      "count": 2
     }
   ],
   "topDisciplines": [
@@ -21,6 +21,11 @@
       "id": "ai",
       "label": "Data / AI",
       "count": 3
+    },
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -34,10 +39,24 @@
     1,
     1,
     0,
-    1,
+    3,
     0
   ],
   "recentPostings": [
+    {
+      "id": "9eacc6e47e414996caed9a34c236e9ca39b65c4b",
+      "title": "Internship Compliance Data Management to support the cimoio software implementation project in...",
+      "url": "",
+      "location": "Frankfurt am Main, HESSEN, DEUTSCHLAND",
+      "firstSeenAt": "2026-11-30T14:59:26.802Z"
+    },
+    {
+      "id": "d15750819069b7bd56593f029e5d199bfdb4bb7b",
+      "title": "Internship Compliance Data Management to support the cimoio software implementation project in...",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13348-1659314-1-S",
+      "location": "Frankfurt am Main",
+      "firstSeenAt": "2026-11-30T14:59:26.802Z"
+    },
     {
       "id": "783e36b2aeff6e2d9cca680591ad918a8bf361b3",
       "title": "Internship eLearning & Artificial Intelligence",

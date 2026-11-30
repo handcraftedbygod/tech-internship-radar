@@ -2,21 +2,21 @@
   "slug": "lloyds-banking",
   "name": "Lloyds Banking Group",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-17T12:49:11.259Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     },
     {
       "id": "ai",
@@ -35,10 +35,17 @@
     0,
     0,
     0,
-    3,
+    4,
     0
   ],
   "recentPostings": [
+    {
+      "id": "e28b8ebb5c8759c062e617dc6026956dc4d51b99",
+      "title": "Software Engineer Graduate Scheme (Bristol)",
+      "url": "",
+      "location": "Bristol, United Kingdom",
+      "firstSeenAt": "2026-11-30T14:59:26.802Z"
+    },
     {
       "id": "33358d27f8b8486b6908cf002792fbbd98ad20bd",
       "title": "Data Science and AI Graduate Scheme",

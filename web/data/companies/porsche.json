@@ -2,20 +2,25 @@
   "slug": "porsche",
   "name": "Porsche",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-07T10:55:40.226Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -30,10 +35,17 @@
     0,
     0,
     0,
-    1,
+    2,
     0
   ],
   "recentPostings": [
+    {
+      "id": "2830de429ba0d8a30a881313be9fe99f5214e5e3",
+      "title": "Werkstudent (m/w/d) Werkpilothalle Zuffenhausen - Planung & Integration E/E & Software",
+      "url": "",
+      "location": "Zuffenhausen, Germany",
+      "firstSeenAt": "2026-11-30T14:59:26.802Z"
+    },
     {
       "id": "c5c3fb68bb8e71fcad0aa8e4a7ea562f8de5809f",
       "title": "Praktikum KI & Data Analytics",

@@ -2,21 +2,21 @@
   "slug": "dhl",
   "name": "DHL",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-26T04:39:57.262Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 8.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     },
     {
       "id": "swe",
@@ -35,10 +35,17 @@
     1,
     0,
     0,
-    2,
+    3,
     0
   ],
   "recentPostings": [
+    {
+      "id": "fb80f61430d964d02179dbe07585632d23d555bc",
+      "title": "Product Management Internship - AI & Data Analytics (M/F/X)",
+      "url": "",
+      "location": "Bonn, Nordrhein-Westfalen",
+      "firstSeenAt": "2026-11-30T14:59:26.802Z"
+    },
     {
       "id": "4ff19673a96f223721bcda45e056fe8253303b8b",
       "title": "Werkstudent Technical Data Science (m/w/d)",

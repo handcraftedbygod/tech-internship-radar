@@ -2,14 +2,14 @@
   "slug": "noir",
   "name": "Noir",
   "tier": null,
-  "currentOpenings": 5,
+  "currentOpenings": 9,
   "firstTrackedAt": "2026-08-09T05:05:05.965Z",
-  "totalPostings": 56,
+  "totalPostings": 60,
   "avgPostingDurationDays": 12.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 31
+      "count": 35
     },
     {
       "hub": "London",
@@ -20,12 +20,12 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 45
+      "count": 48
     },
     {
       "id": "design",
       "label": "Design",
-      "count": 11
+      "count": 12
     }
   ],
   "hiringMonths": [
@@ -39,10 +39,38 @@
     15,
     11,
     15,
-    15,
+    19,
     0
   ],
   "recentPostings": [
+    {
+      "id": "5ea553f91896682a0c0ef7dd2e1b62d91e8fea5a",
+      "title": "Graduate / Junior Developer, Python, Linux, C#, Java - London",
+      "url": "https://www.reed.co.uk/jobs/graduate-junior-developer-python-linux-c-java-london/57623258",
+      "location": "EC3R8EE",
+      "firstSeenAt": "2026-11-30T14:59:26.802Z"
+    },
+    {
+      "id": "e8aa8be8d861b8f6f58cc509c3aa57a32e75f1ed",
+      "title": "Graduate / Junior Developer, Python, JavaScript, PHP - London",
+      "url": "https://www.reed.co.uk/jobs/graduate-junior-developer-python-javascript-php-london/57623254",
+      "location": "EC3R8EE",
+      "firstSeenAt": "2026-11-30T14:59:26.802Z"
+    },
+    {
+      "id": "ae6d0e96d0f7eed3daa53f897a059b6450458baf",
+      "title": ".NET Developer, Graduate / Junior",
+      "url": "https://www.reed.co.uk/jobs/net-developer-graduate-junior/57623261",
+      "location": "EC3R8EE",
+      "firstSeenAt": "2026-11-30T14:59:26.802Z"
+    },
+    {
+      "id": "e8eac4676abc57f405d758509d7223096b38dbab",
+      "title": ".NET Developer, Graduate / Junior",
+      "url": "https://www.reed.co.uk/jobs/net-developer-graduate-junior/57623429",
+      "location": "M11AR",
+      "firstSeenAt": "2026-11-30T14:59:26.802Z"
+    },
     {
       "id": "414f0775f5838801b26741c6200c6bb17242e86f",
       "title": "Junior .NET Developer",
@@ -84,34 +112,6 @@
       "url": "https://www.reed.co.uk/jobs/graduate-junior-developer-python-linux-c-java-london/57570511",
       "location": "EC3R8EE",
       "firstSeenAt": "2026-11-16T12:28:17.000Z"
-    },
-    {
-      "id": "a5fea0352eaeef57ed122f16cad91c40ef9e8c16",
-      "title": "Graduate / Junior Developer, Python, JavaScript, PHP - London",
-      "url": "https://www.reed.co.uk/jobs/graduate-junior-developer-python-javascript-php-london/57570508",
-      "location": "EC3R8EE",
-      "firstSeenAt": "2026-11-16T12:28:17.000Z"
-    },
-    {
-      "id": "0b51ba48f91c82994f241f132ff75dd10900579f",
-      "title": ".NET Developer, Graduate / Junior",
-      "url": "https://www.reed.co.uk/jobs/net-developer-graduate-junior/57570652",
-      "location": "M11AR",
-      "firstSeenAt": "2026-11-16T12:28:17.000Z"
-    },
-    {
-      "id": "f5dbde363fc5c041dcb5cab89de25c261c9d5872",
-      "title": ".NET Developer, Graduate / Junior",
-      "url": "https://www.reed.co.uk/jobs/net-developer-graduate-junior/57570514",
-      "location": "EC3R8EE",
-      "firstSeenAt": "2026-11-16T12:28:17.000Z"
-    },
-    {
-      "id": "c9ba663028486666e077133fbc9e53b1fa905c8b",
-      "title": ".NET Developer, Graduate / Junior",
-      "url": "https://www.reed.co.uk/jobs/net-developer-graduate-junior/57512901?utm_source=freehire.me",
-      "location": "Manchester",
-      "firstSeenAt": "2026-11-04T11:53:30.631Z"
     }
   ]
 }

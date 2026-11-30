@@ -2,21 +2,21 @@
   "slug": "jp-morgan",
   "name": "JP Morgan",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-06T11:51:47.337Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 13,
   "topLocations": [
     {
       "hub": "London",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -30,10 +30,17 @@
     0,
     0,
     0,
-    2,
+    3,
     0
   ],
   "recentPostings": [
+    {
+      "id": "f275d169d2aa7ce9b860d91bbc84185ea44da694",
+      "title": "2027 Machine Learning Center of Excellence - Time Series and Reinforcement Learning (TSRL) - Internship",
+      "url": "",
+      "location": "London, England, United Kingdom",
+      "firstSeenAt": "2026-11-30T14:59:26.802Z"
+    },
     {
       "id": "3b21161350f89c60248d5ec553fce36c2da04d59",
       "title": "2027 Machine Learning Center of Excellence - Time Series and Reinforcement Learning (TSRL) - Internship",

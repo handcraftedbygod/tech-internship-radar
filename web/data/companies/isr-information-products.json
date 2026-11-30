@@ -2,14 +2,14 @@
   "slug": "isr-information-products",
   "name": "ISR Information Products AG",
   "tier": null,
-  "currentOpenings": 5,
+  "currentOpenings": 6,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 41,
+  "totalPostings": 42,
   "avgPostingDurationDays": 10,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 28
+      "count": 29
     },
     {
       "hub": "Berlin",
@@ -25,7 +25,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 10
+      "count": 11
     }
   ],
   "hiringMonths": [
@@ -39,10 +39,17 @@
     29,
     2,
     5,
-    5,
+    6,
     0
   ],
   "recentPostings": [
+    {
+      "id": "fb60852cc7137a0a436c1a1ed5bad5a63bf9167d",
+      "title": "Junior AWS DevOps Engineer Automatisierung (m/w/d)",
+      "url": "https://www.adzuna.de/land/ad/5982480441?se=XKWVa4bs8RG3x9YpSlywjA&utm_medium=api&utm_source=aa2b179f&v=E287FD209EB062E3D112446CA60822C7F3142B71",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-11-30T14:59:26.802Z"
+    },
     {
       "id": "2a50d44165ec8f49840de8de94623362b5d04639",
       "title": "Junior AWS DevOps Engineer Automatisierung (m/w/d)",
@@ -105,13 +112,6 @@
       "url": "https://www.adzuna.de/land/ad/5925833981?se=mMsobGXH8RGgLOK4tK8EzQ&utm_medium=api&utm_source=freehire.me&v=79CC0AD5680D33D81D877DAD63C9CB371655E510",
       "location": "Münster, Nordrhein-Westfalen",
       "firstSeenAt": "2026-10-18T08:35:22.194Z"
-    },
-    {
-      "id": "e3589397a3221c04660db966b845874a87b55859",
-      "title": "Junior DevOps Engineer Infrastruktur Monitoring Automatisierung (m/w/d)",
-      "url": "https://jobs.instaffo.com/de/job/junior-devops-engineer-infrastruktur-monitoring-automatisierung-m-w-d-f41db8e1ef58?utm_source=freehire.me",
-      "location": "Münster, DE",
-      "firstSeenAt": "2026-10-13T11:27:20.761Z"
     }
   ]
 }
