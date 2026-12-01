@@ -2,14 +2,14 @@
   "slug": "qube-research-technologies",
   "name": "Qube Research & Technologies",
   "tier": "trading",
-  "currentOpenings": 6,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-08-19T04:37:06.222Z",
-  "totalPostings": 11,
+  "totalPostings": 12,
   "avgPostingDurationDays": 37.5,
   "topLocations": [
     {
       "hub": "London",
-      "count": 9
+      "count": 10
     },
     {
       "hub": "Amsterdam",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 5
+      "count": 6
     },
     {
       "id": "ai",
@@ -45,9 +45,16 @@
     4,
     0,
     6,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "93ad166bf0fcc5f3ec7eecb380a315bb9da58520",
+      "title": "2027 – Placement Year Internship, Networks Site Reliability Engineer",
+      "url": "",
+      "location": "London",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "c38639b3ad99fe5efd489d030464e03fec9a4fc4",
       "title": "2027 - Internship, Business Data Analytics ",
@@ -110,13 +117,6 @@
       "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8777760002?utm_source=freehire.me",
       "location": "London, Paris, New York",
       "firstSeenAt": "2026-09-11T08:36:12.324Z"
-    },
-    {
-      "id": "c6d9d3a42c6c5e07de102f1e5a50be9e1372fcfe",
-      "title": "2027 - Internship, Data Engineering",
-      "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8623972002?utm_source=freehire.me",
-      "location": "Paris, London",
-      "firstSeenAt": "2026-09-10T08:41:45.967Z"
     }
   ]
 }

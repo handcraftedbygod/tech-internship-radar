@@ -2,21 +2,21 @@
   "slug": "johns-hopkins-applied-physics-laboratory",
   "name": "Johns Hopkins Applied Physics Laboratory",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 6,
   "firstTrackedAt": "2026-10-23T09:07:55.300Z",
-  "totalPostings": 11,
+  "totalPostings": 13,
   "avgPostingDurationDays": 10.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 11
+      "count": 13
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 9
+      "count": 11
     },
     {
       "id": "ai",
@@ -36,9 +36,23 @@
     0,
     3,
     8,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "b6818642f0d2a1713ce72af8e022638d9bf94f4a",
+      "title": "New Grad: Mission Modeling Analyst",
+      "url": "https://go.vansh.nyc/1MO",
+      "location": "Laurel, MD",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "5b060b5d7aaa76ef2dddf991f2393c45ed41bb81",
+      "title": "Engineer/Analyst Intern, ISRT and BMC2 Applications",
+      "url": "https://go.vansh.nyc/1Mg",
+      "location": "Laurel, MD",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "fb3e9f554bd6146e6ed3c2ff65bca99a41d17bc4",
       "title": "New Grad 2027: Reverse Engineer - Systems Exploitation",
@@ -94,20 +108,6 @@
       "url": "https://go.vansh.nyc/1xg",
       "location": "United States",
       "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "3368a73027b000d01499f7881e9d7bfcb5478784",
-      "title": "New Grad 2027: Cybersecurity Software Engineer - Cyber Concepts",
-      "url": "https://go.vansh.nyc/AH",
-      "location": "Laurel, MD",
-      "firstSeenAt": "2026-10-25T08:58:32.015Z"
-    },
-    {
-      "id": "f30450b3770ab955b619cd2767fdb47f492223bd",
-      "title": "New Grad 2027: Software Engineer, Applications, Analysis, and Services Group",
-      "url": "https://careers.jhuapl.edu/jobs/60586?icims=1",
-      "location": "Laurel, MD",
-      "firstSeenAt": "2026-10-23T09:07:55.300Z"
     }
   ]
 }

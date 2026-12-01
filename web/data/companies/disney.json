@@ -2,9 +2,9 @@
   "slug": "disney",
   "name": "Disney",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 6,
+  "totalPostings": 7,
   "avgPostingDurationDays": 12.5,
   "topLocations": [
     {
@@ -18,13 +18,17 @@
     {
       "hub": "New York",
       "count": 1
+    },
+    {
+      "hub": "Madrid",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 5
+      "count": 6
     },
     {
       "id": "ai",
@@ -44,9 +48,16 @@
     0,
     5,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "10b5839466584dc3f26683130a4d5d23db0762a3",
+      "title": "Intern Media Networks Programming",
+      "url": "",
+      "location": "Madrid, Madrid",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "879c1da0bbedbb7255dd15b86ecedb0b989465c9",
       "title": "Data Engineering Intern",

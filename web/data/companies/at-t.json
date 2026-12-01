@@ -2,21 +2,21 @@
   "slug": "at-t",
   "name": "AT&T",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-28T10:22:09.805Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "165313b5091c3d3b2c384494ce562bfc8bb82d49",
+      "title": "Cybersecurity Intern",
+      "url": "https://go.vansh.nyc/1MC",
+      "location": "Middletown, NJ, Dallas, TX, Charlotte, NC",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "9105e9cda9b3237e02fad9e5859539b3c3c5eac1",
       "title": "AI-Native Software Engineer Analyst - Full-Stack Python",

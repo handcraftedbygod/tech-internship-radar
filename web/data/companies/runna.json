@@ -2,26 +2,26 @@
   "slug": "runna",
   "name": "Runna",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-11-25T13:55:54.997Z",
-  "totalPostings": 3,
+  "totalPostings": 5,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "London",
-      "count": 3
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "biz",
       "label": "Business",
-      "count": 2
+      "count": 3
     },
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,23 @@
     0,
     0,
     3,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "628b42f92b67f4637978b890c152a092cc32ff37",
+      "title": "Full Stack Engineer Intern (Growth)",
+      "url": "",
+      "location": "London, United Kingdom",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "5f60d3fdf7f2b149b70727e2a1352fcec853b9ab",
+      "title": "Full Stack Engineer Intern (Core App)",
+      "url": "",
+      "location": "London, United Kingdom",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "73d70aeb63ad675ce0a1246b2eabe454484554fd",
       "title": "Full Stack Engineer Intern, Growth",

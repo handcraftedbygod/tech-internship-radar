@@ -2,13 +2,17 @@
   "slug": "scandit",
   "name": "Scandit",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-21T04:38:19.902Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 46.3,
   "topLocations": [
     {
       "hub": "Zurich",
+      "count": 1
+    },
+    {
+      "hub": "Other",
       "count": 1
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "680d3eb06931b351398efc4c5d7af481333d71b2",
+      "title": "Software Engineering Internship - Tampere 2027",
+      "url": "",
+      "location": "Tampere",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "067a4be541427e45c06bd898486f9cac07cac626",
       "title": "Working Student - Use-case Validation Assistant",

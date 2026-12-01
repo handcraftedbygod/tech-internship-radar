@@ -4,19 +4,19 @@
   "tier": null,
   "currentOpenings": 2,
   "firstTrackedAt": "2026-10-13T11:27:20.761Z",
-  "totalPostings": 11,
-  "avgPostingDurationDays": 11.1,
+  "totalPostings": 12,
+  "avgPostingDurationDays": 11.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 11
+      "count": 12
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 10
+      "count": 11
     },
     {
       "id": "hw",
@@ -36,9 +36,16 @@
     0,
     4,
     7,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "59ca3c9d6ecb70f3ac97956122d997ba72ff417c",
+      "title": "Digital Signal Processing Intern",
+      "url": "https://go.vansh.nyc/1NI",
+      "location": "Sterling, VA",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "02eab30c0ed138d64e7d0a59a8b247b5f4adbe6f",
       "title": "Software Test Engineer Intern",
@@ -101,13 +108,6 @@
       "url": "https://go.vansh.nyc/VM",
       "location": "Sarasota, FL",
       "firstSeenAt": "2026-10-28T10:22:09.805Z"
-    },
-    {
-      "id": "f866982a983b430ce4169515a82082b18d23e0ff",
-      "title": "Software Engineering Intern",
-      "url": "https://caci.wd1.myworkdayjobs.com/en-US/external/job/Florham-Park-NJ-US/Software-Engineering-Intern---Summer-2027_332543",
-      "location": "Florham Park, NJ",
-      "firstSeenAt": "2026-10-19T13:17:09.570Z"
     }
   ]
 }

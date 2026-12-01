@@ -2,20 +2,25 @@
   "slug": "mthreerecruitingportal",
   "name": "Mthreerecruitingportal",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "5a24df5f033de1f91e56196f6c7eecb35cac594a",
+      "title": "Junior Data Engineer – London, Glasgow",
+      "url": "",
+      "location": "",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "5dd0b9a7fde568df432a578487d31775471e732c",
       "title": "Junior Software Developer – Graduate Programme - London, Bournemouth, Glasgow & Other UK Locations",

@@ -2,14 +2,14 @@
   "slug": "kla",
   "name": "KLA",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 26,
+  "totalPostings": 27,
   "avgPostingDurationDays": 10,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 25
+      "count": 26
     },
     {
       "hub": "Austin",
@@ -25,7 +25,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     },
     {
       "id": "design",
@@ -55,9 +55,16 @@
     0,
     15,
     11,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "8a442632eca8da29fe2639b95d5e81afe919694a",
+      "title": "Engineering AI Analytics for Robotics Intern",
+      "url": "https://go.vansh.nyc/1N3",
+      "location": "Milpitas, CA",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "87667bc5a3e5e3022882c50a9fd0ace2e2b6d5cd",
       "title": "Computational & Electromagnetics Intern",
@@ -120,13 +127,6 @@
       "url": "https://go.vansh.nyc/19L",
       "location": "Totowa, NJ",
       "firstSeenAt": "2026-11-03T11:39:05.497Z"
-    },
-    {
-      "id": "77f99546bfa216e94451dbcc761a9e49c4075ee3",
-      "title": "Software Engineering Intern, C++ and Unix",
-      "url": "https://go.vansh.nyc/13b",
-      "location": "Milpitas, CA",
-      "firstSeenAt": "2026-11-01T11:04:08.160Z"
     }
   ]
 }

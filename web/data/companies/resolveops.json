@@ -2,9 +2,9 @@
   "slug": "resolveops",
   "name": "ResolveOps",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-31T10:12:38.255Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 9.1,
   "topLocations": [
     {
@@ -14,13 +14,17 @@
     {
       "hub": "Frankfurt",
       "count": 1
+    },
+    {
+      "hub": "Berlin",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -35,9 +39,16 @@
     0,
     1,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "a1c48042f00bdc679873feda44d8085cc03cba87",
+      "title": "Junior Software Developer, Integrations",
+      "url": "https://www.adzuna.de/details/5983921329?utm_medium=api&utm_source=aa2b179f",
+      "location": "Mitte, Berlin",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "f5808fd50f315d3be19d51da59d78d94b9a1b03b",
       "title": "Junior Software Developer, Integrations",

@@ -2,14 +2,14 @@
   "slug": "mollie",
   "name": "Mollie",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-23T04:36:48.924Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 11.6,
   "topLocations": [
     {
       "hub": "Amsterdam",
-      "count": 1
+      "count": 2
     },
     {
       "hub": "Lisbon",
@@ -26,6 +26,11 @@
       "id": "swe",
       "label": "Software",
       "count": 1
+    },
+    {
+      "id": "biz",
+      "label": "Business",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -40,9 +45,16 @@
     0,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "0b31ef32085051dcc4a80ad671240d04cd02f66b",
+      "title": "Working Student - Operations Specialist (In-Person Payments)",
+      "url": "https://jobs.ashbyhq.com/mollie/6e7917c4-8194-48a9-8bfd-a8d5354938be",
+      "location": "Amsterdam",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "a71776fb9ddeba0767789a9788138d9266ec4351",
       "title": "Working Student - Workplace Experience",

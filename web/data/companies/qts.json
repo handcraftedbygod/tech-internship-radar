@@ -2,20 +2,25 @@
   "slug": "qts",
   "name": "QTS",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "biz",
       "label": "Business",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "7b8fa2a24b22b55bf1f2f6b3c3961e8457cb3189",
+      "title": "Software Engineering & DevOps Intern",
+      "url": "https://go.vansh.nyc/1Nv",
+      "location": "Ashburn, VA",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "ddca6ec2e61300fbad6f30adb1549a2e6624082b",
       "title": "Information Security Operations Analyst Intern",

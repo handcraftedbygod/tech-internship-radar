@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 7,
   "firstTrackedAt": "2026-10-24T08:40:19.613Z",
-  "totalPostings": 12,
-  "avgPostingDurationDays": 11.3,
+  "totalPostings": 13,
+  "avgPostingDurationDays": 11.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 10
+      "count": 11
     },
     {
       "hub": "Boston",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 6
+      "count": 7
     },
     {
       "id": "ai",
@@ -40,9 +40,16 @@
     0,
     3,
     9,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "e7506e7aa51558620dfdf0db082ae11c12a0ccca",
+      "title": "Robotics Intern, Mobile Manipulation",
+      "url": "https://go.vansh.nyc/1Mu",
+      "location": "Los Altos, CA",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "fc5f4d81caf1fb7be24bdbe9b2b71876deb2d64a",
       "title": "Automated Driving Advanced Development Intern, Machine Learning Research (Explainable AI)",
@@ -105,13 +112,6 @@
       "url": "https://go.vansh.nyc/1oI",
       "location": "Cambridge, MA",
       "firstSeenAt": "2026-11-10T14:17:00.003Z"
-    },
-    {
-      "id": "a7cc94b8c6723b785ff63ce3c92a8bf9df5f115f",
-      "title": "Robotics Intern, Trustworthy Learning under Uncertainty",
-      "url": "https://go.vansh.nyc/Th",
-      "location": "Los Altos, CA",
-      "firstSeenAt": "2026-10-27T09:37:35.915Z"
     }
   ]
 }

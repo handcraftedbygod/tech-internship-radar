@@ -2,21 +2,21 @@
   "slug": "coreintels",
   "name": "Coreintels",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-11T16:23:27.197Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "ea6e347f1ac72babccaf606d2e7f9d4f717b84c6",
+      "title": "New Grad: Software Engineer",
+      "url": "https://go.vansh.nyc/1NP",
+      "location": "Remote",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "ba53f444f87162e8754aed654251fb1ecd78c3bf",
       "title": "New Grad: Data Analyst",

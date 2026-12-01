@@ -2,10 +2,10 @@
   "slug": "state-street",
   "name": "State Street",
   "tier": null,
-  "currentOpenings": 7,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-08-11T05:08:26.876Z",
-  "totalPostings": 12,
-  "avgPostingDurationDays": 10.1,
+  "totalPostings": 13,
+  "avgPostingDurationDays": 11.3,
   "topLocations": [
     {
       "hub": "Other",
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Boston",
-      "count": 4
+      "count": 5
     },
     {
       "hub": "Krakow",
@@ -27,13 +27,13 @@
       "count": 10
     },
     {
-      "id": "biz",
-      "label": "Business",
-      "count": 1
-    },
-    {
       "id": "ai",
       "label": "Data / AI",
+      "count": 2
+    },
+    {
+      "id": "biz",
+      "label": "Business",
       "count": 1
     }
   ],
@@ -49,9 +49,16 @@
     0,
     1,
     9,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "08725fa73b1bd62f613fec8bc745b0f1f1f286f3",
+      "title": "Enterprise Risk Management Intern, Centralized Modeling, Analytics and Operations",
+      "url": "https://go.vansh.nyc/1NA",
+      "location": "Boston, MA",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "58fc5bcf931807e60f27f3576a709fac59d50b5a",
       "title": "Software Engineer Intern",
@@ -114,13 +121,6 @@
       "url": "https://go.vansh.nyc/1yy",
       "location": "Quincy, MA",
       "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "f20854dd9b389267d53ef71377872b79b2bbf30d",
-      "title": "Junior Software Engineer - SA",
-      "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Gdansk-Poland/Junior-Software-Engineer---SA_R-799312-1?utm_source=freehire.me",
-      "location": "Gdansk, Poland",
-      "firstSeenAt": "2026-10-29T10:44:48.298Z"
     }
   ]
 }

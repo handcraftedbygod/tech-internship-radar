@@ -2,14 +2,14 @@
   "slug": "zoox",
   "name": "Zoox",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 9,
+  "totalPostings": 10,
   "avgPostingDurationDays": 11.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 8
+      "count": 9
     },
     {
       "hub": "Boston",
@@ -25,7 +25,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 3
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -40,9 +40,16 @@
     0,
     4,
     5,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "f182f8a1e6f756a3f018c4f0ca9761122088c47c",
+      "title": "PhD Data Scientist Intern [Summer 2027]",
+      "url": "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d/apply",
+      "location": "Foster City, CA",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "a86fa2de394ab49a1f7d561fa2fe0ec14fd213f7",
       "title": "PhD Software Engineer Intern, Autonomy Software [Summer 2027]",

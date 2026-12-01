@@ -2,21 +2,21 @@
   "slug": "corrata",
   "name": "Corrata",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-02T12:02:27.024Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 8.1,
   "topLocations": [
     {
       "hub": "Dublin",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "1af8eee994df49510b153dbda2868ce80a7c6fb3",
+      "title": "Junior Java Developer",
+      "url": "",
+      "location": "Dublin, County Dublin, Ireland",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "65cb449e8bbc9a40f6d656075400e2c779ac7eda",
       "title": "Junior Java Developer",

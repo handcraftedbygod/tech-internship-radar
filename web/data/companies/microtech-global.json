@@ -2,21 +2,21 @@
   "slug": "microtech-global",
   "name": "Microtech Global Ltd",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-29T10:44:48.298Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     1,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "2eb1fd680f18b78fc6bdd606f7c54e03fe679294",
+      "title": "Junior DevOps Engineer: Kubernetes, Terraform & Python",
+      "url": "",
+      "location": "Cambridge, United Kingdom",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "1a18fa83f09f2025d55278c22c4160002b6decfc",
       "title": "Junior SW Infrastructure Engineer - Cambridge",

@@ -2,13 +2,17 @@
   "slug": "oceaneering",
   "name": "Oceaneering",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-02T12:02:27.024Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 11,
   "topLocations": [
     {
       "hub": "Other",
+      "count": 1
+    },
+    {
+      "hub": "Hannover",
       "count": 1
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "a11dae498479cc93dbb53206d4376c658c96df93",
+      "title": "Software Engineering Intern",
+      "url": "https://go.vansh.nyc/1NK",
+      "location": "Hanover, MD",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "9fa75c73d08b7aa05b253a944bdc78d7045cc3bf",
       "title": "Robotics Software Engineer",

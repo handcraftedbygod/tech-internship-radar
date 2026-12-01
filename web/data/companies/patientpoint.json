@@ -2,20 +2,25 @@
   "slug": "patientpoint",
   "name": "PatientPoint",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-25T13:55:54.997Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "00ff2dc582b5499f783dad33fe87458242eaf96e",
+      "title": "Data Governance Engineer Intern",
+      "url": "https://go.vansh.nyc/1N5",
+      "location": "Cincinnati, OH",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "7e509db7fe02187fdcf4049c67b6a7c7120b94a9",
       "title": "Data Engineer Intern",

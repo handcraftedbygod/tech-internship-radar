@@ -2,13 +2,17 @@
   "slug": "zynga",
   "name": "Zynga",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-03T09:43:01.413Z",
-  "totalPostings": 2,
+  "totalPostings": 4,
   "avgPostingDurationDays": 44.1,
   "topLocations": [
     {
       "hub": "Barcelona",
+      "count": 2
+    },
+    {
+      "hub": "Toronto",
       "count": 2
     }
   ],
@@ -16,7 +20,12 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
+    },
+    {
+      "id": "product",
+      "label": "Product",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +40,23 @@
     0,
     2,
     0,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "b5a184bf89c25e88ecf2dd81efc8d1b717b55edf",
+      "title": "Product Management Intern",
+      "url": "https://go.vansh.nyc/1N9",
+      "location": "Toronto, Canada",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "0e5d69c651e423d77c5f5aa36a28692ebeae3710",
+      "title": "Software Engineering Intern",
+      "url": "https://go.vansh.nyc/1N8",
+      "location": "Toronto, Canada",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "4c7a667897060e209c792ca321274f1b68f2b604",
       "title": "Software Engineer Intern - Two Dots",

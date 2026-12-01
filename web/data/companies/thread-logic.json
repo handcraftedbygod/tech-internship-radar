@@ -2,13 +2,17 @@
   "slug": "thread-logic",
   "name": "Thread & Logic",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-25T13:55:54.997Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Berlin",
+      "count": 1
+    },
+    {
+      "hub": "Other",
       "count": 1
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "5c8ef390a139fa2354c453c39f7cf8f703bd2d68",
+      "title": "Junior ERP Developer",
+      "url": "https://www.adzuna.de/details/5983921292?utm_medium=api&utm_source=aa2b179f",
+      "location": "Altstadt-Nord, Köln",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "4c576353be07bcf84fb3d1cc119623f6f01ca074",
       "title": "Junior Software Engineer",

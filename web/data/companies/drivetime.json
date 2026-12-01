@@ -2,14 +2,14 @@
   "slug": "drivetime",
   "name": "DriveTime",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-03T11:39:05.497Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 14,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
@@ -21,7 +21,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,16 @@
     0,
     0,
     3,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "d89b8c4409005b44e2da194cedc7b3a96b7ebc0c",
+      "title": "Data Scientist",
+      "url": "https://go.vansh.nyc/1MZ",
+      "location": "Tempe, AZ",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "696e1f90d0f59ec008bcd3b79a32c3217f819f67",
       "title": "Data Science Intern",

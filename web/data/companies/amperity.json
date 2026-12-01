@@ -2,13 +2,17 @@
   "slug": "amperity",
   "name": "Amperity",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-20T12:32:34.034Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Seattle",
+      "count": 1
+    },
+    {
+      "hub": "Other",
       "count": 1
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "97c756cb844586a3f39f804815ff1e62587fec62",
+      "title": "Intern - Software Development Engineer",
+      "url": "https://www.adzuna.co.uk/jobs/details/5984831050?utm_medium=api&utm_source=aa2b179f",
+      "location": "UK",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "8db04029f854d225f550d5e07f955db44b84b54f",
       "title": "Software Development Engineer Intern",

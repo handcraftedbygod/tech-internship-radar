@@ -2,21 +2,21 @@
   "slug": "activision-blizzard",
   "name": "Activision Blizzard",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-14T11:15:38.078Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 13.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "8970db79a7745d3c64e6d5d36f7362237d462d36",
+      "title": "Site Reliability Engineering Intern",
+      "url": "https://go.vansh.nyc/1My",
+      "location": "Irvine, CA",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "0fe161035742486d336d65c8abe40d700e512dff",
       "title": "Data Platform Engineering Intern",

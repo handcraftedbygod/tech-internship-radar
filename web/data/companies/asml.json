@@ -2,9 +2,9 @@
   "slug": "asml",
   "name": "ASML",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 40,
+  "totalPostings": 41,
   "avgPostingDurationDays": 10.1,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "San Francisco",
-      "count": 10
+      "count": 11
     },
     {
       "hub": "Austin",
@@ -30,6 +30,11 @@
       "id": "swe",
       "label": "Software",
       "count": 18
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -44,9 +49,16 @@
     2,
     18,
     18,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "facb4ecd6928fef5621d9af903b564a85e6bc17d",
+      "title": "Firmware Engineer Intern",
+      "url": "https://go.vansh.nyc/1NN",
+      "location": "San Jose, CA",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "fa8da8c2b6c203249fe7c5224aa8214e3c6cf631",
       "title": "Data & AI Intern, Controls",
@@ -109,13 +121,6 @@
       "url": "https://go.vansh.nyc/1yl",
       "location": "Wilton, CT",
       "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "9d884c484199b2f5dc524ec33be1e148d1d54aea",
-      "title": "Data Science | Business Analytics internship: procurement analytics dashboards",
-      "url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Veldhoven-Netherlands/Data-Science---Business-Analytics-internship--procurement-analytics-dashboards_J-00356273?utm_source=freehire.me",
-      "location": "Veldhoven, Netherlands",
-      "firstSeenAt": "2026-11-11T16:23:27.197Z"
     }
   ]
 }

@@ -2,22 +2,22 @@
   "slug": "bosch",
   "name": "Bosch Group",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 44,
-  "avgPostingDurationDays": 10.1,
+  "totalPostings": 46,
+  "avgPostingDurationDays": 10,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 36
+      "count": 37
+    },
+    {
+      "hub": "Stuttgart",
+      "count": 3
     },
     {
       "hub": "Reutlingen",
       "count": 3
-    },
-    {
-      "hub": "Stuttgart",
-      "count": 2
     },
     {
       "hub": "Lisbon",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 22
+      "count": 23
     },
     {
       "id": "ai",
@@ -43,6 +43,11 @@
       "id": "hw",
       "label": "Hardware",
       "count": 2
+    },
+    {
+      "id": "design",
+      "label": "Design",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -57,9 +62,23 @@
     5,
     13,
     8,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "0bed02962d171d1323bf2607c3fdfef26b5af804",
+      "title": "Praktikum Data Analysis & Software-Engineering UX",
+      "url": "",
+      "location": "Stuttgart, BW, de",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "610c6f15bd407ed71e7364fb1d56ba488d7e813e",
+      "title": "Praktikum im Bereich Software Engineering",
+      "url": "",
+      "location": "Immenstadt im Allgäu, BY, de",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "f3c148752b3edc3eb8890fb3f6518b836bb4a88e",
       "title": "Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.)",
@@ -115,20 +134,6 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160598089-extracurricular-internship-data-engineering-cloud-platform-f-m-div-?utm_source=freehire.me",
       "location": "Aveiro, pt",
       "firstSeenAt": "2026-11-10T14:17:00.003Z"
-    },
-    {
-      "id": "949a4ee0ceb5fb1196614cae5951ec0172402efa",
-      "title": "Extracurricular Internship – DevOps & GenAI Engineer for Quality (f/m/div.)",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158794999-extracurricular-internship-devops-genai-engineer-for-quality-f-m-div-?utm_source=freehire.me",
-      "location": "Braga, Braga, pt",
-      "firstSeenAt": "2026-10-31T10:12:38.255Z"
-    },
-    {
-      "id": "ce14808e7d6659c33fe8d1e37efc686787f7940a",
-      "title": "Calibration Process Optimization Intern",
-      "url": "https://go.vansh.nyc/ds",
-      "location": "Farmington Hills, MI",
-      "firstSeenAt": "2026-10-25T08:58:32.015Z"
     }
   ]
 }

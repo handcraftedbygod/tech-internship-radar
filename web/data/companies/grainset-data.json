@@ -2,21 +2,21 @@
   "slug": "grainset-data",
   "name": "Grainset Data",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-11-10T14:17:00.003Z",
-  "totalPostings": 7,
+  "totalPostings": 9,
   "avgPostingDurationDays": 7.6,
   "topLocations": [
     {
       "hub": "Munich",
+      "count": 4
+    },
+    {
+      "hub": "Düsseldorf",
       "count": 3
     },
     {
       "hub": "Berlin",
-      "count": 2
-    },
-    {
-      "hub": "Düsseldorf",
       "count": 2
     }
   ],
@@ -24,12 +24,12 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 5
     },
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 3
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -44,9 +44,23 @@
     0,
     0,
     7,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "869f38128beaa77104bd24f1bd36b6e80f08fd10",
+      "title": "Junior Data Engineer",
+      "url": "https://www.adzuna.de/details/5983921248?utm_medium=api&utm_source=aa2b179f",
+      "location": "Altstadt, Düsseldorf",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "05ce58d9e42835a70b71e5e0db4752468a36180d",
+      "title": "Junior Data Warehouse Developer",
+      "url": "https://www.adzuna.de/details/5983921293?utm_medium=api&utm_source=aa2b179f",
+      "location": "Altstadt-Lehel, München",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "d0216838be4fdfbca8e1f5f57442390308640e1a",
       "title": "Junior BI Developer",

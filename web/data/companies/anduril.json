@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 2,
   "firstTrackedAt": "2026-10-12T11:42:11.675Z",
-  "totalPostings": 8,
-  "avgPostingDurationDays": 11,
+  "totalPostings": 9,
+  "avgPostingDurationDays": 11.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 7
+      "count": 8
     },
     {
       "hub": "London",
@@ -26,6 +26,11 @@
       "id": "ai",
       "label": "Data / AI",
       "count": 2
+    },
+    {
+      "id": "biz",
+      "label": "Business",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -40,9 +45,16 @@
     0,
     5,
     3,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "b49027c9da6a8e7cce8c25586b3511bcecd20f61",
+      "title": "Business Systems Engineer Intern, AES",
+      "url": "https://go.vansh.nyc/1Mt",
+      "location": "Costa Mesa, CA",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "2213118af12be0b358b05e1569a2dfbd3d6f47f4",
       "title": "2027 Machine Learning Engineer Intern",

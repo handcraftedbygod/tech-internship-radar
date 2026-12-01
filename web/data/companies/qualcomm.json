@@ -2,14 +2,14 @@
   "slug": "qualcomm",
   "name": "Qualcomm",
   "tier": null,
-  "currentOpenings": 6,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-10-19T13:17:09.570Z",
-  "totalPostings": 42,
+  "totalPostings": 43,
   "avgPostingDurationDays": 11.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 29
+      "count": 30
     },
     {
       "hub": "Vancouver",
@@ -38,7 +38,7 @@
     {
       "id": "hw",
       "label": "Hardware",
-      "count": 8
+      "count": 9
     },
     {
       "id": "design",
@@ -58,9 +58,16 @@
     0,
     28,
     14,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "decd78c460fc51885bf6f32b9df00c42f39dc264",
+      "title": "Embedded Software Engineering Intern, Systems",
+      "url": "https://go.vansh.nyc/1MT",
+      "location": "Markham, Canada",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "b7e36da741ea8b83707feb860fdbf536d6f9aa6c",
       "title": "FY27 Intern - Software - Systems Engineering Team (Data Center Group)- 6 months, Cambridge",
@@ -123,13 +130,6 @@
       "url": "https://go.vansh.nyc/1kR",
       "location": "Markham, Canada",
       "firstSeenAt": "2026-11-07T10:55:40.226Z"
-    },
-    {
-      "id": "0f6b70e5489409b4fb1898f171a86b0ea484cc48",
-      "title": "Telemetry Firmware, Driver and Tools Developer Intern",
-      "url": "https://go.vansh.nyc/1jr",
-      "location": "Markham, Canada",
-      "firstSeenAt": "2026-11-06T11:51:47.337Z"
     }
   ]
 }

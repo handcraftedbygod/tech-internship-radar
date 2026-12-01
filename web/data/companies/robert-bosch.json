@@ -2,9 +2,9 @@
   "slug": "robert-bosch",
   "name": "Robert Bosch GmbH",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-29T10:26:55.144Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 12.8,
   "topLocations": [
     {
@@ -13,6 +13,10 @@
     },
     {
       "hub": "Warsaw",
+      "count": 1
+    },
+    {
+      "hub": "Stuttgart",
       "count": 1
     }
   ],
@@ -25,6 +29,11 @@
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "design",
+      "label": "Design",
       "count": 1
     }
   ],
@@ -40,9 +49,16 @@
     1,
     0,
     3,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "4ffc8fbdcf93b90985fd3439c30630d1d3f88c62",
+      "title": "Praktikum Data Analysis & Software-Engineering UX",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15986-REF302216G-8ccfb41-S",
+      "location": "Stuttgart",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "73ebf7be4b0abc39c1fb7744259c723af2a3dac3",
       "title": "AI Application Intern",

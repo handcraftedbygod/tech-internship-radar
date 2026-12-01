@@ -2,17 +2,22 @@
   "slug": "bmo",
   "name": "BMO",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-10-22T09:11:21.738Z",
-  "totalPostings": 1,
+  "totalPostings": 5,
   "avgPostingDurationDays": 8.1,
   "topLocations": [
     {
       "hub": "Toronto",
-      "count": 1
+      "count": 5
     }
   ],
   "topDisciplines": [
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 4
+    },
     {
       "id": "ai",
       "label": "Data / AI",
@@ -31,9 +36,37 @@
     0,
     1,
     0,
-    0
+    4
   ],
   "recentPostings": [
+    {
+      "id": "23f6568245d2d32fb8f72a71ae7d2dca0af92b87",
+      "title": "Junior Cybersecurity Intern",
+      "url": "https://go.vansh.nyc/1NZ",
+      "location": "Toronto, Canada",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "98a24149a8ef14c9b3b89dd02dd6381f026376d3",
+      "title": "Junior Software Developer Co-op",
+      "url": "https://go.vansh.nyc/1NY",
+      "location": "Toronto, Canada",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "8e10ccebb946ce15c915f7738622504a600a3700",
+      "title": "Database Analyst Co-op",
+      "url": "https://go.vansh.nyc/1Mw",
+      "location": "Toronto, Canada",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "555bf6b4cfbcd35e2b22c9f67560d8ee22dccebc",
+      "title": "Software Developer Co-op",
+      "url": "https://go.vansh.nyc/1Mv",
+      "location": "Toronto, Canada",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "626c3566b21ad148e822ba43a0949837bcee92bb",
       "title": "Data & AI Analyst Co-op",

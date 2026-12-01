@@ -2,14 +2,14 @@
   "slug": "bytedance",
   "name": "ByteDance",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-05T06:26:39.961Z",
-  "totalPostings": 114,
+  "totalPostings": 117,
   "avgPostingDurationDays": 13,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 87
+      "count": 90
     },
     {
       "hub": "Seattle",
@@ -24,7 +24,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 68
+      "count": 71
     },
     {
       "id": "ai",
@@ -49,9 +49,30 @@
     0,
     0,
     108,
-    0
+    3
   ],
   "recentPostings": [
+    {
+      "id": "cebb0270fc4b894877ba6315ea1bf29c90c78cdb",
+      "title": "New Grad 2027: Software Engineer (Infrastructure Distributed Storage)",
+      "url": "https://go.vansh.nyc/1NR",
+      "location": "San Jose, CA",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "ed195852b1e71171f5eabdc986306f1c49808cc0",
+      "title": "New Grad 2027: Software Engineer, CIS",
+      "url": "https://go.vansh.nyc/1Nq",
+      "location": "San Jose, CA",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "58a9f8ff01e404ea9fbbb3f8261717441353c36f",
+      "title": "Software Engineer Intern, CIS",
+      "url": "https://go.vansh.nyc/1Nj",
+      "location": "San Jose, CA",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "608f6df2368723ff0a961eed4f19164c29610b42",
       "title": "Site Reliability Engineer Intern, Data Platform, Computer Platform",
@@ -98,27 +119,6 @@
       "id": "f27214f873051d6b31259810d67ca5a4614affc3",
       "title": "New Grad 2027: Backend Development Engineer (Infrastructure Platform Delivery)",
       "url": "https://go.vansh.nyc/15z",
-      "location": "San Jose, CA",
-      "firstSeenAt": "2026-11-01T11:04:08.160Z"
-    },
-    {
-      "id": "ef7caa469498a3bcbd34ed2f1241a6a20d31f87a",
-      "title": "New Grad 2027: Site Reliability Graduate (Data Infrastructure)",
-      "url": "https://go.vansh.nyc/15y",
-      "location": "San Jose, CA",
-      "firstSeenAt": "2026-11-01T11:04:08.160Z"
-    },
-    {
-      "id": "653cd9796703df0800ae6fd6adaeaf7f16c8db79",
-      "title": "New Grad 2027: ASIC Design Engineer (Video Silicon IP) (Master's)",
-      "url": "https://go.vansh.nyc/15x",
-      "location": "San Jose, CA",
-      "firstSeenAt": "2026-11-01T11:04:08.160Z"
-    },
-    {
-      "id": "459aead88086d91055beaaf454992feadc88e886",
-      "title": "New Grad 2027: Backend and Infra Software Engineer (Dev Infra US)",
-      "url": "https://go.vansh.nyc/15w",
       "location": "San Jose, CA",
       "firstSeenAt": "2026-11-01T11:04:08.160Z"
     }

@@ -1,22 +1,22 @@
 {
   "slug": "fidel",
-  "name": "Fidel Group",
+  "name": "Fidel",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-30T14:59:26.802Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "cd850814c2913c0f2d4be250786130feff831fa4",
+      "title": "Junior Java Backend Engineer - Payments Integrations Remote",
+      "url": "",
+      "location": "Poland",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "b86abcb61d320dcd1c5793f54b079b172ac5d83f",
       "title": "Junior Java Developer (Backend / Integrations)",

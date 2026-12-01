@@ -2,21 +2,21 @@
   "slug": "signet-jewelers",
   "name": "Signet Jewelers",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-11-26T13:34:44.534Z",
-  "totalPostings": 2,
+  "totalPostings": 5,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 5
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,30 @@
     0,
     0,
     2,
-    0
+    3
   ],
   "recentPostings": [
+    {
+      "id": "ce6ad4df672e3c3d4282c2a0172beeb67093cb6b",
+      "title": "Information Security Intern",
+      "url": "https://go.vansh.nyc/1MF",
+      "location": "Akron, OH",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "613743c214218635f01b1e6a2976607f982364c3",
+      "title": "Developer Intern",
+      "url": "https://go.vansh.nyc/1ME",
+      "location": "Akron, OH",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "f680ac16ab8e74501769b31c3ed16969a82b8256",
+      "title": "AWS Developer Intern",
+      "url": "https://go.vansh.nyc/1MD",
+      "location": "Akron, OH",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "b031897603f360100ec54b4acb6b6a37e218ab55",
       "title": "Software Engineer Intern, Digital Commerce",

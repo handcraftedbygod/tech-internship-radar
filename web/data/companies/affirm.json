@@ -2,10 +2,10 @@
   "slug": "affirm",
   "name": "Affirm",
   "tier": null,
-  "currentOpenings": 5,
+  "currentOpenings": 8,
   "firstTrackedAt": "2026-10-03T09:43:01.413Z",
-  "totalPostings": 12,
-  "avgPostingDurationDays": 33.8,
+  "totalPostings": 13,
+  "avgPostingDurationDays": 35.5,
   "topLocations": [
     {
       "hub": "San Francisco",
@@ -17,7 +17,7 @@
     },
     {
       "hub": "London",
-      "count": 3
+      "count": 4
     },
     {
       "hub": "Other",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 10
+      "count": 11
     },
     {
       "id": "ai",
@@ -53,9 +53,16 @@
     0,
     8,
     4,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "bdeedad564eae6a77a535c25db60b2bb26e95995",
+      "title": "Software Engineer I, Early Career (London)",
+      "url": "",
+      "location": "London",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "9d1feffea08d5c43502ee84912940fd40b823495",
       "title": "Remote Junior Fullstack Engineer – JS/TS + Python/Kotlin",
@@ -117,13 +124,6 @@
       "title": "Software Engineer, Early Career (SF)",
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8010617003",
       "location": "San Francisco, California, United States",
-      "firstSeenAt": "2026-10-07T10:53:29.125Z"
-    },
-    {
-      "id": "93f750d556247f2a2075d42abe90d6f1da1d8f50",
-      "title": "Software Engineer, Early Career (NYC)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8008649003",
-      "location": "New York, New York, United States",
       "firstSeenAt": "2026-10-07T10:53:29.125Z"
     }
   ]

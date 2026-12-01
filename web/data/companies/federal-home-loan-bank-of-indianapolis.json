@@ -2,20 +2,25 @@
   "slug": "federal-home-loan-bank-of-indianapolis",
   "name": "Federal Home Loan Bank of Indianapolis",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-24T14:35:41.877Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "a4834bb5c6214f4b620a6daae86cebe9ffbc3626",
+      "title": "Analytics Engineer Intern",
+      "url": "https://go.vansh.nyc/1NE",
+      "location": "Indianapolis, IN",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "ea2788367e9147a395c04f9eaa19f495177a5bf2",
       "title": "Data Platform Engineer Intern",

@@ -4,20 +4,20 @@
   "tier": null,
   "currentOpenings": 5,
   "firstTrackedAt": "2026-08-22T04:33:07.684Z",
-  "totalPostings": 58,
-  "avgPostingDurationDays": 9.5,
+  "totalPostings": 59,
+  "avgPostingDurationDays": 9.6,
   "topLocations": [
     {
       "hub": "San Francisco",
       "count": 33
     },
     {
-      "hub": "Krakow",
+      "hub": "Other",
       "count": 10
     },
     {
-      "hub": "Other",
-      "count": 9
+      "hub": "Krakow",
+      "count": 10
     },
     {
       "hub": "Vancouver",
@@ -37,7 +37,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 13
+      "count": 14
     },
     {
       "id": "hw",
@@ -67,9 +67,16 @@
     8,
     33,
     16,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "145e8da7d10584d8c4b4735fde45cf2e22b9c0da",
+      "title": "Data Engineer I Intern",
+      "url": "https://go.vansh.nyc/1Mm",
+      "location": "Research Triangle Park, NC",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "9014b2aca3cedbb46b9bba70b241c9783e36f610",
       "title": "Software Developer I",
@@ -131,13 +138,6 @@
       "title": "Software Developer Co-op - Full Stack / Backend",
       "url": "https://go.vansh.nyc/1tS",
       "location": "Kanata, Canada, Saint-Laurent, Canada, Calgary, Canada, Toronto, Canada, Montreal, Canada, Vancouver, Canada, Halifax, Canada, Ottawa, Canada",
-      "firstSeenAt": "2026-11-11T16:23:27.197Z"
-    },
-    {
-      "id": "d7c94831c061535c56e34184d964da4c0de98712",
-      "title": "Software Engineer Embedded Systems I Intern",
-      "url": "https://go.vansh.nyc/1sE",
-      "location": "San Jose, CA, Austin, TX, Research Triangle Park, NC",
       "firstSeenAt": "2026-11-11T16:23:27.197Z"
     }
   ]

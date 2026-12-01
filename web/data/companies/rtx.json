@@ -2,14 +2,14 @@
   "slug": "rtx",
   "name": "RTX",
   "tier": null,
-  "currentOpenings": 8,
+  "currentOpenings": 12,
   "firstTrackedAt": "2026-08-05T06:26:39.961Z",
-  "totalPostings": 72,
+  "totalPostings": 76,
   "avgPostingDurationDays": 10,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 71
+      "count": 75
     },
     {
       "hub": "San Francisco",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 61
+      "count": 65
     },
     {
       "id": "hw",
@@ -50,9 +50,37 @@
     0,
     30,
     41,
-    0
+    4
   ],
   "recentPostings": [
+    {
+      "id": "20b191f12a9c545f485d368340f6abd0fdad35c7",
+      "title": "Digital Technology Intern",
+      "url": "https://go.vansh.nyc/1Nu",
+      "location": "Tucson, AZ",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "6bf7c0a864c7a4ec4ce8ea73cffacf0552a94b89",
+      "title": "Software Engineering Intern",
+      "url": "https://go.vansh.nyc/1Nc",
+      "location": "Portsmouth, RI",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "16043262366465a9510891086b4048ccdf39bfeb",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1N0",
+      "location": "El Segundo, CA",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "c32beea8646ebe59cdc40bca581f2fe71a314c64",
+      "title": "Software Development Intern",
+      "url": "https://go.vansh.nyc/1Mf",
+      "location": "Tewksbury, MA",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "41bf364fa829b8a192b99a26ebde3d7f1143c281",
       "title": "Embedded System Engineering Intern",
@@ -94,34 +122,6 @@
       "url": "https://go.vansh.nyc/1EN",
       "location": "Cedar Rapids, IA",
       "firstSeenAt": "2026-11-21T12:08:56.322Z"
-    },
-    {
-      "id": "df37b5d5cba16c9b2ca735aa1e0bb45211af99e2",
-      "title": "Software Security Intern",
-      "url": "https://go.vansh.nyc/1CS",
-      "location": "Cedar Rapids, IA",
-      "firstSeenAt": "2026-11-20T12:32:34.034Z"
-    },
-    {
-      "id": "1f6278e30297c19e8748ec953e07aa1b5f23faa6",
-      "title": "Software Engineer I",
-      "url": "https://go.vansh.nyc/1Cf",
-      "location": "Cedar Rapids, IA",
-      "firstSeenAt": "2026-11-19T12:32:20.459Z"
-    },
-    {
-      "id": "809a30f57f391ae881461f9ce335f3c369ac7376",
-      "title": "Software Engineer I",
-      "url": "https://go.vansh.nyc/1Ca",
-      "location": "Cedar Rapids, IA",
-      "firstSeenAt": "2026-11-18T12:41:19.497Z"
-    },
-    {
-      "id": "df214bb180a70f816617c37bace176f8a0b4db71",
-      "title": "Software Engineering Intern",
-      "url": "https://go.vansh.nyc/1A3",
-      "location": "El Segundo, CA",
-      "firstSeenAt": "2026-11-16T12:28:17.000Z"
     }
   ]
 }
