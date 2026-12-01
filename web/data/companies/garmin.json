@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 7,
   "firstTrackedAt": "2026-11-06T11:51:47.337Z",
-  "totalPostings": 9,
-  "avgPostingDurationDays": 11.6,
+  "totalPostings": 10,
+  "avgPostingDurationDays": 12.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 9
+      "count": 10
     }
   ],
   "topDisciplines": [
@@ -21,6 +21,11 @@
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
       "count": 1
     }
   ],
@@ -36,9 +41,16 @@
     0,
     0,
     9,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "ce82e9c28d8b04f745038397cf5c389f3e106dd4",
+      "title": "Embedded Software Engineer Intern, Audio Products",
+      "url": "https://go.vansh.nyc/1Mo",
+      "location": "Portland, OR",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "5cc5a3beadfc7828dac1ae5a14ffee2f884983b7",
       "title": "Software Engineer Intern, Automotive OEM",

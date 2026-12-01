@@ -2,21 +2,21 @@
   "slug": "state-of-wisconsin-investment-board",
   "name": "State of Wisconsin Investment Board",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-13T11:54:08.620Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     },
     {
       "id": "swe",
@@ -36,9 +36,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "41322ffb9ac949ced17d8668028f7244c7f07cc4",
+      "title": "Data Scientist Intern",
+      "url": "https://go.vansh.nyc/1NX",
+      "location": "Madison, WI",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "0a7207756d58b3240ab38543be44c7bcd71d70f7",
       "title": "Information Security Intern",

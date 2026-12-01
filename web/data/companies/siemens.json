@@ -2,18 +2,18 @@
   "slug": "siemens",
   "name": "Siemens AG",
   "tier": null,
-  "currentOpenings": 5,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-08-08T04:55:09.600Z",
-  "totalPostings": 61,
+  "totalPostings": 63,
   "avgPostingDurationDays": 10.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 41
+      "count": 42
     },
     {
       "hub": "Munich",
-      "count": 11
+      "count": 12
     },
     {
       "hub": "Berlin",
@@ -33,7 +33,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 25
+      "count": 27
     },
     {
       "id": "hw",
@@ -58,9 +58,23 @@
     15,
     14,
     15,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "0a3910cf216d894c2b728e1bac3c6ab6bc6f85b3",
+      "title": "Mandatory Internship – Data Science and Deep Learning for Energy Systems",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1659918-1-S",
+      "location": "Erlangen",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "fea976ff287c2707fbc22157ce15dccb698f0642",
+      "title": "Werkstudent (w/m/d) Human Resources Data Analytics & Process Excellence",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1659476-1-S",
+      "location": "München",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "8d519c0c740fd37462a9cd73dce969360fdfcf5f",
       "title": "Agentic Analytics & Data Intern",
@@ -115,20 +129,6 @@
       "title": "Werkstudent (w/m/d) Data Engineering",
       "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1643618-2-S?utm_source=freehire.me",
       "location": "Erlangen, BAYERN, DEUTSCHLAND",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "4b72a1f1b2ce1380928d3f857fc33007a1c62b69",
-      "title": "Werkstudent (w/m/d) Data Engineering",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1643618-2-S",
-      "location": "Erlangen",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "dade038a6cfe621ce591093564e6ae5bf04ef3c3",
-      "title": "Werkstudent (w/m/d) Software Testing",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1653667-1-S",
-      "location": "Amberg, Oberpfalz",
       "firstSeenAt": "2026-11-13T11:54:08.620Z"
     }
   ]

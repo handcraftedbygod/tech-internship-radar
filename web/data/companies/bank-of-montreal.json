@@ -2,34 +2,38 @@
   "slug": "bank-of-montreal",
   "name": "Bank of Montreal",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-10-30T10:44:41.092Z",
-  "totalPostings": 3,
+  "totalPostings": 5,
   "avgPostingDurationDays": 10.6,
   "topLocations": [
     {
       "hub": "Toronto",
-      "count": 2
+      "count": 3
     },
     {
       "hub": "Other",
+      "count": 1
+    },
+    {
+      "hub": "New York",
       "count": 1
     }
   ],
   "topDisciplines": [
     {
-      "id": "quant",
-      "label": "Quant",
-      "count": 1
-    },
-    {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     },
     {
       "id": "swe",
       "label": "Software",
+      "count": 2
+    },
+    {
+      "id": "quant",
+      "label": "Quant",
       "count": 1
     }
   ],
@@ -45,9 +49,23 @@
     0,
     1,
     2,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "dbe4349f1570369c2694b63b0d022e0afa1c9cfe",
+      "title": "Data Science Analyst Co-op, Audit AI & Analytics",
+      "url": "https://go.vansh.nyc/1N4",
+      "location": "Toronto, Canada",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "7acbf1e903c6d68390727396d8bf52f2ca9adf16",
+      "title": "Global Markets Technical Analyst Intern",
+      "url": "https://go.vansh.nyc/1N1",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "2d4b3c1fd79c420d361cf25998b7819a01b30302",
       "title": "New Grad: Software Developer",

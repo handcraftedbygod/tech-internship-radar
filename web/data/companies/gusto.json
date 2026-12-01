@@ -2,9 +2,9 @@
   "slug": "gusto",
   "name": "Gusto",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 6,
+  "totalPostings": 8,
   "avgPostingDurationDays": 20.1,
   "topLocations": [
     {
@@ -12,19 +12,19 @@
       "count": 3
     },
     {
-      "hub": "San Francisco",
-      "count": 2
+      "hub": "New York",
+      "count": 3
     },
     {
-      "hub": "New York",
-      "count": 1
+      "hub": "San Francisco",
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 6
     },
     {
       "id": "biz",
@@ -44,9 +44,23 @@
     1,
     2,
     2,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "e2fbe6932a4d99fe1808f917f9b4fea5e5fd64e3",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1Ms",
+      "location": "New York, NY, San Francisco, CA",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "88fda95d22b5508cc0f213e8a909e80c5f8a4bb6",
+      "title": "Software Engineer Internship (Summer 2027)",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8415853",
+      "location": "New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "4abd8749793be1e630895e38426606fa1f047dcc",
       "title": "Insights Intern",
@@ -86,7 +100,7 @@
       "id": "05e6001e0795df13aea328aad4c643e328cee275",
       "title": "Future Opportunities: Early Career Sales Talent",
       "url": "https://job-boards.greenhouse.io/gusto/jobs/8001931",
-      "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid; Phoenix, AZ - Hybrid",
+      "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
       "firstSeenAt": "2026-08-07T05:39:42.829Z"
     }
   ]

@@ -2,25 +2,25 @@
   "slug": "optiverus",
   "name": "Optiverus",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-08-24T04:44:21.499Z",
-  "totalPostings": 6,
+  "totalPostings": 10,
   "avgPostingDurationDays": 10.9,
   "topLocations": [
     {
       "hub": "London",
-      "count": 4
+      "count": 6
     },
     {
       "hub": "Amsterdam",
-      "count": 2
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 6
+      "count": 10
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,37 @@
     0,
     4,
     0,
-    0
+    4
   ],
   "recentPostings": [
+    {
+      "id": "894289d350b8de751cfd085dc5432c433fa880b2",
+      "title": "Software Engineer Internship (2027 Start)",
+      "url": "",
+      "location": "Amsterdam",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "da066e83cca1ca8d2ecd07f987a6cf73a8058a26",
+      "title": "Software Engineer Internship (2027 Start)",
+      "url": "",
+      "location": "London",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "bd040dfd2219c3581316ac7197f8e3dd371d7fea",
+      "title": "Software Engineer Internship (2027 Start)",
+      "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/software-engineer-internship-2027-start-amsterdam-295601",
+      "location": "Amsterdam",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "a90f63b01b7f5d9c193e08e98b6fd06f6ab5701c",
+      "title": "Software Engineer Internship (2027 Start)",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/optiverus/software-engineer-internship-2027-start-london-161208",
+      "location": "London",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "9887827e02b40d4bac3d9156f9d04cde8b45f1a3",
       "title": "Software Engineer Internship (2027 Start)",

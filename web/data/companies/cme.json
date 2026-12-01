@@ -2,13 +2,17 @@
   "slug": "cme",
   "name": "CME Group",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-17T12:49:11.259Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12,
   "topLocations": [
     {
       "hub": "London",
+      "count": 1
+    },
+    {
+      "hub": "Chicago",
       "count": 1
     }
   ],
@@ -16,6 +20,11 @@
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -31,9 +40,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "8e78f817bd13ab734fb0cf3bd551ce44b067d0b9",
+      "title": "Cyber Defense Monitoring Intern",
+      "url": "https://go.vansh.nyc/1NG",
+      "location": "Chicago, IL",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "9236604fac8764845c42eeb405711e96ea1881ac",
       "title": "Data Analytics Summer Internship",

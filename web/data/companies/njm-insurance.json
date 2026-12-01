@@ -2,21 +2,21 @@
   "slug": "njm-insurance",
   "name": "NJM Insurance Group",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-03T11:39:05.497Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 10.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     },
     {
       "id": "ai",
@@ -36,9 +36,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "e16bf69cfef0b9dddfd12cf706661918d60ff96c",
+      "title": "IT Workday Technical Intern",
+      "url": "https://go.vansh.nyc/1Mh",
+      "location": "Trenton, NJ",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "38bc5112af34955ca2fbdf858aab4aeb186c0a59",
       "title": "IT Data Science Intern",

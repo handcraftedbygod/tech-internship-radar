@@ -2,21 +2,21 @@
   "slug": "university-corporation-for-atmospheric-research",
   "name": "University Corporation for Atmospheric Research",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-05T12:11:49.862Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 13,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "68080dbe39ba78b80b20a516918a6e13b49d8c2f",
+      "title": "Undergraduate Program for Engineering Research (SUPER) Intern, Benchmark Application Programming Interface (API) for Weather Radar Products",
+      "url": "https://go.vansh.nyc/1ML",
+      "location": "Boulder, CO",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "614b85b988c18fb2d1bf972b33199fe5651eda5a",
       "title": "SIParCS Undergraduate Student Intern",

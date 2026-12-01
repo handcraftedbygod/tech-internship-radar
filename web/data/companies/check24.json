@@ -2,9 +2,9 @@
   "slug": "check24",
   "name": "Check24",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-02T06:33:18.541Z",
-  "totalPostings": 21,
+  "totalPostings": 22,
   "avgPostingDurationDays": 11.2,
   "topLocations": [
     {
@@ -22,13 +22,17 @@
     {
       "hub": "Berlin",
       "count": 1
+    },
+    {
+      "hub": "Düsseldorf",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 19
+      "count": 20
     },
     {
       "id": "ai",
@@ -48,9 +52,16 @@
     8,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "3309ad8475969e74c51b1555a9286ae84ad929d6",
+      "title": "(Junior) Full Stack Entwickler (m/w/d) Ferienwohnungen",
+      "url": "https://www.adzuna.de/land/ad/5983621113?se=eKk2mk_t8RGlprGvHeWHMQ&utm_medium=api&utm_source=aa2b179f&v=6C6029212A3C11A05712AB54F3A94F9506F908C8",
+      "location": "Düsseldorf, Nordrhein-Westfalen",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "8f3d5697c0fe6d843edd40c8d4be68486f2e332e",
       "title": "Junior Fullstack Developer (m/w/d) KI-Fokus, InsurTech",
@@ -113,13 +124,6 @@
       "url": "https://aijobs.net/job/junior-data-analyst-project-manager-mwd-hotel-munster-nordrhein-westfalen-germany-312195/?utm_source=freehire.me",
       "location": "Münster, Nordrhein-Westfalen, Germany",
       "firstSeenAt": "2026-09-02T08:26:00.692Z"
-    },
-    {
-      "id": "5ee4b5b5a7fe88d7d371f6ab4fa375056fcbcba2",
-      "title": "(Junior) Data Analyst & Project Manager (m/w/d) - Hotel",
-      "url": "https://jobs.smartrecruiters.com/CHECK24/744000146643968",
-      "location": "Münster, Nordrhein-Westfalen, Germany",
-      "firstSeenAt": "2026-09-01T09:11:49.631Z"
     }
   ]
 }

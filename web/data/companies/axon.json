@@ -2,17 +2,17 @@
   "slug": "axon",
   "name": "Axon",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-30T10:44:41.092Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 7,
   "topLocations": [
     {
-      "hub": "Seattle",
-      "count": 1
+      "hub": "London",
+      "count": 2
     },
     {
-      "hub": "London",
+      "hub": "Seattle",
       "count": 1
     }
   ],
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,16 @@
     0,
     1,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "192795923c8dd4a83a5f31c7711b7d84607ec64b",
+      "title": "2027 London Software Engineering Internship ",
+      "url": "",
+      "location": "London, England, United Kingdom",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "d7edf8fe3985a9cc63ff65356f7fdfc452ebef7d",
       "title": "2027 London Software Engineering Internship ",

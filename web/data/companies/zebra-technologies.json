@@ -2,14 +2,14 @@
   "slug": "zebra-technologies",
   "name": "Zebra Technologies",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-21T09:13:09.926Z",
-  "totalPostings": 8,
+  "totalPostings": 9,
   "avgPostingDurationDays": 8.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 8
+      "count": 9
     }
   ],
   "topDisciplines": [
@@ -22,6 +22,11 @@
       "id": "ai",
       "label": "Data / AI",
       "count": 3
+    },
+    {
+      "id": "product",
+      "label": "Product",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -36,9 +41,16 @@
     0,
     2,
     6,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "f807fdae3db7caa0cdfe1feb52cb8828175c4553",
+      "title": "Product Management Intern, Gen AI",
+      "url": "https://go.vansh.nyc/1Ni",
+      "location": "Holtsville, NY",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "5f3bc3004075207ea27c92f936717547dc31b010",
       "title": "WWAN Cellular Engineer Intern",

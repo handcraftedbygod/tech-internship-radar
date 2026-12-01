@@ -2,14 +2,14 @@
   "slug": "microsoft",
   "name": "Microsoft",
   "tier": "elite",
-  "currentOpenings": 4,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-08-05T06:26:39.961Z",
-  "totalPostings": 24,
-  "avgPostingDurationDays": 11.2,
+  "totalPostings": 26,
+  "avgPostingDurationDays": 11.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 22
+      "count": 24
     },
     {
       "hub": "Dublin",
@@ -24,7 +24,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 16
+      "count": 17
     },
     {
       "id": "ai",
@@ -40,6 +40,11 @@
       "id": "hw",
       "label": "Hardware",
       "count": 1
+    },
+    {
+      "id": "design",
+      "label": "Design",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -54,9 +59,23 @@
     0,
     10,
     13,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "f8f030535187c8db835a10815af4ea73190982e1",
+      "title": "UX Engineer Intern",
+      "url": "https://go.vansh.nyc/1Nr",
+      "location": "Redmond, WA",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "a567a25d240b110c8fc638cca500591da6f154e8",
+      "title": "Software Engineer Intern, Fullstack Product (Web + Services)",
+      "url": "https://go.vansh.nyc/1No",
+      "location": "Redmond, WA",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "bd34129798d4df111a05db06b1b0f326f93ec77c",
       "title": "Research Intern - Machine Learning for Biology and Healthcare",
@@ -112,20 +131,6 @@
       "url": "https://apply.careers.microsoft.com/careers/job/1970393557044053?utm_source=freehire.me",
       "location": "Finland, Satakunta, Tampere",
       "firstSeenAt": "2026-11-11T16:23:27.197Z"
-    },
-    {
-      "id": "beb7058a5cc7084ad67123d58898ec013489e9c2",
-      "title": "Software Engineer Intern, Teamwork Experiences",
-      "url": "https://go.vansh.nyc/1dY",
-      "location": "Redmond, WA",
-      "firstSeenAt": "2026-11-04T11:53:30.631Z"
-    },
-    {
-      "id": "7ae9fb0179550f8112ce82cc9a61f7538dccfc93",
-      "title": "Software Engineering IC2",
-      "url": "https://go.vansh.nyc/19Q",
-      "location": "Redmond, WA",
-      "firstSeenAt": "2026-11-03T11:39:05.497Z"
     }
   ]
 }

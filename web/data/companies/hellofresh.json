@@ -2,10 +2,10 @@
   "slug": "hellofresh",
   "name": "HelloFresh",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 12,
   "firstTrackedAt": "2026-07-22T06:26:06.326Z",
-  "totalPostings": 48,
-  "avgPostingDurationDays": 37.9,
+  "totalPostings": 50,
+  "avgPostingDurationDays": 35.8,
   "topLocations": [
     {
       "hub": "Berlin",
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Other",
-      "count": 9
+      "count": 10
     },
     {
       "hub": "Amsterdam",
@@ -21,7 +21,7 @@
     },
     {
       "hub": "Paris",
-      "count": 7
+      "count": 8
     },
     {
       "hub": "London",
@@ -32,12 +32,12 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 31
+      "count": 32
     },
     {
       "id": "biz",
       "label": "Business",
-      "count": 16
+      "count": 17
     },
     {
       "id": "design",
@@ -57,9 +57,23 @@
     14,
     12,
     9,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "da4638902398fa83e666948e0fd6899f80aff5dd",
+      "title": "Growth Strategy Data Analyst - Intern (M/F/N)",
+      "url": "",
+      "location": "Paris, Paris, France",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "27e0a8885fcba077d58bc51ae13c62ed8b22e169",
+      "title": "Working Student Packaging Engineering (all genders)",
+      "url": "https://careers.hellofresh.com/global/en/job/8419263?gh_jid=8419263",
+      "location": "Barleben, Saxony-Anhalt, Germany",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "ea3f09e4bdfaf2bdb4a24013fc380fdba179f75d",
       "title": "Culinary Intern (f/m/x)",
@@ -115,20 +129,6 @@
       "url": "https://careers.hellofresh.com/global/en/job/8349401?gh_jid=8349401",
       "location": "Amsterdam, North Holland, Netherlands",
       "firstSeenAt": "2026-11-04T11:53:30.631Z"
-    },
-    {
-      "id": "245d841ce3c6598d4b28a4daa7a3023ae5b7def2",
-      "title": "Delivery Operations Business Analyst Intern France et Benelux(M/F/X)",
-      "url": "https://careers.hellofresh.com/global/en/job/7741137?gh_jid=7741137",
-      "location": "Paris, Paris, France",
-      "firstSeenAt": "2026-11-03T11:39:05.497Z"
-    },
-    {
-      "id": "8afc28161d4f007391e36e8652be421e6584e8ee",
-      "title": "Junior Quality Control Associate",
-      "url": "https://careers.hellofresh.com/global/en/job/8250016?gh_jid=8250016",
-      "location": "Mississauga, Ontario, Canada",
-      "firstSeenAt": "2026-10-31T10:12:38.255Z"
     }
   ]
 }

@@ -4,19 +4,19 @@
   "tier": null,
   "currentOpenings": 3,
   "firstTrackedAt": "2026-10-21T09:13:09.926Z",
-  "totalPostings": 18,
-  "avgPostingDurationDays": 11.1,
+  "totalPostings": 19,
+  "avgPostingDurationDays": 11.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 18
+      "count": 19
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 11
+      "count": 12
     },
     {
       "id": "ai",
@@ -41,9 +41,16 @@
     0,
     9,
     9,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "bb5f6b97349d446f414f2d5a2aeb9ceabea400ee",
+      "title": "Advanced Controls Intern, Automated Vehicle Diagnostics",
+      "url": "https://go.vansh.nyc/1MU",
+      "location": "Mount Vernon, WA",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "4141c63c904881ea56458baa269feb4d24bb65de",
       "title": "Vehicle Software Integration Engineer Intern",
@@ -106,13 +113,6 @@
       "url": "https://go.vansh.nyc/1bj",
       "location": "Denton, TX",
       "firstSeenAt": "2026-11-03T11:39:05.497Z"
-    },
-    {
-      "id": "1cbe968e3b5fd15d6cd26667989826bf43e127b6",
-      "title": "Data Engineer Intern",
-      "url": "https://go.vansh.nyc/11R",
-      "location": "United States",
-      "firstSeenAt": "2026-10-31T10:12:38.255Z"
     }
   ]
 }

@@ -2,21 +2,21 @@
   "slug": "non-renseign",
   "name": "Non renseigné",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-03T06:58:28.460Z",
-  "totalPostings": 16,
+  "totalPostings": 18,
   "avgPostingDurationDays": 9.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 16
+      "count": 18
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 12
+      "count": 14
     },
     {
       "id": "ai",
@@ -41,9 +41,23 @@
     2,
     3,
     7,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "c2608a4061d4da061b0bd1e14e3b2a0242a281f4",
+      "title": "Data analyst junior H/F",
+      "url": "",
+      "location": "France",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "59578a551884c453ce1c97bdddee613a5d6ded13",
+      "title": "Data analyst junior H/F",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/OTM4NDU5NSA5?lang=en",
+      "location": "France",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "3caf6e397ba157c7e7e893185bf660418bab0c57",
       "title": "Business Developer / Account Manager Junior - ServiceNow (F/H)",
@@ -99,20 +113,6 @@
       "url": "https://europa.eu/eures/portal/jv-se/jv-details/ODMwMzcwNyA5?lang=en&utm_source=freehire.me",
       "location": "France",
       "firstSeenAt": "2026-10-29T10:44:48.298Z"
-    },
-    {
-      "id": "a4820868414395cdd71aae43707ca4bd7a4b72c7",
-      "title": "Développeur / Développeuse Fullstack Junior - CDI (Lyon) (H/F)",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/ODE2ODg3NCA5?lang=en&utm_source=freehire.me",
-      "location": "France",
-      "firstSeenAt": "2026-10-26T09:43:59.686Z"
-    },
-    {
-      "id": "9b23d76de75088aa9192e94473a576b937cbf488",
-      "title": "Analyste Junior - Forward Deployed Software Engineer -2026 - H/F",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/NzkyNzI4NSA5?lang=en",
-      "location": "France",
-      "firstSeenAt": "2026-10-21T09:13:09.926Z"
     }
   ]
 }

@@ -2,21 +2,21 @@
   "slug": "intuitive",
   "name": "Intuitive",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-03T11:39:05.497Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 14,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 3
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     3,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "95d0da9d622178ca0881d5c0baf51d52edd7546f",
+      "title": "Product Analytics & Data Science Intern",
+      "url": "https://go.vansh.nyc/1O2",
+      "location": "Sunnyvale, CA",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "e0f34257128751cdf09e3ed0ceca8dfc3a943807",
       "title": "Data Engineering Intern",

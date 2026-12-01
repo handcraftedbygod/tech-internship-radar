@@ -1,22 +1,22 @@
 {
   "slug": "seidor",
-  "name": "SEIDOR",
+  "name": "Seidor Group",
   "tier": null,
   "currentOpenings": 3,
   "firstTrackedAt": "2026-11-15T11:47:58.663Z",
-  "totalPostings": 7,
-  "avgPostingDurationDays": 7,
+  "totalPostings": 8,
+  "avgPostingDurationDays": 7.1,
   "topLocations": [
     {
       "hub": "Other",
       "count": 5
     },
     {
-      "hub": "Madrid",
-      "count": 1
+      "hub": "Barcelona",
+      "count": 2
     },
     {
-      "hub": "Barcelona",
+      "hub": "Madrid",
       "count": 1
     }
   ],
@@ -24,7 +24,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 7
+      "count": 8
     }
   ],
   "hiringMonths": [
@@ -39,9 +39,16 @@
     0,
     0,
     7,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "56a0b05fb6859d05ddb257b54cf554adeb433646",
+      "title": "Junior Data Engineer - Remote, Cloud & AI Projects",
+      "url": "",
+      "location": "Barcelona, Spain",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "8d2c7b4cdcfd81f3d81cbbf9c03256a74f33ef37",
       "title": "Junior Data Engineer – Remote, Flexible Hours & Growth",

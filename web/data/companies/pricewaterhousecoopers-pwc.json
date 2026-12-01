@@ -2,14 +2,18 @@
   "slug": "pricewaterhousecoopers-pwc",
   "name": "PricewaterhouseCoopers (PwC)",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-09-16T09:06:53.007Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 11,
   "topLocations": [
     {
       "hub": "Other",
       "count": 2
+    },
+    {
+      "hub": "New York",
+      "count": 1
     }
   ],
   "topDisciplines": [
@@ -17,6 +21,11 @@
       "id": "biz",
       "label": "Business",
       "count": 2
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +40,16 @@
     1,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "dae25e4dc1ff2cf4166a9cb0472998491d8983c3",
+      "title": "Data Engineering Intern, State and Local Tax (SALT)",
+      "url": "https://go.vansh.nyc/1NH",
+      "location": "Rosemont, IL, Dallas, TX, Chicago, IL, Washington, DC, New York, NY, Houston, TX",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "786421ce00b5de5541a7ac510e1771abaf98d56c",
       "title": "Software Engineering Intern, Tax Innovation Delivery Experience (TIDE)",

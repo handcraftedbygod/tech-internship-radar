@@ -2,9 +2,9 @@
   "slug": "apple",
   "name": "Apple",
   "tier": "elite",
-  "currentOpenings": 4,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-09-18T08:48:05.182Z",
-  "totalPostings": 36,
+  "totalPostings": 37,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "hub": "London",
-      "count": 6
+      "count": 7
     },
     {
       "hub": "Paris",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 21
+      "count": 22
     },
     {
       "id": "ai",
@@ -57,9 +57,16 @@
     2,
     21,
     13,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "a8ee66b0bb8166bbaf300a467b89abc684d9f3c6",
+      "title": "iOS Software Engineering Intern, Wallet & Apple Pay - London, UK",
+      "url": "",
+      "location": "London",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "6267737beb7768dab83175ed52a340d5a7e38729",
       "title": "Software Engineering Intern, App Intelligence Experience",
@@ -121,13 +128,6 @@
       "title": "Virtualisation Software Engineering Internship, CoreOS",
       "url": "https://jobs.apple.com/en-us/details/200694316/virtualisation-software-engineering-internship-coreos?utm_source=freehire.me",
       "location": "London",
-      "firstSeenAt": "2026-11-11T16:23:27.197Z"
-    },
-    {
-      "id": "8e3b63cbacebdc028fe13361c212db232b864344",
-      "title": "Tools & Automation Engineer",
-      "url": "https://go.vansh.nyc/1s1",
-      "location": "Sunnyvale, CA",
       "firstSeenAt": "2026-11-11T16:23:27.197Z"
     }
   ]

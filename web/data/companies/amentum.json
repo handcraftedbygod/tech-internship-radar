@@ -2,21 +2,21 @@
   "slug": "amentum",
   "name": "Amentum",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-11-19T12:32:20.459Z",
-  "totalPostings": 1,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,23 @@
     0,
     0,
     1,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "caf7102c5bb478e66f8a9ef0e456ada03c38b4f7",
+      "title": "Cybersecurity Intern",
+      "url": "https://go.vansh.nyc/1Nw",
+      "location": "Houston, TX",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "d3cf63c1a10df5abd3bae1646ee1958132bb9550",
+      "title": "Visualization Intern, HLS",
+      "url": "https://go.vansh.nyc/1Mz",
+      "location": "Huntsville, AL",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "d0c02e70b95535e1e94a7c8696b161f3b4fc02f8",
       "title": "Immersive Imagery SW/HW Lab Development Intern",

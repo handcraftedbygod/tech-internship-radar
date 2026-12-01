@@ -2,21 +2,21 @@
   "slug": "sharkninja",
   "name": "SharkNinja",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-11-07T10:55:40.226Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 12.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 5
+      "count": 6
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     },
     {
       "id": "swe",
@@ -41,9 +41,16 @@
     0,
     0,
     5,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "b5355ed4f84043e72ce6d4eaf2784f08742bd10c",
+      "title": "Applied AI & Analytics Intern",
+      "url": "https://go.vansh.nyc/1NC",
+      "location": "Needham, MA",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "43665e14bc3827b7163ef62b054459d9c3e7326f",
       "title": "Firmware Engineering Intern, Advanced Development",

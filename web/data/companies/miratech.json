@@ -2,9 +2,9 @@
   "slug": "miratech",
   "name": "Miratech",
   "tier": null,
-  "currentOpenings": 5,
+  "currentOpenings": 6,
   "firstTrackedAt": "2026-09-08T08:38:59.782Z",
-  "totalPostings": 6,
+  "totalPostings": 7,
   "avgPostingDurationDays": 13,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Warsaw",
-      "count": 1
+      "count": 2
     },
     {
       "hub": "Madrid",
@@ -24,7 +24,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 6
+      "count": 7
     }
   ],
   "hiringMonths": [
@@ -39,9 +39,16 @@
     1,
     0,
     5,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "b9936d9ff4849e5b864d8cc704ce85d1b7b73313",
+      "title": "Junior Data Engineer (Azure Databricks)",
+      "url": "",
+      "location": "Warsaw, Mazowieckie, Poland",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "6d1169a7df8b8f09e708f725eff9a0425469248e",
       "title": "Remote Data Engineer Trainee: Azure Databricks & Cloud",

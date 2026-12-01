@@ -2,21 +2,21 @@
   "slug": "imc",
   "name": "Imc",
   "tier": "trading",
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-14T09:19:46.299Z",
-  "totalPostings": 1,
+  "totalPostings": 3,
   "avgPostingDurationDays": 11,
   "topLocations": [
     {
       "hub": "Amsterdam",
-      "count": 1
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,23 @@
     0,
     1,
     0,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "48220b030556bdaa76daa77fe8d83f67d88304fb",
+      "title": "Software Engineer Intern",
+      "url": "",
+      "location": "Amsterdam",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "b7ac929e3a6bfcbccb105245fb88fbcdbe130ef5",
+      "title": "Software Engineer Intern",
+      "url": "https://www.arbeitnow.nl/jobs/companies/imc/software-engineer-intern-amsterdam-115773",
+      "location": "Amsterdam",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "1062de72c80cdba9089048174fa29ec710170295",
       "title": "Software Engineer Intern",

@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 1,
   "firstTrackedAt": "2026-11-18T12:41:19.497Z",
-  "totalPostings": 2,
-  "avgPostingDurationDays": 12.1,
+  "totalPostings": 3,
+  "avgPostingDurationDays": 10.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "swe",
       "label": "Software",
       "count": 2
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "49e15a03ea99eeb4e4063d9d6c715d0c4453d982",
+      "title": "Analytics Intern",
+      "url": "https://go.vansh.nyc/1Mi",
+      "location": "Newark, DE",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "6153add3c4369df460e2477b0080b1df82267188",
       "title": "Software Engineer Intern",

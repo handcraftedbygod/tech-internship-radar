@@ -2,18 +2,18 @@
   "slug": "robinhood",
   "name": "Robinhood",
   "tier": "notable",
-  "currentOpenings": 0,
+  "currentOpenings": 19,
   "firstTrackedAt": "2026-08-23T04:36:48.924Z",
-  "totalPostings": 38,
+  "totalPostings": 57,
   "avgPostingDurationDays": 31.8,
   "topLocations": [
     {
       "hub": "New York",
-      "count": 15
+      "count": 25
     },
     {
       "hub": "Other",
-      "count": 12
+      "count": 20
     },
     {
       "hub": "Toronto",
@@ -21,19 +21,19 @@
     },
     {
       "hub": "Chicago",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 26
+      "count": 39
     },
     {
       "id": "biz",
       "label": "Business",
-      "count": 9
+      "count": 14
     },
     {
       "id": "ai",
@@ -43,6 +43,11 @@
     {
       "id": "product",
       "label": "Product",
+      "count": 1
+    },
+    {
+      "id": "design",
+      "label": "Design",
       "count": 1
     }
   ],
@@ -58,78 +63,78 @@
     34,
     1,
     1,
-    0
+    19
   ],
   "recentPostings": [
     {
-      "id": "2f54232b30c056fc2a3a7603c577b2a607b0cba4",
-      "title": "Corporate Finance Intern (Summer 2027)",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8357464?t=gh_src=&gh_jid=8357464",
-      "location": "New York, NY",
-      "firstSeenAt": "2026-11-14T11:15:38.078Z"
-    },
-    {
-      "id": "1534f3d4f9445dd8152178d5cae100a656d2c4a2",
-      "title": "Data Science Intern (Summer 2027)",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8241738?t=gh_src=&gh_jid=8241738",
+      "id": "e578581bf8d5ce28bbf670e8c7f62353ff63f1d2",
+      "title": "Software Engineering Intern, iOS",
+      "url": "https://go.vansh.nyc/1Np",
       "location": "Menlo Park, CA",
-      "firstSeenAt": "2026-10-01T10:45:16.393Z"
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
     },
     {
-      "id": "3cf4c212ed737a7c2876db2d5f72f65c5b38b11b",
-      "title": "Offensive Security Intern (Summer 2027)",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8214142?t=gh_src=&gh_jid=8214142",
-      "location": "Bellevue, WA; Menlo Park, CA",
-      "firstSeenAt": "2026-09-20T09:06:52.490Z"
-    },
-    {
-      "id": "bd05b43a6f40c61f89389e9c648a6e613c3da7b6",
-      "title": "Security Risk Management Intern (Summer 2027)",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970",
-      "location": "Menlo Park, CA",
-      "firstSeenAt": "2026-09-18T08:48:05.182Z"
-    },
-    {
-      "id": "b0599663cd9a371c43786167e328734d3f6ab993",
-      "title": "Finance and Strategy Intern (Summer 2027)",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8198142?t=gh_src=&gh_jid=8198142",
-      "location": "Menlo Park, CA",
-      "firstSeenAt": "2026-09-16T09:06:53.007Z"
-    },
-    {
-      "id": "1ea0d00f5cf9d29b812a00c6a41dc49512f66638",
-      "title": "Software Developer Intern, Backend (Summer 2027)",
-      "url": "https://www.themuse.com/jobs/robinhood/software-developer-intern-backend-summer-2027",
-      "location": "Toronto, Canada",
-      "firstSeenAt": "2026-09-15T09:14:39.865Z"
-    },
-    {
-      "id": "61144657fffb98970351d8d50b42314fcb01fb6a",
+      "id": "1c54c2fd2a80383c8d97bc953096e32f76180f8a",
       "title": "Software Engineering Intern, iOS (Summer 2027)",
-      "url": "https://www.themuse.com/jobs/robinhood/software-engineering-intern-ios-summer-2027",
-      "location": "Menlo Park, CA, New York, NY",
-      "firstSeenAt": "2026-09-15T09:14:39.865Z"
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
+      "location": "Menlo Park, CA",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
     },
     {
-      "id": "141bcecedb049c9fbb9e9c4e5bd783ca3bd51b1d",
-      "title": "Software Engineering Intern, Web (Summer 2027)",
-      "url": "https://www.themuse.com/jobs/robinhood/software-engineering-intern-web-summer-2027",
-      "location": "Menlo Park, CA, New York, NY",
-      "firstSeenAt": "2026-09-15T09:14:39.865Z"
+      "id": "32cbb994b195986cde9ee104546ba7029503cb1b",
+      "title": "Product Regulatory and Privacy Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091",
+      "location": "New York, NY; Washington, DC",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
     },
     {
-      "id": "5fadca3ae25d9cf63f4a3a641cee3cd9b7d7b48e",
-      "title": "Software Engineering Intern, Android (Summer 2027)",
-      "url": "https://www.themuse.com/jobs/robinhood/software-engineering-intern-android-summer-2027",
-      "location": "Menlo Park, CA, New York, NY",
-      "firstSeenAt": "2026-09-15T09:14:39.865Z"
+      "id": "364daa1696a1b55d18f997b5e9d3a2ca89e5b46f",
+      "title": "Product Design Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
     },
     {
-      "id": "1390749a00475e6dbbd24ff34885e6041eecf4d7",
-      "title": "Software Engineering Intern, Backend (Summer 2027)",
-      "url": "https://www.themuse.com/jobs/robinhood/software-engineering-intern-backend-summer-2027",
-      "location": "Bellevue, WA, Menlo Park, CA, New York, NY",
-      "firstSeenAt": "2026-09-15T09:14:39.865Z"
+      "id": "42065c8908fbc799f444223e731fe5a033829f0b",
+      "title": "Investor Relations Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8421891?t=gh_src=&gh_jid=8421891",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "076a24168da85b0cdbca784413b19ccb33d9568f",
+      "title": "Internal Communications Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "1ae6a24803aafae3d9f7d7673b1008734815209b",
+      "title": "Internal Audit Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547",
+      "location": "Chicago, IL; Menlo Park, CA",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "58d2139f3d82f28419a494fd1371efef386fea0a",
+      "title": "Government Affairs Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762",
+      "location": "Washington, DC",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "413c0f35df08728b253c187a8d47db53b922ddbf",
+      "title": "Financial Analyst Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "24b214ad3667ef6f78e1d243ca87dad5648d3876",
+      "title": "Finance and Strategy Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830",
+      "location": "Menlo Park, CA; New York, NY",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
     }
   ]
 }

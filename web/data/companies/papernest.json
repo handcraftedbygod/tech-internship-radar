@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 1,
   "firstTrackedAt": "2026-08-11T05:08:26.876Z",
-  "totalPostings": 7,
-  "avgPostingDurationDays": 10.2,
+  "totalPostings": 8,
+  "avgPostingDurationDays": 9.8,
   "topLocations": [
     {
       "hub": "Barcelona",
-      "count": 7
+      "count": 8
     }
   ],
   "topDisciplines": [
@@ -21,7 +21,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     },
     {
       "id": "biz",
@@ -41,9 +41,16 @@
     2,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "4dffa1a8b62032f841727f215bb5904988413fbe",
+      "title": "Data Analyst Intern – English Speaking – BCN",
+      "url": "",
+      "location": "Barcelona, Spain",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "f1556568b938e54d560f4eb7d8711de2051b5cd6",
       "title": "Junior Data Engineer - Data Flow & Architecture (Remote)",

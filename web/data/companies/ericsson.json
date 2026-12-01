@@ -2,10 +2,10 @@
   "slug": "ericsson",
   "name": "Ericsson",
   "tier": null,
-  "currentOpenings": 8,
+  "currentOpenings": 9,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 44,
-  "avgPostingDurationDays": 10,
+  "totalPostings": 46,
+  "avgPostingDurationDays": 9.9,
   "topLocations": [
     {
       "hub": "Other",
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Stockholm",
-      "count": 10
+      "count": 12
     },
     {
       "hub": "Lodz",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 38
+      "count": 40
     },
     {
       "id": "ai",
@@ -57,9 +57,23 @@
     5,
     7,
     27,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "3518f203487d6517a07122d776cff04a50e3293c",
+      "title": "Junior Software Engineer, Cloud RAN & AI",
+      "url": "",
+      "location": "Stockholm, Sweden",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "daf0cae62faa1d8be11615dfe69aa3aeed1f0d9f",
+      "title": "Junior Baseband Software Engineer – 5G/6G & AI",
+      "url": "",
+      "location": "Stockholm, Sweden",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "64bd286501858abffaa4fc550afa36a1a2819156",
       "title": "Junior Cloud RAN Layer 1 SW Developer",
@@ -115,20 +129,6 @@
       "url": "https://jobs.ericsson.com/careers/job/563121777619170-junior-software-developer-stockholm-stockholm-sweden?domain=ericsson.com&utm_source=freehire.me",
       "location": "Stockholm,Stockholm,Sweden",
       "firstSeenAt": "2026-11-23T14:03:22.430Z"
-    },
-    {
-      "id": "74e9152684289a4f4d555b9fe471baf09966fd89",
-      "title": "DevOps Junior Developer",
-      "url": "https://jobs.ericsson.com/careers/job/563121777571078-devops-junior-developer-krak%C3%B3w-krak%C3%B3w-poland?domain=ericsson.com&utm_source=freehire.me",
-      "location": "Kraków,Kraków,Poland",
-      "firstSeenAt": "2026-11-21T12:08:56.322Z"
-    },
-    {
-      "id": "619f7bd3698f69dd2cc701ba25aa8f5ade23b9a2",
-      "title": "Junior Baseband Software Developer",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/NjQwMzk1NSAxMjE?lang=en&utm_source=freehire.me",
-      "location": "Stockholm, Sweden",
-      "firstSeenAt": "2026-11-21T12:08:56.322Z"
     }
   ]
 }

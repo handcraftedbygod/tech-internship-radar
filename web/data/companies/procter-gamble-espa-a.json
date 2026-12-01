@@ -2,14 +2,14 @@
   "slug": "procter-gamble-espa-a",
   "name": "Procter & Gamble España",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-11T05:08:26.876Z",
-  "totalPostings": 12,
+  "totalPostings": 13,
   "avgPostingDurationDays": 10.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 7
+      "count": 8
     },
     {
       "hub": "Madrid",
@@ -20,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 12
+      "count": 13
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,16 @@
     0,
     0,
     4,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "3a6490aadd2ea1cc0250e37a499e8e94afa5f672",
+      "title": "Data Engineer Intern - ETL, Cloud, Mentorship + Relocation",
+      "url": "",
+      "location": "Spain",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "b497dea6fef7f5afbea67703bd590435e36758b9",
       "title": "Data Engineer Intern — Build ETL Pipelines in Madrid",
@@ -100,13 +107,6 @@
       "url": "https://es.whatjobs.com/pub_api__cpl__341822740__7107?geoID=3665&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
       "location": "Madrid, Spain",
       "firstSeenAt": "2026-08-16T04:35:44.674Z"
-    },
-    {
-      "id": "e7fc9acfa6999f6317834158cfae42ccbb07aebf",
-      "title": "Data Engineer Intern — Build ETL Pipelines in Madrid",
-      "url": "https://es.whatjobs.com/pub_api__cpl__339732806__7107?geoID=3665&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
-      "location": "Madrid, Spain",
-      "firstSeenAt": "2026-08-11T05:08:26.876Z"
     }
   ]
 }

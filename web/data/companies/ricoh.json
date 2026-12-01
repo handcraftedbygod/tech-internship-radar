@@ -2,21 +2,21 @@
   "slug": "ricoh",
   "name": "Ricoh",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-28T10:22:09.805Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "7a65c00ba5bb02a14162f4909915c847c7b90716",
+      "title": "Software Developer Co-op",
+      "url": "https://go.vansh.nyc/1O0",
+      "location": "Kitchener, Canada",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "5a30c093dbb6a12674d4c8866b0b90a610273053",
       "title": "SW Engineer Intern",

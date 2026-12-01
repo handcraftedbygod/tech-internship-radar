@@ -2,9 +2,9 @@
   "slug": "noir",
   "name": "Noir",
   "tier": null,
-  "currentOpenings": 9,
+  "currentOpenings": 10,
   "firstTrackedAt": "2026-08-09T05:05:05.965Z",
-  "totalPostings": 60,
+  "totalPostings": 61,
   "avgPostingDurationDays": 12.7,
   "topLocations": [
     {
@@ -13,14 +13,14 @@
     },
     {
       "hub": "London",
-      "count": 25
+      "count": 26
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 48
+      "count": 49
     },
     {
       "id": "design",
@@ -40,9 +40,16 @@
     11,
     15,
     19,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "829379af70ad3f037ef434e5590f1226c8ef0ee9",
+      "title": "Junior .NET Developer",
+      "url": "https://www.adzuna.co.uk/jobs/details/5983569592?utm_medium=api&utm_source=aa2b179f",
+      "location": "Monument, Central London",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "5ea553f91896682a0c0ef7dd2e1b62d91e8fea5a",
       "title": "Graduate / Junior Developer, Python, Linux, C#, Java - London",
@@ -105,13 +112,6 @@
       "url": "https://www.adzuna.co.uk/jobs/land/ad/5967835392?se=4ODJSh3i8RG2boqXmgGlVQ&utm_medium=api&v=393E8803089F5CF7A1A017F8F9D76F61B95191D2&utm_source=freehire.me",
       "location": "London, UK",
       "firstSeenAt": "2026-11-17T12:49:11.259Z"
-    },
-    {
-      "id": "342ede3e020b10b90aa493af0be66df4f7165ad4",
-      "title": "Graduate / Junior Developer, Python, Linux, C#, Java - London",
-      "url": "https://www.reed.co.uk/jobs/graduate-junior-developer-python-linux-c-java-london/57570511",
-      "location": "EC3R8EE",
-      "firstSeenAt": "2026-11-16T12:28:17.000Z"
     }
   ]
 }

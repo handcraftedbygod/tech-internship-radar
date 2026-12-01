@@ -2,14 +2,14 @@
   "slug": "keysight-technologies",
   "name": "Keysight Technologies",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-10-19T13:17:09.570Z",
-  "totalPostings": 22,
+  "totalPostings": 24,
   "avgPostingDurationDays": 10.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 21
+      "count": 23
     },
     {
       "hub": "Austin",
@@ -35,7 +35,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -50,9 +50,23 @@
     0,
     14,
     8,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "709ddfa9257b6d065202ac9c79b16f3a593b4234",
+      "title": "Applied AI Intern, RAG & Agents",
+      "url": "https://go.vansh.nyc/1MR",
+      "location": "Santa Rosa, CA",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "d72dea32e6ff45f1e8821e7eab03ec95b144d43c",
+      "title": "R&D Software Engineer Intern, AI Developer Tooling",
+      "url": "https://go.vansh.nyc/1Mp",
+      "location": "Colorado Springs, CO",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "9a4a5453e8687bbec76375f9ded2793c2064d8ef",
       "title": "Machine Learning Engineer, RL & Optimization (Master's)",
@@ -108,20 +122,6 @@
       "url": "https://go.vansh.nyc/1dt",
       "location": "Colorado Springs, CO",
       "firstSeenAt": "2026-11-03T11:39:05.497Z"
-    },
-    {
-      "id": "af241b1440a3de15448d88fcf44545dc4d742b16",
-      "title": "FPGA Design Intern",
-      "url": "https://go.vansh.nyc/11u",
-      "location": "Calabasas, CA",
-      "firstSeenAt": "2026-10-31T10:12:38.255Z"
-    },
-    {
-      "id": "7cf35c3ebc93dbdeb91e05bc220861a3b5364ec9",
-      "title": "Application Development Intern",
-      "url": "https://go.vansh.nyc/WE",
-      "location": "Santa Rosa, CA",
-      "firstSeenAt": "2026-10-28T10:22:09.805Z"
     }
   ]
 }

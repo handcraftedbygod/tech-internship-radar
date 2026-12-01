@@ -4,19 +4,19 @@
   "tier": null,
   "currentOpenings": 2,
   "firstTrackedAt": "2026-11-24T14:35:41.877Z",
-  "totalPostings": 2,
-  "avgPostingDurationDays": null,
+  "totalPostings": 3,
+  "avgPostingDurationDays": 7.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "55a5bd2e46ca626d21fd45648241c1e3f9fefe45",
+      "title": "Junior C++ Software Engineer",
+      "url": "",
+      "location": "Kildare, County Kildare, Ireland",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "279c4f5d5410cc54136fc9b55a021b768dd3b08f",
       "title": "Junior C++ Software Engineer – Kildare (Hybrid)",

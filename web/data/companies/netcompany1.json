@@ -2,21 +2,21 @@
   "slug": "netcompany1",
   "name": "Netcompany1",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-04T08:34:08.869Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 10.4,
   "topLocations": [
     {
       "hub": "Warsaw",
-      "count": 5
+      "count": 6
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 5
+      "count": 6
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     4,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "806ae7d7fb6017f01bfe2b7146ea6a36de2e15a2",
+      "title": "Junior Java Developer (f/m)",
+      "url": "",
+      "location": "Warsaw, Masovian Voivodeship, pl",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "292fdf839e223ca6d79a94f12226e4ea2a2be9b0",
       "title": "Junior .NET Developer for Netcompany Banking Services (f/m)",

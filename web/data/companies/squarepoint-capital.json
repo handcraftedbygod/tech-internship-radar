@@ -2,14 +2,14 @@
   "slug": "squarepoint-capital",
   "name": "Squarepoint Capital",
   "tier": "trading",
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 18,
+  "totalPostings": 20,
   "avgPostingDurationDays": 45,
   "topLocations": [
     {
       "hub": "London",
-      "count": 16
+      "count": 18
     },
     {
       "hub": "Other",
@@ -24,12 +24,12 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 16
+      "count": 17
     },
     {
       "id": "quant",
       "label": "Quant",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -44,9 +44,23 @@
     0,
     1,
     8,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "9f6da016bbc13fbf31887913560de700c0db4b3f",
+      "title": "Junior Quant Developer",
+      "url": "",
+      "location": "London, Montreal, Singapore",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
+    {
+      "id": "984bcef2705c433ab37a5a06554cc32fe982c2ee",
+      "title": "Intern Software Developer - London - 2027",
+      "url": "",
+      "location": "London",
+      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+    },
     {
       "id": "34598f705568756f679aceaee977028386604a46",
       "title": "Junior Software Developer (Python)",
@@ -102,20 +116,6 @@
       "url": "https://www.squarepoint-capital.com/open-opportunities?id=7231006&gh_jid=7231006&utm_source=freehire.me",
       "location": "London",
       "firstSeenAt": "2026-11-01T11:04:08.160Z"
-    },
-    {
-      "id": "1e703af9c59ac7b8184fac4af04aa66472bd8fb6",
-      "title": "Intern Software Developer - Warsaw 2027",
-      "url": "https://www.squarepoint-capital.com/open-opportunities?gh_jid=8045124&id=8045124&utm_source=freehire.me",
-      "location": "Warsaw",
-      "firstSeenAt": "2026-10-07T10:53:29.125Z"
-    },
-    {
-      "id": "e935deb59440434f18b501e4103adf3d46f86fc4",
-      "title": "Junior Platform DevOps Engineer",
-      "url": "https://uk.whatjobs.com/pub_api__cpl__505576378__7082?geoID=33051&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
-      "location": "City of Westminster, United Kingdom",
-      "firstSeenAt": "2026-08-14T05:39:27.708Z"
     }
   ]
 }
