@@ -2,10 +2,10 @@
   "slug": "the-ninth-seat",
   "name": "The Ninth Seat",
   "tier": null,
-  "currentOpenings": 6,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-11-08T11:04:42.595Z",
-  "totalPostings": 9,
-  "avgPostingDurationDays": 8.1,
+  "totalPostings": 10,
+  "avgPostingDurationDays": 7.8,
   "topLocations": [
     {
       "hub": "Frankfurt",
@@ -18,13 +18,17 @@
     {
       "hub": "Other",
       "count": 2
+    },
+    {
+      "hub": "Berlin",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 9
+      "count": 10
     }
   ],
   "hiringMonths": [
@@ -39,9 +43,16 @@
     0,
     0,
     6,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "a3e63f9936f4fd3449a2fe69e0487c0bfcce7afc",
+      "title": "Junior Cloud Engineer",
+      "url": "https://www.adzuna.de/details/5985727707?utm_medium=api&utm_source=aa2b179f",
+      "location": "Wedding, Berlin",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "d9547f55c159299a39aedef7248c4846260f3a3c",
       "title": "Junior Platform Engineer",

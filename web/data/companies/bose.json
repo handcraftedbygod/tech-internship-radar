@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 1,
   "firstTrackedAt": "2026-11-04T11:53:30.631Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 13.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
@@ -21,6 +21,11 @@
     {
       "id": "hw",
       "label": "Hardware",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -36,9 +41,16 @@
     0,
     0,
     4,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "84be1b4f99dc9c79893ba75b4ec083ecd4515e48",
+      "title": "Data Science Co-op, NLP & GenAI",
+      "url": "https://go.vansh.nyc/1Pc",
+      "location": "Framingham, MA, Atlanta, GA",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "534e321a63a3d8e0c9d9f7d1d75852efd4562abd",
       "title": "Software Engineer Co-op",

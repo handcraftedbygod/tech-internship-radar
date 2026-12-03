@@ -2,14 +2,14 @@
   "slug": "atlassian",
   "name": "Atlassian",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-10T08:41:45.967Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 38.3,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 2
+      "count": 3
     },
     {
       "hub": "Other",
@@ -24,7 +24,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 5
     }
   ],
   "hiringMonths": [
@@ -39,9 +39,16 @@
     2,
     1,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "a50c1fdf6736801f32556b8720c3dd86bde7bcc0",
+      "title": "Financial Data Analyst Intern",
+      "url": "https://go.vansh.nyc/1Py",
+      "location": "San Francisco, CA",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "18dcfd297d9c203f58eefb550de591dc30117dea",
       "title": "Security Engineer Intern, 2027 Summer U.S.",

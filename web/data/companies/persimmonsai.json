@@ -2,21 +2,21 @@
   "slug": "persimmonsai",
   "name": "Persimmons.ai",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-06T11:51:47.337Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 12,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "design",
       "label": "Design",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "1e8da7e2751c9ff4108d61a378378af40f7a6e57",
+      "title": "New Grad: Silicon Design Engineer (AI-Driven)",
+      "url": "https://go.vansh.nyc/1OG",
+      "location": "San Jose, CA",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "12482551a6f9e43a9d86bf035a233450ffb2d5c8",
       "title": "New Grad: Design Verification Engineer",

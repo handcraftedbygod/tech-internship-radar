@@ -2,21 +2,25 @@
   "slug": "hiberus",
   "name": "hiberus",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-11T05:08:26.876Z",
-  "totalPostings": 13,
+  "totalPostings": 14,
   "avgPostingDurationDays": 12.8,
   "topLocations": [
     {
       "hub": "Other",
       "count": 13
+    },
+    {
+      "hub": "Madrid",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 11
+      "count": 12
     },
     {
       "id": "biz",
@@ -36,9 +40,16 @@
     4,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "c1a92566f875e13adcf2451bcf8150f4ba5e06f9",
+      "title": "Fullstack junior .NET + Angular/React",
+      "url": "",
+      "location": "Madrid, Community of Madrid, Spain",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "209bed68a1fb90f6372826695d6bc506feaa8d66",
       "title": "Azure DevOps Engineer - Junior",
@@ -100,13 +111,6 @@
       "title": "Junior Azure DevOps Engineer - Hybrid, Learning & Growth",
       "url": "https://es.whatjobs.com/pub_api__cpl__343985612__7107?geoID=2597&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
       "location": "Valencia, Spain",
-      "firstSeenAt": "2026-08-20T04:37:20.742Z"
-    },
-    {
-      "id": "35ccb4fb69cb8b5e5296cc6b33aea9aa4d214635",
-      "title": "Junior DevOps Azure Engineer: Terraform & Cloud (Hybrid)",
-      "url": "https://es.whatjobs.com/pub_api__cpl__343986987__7107?geoID=13&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
-      "location": "Galicia, Spain",
       "firstSeenAt": "2026-08-20T04:37:20.742Z"
     }
   ]

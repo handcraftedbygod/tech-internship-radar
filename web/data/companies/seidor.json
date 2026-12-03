@@ -2,9 +2,9 @@
   "slug": "seidor",
   "name": "Seidor Group",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-11-15T11:47:58.663Z",
-  "totalPostings": 8,
+  "totalPostings": 9,
   "avgPostingDurationDays": 7.1,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Barcelona",
-      "count": 2
+      "count": 3
     },
     {
       "hub": "Madrid",
@@ -24,7 +24,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 8
+      "count": 9
     }
   ],
   "hiringMonths": [
@@ -39,9 +39,16 @@
     0,
     0,
     7,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "a234eea83f9aa3b069f074081e12e30bc2f56ccc",
+      "title": "Data Engineer Junior - Nube, SQL & Snowflake (Remote)",
+      "url": "",
+      "location": "Barcelona, Spain",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "56a0b05fb6859d05ddb257b54cf554adeb433646",
       "title": "Junior Data Engineer - Remote, Cloud & AI Projects",

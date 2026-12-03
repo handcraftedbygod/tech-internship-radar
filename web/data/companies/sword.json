@@ -2,21 +2,21 @@
   "slug": "sword",
   "name": "Sword Group",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-01T22:17:19.392Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "3c93631ff9112cbacf9046f447148b992e6e82a9",
+      "title": "Junior Systems Engineer",
+      "url": "",
+      "location": "Aberdeen, Scotland, United Kingdom",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "59793046545e824fdab93561c5c333f7b420b933",
       "title": "Junior Systems Engineer",

@@ -2,21 +2,21 @@
   "slug": "general-dynamics-mission-systems",
   "name": "General Dynamics Mission Systems",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 26,
+  "totalPostings": 27,
   "avgPostingDurationDays": 11.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 26
+      "count": 27
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 22
+      "count": 23
     },
     {
       "id": "hw",
@@ -41,9 +41,16 @@
     0,
     9,
     17,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "4b34d3b40b29c4227d83782878934210b28ae4b6",
+      "title": "Cybersecurity Defense and Resilience Intern",
+      "url": "https://go.vansh.nyc/1Pl",
+      "location": "Scottsdale, AZ",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "e7802317a5603f2e9b7595076af24214df55fea3",
       "title": "Software/Systems Engineering Intern",
@@ -105,13 +112,6 @@
       "title": "FPGA Engineer Intern",
       "url": "https://go.vansh.nyc/1pc",
       "location": "Scottsdale, AZ",
-      "firstSeenAt": "2026-11-10T14:17:00.003Z"
-    },
-    {
-      "id": "23c55af01e8b96c6ec7eca88792a66446a274247",
-      "title": "Full-Stack Application Development Intern",
-      "url": "https://go.vansh.nyc/1on",
-      "location": "Chantilly, VA, Pittsfield, MA, Scottsdale, AZ",
       "firstSeenAt": "2026-11-10T14:17:00.003Z"
     }
   ]

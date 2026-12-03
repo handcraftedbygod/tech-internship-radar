@@ -2,14 +2,14 @@
   "slug": "squarepoint-capital",
   "name": "Squarepoint Capital",
   "tier": "trading",
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 20,
+  "totalPostings": 21,
   "avgPostingDurationDays": 45,
   "topLocations": [
     {
       "hub": "London",
-      "count": 18
+      "count": 19
     },
     {
       "hub": "Other",
@@ -24,7 +24,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 17
+      "count": 18
     },
     {
       "id": "quant",
@@ -44,9 +44,16 @@
     0,
     1,
     8,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "224340a00e6fa671b7208b7c65edbca3413c884f",
+      "title": "Junior Software Engineer, KDB+/Q - Trading Data & Infra",
+      "url": "",
+      "location": "London, United Kingdom",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "9f6da016bbc13fbf31887913560de700c0db4b3f",
       "title": "Junior Quant Developer",
@@ -108,13 +115,6 @@
       "title": "Junior SRE",
       "url": "https://www.squarepoint-capital.com/open-opportunities?id=6380892&gh_jid=6380892&utm_source=freehire.me",
       "location": "New York, London, Singapore",
-      "firstSeenAt": "2026-11-01T11:04:08.160Z"
-    },
-    {
-      "id": "5fbe481021a36e542ed9be47f62da64886f8ebd0",
-      "title": "Intern Software Developer - London - 2027",
-      "url": "https://www.squarepoint-capital.com/open-opportunities?id=7231006&gh_jid=7231006&utm_source=freehire.me",
-      "location": "London",
       "firstSeenAt": "2026-11-01T11:04:08.160Z"
     }
   ]

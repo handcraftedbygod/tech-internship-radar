@@ -2,13 +2,21 @@
   "slug": "publicis-groupe",
   "name": "Publicis Groupe",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-17T12:49:11.259Z",
-  "totalPostings": 1,
+  "totalPostings": 3,
   "avgPostingDurationDays": 7.1,
   "topLocations": [
     {
       "hub": "Madrid",
+      "count": 1
+    },
+    {
+      "hub": "Other",
+      "count": 1
+    },
+    {
+      "hub": "Chicago",
       "count": 1
     }
   ],
@@ -16,7 +24,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +39,23 @@
     0,
     0,
     1,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "42644932f4df7c1c6d7fdc73be66746fb50c4bed",
+      "title": "Software Engineering Intern",
+      "url": "https://go.vansh.nyc/1P3",
+      "location": "Chicago, IL",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
+    {
+      "id": "be72683610c814001f318db170d499f7f461ef7f",
+      "title": "Software Engineering Intern",
+      "url": "https://go.vansh.nyc/1P2",
+      "location": "Irving, TX",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "53842607065056218f971dfc5e10fb340ae46c8a",
       "title": "GCP Cloud Engineer Intern — DevOps & Generative AI",

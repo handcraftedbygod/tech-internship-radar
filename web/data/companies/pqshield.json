@@ -2,21 +2,21 @@
   "slug": "pqshield",
   "name": "PQShield",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-28T12:46:08.980Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "c14c7156cbb39311ede0df04f57e88b5dcfb919a",
+      "title": "Software Engineer Internship (Placement Year 2027)",
+      "url": "",
+      "location": "Oxford, United Kingdom",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "be2e28e1225928826204857acb7fc1bc29fe5db4",
       "title": "Internship - Software Engineer (Placement Year 2027)",

@@ -2,21 +2,21 @@
   "slug": "iso-new-england",
   "name": "ISO New England",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-13T11:54:08.620Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 11.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "02c9567f4150fd226308aee0a9ae28351f4d7183",
+      "title": "Student Intern, Market Analysis Tool",
+      "url": "https://go.vansh.nyc/1OX",
+      "location": "Holyoke, MA",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "68745d4864b13cf1193dbce25af9daa556c18d3f",
       "title": "Cyber Adversary Defense Optimization Intern",

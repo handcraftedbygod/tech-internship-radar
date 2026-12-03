@@ -2,13 +2,17 @@
   "slug": "cae",
   "name": "CAE",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-27T09:37:35.915Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 13.1,
   "topLocations": [
     {
       "hub": "Montreal",
+      "count": 1
+    },
+    {
+      "hub": "Other",
       "count": 1
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "f5257f381ad56472c64e80d166f3d5a7ccb45f1f",
+      "title": "Avionics Software Engineer",
+      "url": "https://go.vansh.nyc/1Oo",
+      "location": "Arlington, TX",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "876328678cd3bfc55fa23b4779f84f95b6f449f3",
       "title": "Cybersecurity Integration Specialist Intern",

@@ -1,5 +1,77 @@
 [
   {
+    "id": "c00cabad047cae3ce2435fd6dde1897828d5f9d5",
+    "title": "Software Engineer, New Grad",
+    "company": "Stripe",
+    "companySlug": "stripe",
+    "location": "Bucharest",
+    "closedAt": "2026-12-03T03:29:49.840Z"
+  },
+  {
+    "id": "bd34129798d4df111a05db06b1b0f326f93ec77c",
+    "title": "Research Intern - Machine Learning for Biology and Healthcare",
+    "company": "Microsoft",
+    "companySlug": "microsoft",
+    "location": "United Kingdom, Cambridgeshire, Cambridge",
+    "closedAt": "2026-12-03T03:29:49.840Z"
+  },
+  {
+    "id": "ae023e29b46a03cbfb8daaf26dee6960412fdea7",
+    "title": "Infrastructure Software Engineering Internship",
+    "company": "G-Research",
+    "companySlug": "g-research",
+    "location": "London",
+    "closedAt": "2026-12-03T03:29:49.840Z"
+  },
+  {
+    "id": "0bba989990fcbcd4cb05f3451afa5e334ac3890e",
+    "title": "Finance AI Engineering Intern",
+    "company": "NVIDIA",
+    "companySlug": "nvidia",
+    "location": "Santa Clara, CA",
+    "closedAt": "2026-12-03T03:29:49.840Z"
+  },
+  {
+    "id": "e3fc97471f3e635d3f23a43ba036fb177970acd0",
+    "title": "Research Intern, Computer Vision and Deep Learning",
+    "company": "Microsoft",
+    "companySlug": "microsoft",
+    "location": "Redmond, WA",
+    "closedAt": "2026-12-03T03:29:49.840Z"
+  },
+  {
+    "id": "99a4f6c47c45abeea9db97ff7e0b811b10f2bd04",
+    "title": "Software Engineering Intern (2027 Start) - London",
+    "company": "Databricks",
+    "companySlug": "databricks",
+    "location": "London, United Kingdom",
+    "closedAt": "2026-12-03T03:29:49.840Z"
+  },
+  {
+    "id": "3f30b55de55e22e45fba9880715b1bfe2459c41e",
+    "title": "Software Engineering Intern (2027 Start) - Berlin",
+    "company": "Databricks",
+    "companySlug": "databricks",
+    "location": "Berlin, Germany",
+    "closedAt": "2026-12-03T03:29:49.840Z"
+  },
+  {
+    "id": "fa2e50378a4eec7d82aca497a72dfe45e71d6a3f",
+    "title": "Software Engineering Intern (2027 Start) - Amsterdam",
+    "company": "Databricks",
+    "companySlug": "databricks",
+    "location": "Amsterdam, Netherlands",
+    "closedAt": "2026-12-03T03:29:49.840Z"
+  },
+  {
+    "id": "19d4ae61ab8f019acfba3a6a3964b21f109c73f1",
+    "title": "2027 – Graduate or Internship, Infrastructure Engineer ",
+    "company": "Qube Research & Technologies",
+    "companySlug": "qube-research-technologies",
+    "location": "London, Paris",
+    "closedAt": "2026-12-03T03:29:49.840Z"
+  },
+  {
     "id": "b71cfcc41902c5d3781d46eefe9e21c90a110358",
     "title": "Software Engineering Internship",
     "company": "G-Research",
@@ -86,77 +158,5 @@
     "companySlug": "palantir",
     "location": "London, United Kingdom",
     "closedAt": "2026-11-30T14:59:27.470Z"
-  },
-  {
-    "id": "cb43f3193fbe24cffa28bd9ab6cb80d1e2b3bd8a",
-    "title": "2027 - Internship, Software Engineering and Quantitative Development",
-    "company": "Qube Research & Technologies",
-    "companySlug": "qube-research-technologies",
-    "location": "London, Paris, Wrocław, Zurich, Dubai, Amsterdam",
-    "closedAt": "2026-11-30T14:59:27.470Z"
-  },
-  {
-    "id": "bbd0c482ae527217ac7cd7702475aab54e3d2bc1",
-    "title": "Software Engineering Intern — Dublin (Hybrid, Mentored & Impactful)",
-    "company": "Apple",
-    "companySlug": "apple",
-    "location": "Dublin, County Dublin",
-    "closedAt": "2026-11-29T13:00:31.128Z"
-  },
-  {
-    "id": "a30551addb890de488d8f41dca3af1d508098670",
-    "title": "Software Engineering INTERN",
-    "company": "Microsoft",
-    "companySlug": "microsoft",
-    "location": "Stuttgart, Baden-Württemberg",
-    "closedAt": "2026-11-29T13:00:31.128Z"
-  },
-  {
-    "id": "f577546045bc86fb2ba238ef47607440dbc72da6",
-    "title": "Applied Sciences",
-    "company": "Microsoft",
-    "companySlug": "microsoft",
-    "location": "Remote",
-    "closedAt": "2026-11-29T13:00:31.128Z"
-  },
-  {
-    "id": "6df688ddd3b957ce884a045da0703062389f491c",
-    "title": "Full Stack Software Engineer (Starlink)",
-    "company": "SpaceX",
-    "companySlug": "spacex",
-    "location": "Palo Alto, CA",
-    "closedAt": "2026-11-28T12:46:09.635Z"
-  },
-  {
-    "id": "9af965fa2b086bfefee430abc2de8be64529c55c",
-    "title": "Deep Learning Framework Communications Engineer",
-    "company": "NVIDIA",
-    "companySlug": "nvidia",
-    "location": "Santa Clara, CA",
-    "closedAt": "2026-11-28T12:46:09.635Z"
-  },
-  {
-    "id": "792397f6805319d7f97dc152c7a6ee49d8111063",
-    "title": "Software Engineer Internship (2027 Start)",
-    "company": "Optiver",
-    "companySlug": "optiver",
-    "location": "Amsterdam, North Holland, Netherlands",
-    "closedAt": "2026-11-28T12:46:09.635Z"
-  },
-  {
-    "id": "aa49c1b8a12036f7497a48755d766c34a4c600cd",
-    "title": "Software Engineer - New Grad (2027 Start) - Berlin",
-    "company": "Databricks",
-    "companySlug": "databricks",
-    "location": "Berlin, Germany",
-    "closedAt": "2026-11-27T13:32:34.545Z"
-  },
-  {
-    "id": "b89fa0c567740a8309b4084730e453ef12477944",
-    "title": "Software Engineer - New Grad (2027 Start) - Amsterdam",
-    "company": "Databricks",
-    "companySlug": "databricks",
-    "location": "Amsterdam, Netherlands",
-    "closedAt": "2026-11-27T13:32:34.545Z"
   }
 ]

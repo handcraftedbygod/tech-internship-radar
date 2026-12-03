@@ -2,14 +2,14 @@
   "slug": "sii",
   "name": "Sii",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-29T10:49:33.976Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 13,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     },
     {
       "hub": "Lodz",
@@ -20,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 5
+      "count": 6
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,16 @@
     2,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "e2a62cedd101bbe777eae272d6d7e9e7738275aa",
+      "title": "Junior Data Engineer: Power BI & Databricks (Hybrid Poznań)",
+      "url": "",
+      "location": "Poznań, Poland",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "0dead3e49bbbb5ef27d46c3689b2aa3a3175b240",
       "title": "Junior Data Engineer (f/m/x)",

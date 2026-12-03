@@ -2,14 +2,14 @@
   "slug": "airbus-helicopters",
   "name": "Airbus Helicopters",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-11T05:08:26.876Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 10,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "swe",
       "label": "Software",
       "count": 2
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     0,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "2e45ffd9539fe1f88c539209c806e2315e50c996",
+      "title": "Aerospace Data Engineer Intern – 11-Month Program",
+      "url": "",
+      "location": "Albacete, Spain",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "c8a54c6043926a53b818848b2b1b10db6772862a",
       "title": "Junior-Intermediate .NET Backend Developer",

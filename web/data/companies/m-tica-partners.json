@@ -2,13 +2,21 @@
   "slug": "m-tica-partners",
   "name": "Mática Partners",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-11-30T14:59:26.802Z",
-  "totalPostings": 1,
+  "totalPostings": 4,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Madrid",
+      "count": 2
+    },
+    {
+      "hub": "Barcelona",
+      "count": 1
+    },
+    {
+      "hub": "Other",
       "count": 1
     }
   ],
@@ -16,7 +24,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -31,9 +39,30 @@
     0,
     0,
     1,
-    0
+    3
   ],
   "recentPostings": [
+    {
+      "id": "aeb193bc972499a328dd84e18fe5567779d63bc2",
+      "title": "Data Engineer Junior | Flexible Horario y Teletrabajo",
+      "url": "",
+      "location": "Spain",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
+    {
+      "id": "2db85fdcc9f8ecc74437f11859b0179686796db9",
+      "title": "Junior Data Engineer: Spark ETL, Azure + Flexible Remote",
+      "url": "",
+      "location": "Barcelona, Spain",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
+    {
+      "id": "3c785f72a6887e9ccca80677affdbbfd381143f0",
+      "title": "Junior Data Engineer – Spark, ETL, Azure | Flexible Hours",
+      "url": "",
+      "location": "Madrid, Spain",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "b2a269af1e2aff134dd9a8fff57edd053d750c19",
       "title": "Junior Data Engineer: Spark, Azure & Production-Ready",

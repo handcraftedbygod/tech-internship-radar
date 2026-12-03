@@ -2,21 +2,21 @@
   "slug": "cozycozy",
   "name": "cozycozy",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-23T09:07:55.300Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 9.1,
   "topLocations": [
     {
       "hub": "Paris",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "74ac89155e79adb9b54e55b6165e3082e579ba12",
+      "title": "Data Science Intern",
+      "url": "https://www.arbeitnow.fr/jobs/companies/cozycozy/data-science-intern-paris-470683",
+      "location": "Paris, Île-de-France, France",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "e50bd9e8bcfa04ea9f6f90e8d3b51b2d97ca0a36",
       "title": "Data Science Intern",

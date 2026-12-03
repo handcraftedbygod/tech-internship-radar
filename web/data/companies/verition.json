@@ -2,13 +2,17 @@
   "slug": "verition",
   "name": "Verition Group",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-31T10:12:38.255Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 11.3,
   "topLocations": [
     {
       "hub": "New York",
+      "count": 1
+    },
+    {
+      "hub": "Chicago",
       "count": 1
     }
   ],
@@ -16,6 +20,11 @@
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -31,9 +40,16 @@
     0,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "4321139f5e16f31578268eacbdcc91568936c8ee",
+      "title": "Technology Intern",
+      "url": "https://go.vansh.nyc/1OY",
+      "location": "Chicago, CT",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "bd8c120bef8f237581174c7291f0a649750552d9",
       "title": "AI Associate Intern, Equity Long/Short",

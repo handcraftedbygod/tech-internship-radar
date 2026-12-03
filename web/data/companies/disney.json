@@ -2,14 +2,14 @@
   "slug": "disney",
   "name": "Disney",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 7,
+  "totalPostings": 8,
   "avgPostingDurationDays": 12.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     },
     {
       "hub": "Vancouver",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 6
+      "count": 7
     },
     {
       "id": "ai",
@@ -48,9 +48,16 @@
     0,
     5,
     1,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "eff1449e143438fea410dbda17a392897ba5d075",
+      "title": "Software Engineering Intern",
+      "url": "https://go.vansh.nyc/1OE",
+      "location": "Orlando, FL, Glendale, CA",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "10b5839466584dc3f26683130a4d5d23db0762a3",
       "title": "Intern Media Networks Programming",

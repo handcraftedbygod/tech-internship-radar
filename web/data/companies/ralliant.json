@@ -4,19 +4,19 @@
   "tier": null,
   "currentOpenings": 5,
   "firstTrackedAt": "2026-11-20T12:32:34.034Z",
-  "totalPostings": 5,
-  "avgPostingDurationDays": null,
+  "totalPostings": 6,
+  "avgPostingDurationDays": 12.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 5
+      "count": 6
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     },
     {
       "id": "ai",
@@ -41,9 +41,16 @@
     0,
     0,
     4,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "5cb8ff2abcd7b72bb410331a42655b066c6e3d2b",
+      "title": "Software Architecture Intern",
+      "url": "https://go.vansh.nyc/1Om",
+      "location": "Beaverton, OR",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "1db2aff10b5cad1f5771a04cbbb1921409e83a21",
       "title": "Software Platform Engineer Intern",

@@ -2,14 +2,14 @@
   "slug": "t-mobile",
   "name": "T-Mobile",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-10-22T09:11:21.738Z",
-  "totalPostings": 26,
+  "totalPostings": 27,
   "avgPostingDurationDays": 11.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 25
+      "count": 26
     },
     {
       "hub": "New York",
@@ -25,7 +25,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 5
+      "count": 6
     },
     {
       "id": "product",
@@ -50,9 +50,16 @@
     0,
     6,
     19,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "ff07de4a90bf2b1de76da9558be919e19d4ab287",
+      "title": "AI Platform Engineering Intern",
+      "url": "https://go.vansh.nyc/1Ok",
+      "location": "Atlanta, GA, Frisco, TX",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "20d88ec43cdf6230d14764bc8cc6425cadd99ca9",
       "title": "Site Reliability Engineering Intern, Supply Chain Technology",
@@ -114,13 +121,6 @@
       "title": "Software Engineer Intern",
       "url": "https://go.vansh.nyc/1mJ",
       "location": "Atlanta, GA",
-      "firstSeenAt": "2026-11-08T11:04:42.595Z"
-    },
-    {
-      "id": "ea30d9d6644664c6bfc298461d4d7c96cdc95351",
-      "title": "Software Engineer Intern",
-      "url": "https://go.vansh.nyc/1mC",
-      "location": "Bellevue, WA",
       "firstSeenAt": "2026-11-08T11:04:42.595Z"
     }
   ]

@@ -2,21 +2,21 @@
   "slug": "ipconfigure",
   "name": "IPConfigure",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-14T11:15:38.078Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 13.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "c0baef8b4e1a76e238eacd9df5dd3029e3efda48",
+      "title": "Quality Assurance Intern, Browser-based Video Surveillance System",
+      "url": "https://go.vansh.nyc/1OT",
+      "location": "Norfolk, VA",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "888d5eaa917ef1040b87e30f36d67e20ab66c301",
       "title": "Software Development Intern, Video Surveillance Software",
