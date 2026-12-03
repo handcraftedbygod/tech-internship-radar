@@ -2,21 +2,21 @@
   "slug": "integration-innovation-i3",
   "name": "Integration Innovation (i3)",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-10T14:17:00.003Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 13,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     },
     {
       "id": "hw",
@@ -36,9 +36,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "568315eb230f0cbea774cdc12182fc1ca3588e7c",
+      "title": "Cybersecurity Intern",
+      "url": "https://go.vansh.nyc/1OZ",
+      "location": "Huntsville, AL",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "184ec45e59e464356ee412edffa50ee578c94c72",
       "title": "Embedded Systems Reverse Engineer Intern",

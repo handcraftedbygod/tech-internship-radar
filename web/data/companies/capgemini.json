@@ -2,9 +2,9 @@
   "slug": "capgemini",
   "name": "Capgemini",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 40,
+  "totalPostings": 42,
   "avgPostingDurationDays": 19.7,
   "topLocations": [
     {
@@ -32,12 +32,12 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 25
+      "count": 26
     },
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 14
+      "count": 15
     },
     {
       "id": "design",
@@ -57,9 +57,23 @@
     10,
     9,
     9,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "e069271420d963f478e99257682e980b59e8da7a",
+      "title": "Associate Application Consultant",
+      "url": "https://go.vansh.nyc/1PD",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
+    {
+      "id": "01da02e2faf8076e09436cf40eb312fba46625e9",
+      "title": "Junior Data & AI Engineer",
+      "url": "https://go.vansh.nyc/1PC",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "4ce0bd35068ee07b9f1eec920029e809694d8639",
       "title": "Junior Systems Engineer",
@@ -115,20 +129,6 @@
       "url": "https://go.vansh.nyc/1dG",
       "location": "Mississauga, Canada",
       "firstSeenAt": "2026-11-04T11:53:30.631Z"
-    },
-    {
-      "id": "f1aa2e138e7c3516f7ea6e33fdac0ca1023c110f",
-      "title": "Werkstudent Software Engineering (w/m/d)",
-      "url": "https://careers.capgemini.com/job/Berlin-Werkstudent-Software-Engineering-%28wmd%29/1281529601/?utm_source=freehire.me",
-      "location": "Berlin, DE",
-      "firstSeenAt": "2026-11-01T11:04:08.160Z"
-    },
-    {
-      "id": "bd5f7ccd01af5576841122096b4beef95803c327",
-      "title": "Junior Data Scientist",
-      "url": "https://careers.capgemini.com/job/Vila-Nova-de-Gaia-Junior-Data-Scientist/1445382533/?utm_source=freehire.me",
-      "location": "",
-      "firstSeenAt": "2026-10-12T11:42:11.675Z"
     }
   ]
 }

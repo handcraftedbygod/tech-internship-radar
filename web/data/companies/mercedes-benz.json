@@ -2,9 +2,9 @@
   "slug": "mercedes-benz",
   "name": "Mercedes-Benz Group AG",
   "tier": null,
-  "currentOpenings": 10,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 65,
+  "totalPostings": 66,
   "avgPostingDurationDays": 12.2,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Stuttgart",
-      "count": 8
+      "count": 9
     },
     {
       "hub": "Berlin",
@@ -37,7 +37,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 31
+      "count": 32
     },
     {
       "id": "design",
@@ -57,9 +57,16 @@
     10,
     14,
     22,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "7720b8de27117201479aed091b2a03feb10aa68d",
+      "title": "Praktikant Software Engineering - AI Defect Analysis (m/w/d/x)",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1654989-2-S",
+      "location": "Stuttgart",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "3632743546f4f76097a638ee097e3b9d6bcaf390",
       "title": "Praktikant*in UI Navigation Data Scientist für Kundendaten",
@@ -120,13 +127,6 @@
       "id": "eb2654ae854d18581743e930edaf1e06c04d9a45",
       "title": "Praktikant*in Software Engineering: Analyse- & KI-Tools",
       "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1655717-1-S",
-      "location": "Sindelfingen",
-      "firstSeenAt": "2026-11-20T12:32:34.034Z"
-    },
-    {
-      "id": "aadb9196b54452efd994c02df818e6b29657e6f8",
-      "title": "Werkstudent*in Entwicklung von Fahrzeugelektronik und Software",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1620788-3-S",
       "location": "Sindelfingen",
       "firstSeenAt": "2026-11-20T12:32:34.034Z"
     }

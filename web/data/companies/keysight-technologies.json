@@ -2,14 +2,14 @@
   "slug": "keysight-technologies",
   "name": "Keysight Technologies",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-10-19T13:17:09.570Z",
-  "totalPostings": 24,
+  "totalPostings": 25,
   "avgPostingDurationDays": 10.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 23
+      "count": 24
     },
     {
       "hub": "Austin",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 14
+      "count": 15
     },
     {
       "id": "design",
@@ -50,9 +50,16 @@
     0,
     14,
     8,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "17a3e9b5ea5dab892b64c70c6722cf557e4a54f6",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1Of",
+      "location": "Santa Rosa, CA",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "709ddfa9257b6d065202ac9c79b16f3a593b4234",
       "title": "Applied AI Intern, RAG & Agents",
@@ -115,13 +122,6 @@
       "url": "https://go.vansh.nyc/1hn",
       "location": "Santa Rosa, CA",
       "firstSeenAt": "2026-11-05T12:11:49.862Z"
-    },
-    {
-      "id": "7d2cebffa6da3b2f068d8a9527e05c4521aa3897",
-      "title": "DevSecOps Intern",
-      "url": "https://go.vansh.nyc/1dt",
-      "location": "Colorado Springs, CO",
-      "firstSeenAt": "2026-11-03T11:39:05.497Z"
     }
   ]
 }

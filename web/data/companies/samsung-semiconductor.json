@@ -2,14 +2,14 @@
   "slug": "samsung-semiconductor",
   "name": "Samsung Semiconductor",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-31T10:12:38.255Z",
-  "totalPostings": 9,
-  "avgPostingDurationDays": 13.1,
+  "totalPostings": 10,
+  "avgPostingDurationDays": 13.3,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 8
+      "count": 9
     },
     {
       "hub": "Other",
@@ -23,6 +23,11 @@
       "count": 5
     },
     {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 2
+    },
+    {
       "id": "hw",
       "label": "Hardware",
       "count": 2
@@ -30,11 +35,6 @@
     {
       "id": "design",
       "label": "Design",
-      "count": 1
-    },
-    {
-      "id": "ai",
-      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -50,9 +50,16 @@
     0,
     1,
     8,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "23540f6af6d7cd44ff817370fde93bc2ec14da8c",
+      "title": "AI Storage Systems Engineering Intern",
+      "url": "https://go.vansh.nyc/1Oz",
+      "location": "San Jose, CA",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "eb202c8eec5298fcf498b0ffcb6145c946de7d5c",
       "title": "LLM Inference Acceleration Architecture Intern, MoE & Attention–FFN Disaggregation",

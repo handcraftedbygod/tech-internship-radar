@@ -2,13 +2,17 @@
   "slug": "s-p-global",
   "name": "S&P Global",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-18T12:41:19.497Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 8,
   "topLocations": [
     {
       "hub": "New York",
+      "count": 1
+    },
+    {
+      "hub": "Other",
       "count": 1
     }
   ],
@@ -16,6 +20,11 @@
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "design",
+      "label": "Design",
       "count": 1
     }
   ],
@@ -31,9 +40,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "3e046a7da6c6b56747ad5a015edff88e339b132d",
+      "title": "Index Design Intern",
+      "url": "https://go.vansh.nyc/1Oy",
+      "location": "Dallas, TX",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "c0a6be3589d23f4786c77721db5d7e114fac7114",
       "title": "Machine Learning Engineer Intern",

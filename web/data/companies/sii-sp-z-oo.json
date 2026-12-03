@@ -2,21 +2,21 @@
   "slug": "sii-sp-z-oo",
   "name": "Sii Sp. z o.o.",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-11-28T12:46:08.980Z",
-  "totalPostings": 1,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,23 @@
     0,
     0,
     1,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "429455d845b400fea6de0dfe69fb0e8d1b2e5587",
+      "title": "Junior Data Engineer (f/m/x)",
+      "url": "",
+      "location": "Poznań, Poland",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
+    {
+      "id": "3d5936b90992709c1c3b044ade6020571e1a0b30",
+      "title": "Junior Data Engineer – Power BI & Databricks",
+      "url": "",
+      "location": "Poznań, Poland",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "25238302073783a8ad7276d9b32c53fdeef52e4f",
       "title": "Junior Data Engineer (f/m/x)",

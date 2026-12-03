@@ -2,14 +2,14 @@
   "slug": "nvidia",
   "name": "NVIDIA",
   "tier": "elite",
-  "currentOpenings": 7,
+  "currentOpenings": 10,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 60,
-  "avgPostingDurationDays": 11.6,
+  "totalPostings": 64,
+  "avgPostingDurationDays": 11.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 47
+      "count": 49
     },
     {
       "hub": "Munich",
@@ -21,7 +21,7 @@
     },
     {
       "hub": "Toronto",
-      "count": 2
+      "count": 4
     },
     {
       "hub": "Warsaw",
@@ -32,12 +32,12 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 41
+      "count": 43
     },
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 9
+      "count": 11
     },
     {
       "id": "design",
@@ -67,9 +67,37 @@
     0,
     38,
     20,
-    0
+    4
   ],
   "recentPostings": [
+    {
+      "id": "abf43f18a02716b1368b2c0479639f2a3f1d6037",
+      "title": "Backend Compiler Engineer",
+      "url": "https://go.vansh.nyc/1Ps",
+      "location": "Santa Clara, CA",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
+    {
+      "id": "961d8bc55e9235fbd684471def8c66e02c46b8bb",
+      "title": "Software Engineer Intern, AI Inference Systems",
+      "url": "https://go.vansh.nyc/1PF",
+      "location": "Remote, Canada",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
+    {
+      "id": "3613107573873bbbd0827991b1889013f67a8b48",
+      "title": "Software Engineering Intern, AI Inference Systems",
+      "url": "https://go.vansh.nyc/1Pq",
+      "location": "Toronto, Canada",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
+    {
+      "id": "2133c66294b08771cb2486832dd194dc24a37c0c",
+      "title": "Deep Learning Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1Pe",
+      "location": "Toronto, Canada, Remote, Canada",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "4eecbff0ff7417639bf24a760d3df823ef35de68",
       "title": "Developer Technology Intern",
@@ -111,34 +139,6 @@
       "url": "https://go.vansh.nyc/1Gd",
       "location": "Santa Clara, CA",
       "firstSeenAt": "2026-11-22T12:18:53.586Z"
-    },
-    {
-      "id": "6893e564dc6aedd91b903d2b058a8caabdea51fb",
-      "title": "New Grad 2027: Software Engineer, DL Kernel Libraries",
-      "url": "https://go.vansh.nyc/1F0",
-      "location": "Santa Clara, CA",
-      "firstSeenAt": "2026-11-21T12:08:56.322Z"
-    },
-    {
-      "id": "0bba989990fcbcd4cb05f3451afa5e334ac3890e",
-      "title": "Finance AI Engineering Intern",
-      "url": "https://go.vansh.nyc/1Eh",
-      "location": "Santa Clara, CA",
-      "firstSeenAt": "2026-11-20T12:32:34.034Z"
-    },
-    {
-      "id": "9af965fa2b086bfefee430abc2de8be64529c55c",
-      "title": "Deep Learning Framework Communications Engineer",
-      "url": "https://go.vansh.nyc/1zO",
-      "location": "Santa Clara, CA",
-      "firstSeenAt": "2026-11-15T11:47:58.663Z"
-    },
-    {
-      "id": "398711304f55f11d9b2d2dc0da00ee65d19e02b9",
-      "title": "Performance Engineering Intern, Platform Performance and Power",
-      "url": "https://go.vansh.nyc/1sd",
-      "location": "Santa Clara, CA",
-      "firstSeenAt": "2026-11-11T16:23:27.197Z"
     }
   ]
 }

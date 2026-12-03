@@ -2,9 +2,9 @@
   "slug": "motorola",
   "name": "Motorola",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 20,
+  "totalPostings": 21,
   "avgPostingDurationDays": 10.7,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     },
     {
       "hub": "Vancouver",
@@ -24,7 +24,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 19
+      "count": 20
     },
     {
       "id": "biz",
@@ -44,9 +44,16 @@
     8,
     5,
     4,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "5cb3bb848c84dbb66d915d1e1a855e428c4acd40",
+      "title": "SOC Analyst Intern",
+      "url": "https://go.vansh.nyc/1Oc",
+      "location": "San Antonio, TX",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "8250db0888626b4f48fd3af0b8156b90ae9cec49",
       "title": "Software Engineering Intern",
@@ -109,13 +116,6 @@
       "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--C---_R69047?utm_source=freehire.me",
       "location": "Krakow, Poland",
       "firstSeenAt": "2026-10-03T09:43:01.413Z"
-    },
-    {
-      "id": "79328573ab45a06b78818d85bc13ba4fd82ab45b",
-      "title": "Intern Software Developer (C++)",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Software-Developer--C---_R69046?utm_source=freehire.me",
-      "location": "Krakow, Poland",
-      "firstSeenAt": "2026-09-29T10:26:55.144Z"
     }
   ]
 }

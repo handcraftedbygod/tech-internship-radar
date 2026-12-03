@@ -2,21 +2,21 @@
   "slug": "atom-bank",
   "name": "Atom Bank",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-01T22:17:19.392Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "549390f88ea4f082a0d49d75a535191166182040",
+      "title": "Junior Software Engineer",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985333139?se=yFrJKxru8RGCVKvD_uTuqg&utm_medium=api&utm_source=aa2b179f&v=FB8184EC7FA949A74D5E9D873335D57228548129",
+      "location": "Newcastle Upon Tyne, Tyne & Wear",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "49ff76b5996516af40e653b991cb1499eb623481",
       "title": "Junior Software Engineer",

@@ -2,20 +2,25 @@
   "slug": "orange-business",
   "name": "Orange Business",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-09-07T10:41:15.202Z",
-  "totalPostings": 2,
+  "totalPostings": 4,
   "avgPostingDurationDays": 10.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 2
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 2
     }
   ],
@@ -31,9 +36,23 @@
     2,
     0,
     0,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "1a56f28206dc436b6bed7723b2489a5f9ffed22e",
+      "title": "Data scientist junior - Analyse et visualisation des mobilités H/F",
+      "url": "",
+      "location": "Belfort, Bourgogne-Franche-Comté",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
+    {
+      "id": "ba53f6e7725009d0d67341250659727d6331b09c",
+      "title": "Data scientist junior - Valorisation des données / Flux Vision H/F",
+      "url": "",
+      "location": "Belfort, Bourgogne-Franche-Comté",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "0da58db1254ccbe2473e1e96e3c9c4316b3ec58d",
       "title": "Ingénieur DevOps junior",

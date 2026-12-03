@@ -2,14 +2,14 @@
   "slug": "rivian-and-volkswagen-group-technologies",
   "name": "Rivian and Volkswagen Group Technologies",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-04T06:27:05.825Z",
-  "totalPostings": 17,
+  "totalPostings": 19,
   "avgPostingDurationDays": 9.2,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 11
+      "count": 13
     },
     {
       "hub": "Vancouver",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 10
+      "count": 12
     },
     {
       "id": "hw",
@@ -45,9 +45,23 @@
     0,
     16,
     0,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "47f767719e39a809decb7200d8264b5e2a5e7dda",
+      "title": "Software Engineer Intern, Connected Systems",
+      "url": "https://go.vansh.nyc/1PM",
+      "location": "Palo Alto, CA, Irvine, CA",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
+    {
+      "id": "a8b091210aeb41a7215aa58c9ec5cbbdfb9f6bf9",
+      "title": "Software Engineering Intern, Applications, Infotainment & Mobile",
+      "url": "https://go.vansh.nyc/1PK",
+      "location": "Irvine, CA, Palo Alto, CA",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "1d43cfbc5f91bd591a52afef8f663e900f58cf98",
       "title": "Software Engineering Intern, Embedded Platforms",
@@ -103,20 +117,6 @@
       "url": "https://go.vansh.nyc/fE",
       "location": "Palo Alto, CA, Irvine, CA",
       "firstSeenAt": "2026-10-25T08:58:32.015Z"
-    },
-    {
-      "id": "237c1a12c09965ac1417e8df5ff077304724a758",
-      "title": "Software Engineering Intern, Embedded Platforms",
-      "url": "https://jobs.ashbyhq.com/rivianvw.tech/c6ae5fc4-ac16-450c-ac07-3efd6f0411a1",
-      "location": "Vancouver, Canada",
-      "firstSeenAt": "2026-10-24T08:40:19.613Z"
-    },
-    {
-      "id": "e230ac22707bd1a266cc70d1b3ff25fdb24261bc",
-      "title": "Software Engineering Intern, Vehicle Controls",
-      "url": "https://jobs.ashbyhq.com/rivianvw.tech/a4e49f0a-7e3c-40b1-95a1-28fd907526d0/application",
-      "location": "Vancouver, Canada",
-      "firstSeenAt": "2026-10-24T08:40:19.613Z"
     }
   ]
 }

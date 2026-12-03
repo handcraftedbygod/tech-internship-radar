@@ -2,17 +2,17 @@
   "slug": "affirm",
   "name": "Affirm",
   "tier": null,
-  "currentOpenings": 8,
+  "currentOpenings": 10,
   "firstTrackedAt": "2026-10-03T09:43:01.413Z",
-  "totalPostings": 13,
-  "avgPostingDurationDays": 35.5,
+  "totalPostings": 14,
+  "avgPostingDurationDays": 32.9,
   "topLocations": [
     {
-      "hub": "San Francisco",
-      "count": 4
+      "hub": "New York",
+      "count": 5
     },
     {
-      "hub": "New York",
+      "hub": "San Francisco",
       "count": 4
     },
     {
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 11
+      "count": 12
     },
     {
       "id": "ai",
@@ -53,9 +53,16 @@
     0,
     8,
     4,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "5eff08522ca7e6ca9e5cb0da113cd91e8604e72f",
+      "title": "Compensation Analyst I, Early Career",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8200669003",
+      "location": "New York, New York, United States",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "bdeedad564eae6a77a535c25db60b2bb26e95995",
       "title": "Software Engineer I, Early Career (London)",
@@ -72,14 +79,14 @@
     },
     {
       "id": "a0b209c076a60a8d98de0ef692d8d98b19131792",
-      "title": "Internal Auditor I (2027 Early Career Program)",
+      "title": "Internal Auditor I, Early Career",
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8206173003",
       "location": "New York, New York, United States",
       "firstSeenAt": "2026-11-20T12:32:34.034Z"
     },
     {
       "id": "ca41597c34257d65cd5bf547c98648746e0b217d",
-      "title": "Capital Markets Specialist I (2027 Early Career Program)",
+      "title": "Capital Markets Specialist I, Early Career",
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8205833003",
       "location": "New York, New York, United States",
       "firstSeenAt": "2026-11-20T12:32:34.034Z"
@@ -114,17 +121,10 @@
     },
     {
       "id": "f903e15d6283dd7243b684653b17da89e68b0682",
-      "title": "IT Engineer Intern (Early Careers Summer 2027)",
+      "title": "IT Engineer Intern (Summer 2027), Early Career",
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8011375003",
       "location": "San Francisco, California, United States",
       "firstSeenAt": "2026-10-12T11:42:11.675Z"
-    },
-    {
-      "id": "4d332f031a59b85a5928fbb96d449e76e5dabd0c",
-      "title": "Software Engineer, Early Career (SF)",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8010617003",
-      "location": "San Francisco, California, United States",
-      "firstSeenAt": "2026-10-07T10:53:29.125Z"
     }
   ]
 }

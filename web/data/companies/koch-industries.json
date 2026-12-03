@@ -2,20 +2,25 @@
   "slug": "koch-industries",
   "name": "Koch Industries",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-20T12:32:34.034Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "041bb3da06827b67ee23916de22857ef2d9b012c",
+      "title": "Molex Digital Intern",
+      "url": "https://go.vansh.nyc/1OJ",
+      "location": "Lisle, IL",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "aa48f3db3cc0b932a2bd58191200dab461739659",
       "title": "Software Engineer - AI Agents",

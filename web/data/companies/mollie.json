@@ -2,14 +2,14 @@
   "slug": "mollie",
   "name": "Mollie",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-23T04:36:48.924Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 11.6,
   "topLocations": [
     {
       "hub": "Amsterdam",
-      "count": 2
+      "count": 3
     },
     {
       "hub": "Lisbon",
@@ -18,13 +18,13 @@
   ],
   "topDisciplines": [
     {
-      "id": "design",
-      "label": "Design",
-      "count": 1
-    },
-    {
       "id": "swe",
       "label": "Software",
+      "count": 2
+    },
+    {
+      "id": "design",
+      "label": "Design",
       "count": 1
     },
     {
@@ -45,9 +45,16 @@
     0,
     1,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "51ab54c0ef0f51fa72ec2f8158c927e4ef9d34e9",
+      "title": "Junior Employment Counsel",
+      "url": "https://jobs.ashbyhq.com/mollie/538bdf21-d604-4823-9dff-93a0cd6813e3",
+      "location": "Amsterdam",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "0b31ef32085051dcc4a80ad671240d04cd02f66b",
       "title": "Working Student - Operations Specialist (In-Person Payments)",

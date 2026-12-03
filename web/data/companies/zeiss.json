@@ -2,14 +2,14 @@
   "slug": "zeiss",
   "name": "ZEISS",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 26,
+  "totalPostings": 27,
   "avgPostingDurationDays": 8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 19
+      "count": 20
     },
     {
       "hub": "Munich",
@@ -28,7 +28,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 25
+      "count": 26
     },
     {
       "id": "swe",
@@ -48,9 +48,16 @@
     0,
     8,
     8,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "186202e1efd03ad4d5e1713113aaa26127a702c6",
+      "title": "Internship Data Science (f/m/x)",
+      "url": "https://www.adzuna.de/land/ad/5983540120?se=xusaN8nu8RGA27blSwMc3w&utm_medium=api&utm_source=9141e2e6&v=D0F6AC190514D7C8FFFE0419091012434C4AC611",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "311663d9e68f1d1db8d9faa34c6d2cfaafebd41c",
       "title": "Internship Data Science (f/m/x)",
@@ -113,13 +120,6 @@
       "url": "https://www.adzuna.de/land/ad/5943666776?se=rjZEiePV8RGzkfY_QG7FnA&utm_medium=api&utm_source=9141e2e6&v=5E713B48313715C3984F1D0CEC135402413DA296",
       "location": "Deutschland",
       "firstSeenAt": "2026-11-01T11:04:08.160Z"
-    },
-    {
-      "id": "8391be36e20ed0d81d7be16d82861c76c56480d9",
-      "title": "Internship in AI & Machine Learning (f/m/x)",
-      "url": "https://www.adzuna.de/land/ad/5944836219?se=cuo9TRPV8RGbybSyntEGdA&utm_medium=api&utm_source=9141e2e6&v=A2C052EF5A0A12FB43FCD3D098CB60F5982D3D3A",
-      "location": "Deutschland",
-      "firstSeenAt": "2026-10-31T10:12:38.255Z"
     }
   ]
 }

@@ -1,21 +1,26 @@
 {
   "slug": "engelhart",
-  "name": "Engelhart",
+  "name": "engelhart",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 6,
   "firstTrackedAt": "2026-12-01T22:17:19.392Z",
-  "totalPostings": 2,
+  "totalPostings": 6,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "London",
-      "count": 2
+      "count": 6
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 4
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 2
     }
   ],
@@ -31,9 +36,37 @@
     0,
     0,
     0,
-    2
+    6
   ],
   "recentPostings": [
+    {
+      "id": "717eef0fb597e513e488a52f4c7f05b9207835fe",
+      "title": "Application Support Intern (software engineering sandwich placement year)",
+      "url": "",
+      "location": "London",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
+    {
+      "id": "20f8367da212ff8d096af0b67ff8eb4c4c77daa6",
+      "title": "AI & Agentic Platform Intern (AI & software engineering sandwich placement year)",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/engelhart/ai-agentic-platform-intern-ai-software-engineering-sandwich-placement-year-london-435228",
+      "location": "London",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
+    {
+      "id": "35dfab1469ec2fabfe540f41beccf11521f435de",
+      "title": "Application Support Intern (software engineering sandwich placement year)",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/engelhart/application-support-intern-software-engineering-sandwich-placement-year-london-467833",
+      "location": "London",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
+    {
+      "id": "d9448663c3fa8330c027063d0d9548bb732464e2",
+      "title": "Data Engineer Intern (sandwich placement year)",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/engelhart/data-engineer-intern-sandwich-placement-year-london-122980",
+      "location": "London",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "1ef858b0ba005c678e93265bfb5ed16992d8ad5c",
       "title": "AI & Agentic Platform Intern (AI & software engineering sandwich placement year)",

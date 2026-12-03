@@ -2,9 +2,9 @@
   "slug": "snowflake",
   "name": "Snowflake",
   "tier": "notable",
-  "currentOpenings": 5,
+  "currentOpenings": 6,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 25,
+  "totalPostings": 26,
   "avgPostingDurationDays": 15.3,
   "topLocations": [
     {
@@ -22,6 +22,10 @@
     {
       "hub": "Zurich",
       "count": 2
+    },
+    {
+      "hub": "Toronto",
+      "count": 1
     }
   ],
   "topDisciplines": [
@@ -38,7 +42,7 @@
     {
       "id": "biz",
       "label": "Business",
-      "count": 3
+      "count": 4
     },
     {
       "id": "product",
@@ -58,9 +62,16 @@
     7,
     5,
     9,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "4ced859ade4617f49efaf5b78596618f264ba8df",
+      "title": "Sales Development Representative Intern (Summer 2027, Toronto) ",
+      "url": "https://jobs.ashbyhq.com/snowflake/6c1db466-b22f-4f44-afd2-ff9895cec221",
+      "location": "CA-Ontario-Toronto",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "068885e3c389b5a7e85f8162a0d12f8eb9bdd253",
       "title": "Sales Development Representative Intern (Summer 2027, Menlo Park)",
@@ -77,7 +88,7 @@
     },
     {
       "id": "8165c18e20a78be979e60db8c28f2b631c7652eb",
-      "title": "Sales Development Intern (Summer 2027, Denver) ",
+      "title": "Sales Development Representative Intern (Summer 2027, Denver) ",
       "url": "https://jobs.ashbyhq.com/snowflake/cb223c52-94cb-49b4-bb7d-bbf60200c751",
       "location": "US-CO-Denver",
       "firstSeenAt": "2026-12-01T22:17:19.392Z"
@@ -121,13 +132,6 @@
       "id": "04c660173c80694e02077c6eacf53f91feb03819",
       "title": "Software Engineer Intern (Database Engineering) - Summer 2027",
       "url": "https://jobs.ashbyhq.com/snowflake/0223923d-4f0f-44e6-9649-0d1a9eda950d",
-      "location": "US-CA-Menlo Park",
-      "firstSeenAt": "2026-11-20T12:32:34.034Z"
-    },
-    {
-      "id": "a7ccebc27495cfcdba43cf11e977ae4b01a48288",
-      "title": "Software Engineer Intern (AI / ML) - Summer 2027",
-      "url": "https://jobs.ashbyhq.com/snowflake/185d165c-09c7-4b57-9281-ff7c2c541907",
       "location": "US-CA-Menlo Park",
       "firstSeenAt": "2026-11-20T12:32:34.034Z"
     }

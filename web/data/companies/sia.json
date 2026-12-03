@@ -2,14 +2,14 @@
   "slug": "sia",
   "name": "Sia",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-21T04:38:19.902Z",
-  "totalPostings": 12,
+  "totalPostings": 13,
   "avgPostingDurationDays": 10.3,
   "topLocations": [
     {
       "hub": "Paris",
-      "count": 12
+      "count": 13
     }
   ],
   "topDisciplines": [
@@ -21,7 +21,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,16 @@
     1,
     4,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "d6e20b796b18cb6ffc2c1e3e6d9e9fd2eb333c35",
+      "title": "Final year internship - Data Scientist & AI Consultant",
+      "url": "",
+      "location": "Paris, Île-de-France, France",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "7ced3ec02851e39de468cbc2ddb7339581de89aa",
       "title": "Junior Software Engineer",
@@ -101,13 +108,6 @@
       "url": "https://jobs.smartrecruiters.com/Sia/744000145545719-final-year-internship-marketing-data-scientist?utm_source=freehire.me",
       "location": "Paris, IDF, fr",
       "firstSeenAt": "2026-08-26T04:39:57.262Z"
-    },
-    {
-      "id": "ba187895742a71fadd38162d9a0a06afed5582b8",
-      "title": "Junior Software Engineer",
-      "url": "https://jobs.smartrecruiters.com/Sia/744000144315140-junior-software-engineer?utm_source=freehire.me",
-      "location": "Paris, IDF, fr",
-      "firstSeenAt": "2026-08-22T04:33:07.684Z"
     }
   ]
 }

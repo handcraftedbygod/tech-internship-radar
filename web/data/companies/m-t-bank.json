@@ -2,21 +2,21 @@
   "slug": "m-t-bank",
   "name": "M&T Bank",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-10-24T08:40:19.613Z",
-  "totalPostings": 10,
+  "totalPostings": 11,
   "avgPostingDurationDays": 11.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 10
+      "count": 11
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 9
+      "count": 10
     },
     {
       "id": "ai",
@@ -36,9 +36,16 @@
     0,
     2,
     8,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "04e223e7f9cb799005335b284e087515908b3e42",
+      "title": "Technology Intern",
+      "url": "https://go.vansh.nyc/1PE",
+      "location": "Buffalo, NY",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "c38ceaf827eb712eae2f96202e5fd929d11d9dd0",
       "title": "New Grad 2027: Technology Development Program - Software Engineering (AI & Engineering Platforms)",
@@ -101,13 +108,6 @@
       "url": "https://go.vansh.nyc/eR",
       "location": "Buffalo, NY",
       "firstSeenAt": "2026-10-25T08:58:32.015Z"
-    },
-    {
-      "id": "804ec58700e7946c060957db645019d2b83dfa1c",
-      "title": "Technology Intern, Software Engineering, Enterprise API Services Development Team",
-      "url": "https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Buffalo-NY/Technology-Intern---Software-Engineering--Enterprise-API-Services-Development-Team-_R90812",
-      "location": "Buffalo, NY",
-      "firstSeenAt": "2026-10-24T08:40:19.613Z"
     }
   ]
 }

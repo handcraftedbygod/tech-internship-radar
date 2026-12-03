@@ -2,21 +2,21 @@
   "slug": "vanaways",
   "name": "Vanaways",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-19T04:37:06.222Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 13.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "12497327054b78568287890c301531f80a623cc3",
+      "title": "Junior Software Engineer",
+      "url": "",
+      "location": "Pill, England, United Kingdom",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "e06e5d4a4a8eddb5cc831f97010483e1847c6da0",
       "title": "Junior Backend Engineer – Build scalable APIs & services",

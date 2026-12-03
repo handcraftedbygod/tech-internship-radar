@@ -2,13 +2,17 @@
   "slug": "moloco",
   "name": "Moloco",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-12-01T22:17:19.392Z",
-  "totalPostings": 2,
+  "totalPostings": 4,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Seattle",
+      "count": 2
+    },
+    {
+      "hub": "Other",
       "count": 2
     }
   ],
@@ -16,12 +20,12 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     },
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -36,9 +40,23 @@
     0,
     0,
     0,
-    2
+    4
   ],
   "recentPostings": [
+    {
+      "id": "5cd35be44cb214d5c3c3a430516f0c62e57f72b1",
+      "title": "Machine Learning Engineer Intern (2027 Summer U.S.)   ",
+      "url": "https://job-boards.greenhouse.io/moloco/jobs/8220103003",
+      "location": "Menlo Park, CA",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
+    {
+      "id": "014726a9eda73f223a5c65c3198cd69b25474578",
+      "title": "Software Engineer Intern (2027 Summer U.S.)   ",
+      "url": "https://job-boards.greenhouse.io/moloco/jobs/8220100003",
+      "location": "Menlo Park, CA",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "3559dd80cb60630a0910127975ed3b34b4900383",
       "title": "Machine Learning Engineer Intern",

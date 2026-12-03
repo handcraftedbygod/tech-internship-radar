@@ -2,26 +2,26 @@
   "slug": "sonio",
   "name": "Sonio",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-27T15:01:46.813Z",
-  "totalPostings": 7,
+  "totalPostings": 9,
   "avgPostingDurationDays": 12.2,
   "topLocations": [
     {
       "hub": "Paris",
-      "count": 7
+      "count": 9
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 5
+      "count": 6
     },
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,23 @@
     0,
     3,
     3,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "015179a32393edb4a42085ca1b8b33bc39395ae6",
+      "title": "Data Science Internship",
+      "url": "https://www.arbeitnow.fr/jobs/companies/sonio/data-science-internship-paris-4802",
+      "location": "Paris office",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
+    {
+      "id": "a18812453c0b6e5f08b1009294a316b2a82387cf",
+      "title": "DevOps Engineering Intern",
+      "url": "https://www.arbeitnow.fr/jobs/companies/sonio/devops-engineering-intern-paris-29828",
+      "location": "Paris office",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "f9a12e52e59a1605de685930d7c109953f26c37d",
       "title": "Data Science Internship",

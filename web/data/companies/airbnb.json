@@ -2,9 +2,9 @@
   "slug": "airbnb",
   "name": "Airbnb",
   "tier": "notable",
-  "currentOpenings": 9,
+  "currentOpenings": 10,
   "firstTrackedAt": "2026-10-16T08:47:32.449Z",
-  "totalPostings": 13,
+  "totalPostings": 14,
   "avgPostingDurationDays": 11.2,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     },
     {
       "hub": "San Francisco",
@@ -28,7 +28,7 @@
     {
       "id": "biz",
       "label": "Business",
-      "count": 6
+      "count": 7
     },
     {
       "id": "swe",
@@ -53,9 +53,16 @@
     0,
     1,
     10,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "640b57eb6c14e73f0e5621e8b829206a07313e64",
+      "title": "Legal Intern, Privacy",
+      "url": "https://careers.airbnb.com/positions/8431495?gh_jid=8431495",
+      "location": "United States",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "c1547bc1237d55de030130937f2d82dc776d808e",
       "title": "Legal Intern, Tax",
@@ -116,13 +123,6 @@
       "id": "93579486fce7cf271a0beac8432caf5b3f6fb52a",
       "title": "Marketing & CRM Intern, Experiences",
       "url": "https://careers.airbnb.com/positions/8376124?gh_jid=8376124",
-      "location": "Paris, France",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "bd70dad5b1a746bc2159fdf5c898c7f1c4af226f",
-      "title": "Market Associate Intern, Experiences",
-      "url": "https://careers.airbnb.com/positions/8376087?gh_jid=8376087",
       "location": "Paris, France",
       "firstSeenAt": "2026-11-13T11:54:08.620Z"
     }

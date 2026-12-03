@@ -2,21 +2,21 @@
   "slug": "eaton",
   "name": "Eaton",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-09-03T08:35:20.473Z",
-  "totalPostings": 11,
+  "totalPostings": 13,
   "avgPostingDurationDays": 64.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 11
+      "count": 13
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 11
+      "count": 13
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,23 @@
     10,
     1,
     0,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "1e01c5df1b2e6de4a7d72aa1d5e8c9043714f87a",
+      "title": "Software Development Intern",
+      "url": "https://go.vansh.nyc/1Po",
+      "location": "Brossard, Canada",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
+    {
+      "id": "becba20c1d0a95ef589dc83e354cce84a35bee85",
+      "title": "Software Quality Assurance Intern",
+      "url": "https://go.vansh.nyc/1Pn",
+      "location": "Brossard, Canada",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "b70c85c1a8876973e93746ea529046c1474588e4",
       "title": "C++ Developer Intern, Research & Development Engineering",
@@ -88,20 +102,6 @@
       "title": "Internship Program: Power Systems Engineer",
       "url": "https://www.themuse.com/jobs/eaton/internship-program-power-systems-engineer-382445",
       "location": "Albuquerque, NM",
-      "firstSeenAt": "2026-09-03T08:35:20.473Z"
-    },
-    {
-      "id": "76d401b812561db535c973ec1ac2849830865b46",
-      "title": "Internship Program: Power Systems Engineer",
-      "url": "https://www.themuse.com/jobs/eaton/internship-program-power-systems-engineer-7b09ce",
-      "location": "Independence, OH",
-      "firstSeenAt": "2026-09-03T08:35:20.473Z"
-    },
-    {
-      "id": "0d6614b3f847bb82b26eb77ec6ca302beacb92d1",
-      "title": "Internship Program: Power Systems Engineer",
-      "url": "https://www.themuse.com/jobs/eaton/internship-program-power-systems-engineer-21cf1c",
-      "location": "Raleigh, NC",
       "firstSeenAt": "2026-09-03T08:35:20.473Z"
     }
   ]

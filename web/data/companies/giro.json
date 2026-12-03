@@ -2,17 +2,22 @@
   "slug": "giro",
   "name": "GIRO",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-13T11:54:08.620Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
       "hub": "Montreal",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 2
+    },
     {
       "id": "biz",
       "label": "Business",
@@ -21,11 +26,6 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
-    },
-    {
-      "id": "ai",
-      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -41,9 +41,16 @@
     0,
     0,
     3,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "ae5c57e3606270bd2e22fba007589cb083c02cc0",
+      "title": "Software Development and Artificial Intelligence Intern",
+      "url": "https://go.vansh.nyc/1Pa",
+      "location": "Montreal, Canada",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "2124375bfa38140c92e5c9235c63dd6ffbd2344d",
       "title": "Software Development, Quality Assurance and AI Intern",

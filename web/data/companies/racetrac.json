@@ -2,26 +2,26 @@
   "slug": "racetrac",
   "name": "RaceTrac",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 6,
   "firstTrackedAt": "2026-12-01T22:17:19.392Z",
-  "totalPostings": 4,
+  "totalPostings": 6,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 6
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 3
+      "count": 4
     },
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,23 @@
     0,
     0,
     0,
-    4
+    6
   ],
   "recentPostings": [
+    {
+      "id": "1c1a6d26840bf0ecb28e172c9f8818d6c95f8cb4",
+      "title": "Operation Data and Analytics Intern",
+      "url": "https://go.vansh.nyc/1Pk",
+      "location": "Atlanta, GA",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
+    {
+      "id": "ecde9c97d15ab2d2a895d6050e130aa934ef9bb9",
+      "title": "Retail Technologies Intern",
+      "url": "https://go.vansh.nyc/1Ox",
+      "location": "Atlanta, GA",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "9bf19c2f1b436d8661711765e2e3e38a12793eda",
       "title": "Data Science Intern",

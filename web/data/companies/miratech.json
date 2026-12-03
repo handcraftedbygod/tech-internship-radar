@@ -4,8 +4,8 @@
   "tier": null,
   "currentOpenings": 6,
   "firstTrackedAt": "2026-09-08T08:38:59.782Z",
-  "totalPostings": 7,
-  "avgPostingDurationDays": 13,
+  "totalPostings": 8,
+  "avgPostingDurationDays": 10.3,
   "topLocations": [
     {
       "hub": "Other",
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Warsaw",
-      "count": 2
+      "count": 3
     },
     {
       "hub": "Madrid",
@@ -24,7 +24,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 7
+      "count": 8
     }
   ],
   "hiringMonths": [
@@ -39,9 +39,16 @@
     1,
     0,
     5,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "f46fdcb7435f2211808363cb77249a37af0cde8d",
+      "title": "Junior Data Engineer (Azure Databricks)",
+      "url": "",
+      "location": "Warsaw, pl",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "b9936d9ff4849e5b864d8cc704ce85d1b7b73313",
       "title": "Junior Data Engineer (Azure Databricks)",

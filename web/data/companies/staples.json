@@ -2,21 +2,21 @@
   "slug": "staples",
   "name": "Staples",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-04T11:53:30.631Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 13,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "5857dc09826b343a2252293da9fc038d956daf4d",
+      "title": "Software Engineer Intern, Enterprise Product & Pricing Platforms",
+      "url": "https://go.vansh.nyc/1PA",
+      "location": "Framingham, MA",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "a4361dd4c6e72771d3688f948e5213dfb5dd7347",
       "title": "Software Engineer Intern, SDS e-Commerce Team",

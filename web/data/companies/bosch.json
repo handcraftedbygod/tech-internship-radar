@@ -2,14 +2,14 @@
   "slug": "bosch",
   "name": "Bosch Group",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 46,
+  "totalPostings": 47,
   "avgPostingDurationDays": 10,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 37
+      "count": 38
     },
     {
       "hub": "Stuttgart",
@@ -37,7 +37,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 20
+      "count": 21
     },
     {
       "id": "hw",
@@ -62,9 +62,16 @@
     5,
     13,
     8,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "89f9995bbaaa52dd04bd2e1450f29cd13a944384",
+      "title": "Extracurricular Internship: Data Engineering - Cloud Platform (f/m/div.)",
+      "url": "",
+      "location": "Portugal",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "0bed02962d171d1323bf2607c3fdfef26b5af804",
       "title": "Praktikum Data Analysis & Software-Engineering UX",
@@ -127,13 +134,6 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161444639-werkstudent-data-engineering-backend-w-m-div-?utm_source=freehire.me",
       "location": "Wernau (Neckar), BW, de",
       "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "3b1a5697756d29f690b7e143e77bba55ef10ff61",
-      "title": "Extracurricular Internship: Data Engineering - Cloud Platform (f/m/div.)",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160598089-extracurricular-internship-data-engineering-cloud-platform-f-m-div-?utm_source=freehire.me",
-      "location": "Aveiro, pt",
-      "firstSeenAt": "2026-11-10T14:17:00.003Z"
     }
   ]
 }

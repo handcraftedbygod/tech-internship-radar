@@ -2,21 +2,21 @@
   "slug": "eigenblue",
   "name": "eigenblue",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-11T16:23:27.197Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7.8,
   "topLocations": [
     {
       "hub": "Munich",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "05845f2ae2d4c4179e7bebc4ca183dce693fc2a1",
+      "title": "(Junior) Backend Engineer - AI Agents & LLM Integration (m/f/d)",
+      "url": "",
+      "location": "Munich, Germany",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "fe31c75fd8066b6158aa78d999c018158d967145",
       "title": "(Junior) Backend Engineer - AI Agents & LLM Integration (m/f/d)",

@@ -2,21 +2,21 @@
   "slug": "albert-heijn",
   "name": "Albert Heijn",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-14T09:36:22.352Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 11,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     1,
     1,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "5f571c97a40e57510e1dda3697b660adcbfb7de5",
+      "title": "Junior Kotlin Backend Engineer - Stores Microservices",
+      "url": "",
+      "location": "Netherlands",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "e20496f1085aa17f994c9cdc6ea12521c04112ae",
       "title": "Junior Kotlin Backend Engineer — Microservices",

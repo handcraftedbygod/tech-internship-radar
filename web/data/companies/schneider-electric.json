@@ -2,9 +2,9 @@
   "slug": "schneider-electric",
   "name": "Schneider Electric",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-25T04:39:11.466Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 17.7,
   "topLocations": [
     {
@@ -14,13 +14,17 @@
     {
       "hub": "Barcelona",
       "count": 1
+    },
+    {
+      "hub": "Boston",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     },
     {
       "id": "biz",
@@ -40,9 +44,16 @@
     0,
     2,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "02257d5c064c7b6e1693a798eefa56f7bfc18886",
+      "title": "Digital Security Intern",
+      "url": "https://go.vansh.nyc/1OI",
+      "location": "Boston, MA",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "8494a05e136c50cc416b32a68517bd5a24cf497b",
       "title": "Data Analyst Intern STP27",

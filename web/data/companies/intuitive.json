@@ -2,21 +2,31 @@
   "slug": "intuitive",
   "name": "Intuitive",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 6,
   "firstTrackedAt": "2026-11-03T11:39:05.497Z",
-  "totalPostings": 4,
+  "totalPostings": 8,
   "avgPostingDurationDays": 14,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 8
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 4
+      "count": 6
+    },
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +41,37 @@
     0,
     0,
     3,
-    1
+    5
   ],
   "recentPostings": [
+    {
+      "id": "9d0cd6814bb2d1f24efe0ea089191fece385d87c",
+      "title": "AI Solutions Engineering Intern, Global Operations",
+      "url": "https://go.vansh.nyc/1OD",
+      "location": "Sunnyvale, CA",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
+    {
+      "id": "6cdfd8ed2cce33ab17da8054baba94e0c43e2bf0",
+      "title": "Data Science & Analytics Engineering Intern",
+      "url": "https://go.vansh.nyc/1OC",
+      "location": "Sunnyvale, CA",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
+    {
+      "id": "265672146808811ccf9ebfd6d5e7df307cc10fe6",
+      "title": "Embedded Software Engineering Intern",
+      "url": "https://go.vansh.nyc/1OB",
+      "location": "Sunnyvale, CA",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
+    {
+      "id": "93238e7918c56deb6cec81bb67e112b310f4a8da",
+      "title": "Software Engineering Intern",
+      "url": "https://go.vansh.nyc/1OA",
+      "location": "Sunnyvale, CA",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "95d0da9d622178ca0881d5c0baf51d52edd7546f",
       "title": "Product Analytics & Data Science Intern",

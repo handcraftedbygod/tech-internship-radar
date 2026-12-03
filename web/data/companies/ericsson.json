@@ -2,14 +2,14 @@
   "slug": "ericsson",
   "name": "Ericsson",
   "tier": null,
-  "currentOpenings": 9,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 46,
-  "avgPostingDurationDays": 9.9,
+  "totalPostings": 47,
+  "avgPostingDurationDays": 9.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 21
+      "count": 22
     },
     {
       "hub": "Stockholm",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 40
+      "count": 41
     },
     {
       "id": "ai",
@@ -57,9 +57,16 @@
     5,
     7,
     27,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "f0c0be0ee141ed76e86bb54ca05c16353445d94d",
+      "title": "Cybersecurity Intern",
+      "url": "https://go.vansh.nyc/1Pp",
+      "location": "Plano, TX",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "3518f203487d6517a07122d776cff04a50e3293c",
       "title": "Junior Software Engineer, Cloud RAN & AI",
@@ -122,13 +129,6 @@
       "url": "https://jobs.ericsson.com/careers/job/563121777587440-junior-software-developer-stockholm-stockholm-sweden?domain=ericsson.com&utm_source=freehire.me",
       "location": "Stockholm,Stockholm,Sweden",
       "firstSeenAt": "2026-11-24T14:35:41.877Z"
-    },
-    {
-      "id": "6b21bb03f4835453834ab991ccf4925ac39ed4cf",
-      "title": "Junior Software Developer",
-      "url": "https://jobs.ericsson.com/careers/job/563121777619170-junior-software-developer-stockholm-stockholm-sweden?domain=ericsson.com&utm_source=freehire.me",
-      "location": "Stockholm,Stockholm,Sweden",
-      "firstSeenAt": "2026-11-23T14:03:22.430Z"
     }
   ]
 }

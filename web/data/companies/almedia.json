@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 2,
   "firstTrackedAt": "2026-08-03T06:58:28.460Z",
-  "totalPostings": 14,
-  "avgPostingDurationDays": 13.3,
+  "totalPostings": 15,
+  "avgPostingDurationDays": 12.8,
   "topLocations": [
     {
       "hub": "Berlin",
-      "count": 14
+      "count": 15
     }
   ],
   "topDisciplines": [
@@ -21,7 +21,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 6
+      "count": 7
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,16 @@
     0,
     9,
     3,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "13912a3174ec388a78e35e6359057e9afb9ac1b4",
+      "title": "Junior Engineer (Typescript / Python / DevOps / AI / Data)",
+      "url": "https://www.arbeitnow.com/jobs/companies/almedia/junior-engineer-typescript-python-devops-ai-data-berlin-65405",
+      "location": "Berlin",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "ee1ca9b2a7be6a8c54ce7bf9eb3d7d9bc632d22d",
       "title": "Junior Engineer (Typescript / Python / DevOps / AI / Data)",
@@ -99,13 +106,6 @@
       "id": "c48732539734365ffa970bf35d8834c9a4419ee8",
       "title": "Junior Engineer (Typescript / Python / DevOps / AI)",
       "url": "https://www.arbeitnow.com/jobs/companies/almedia/junior-engineer-typescript-python-devops-ai-berlin-41831",
-      "location": "Berlin",
-      "firstSeenAt": "2026-10-14T09:19:46.299Z"
-    },
-    {
-      "id": "2a8ac868dcd1c07fdba4a00b4baf07db0951aefd",
-      "title": "Junior Software Engineer - Data",
-      "url": "https://www.arbeitnow.com/jobs/companies/almedia/junior-software-engineer-data-berlin-75989",
       "location": "Berlin",
       "firstSeenAt": "2026-10-14T09:19:46.299Z"
     }

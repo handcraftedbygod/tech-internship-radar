@@ -4,7 +4,7 @@
   "tier": null,
   "currentOpenings": 4,
   "firstTrackedAt": "2026-11-10T14:17:00.003Z",
-  "totalPostings": 9,
+  "totalPostings": 11,
   "avgPostingDurationDays": 7.6,
   "topLocations": [
     {
@@ -12,19 +12,23 @@
       "count": 4
     },
     {
+      "hub": "Berlin",
+      "count": 3
+    },
+    {
       "hub": "Düsseldorf",
       "count": 3
     },
     {
-      "hub": "Berlin",
-      "count": 2
+      "hub": "Other",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 5
+      "count": 7
     },
     {
       "id": "ai",
@@ -44,9 +48,23 @@
     0,
     0,
     7,
-    2
+    4
   ],
   "recentPostings": [
+    {
+      "id": "fa05380ded3e5ce159caffd4b53325b806434878",
+      "title": "Junior Database Developer",
+      "url": "https://www.adzuna.de/details/5985727750?utm_medium=api&utm_source=aa2b179f",
+      "location": "Mitte, Berlin",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
+    {
+      "id": "ea2779317e5c8c76a355aa06cd6b19bcf878cafd",
+      "title": "Junior Data Platform Engineer",
+      "url": "https://www.adzuna.de/details/5985727737?utm_medium=api&utm_source=aa2b179f",
+      "location": "Hamburg-Altstadt, Hamburg",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "869f38128beaa77104bd24f1bd36b6e80f08fd10",
       "title": "Junior Data Engineer",
@@ -102,13 +120,6 @@
       "url": "https://www.adzuna.de/details/5968617085?utm_medium=api&utm_source=freehire.me",
       "location": "Altstadt-Lehel, München",
       "firstSeenAt": "2026-11-17T12:49:11.259Z"
-    },
-    {
-      "id": "5ba43e6fee50d3bbb52931f8c1db17516f6b92b9",
-      "title": "Junior Data Engineer",
-      "url": "https://www.adzuna.de/details/5959909231?utm_medium=api&utm_source=freehire.me",
-      "location": "Altstadt-Lehel, München",
-      "firstSeenAt": "2026-11-10T14:17:00.003Z"
     }
   ]
 }

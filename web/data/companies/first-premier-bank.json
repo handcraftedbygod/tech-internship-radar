@@ -2,21 +2,21 @@
   "slug": "first-premier-bank",
   "name": "First PREMIER Bank",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-11-22T12:18:53.586Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "aee198846bcdc434183207eb4dae6d7a200c3997",
+      "title": "Software Development Intern",
+      "url": "https://go.vansh.nyc/1Ph",
+      "location": "Sioux Falls, SD",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "a531e5208135ffdfa4563938e7f8ac490ce789c4",
       "title": "IT Architecture Intern",

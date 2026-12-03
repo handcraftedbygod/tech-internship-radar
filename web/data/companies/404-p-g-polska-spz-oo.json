@@ -2,20 +2,25 @@
   "slug": "404-p-g-polska-spz-oo",
   "name": "404 P&G Polska SP.Z O.O",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-09T12:33:55.591Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 9,
   "topLocations": [
     {
       "hub": "Warsaw",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "1905fa3c179a101df32acdf98a8cf1909dd21e1a",
+      "title": "Power BI & Data Analytics Engineer Trainee",
+      "url": "",
+      "location": "Warszawa, Poland",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "24e2a1d6d973bcbc6a5ae2fe0558eb061e42a595",
       "title": "DevOps Engineer Trainee",

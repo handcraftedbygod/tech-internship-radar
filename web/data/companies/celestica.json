@@ -2,14 +2,22 @@
   "slug": "celestica",
   "name": "Celestica",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-11-10T14:17:00.003Z",
-  "totalPostings": 4,
+  "totalPostings": 6,
   "avgPostingDurationDays": 9.9,
   "topLocations": [
     {
       "hub": "Toronto",
       "count": 4
+    },
+    {
+      "hub": "Austin",
+      "count": 1
+    },
+    {
+      "hub": "San Francisco",
+      "count": 1
     }
   ],
   "topDisciplines": [
@@ -21,6 +29,11 @@
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 2
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 2
     }
   ],
@@ -36,9 +49,23 @@
     0,
     0,
     4,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "68cf909deed8fdd00d0c7c5e7ce8439032071aa5",
+      "title": "Development Engineer Intern",
+      "url": "https://go.vansh.nyc/1PB",
+      "location": "San Jose, CA",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
+    {
+      "id": "c136956cc84e0ab148da95a3dad3c8fa0e17ab77",
+      "title": "Development Engineer Intern",
+      "url": "https://go.vansh.nyc/1OM",
+      "location": "Austin, TX",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "4c4f8f33cac0e80a462f4cfac1a108b4054b35c4",
       "title": "Engineering AI Development Intern",

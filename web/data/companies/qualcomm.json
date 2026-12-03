@@ -2,14 +2,14 @@
   "slug": "qualcomm",
   "name": "Qualcomm",
   "tier": null,
-  "currentOpenings": 5,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-10-19T13:17:09.570Z",
-  "totalPostings": 43,
-  "avgPostingDurationDays": 11.3,
+  "totalPostings": 46,
+  "avgPostingDurationDays": 11.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 30
+      "count": 33
     },
     {
       "hub": "Vancouver",
@@ -28,12 +28,12 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 16
+      "count": 18
     },
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 11
+      "count": 12
     },
     {
       "id": "hw",
@@ -58,9 +58,30 @@
     0,
     28,
     14,
-    1
+    4
   ],
   "recentPostings": [
+    {
+      "id": "efc38d3d09d4241043efc3fac790514c785d85b2",
+      "title": "Machine Learning Engineer",
+      "url": "https://go.vansh.nyc/1P8",
+      "location": "San Diego, CA",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
+    {
+      "id": "ba377258fccc70db78ff60f774a400af11df67a6",
+      "title": "Software Engineer",
+      "url": "https://go.vansh.nyc/1OP",
+      "location": "Santa Clara, CA",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
+    {
+      "id": "43d4ea6a439ef1158038e1a2341779c2d6a8fe34",
+      "title": "AI/ML Research Intern, Autonomous Agents",
+      "url": "https://go.vansh.nyc/1PI",
+      "location": "Markham, Canada",
+      "firstSeenAt": "2026-12-03T03:29:49.062Z"
+    },
     {
       "id": "decd78c460fc51885bf6f32b9df00c42f39dc264",
       "title": "Embedded Software Engineering Intern, Systems",
@@ -109,27 +130,6 @@
       "url": "https://go.vansh.nyc/1Bt",
       "location": "Markham, Canada",
       "firstSeenAt": "2026-11-18T12:41:19.497Z"
-    },
-    {
-      "id": "61b272d48dc63ec1d3a93f6aaed4dd010692c141",
-      "title": "Firmware Engineering Intern",
-      "url": "https://go.vansh.nyc/1pw",
-      "location": "Toronto, Canada",
-      "firstSeenAt": "2026-11-10T14:17:00.003Z"
-    },
-    {
-      "id": "beba7c3e4e88cec45d9aff018b76ebd3afdbb03a",
-      "title": "Digital Design Engineer Intern, Interim Engineering Systems",
-      "url": "https://go.vansh.nyc/1lI",
-      "location": "Toronto, Canada",
-      "firstSeenAt": "2026-11-07T10:55:40.226Z"
-    },
-    {
-      "id": "26a4e7f748187ecfd15bd12afc5e45a5b22d0bc0",
-      "title": "Software Validation Engineering Intern",
-      "url": "https://go.vansh.nyc/1kR",
-      "location": "Markham, Canada",
-      "firstSeenAt": "2026-11-07T10:55:40.226Z"
     }
   ]
 }
