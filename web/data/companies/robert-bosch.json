@@ -2,9 +2,9 @@
   "slug": "robert-bosch",
   "name": "Robert Bosch GmbH",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-09-29T10:26:55.144Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 12.8,
   "topLocations": [
     {
@@ -18,6 +18,10 @@
     {
       "hub": "Stuttgart",
       "count": 1
+    },
+    {
+      "hub": "Reutlingen",
+      "count": 1
     }
   ],
   "topDisciplines": [
@@ -29,7 +33,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     },
     {
       "id": "design",
@@ -49,9 +53,16 @@
     1,
     0,
     3,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "976d81890a4c258afcb5d212d37f13c5120212f9",
+      "title": "Werkstudent im Fertigungsbereich Backend für Automatisierung und Augmented Reality (w/m/div.)",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15986-REF302433S-5b809f6-S",
+      "location": "Reutlingen",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "4ffc8fbdcf93b90985fd3439c30630d1d3f88c62",
       "title": "Praktikum Data Analysis & Software-Engineering UX",

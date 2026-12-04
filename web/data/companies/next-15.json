@@ -2,17 +2,17 @@
   "slug": "next-15",
   "name": "Next 15 Group plc",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-29T10:26:55.144Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 12.6,
   "topLocations": [
     {
-      "hub": "London",
-      "count": 1
+      "hub": "Other",
+      "count": 2
     },
     {
-      "hub": "Other",
+      "hub": "London",
       "count": 1
     }
   ],
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,16 @@
     1,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "feafa5280b554d35f43072d6755bdfbffedbe2af",
+      "title": "Programmer (Entry Level) - SQL & Data Programming",
+      "url": "https://www.adzuna.co.uk/jobs/details/5982746766?utm_medium=api&utm_source=aa2b179f",
+      "location": "UK",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "5e0c951602909100b6ce53b6299f2368fc390f4e",
       "title": "Junior Frontend Developer",

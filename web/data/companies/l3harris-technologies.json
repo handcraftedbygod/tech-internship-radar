@@ -2,21 +2,21 @@
   "slug": "l3harris-technologies",
   "name": "L3Harris Technologies",
   "tier": null,
-  "currentOpenings": 6,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-10-21T09:13:09.926Z",
-  "totalPostings": 34,
+  "totalPostings": 35,
   "avgPostingDurationDays": 11.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 34
+      "count": 35
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 31
+      "count": 32
     },
     {
       "id": "hw",
@@ -36,9 +36,16 @@
     0,
     19,
     14,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "dda56e307e494f58a979c09a4db3830fa72c801d",
+      "title": "Associate, Software Engineer",
+      "url": "https://go.vansh.nyc/1Rf",
+      "location": "Troutman, FL",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "04f95e0c65b7742f6ec07f3bc6380fb7796149d4",
       "title": "Associate, Software Engineer",
@@ -101,13 +108,6 @@
       "url": "https://go.vansh.nyc/1pY",
       "location": "Rochester, NY",
       "firstSeenAt": "2026-11-10T14:17:00.003Z"
-    },
-    {
-      "id": "72322483ba66672938b805951e0d8c55c2b0684b",
-      "title": "Associate, Software Engineer",
-      "url": "https://go.vansh.nyc/1kJ",
-      "location": "Troutman, FL",
-      "firstSeenAt": "2026-11-07T10:55:40.226Z"
     }
   ]
 }

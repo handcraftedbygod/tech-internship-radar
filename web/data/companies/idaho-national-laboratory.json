@@ -4,19 +4,19 @@
   "tier": null,
   "currentOpenings": 5,
   "firstTrackedAt": "2026-11-13T11:54:08.620Z",
-  "totalPostings": 10,
-  "avgPostingDurationDays": 11.7,
+  "totalPostings": 11,
+  "avgPostingDurationDays": 11.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 10
+      "count": 11
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 9
+      "count": 10
     },
     {
       "id": "biz",
@@ -36,9 +36,16 @@
     0,
     0,
     9,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "0db31a013ce8cc30a2307a32b061e441b39d5695",
+      "title": "Computational Science and AI/SI Intern",
+      "url": "https://go.vansh.nyc/1Rs",
+      "location": "Idaho Falls, ID",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "fb1d745d46d357b184a9dd418a6a1241ccec0fe5",
       "title": "Digital Twin Development Intern",
@@ -101,13 +108,6 @@
       "url": "https://go.vansh.nyc/1Am",
       "location": "Idaho Falls, ID",
       "firstSeenAt": "2026-11-17T12:49:11.259Z"
-    },
-    {
-      "id": "3c5186637bf264b02155624717fe2cda7fc605e8",
-      "title": "Cybersecurity Vulnerability Assessment Intern",
-      "url": "https://go.vansh.nyc/1xM",
-      "location": "Idaho Falls, ID",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
     }
   ]
 }

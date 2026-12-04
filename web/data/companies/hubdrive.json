@@ -2,21 +2,21 @@
   "slug": "hubdrive",
   "name": "Hubdrive",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-04T08:34:08.869Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 88.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     1,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "a9a5a3be7758bec7cb90a267dedffc97af788908",
+      "title": "Junior Microsoft Power Platform Developer (m/w/d) - System Engineering / Admin, Anwendungsentwicklun",
+      "url": "https://www.adzuna.de/land/ad/5987552526?se=FjOg4kbv8RG1yJu3dtoAzg&utm_medium=api&utm_source=aa2b179f&v=A9B6942BA2C7D83FD33D1DB7CFD0B5AF50E26396",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "d9bdac9d5001f61809dad4eb243b2c408575fd06",
       "title": "Junior Microsoft Power Platform Developer (m/w/d) (IT-Systemadministrator/in)",

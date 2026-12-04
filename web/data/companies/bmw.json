@@ -2,14 +2,14 @@
   "slug": "bmw",
   "name": "BMW AG",
   "tier": null,
-  "currentOpenings": 6,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 25,
+  "totalPostings": 26,
   "avgPostingDurationDays": 11.4,
   "topLocations": [
     {
       "hub": "Munich",
-      "count": 21
+      "count": 22
     },
     {
       "hub": "Other",
@@ -20,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 19
+      "count": 20
     },
     {
       "id": "swe",
@@ -40,9 +40,16 @@
     10,
     0,
     9,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "d7e84f5d9a3dceeeede57e409deede90b304eef0",
+      "title": "Praktikant Data Analytics & Financial Steering (w/m/x)",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1660741-1-S",
+      "location": "München",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "b1df4e0c6012d0f8f404fbb1ea70bc28f792d190",
       "title": "Werkstudent Frontendentwicklung & Data Analytics für Zellabsicherung (w/m/x)",
@@ -105,13 +112,6 @@
       "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1652196-1-S",
       "location": "München",
       "firstSeenAt": "2026-11-10T14:17:00.003Z"
-    },
-    {
-      "id": "96c1ef986d913b32f2cb6104ea8663788e41b4be",
-      "title": "Werkstudent Process Mining & Data Science im Entwicklungsbereich (w/m/x)",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1636317-1-S",
-      "location": "München",
-      "firstSeenAt": "2026-09-25T09:25:18.654Z"
     }
   ]
 }

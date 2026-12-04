@@ -2,9 +2,9 @@
   "slug": "rivian-and-volkswagen-group-technologies",
   "name": "Rivian and Volkswagen Group Technologies",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-04T06:27:05.825Z",
-  "totalPostings": 19,
+  "totalPostings": 20,
   "avgPostingDurationDays": 9.2,
   "topLocations": [
     {
@@ -14,6 +14,10 @@
     {
       "hub": "Vancouver",
       "count": 6
+    },
+    {
+      "hub": "Toronto",
+      "count": 1
     }
   ],
   "topDisciplines": [
@@ -30,7 +34,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -45,9 +49,16 @@
     0,
     16,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "5fbadbcc8431bb4f3fcc4e209e3b810174a3a5ca",
+      "title": "Data Engineering Intern, AI & Analytics",
+      "url": "https://go.vansh.nyc/1PO",
+      "location": "Toronto, Canada",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "47f767719e39a809decb7200d8264b5e2a5e7dda",
       "title": "Software Engineer Intern, Connected Systems",
@@ -109,13 +120,6 @@
       "title": "Software Engineering Intern, Embedded Platforms",
       "url": "https://go.vansh.nyc/fF",
       "location": "Palo Alto, CA, Irvine, CA, Champaign, IL",
-      "firstSeenAt": "2026-10-25T08:58:32.015Z"
-    },
-    {
-      "id": "eee89b02d5ed4721f0fdf1be50b8d93039aebe1a",
-      "title": "Software Engineering Intern, Vehicle Controls",
-      "url": "https://go.vansh.nyc/fE",
-      "location": "Palo Alto, CA, Irvine, CA",
       "firstSeenAt": "2026-10-25T08:58:32.015Z"
     }
   ]

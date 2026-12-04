@@ -2,20 +2,25 @@
   "slug": "hays",
   "name": "Hays",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-18T12:41:19.497Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "9e1c4955e0753b42e0357725302bbea0e54fff9e",
+      "title": "Data Science Intern",
+      "url": "",
+      "location": "Uxbridge, England, United Kingdom",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "b7e746835cc1a6bd41fcb5359994b5901ef41b4b",
       "title": "Desarrollador/a de Software Junior",

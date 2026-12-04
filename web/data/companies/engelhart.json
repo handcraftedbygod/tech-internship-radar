@@ -2,26 +2,26 @@
   "slug": "engelhart",
   "name": "engelhart",
   "tier": null,
-  "currentOpenings": 6,
+  "currentOpenings": 8,
   "firstTrackedAt": "2026-12-01T22:17:19.392Z",
-  "totalPostings": 6,
+  "totalPostings": 8,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "London",
-      "count": 6
+      "count": 8
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 4
+      "count": 5
     },
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,23 @@
     0,
     0,
     0,
-    6
+    8
   ],
   "recentPostings": [
+    {
+      "id": "ce87367962503bc717758349cd75329bcc0d45c6",
+      "title": "AI & Agentic Platform Intern (AI & software engineering sandwich placement year)",
+      "url": "https://www.adzuna.co.uk/jobs/details/5987617041?utm_medium=api&utm_source=aa2b179f",
+      "location": "London, UK",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
+    {
+      "id": "4099ab14d5bcdd33fddece8cd47bd4e82e8819a7",
+      "title": "Application Support Intern (software engineering sandwich placement year)",
+      "url": "https://www.adzuna.co.uk/jobs/details/5987625331?utm_medium=api&utm_source=aa2b179f",
+      "location": "London, UK",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "717eef0fb597e513e488a52f4c7f05b9207835fe",
       "title": "Application Support Intern (software engineering sandwich placement year)",

@@ -4,12 +4,16 @@
   "tier": null,
   "currentOpenings": 1,
   "firstTrackedAt": "2026-08-23T04:36:48.924Z",
-  "totalPostings": 5,
-  "avgPostingDurationDays": 10.6,
+  "totalPostings": 6,
+  "avgPostingDurationDays": 11.2,
   "topLocations": [
     {
       "hub": "Other",
       "count": 5
+    },
+    {
+      "hub": "Austin",
+      "count": 1
     }
   ],
   "topDisciplines": [
@@ -27,6 +31,11 @@
       "id": "design",
       "label": "Design",
       "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -41,9 +50,16 @@
     0,
     2,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "58f5fed29282faf6dfd241ed0d273294d9b79d7c",
+      "title": "Software Engineering Intern",
+      "url": "https://go.vansh.nyc/1RE",
+      "location": "Austin, TX",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "c2583e95f6a605aadcb25e2ca82dd31b207aa4c6",
       "title": "AI Intern",

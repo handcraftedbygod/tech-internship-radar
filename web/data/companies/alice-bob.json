@@ -2,14 +2,14 @@
   "slug": "alice-bob",
   "name": "Alice & Bob",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-20T09:09:33.484Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 10.6,
   "topLocations": [
     {
       "hub": "Paris",
-      "count": 1
+      "count": 2
     },
     {
       "hub": "Other",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,16 @@
     0,
     2,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "3dc7294524827080337330b80d2c937ef5b08f3f",
+      "title": "C&B Data Analyst Intern F/M",
+      "url": "",
+      "location": "Paris",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "232cc175b6113f014b07ddfc9a1ab9a8c58cf929",
       "title": "Nanofabrication AOI software Intern M/F",

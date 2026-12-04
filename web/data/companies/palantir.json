@@ -2,9 +2,9 @@
   "slug": "palantir",
   "name": "Palantir",
   "tier": "elite",
-  "currentOpenings": 2,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-08-31T10:33:12.712Z",
-  "totalPostings": 34,
+  "totalPostings": 36,
   "avgPostingDurationDays": 11.4,
   "topLocations": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "hub": "Other",
-      "count": 2
+      "count": 4
     },
     {
       "hub": "Paris",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 28
+      "count": 30
     },
     {
       "id": "ai",
@@ -53,9 +53,23 @@
     1,
     22,
     10,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "710e75f11d70e21206d58a2daefb4a6784767265",
+      "title": "Software Engineer Intern, Production Infrastructure",
+      "url": "https://go.vansh.nyc/1PR",
+      "location": "Washington, DC",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
+    {
+      "id": "5d491de1f11e0dcaa150fb5e5501b1b9bd9a3ee7",
+      "title": "Forward Deployed Software Engineer Intern, US Government",
+      "url": "https://go.vansh.nyc/1PQ",
+      "location": "Washington, DC",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "4d135069357e0608603d6f31a5ab896f2571d3de",
       "title": "Software Engineer, Internship - Sovereign AI Systems",
@@ -111,20 +125,6 @@
       "url": "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312",
       "location": "New York, NY",
       "firstSeenAt": "2026-11-06T11:51:47.337Z"
-    },
-    {
-      "id": "f8cd0b06e7b1f06faa539cc8dd24dbfc5c334ce5",
-      "title": "Software Engineer, Internship - Sovereign AI Systems",
-      "url": "https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e",
-      "location": "London, United Kingdom",
-      "firstSeenAt": "2026-11-06T11:51:47.337Z"
-    },
-    {
-      "id": "b7533e0e255fb30fc8f794f3f96168ecca595e69",
-      "title": "Finance Operator Intern",
-      "url": "https://jobs.lever.co/palantir/bd7766c4-6aea-4b37-8d47-a8864bb9bd69",
-      "location": "New York, NY",
-      "firstSeenAt": "2026-11-01T11:04:08.160Z"
     }
   ]
 }

@@ -2,14 +2,14 @@
   "slug": "paypal",
   "name": "PayPal",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-05T12:11:49.862Z",
-  "totalPostings": 6,
+  "totalPostings": 7,
   "avgPostingDurationDays": 13.8,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 6
+      "count": 7
     }
   ],
   "topDisciplines": [
@@ -21,7 +21,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,16 @@
     0,
     0,
     6,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "57324977aef9b3e362f2a041f3f7f5581fe667e4",
+      "title": "New Grad 2027: Machine Learning Engineer",
+      "url": "https://go.vansh.nyc/1RZ",
+      "location": "San Jose, CA",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "9c32fa11c37bf8ee5e30d89bdccdc0cadbf47486",
       "title": "New Grad 2027: Software Engineer",

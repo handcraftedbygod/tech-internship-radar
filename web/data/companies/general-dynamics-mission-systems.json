@@ -2,14 +2,14 @@
   "slug": "general-dynamics-mission-systems",
   "name": "General Dynamics Mission Systems",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 27,
+  "totalPostings": 28,
   "avgPostingDurationDays": 11.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 27
+      "count": 28
     }
   ],
   "topDisciplines": [
@@ -27,6 +27,11 @@
       "id": "design",
       "label": "Design",
       "count": 2
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -41,9 +46,16 @@
     0,
     9,
     17,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "895687af101530b0694a80c91f5903a7ca0b0a0a",
+      "title": "Data Engineering and Analytics Intern",
+      "url": "https://go.vansh.nyc/1PP",
+      "location": "Scottsdale, AZ",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "4b34d3b40b29c4227d83782878934210b28ae4b6",
       "title": "Cybersecurity Defense and Resilience Intern",
@@ -105,13 +117,6 @@
       "title": "Software Engineer Intern",
       "url": "https://go.vansh.nyc/1pI",
       "location": "Manassas, VA",
-      "firstSeenAt": "2026-11-10T14:17:00.003Z"
-    },
-    {
-      "id": "c30b9ff1003de11064d056b32353be7a23497797",
-      "title": "FPGA Engineer Intern",
-      "url": "https://go.vansh.nyc/1pc",
-      "location": "Scottsdale, AZ",
       "firstSeenAt": "2026-11-10T14:17:00.003Z"
     }
   ]
