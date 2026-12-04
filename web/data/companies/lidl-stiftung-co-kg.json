@@ -2,14 +2,14 @@
   "slug": "lidl-stiftung-co-kg",
   "name": "Lidl Stiftung & Co KG",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-11T05:08:26.876Z",
-  "totalPostings": 40,
+  "totalPostings": 41,
   "avgPostingDurationDays": 8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 39
+      "count": 40
     },
     {
       "hub": "Karlsruhe",
@@ -20,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 38
+      "count": 39
     },
     {
       "id": "swe",
@@ -40,9 +40,16 @@
     0,
     12,
     25,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "e5c13d7769b98093b1ca1689796c418ec082de6c",
+      "title": "Praktikum Data Analytics & Digitalisierung",
+      "url": "",
+      "location": "Neckarsulm, Germany",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "f54114ead7107f061bf0c8d20582307c176d940a",
       "title": "Praktikum Data Science & AI",
@@ -103,13 +110,6 @@
       "id": "fc8c8fb05923b78ebb1b2b447c69e6be289d9eb9",
       "title": "Praktikum Data Science",
       "url": "https://www.adzuna.de/land/ad/5948598042?se=cozq4O7V8RGryr7uUln1kQ&utm_medium=api&v=DE2C5BD95AAA9326D1DAE58D727060C6D7B3E423&utm_source=freehire.me",
-      "location": "Deutschland",
-      "firstSeenAt": "2026-11-02T12:02:27.024Z"
-    },
-    {
-      "id": "57ac4a931d31119841d224725980fd19510bb6f8",
-      "title": "Praktikum Data Science - Immobilien",
-      "url": "https://www.adzuna.de/land/ad/5948598153?se=cozq4O7V8RGryr7uUln1kQ&utm_medium=api&v=B9C8889E60A81144EE53A0265B6218C41E748A9D&utm_source=freehire.me",
       "location": "Deutschland",
       "firstSeenAt": "2026-11-02T12:02:27.024Z"
     }

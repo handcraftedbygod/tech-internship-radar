@@ -4,19 +4,19 @@
   "tier": null,
   "currentOpenings": 3,
   "firstTrackedAt": "2026-11-20T12:32:34.034Z",
-  "totalPostings": 3,
-  "avgPostingDurationDays": null,
+  "totalPostings": 4,
+  "avgPostingDurationDays": 13.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     },
     {
       "id": "ai",
@@ -36,9 +36,16 @@
     0,
     0,
     3,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "81d07e498a3c42320cd42d7d08cdfafc58261eb4",
+      "title": "Data Analyst (Master's)",
+      "url": "https://go.vansh.nyc/1RD",
+      "location": "Remote",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "6993613ea8f2469f7d5cf8423e2cacb1a7c23d32",
       "title": "Data Engineer (Master's)",

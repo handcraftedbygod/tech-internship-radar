@@ -1,14 +1,18 @@
 {
   "slug": "olx",
-  "name": "OLX Group",
+  "name": "OLX",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-21T09:38:26.661Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 13,
   "topLocations": [
     {
       "hub": "Barcelona",
+      "count": 1
+    },
+    {
+      "hub": "Other",
       "count": 1
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     1,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "d7689c51e100359d16bb5c2cd7c963982c558f6d",
+      "title": "Junior Site Reliability Engineer",
+      "url": "",
+      "location": "Portugal",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "1add41899308542737ebdcb0196d8aaa4ba6ace5",
       "title": "Junior Backend Developer (Hybrid Remote)",

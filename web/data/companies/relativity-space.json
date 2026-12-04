@@ -2,21 +2,21 @@
   "slug": "relativity-space",
   "name": "Relativity Space",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-18T12:41:19.497Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 13.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "62ae8479ce4a0d7f63efc090da7814ae1ee50086",
+      "title": "Software Engineer I",
+      "url": "https://go.vansh.nyc/1RN",
+      "location": "Long Beach, CA",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "894a6303b1864966e19f68f27bd92237afc12426",
       "title": "Software Engineer I, Factory Platform",

@@ -2,14 +2,14 @@
   "slug": "shure",
   "name": "Shure",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-07T10:55:40.226Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 13.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
@@ -21,6 +21,11 @@
     {
       "id": "hw",
       "label": "Hardware",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -36,9 +41,16 @@
     0,
     0,
     3,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "aeec27d5bb090f5cd92760001cf79aca3419ae36",
+      "title": "Data Engineering Intern",
+      "url": "https://go.vansh.nyc/1Rm",
+      "location": "Niles, IL",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "9ec5162062042ab156aa3de5f1124c9e41b0173f",
       "title": "Cloud Software Engineering Intern",

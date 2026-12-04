@@ -2,9 +2,9 @@
   "slug": "olisipo",
   "name": "Olisipo",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-11-10T14:17:00.003Z",
-  "totalPostings": 7,
+  "totalPostings": 8,
   "avgPostingDurationDays": 8.9,
   "topLocations": [
     {
@@ -13,14 +13,14 @@
     },
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 7
+      "count": 8
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,16 @@
     0,
     0,
     5,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "583b3a883b6b1f8787a6c83fd8a3f0f160dba2c8",
+      "title": "Junior Java Developer",
+      "url": "",
+      "location": "Aveiro",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "865f51cdb4f8b6f2bdb673b6deeecb3f38009c75",
       "title": "Junior Data Analyst",

@@ -2,9 +2,9 @@
   "slug": "bytedance",
   "name": "ByteDance",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-08-05T06:26:39.961Z",
-  "totalPostings": 117,
+  "totalPostings": 118,
   "avgPostingDurationDays": 13,
   "topLocations": [
     {
@@ -18,13 +18,17 @@
     {
       "hub": "New York",
       "count": 2
+    },
+    {
+      "hub": "London",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 71
+      "count": 72
     },
     {
       "id": "ai",
@@ -49,9 +53,16 @@
     0,
     0,
     108,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "338566dd9136dcce4c29a99db78acca63e2de1c0",
+      "title": "Production System Engineer Project Intern (Server DevOps) - 2027 Start",
+      "url": "",
+      "location": "London",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "cebb0270fc4b894877ba6315ea1bf29c90c78cdb",
       "title": "New Grad 2027: Software Engineer (Infrastructure Distributed Storage)",
@@ -112,13 +123,6 @@
       "id": "dd3fcd503255dc02da93bbd16925b28b2209db7c",
       "title": "New Grad 2027: Network Engineer, Physical Network Infra",
       "url": "https://go.vansh.nyc/15A",
-      "location": "San Jose, CA",
-      "firstSeenAt": "2026-11-01T11:04:08.160Z"
-    },
-    {
-      "id": "f27214f873051d6b31259810d67ca5a4614affc3",
-      "title": "New Grad 2027: Backend Development Engineer (Infrastructure Platform Delivery)",
-      "url": "https://go.vansh.nyc/15z",
       "location": "San Jose, CA",
       "firstSeenAt": "2026-11-01T11:04:08.160Z"
     }

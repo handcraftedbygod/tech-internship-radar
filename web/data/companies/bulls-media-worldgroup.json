@@ -2,21 +2,21 @@
   "slug": "bulls-media-worldgroup",
   "name": "Bulls Media Worldgroup",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-17T12:49:11.259Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "a77e2a8a1f59051cf45940327c763849405a725e",
+      "title": "Junior DevOps",
+      "url": "",
+      "location": "Kyiv, Kyiv City, Ukraine",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "3eedb74aa8c03c84b5eef18eb0fcd731e56ee507",
       "title": "Junior + Backend Developer",

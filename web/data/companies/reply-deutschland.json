@@ -2,14 +2,14 @@
   "slug": "reply-deutschland",
   "name": "Reply Deutschland SE",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-27T15:01:46.813Z",
-  "totalPostings": 24,
+  "totalPostings": 25,
   "avgPostingDurationDays": 8.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 16
+      "count": 17
     },
     {
       "hub": "Berlin",
@@ -28,7 +28,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 20
+      "count": 21
     },
     {
       "id": "swe",
@@ -48,9 +48,16 @@
     0,
     11,
     12,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "24f4574ef9d0acaac1d71c7d7d626079ad17e07f",
+      "title": "(Junior) Forward Deployed Engineer - AI & Software Engineering (m/w/d) - System Engineering / Admin,",
+      "url": "https://www.adzuna.de/land/ad/5987547396?se=LK8M5Ebv8RGXoo68ucTdRg&utm_medium=api&utm_source=aa2b179f&v=47D0A8FE74DC04947522E1338B762FB75223197F",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "ea9d5572a13afa470ce2b36fc0c9aab2b58f02a7",
       "title": "(Junior) Data Scientist / AI Engineer (m/w/d) - Datenbankentwicklung/BI, Ingenieur",
@@ -113,13 +120,6 @@
       "url": "https://de.whatjobs.com/pub_api__cpl__503216314__7078?utm_campaign=publisher&utm_medium=api&geoID=6&utm_source=freehire.me",
       "location": "Hamburg, Germany",
       "firstSeenAt": "2026-11-08T11:04:42.595Z"
-    },
-    {
-      "id": "0abb3d86b0ac59373eeabbfb84522e3accd9e81f",
-      "title": "Junior Data Engineer (m/w/d)",
-      "url": "https://de.whatjobs.com/pub_api__cpl__501409406__7078?utm_campaign=publisher&utm_medium=api&geoID=117525&utm_source=freehire.me",
-      "location": "Munich, Germany",
-      "firstSeenAt": "2026-11-03T11:39:05.497Z"
     }
   ]
 }

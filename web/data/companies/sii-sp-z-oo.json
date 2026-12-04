@@ -2,14 +2,18 @@
   "slug": "sii-sp-z-oo",
   "name": "Sii Sp. z o.o.",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-11-28T12:46:08.980Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
       "count": 3
+    },
+    {
+      "hub": "Krakow",
+      "count": 1
     }
   ],
   "topDisciplines": [
@@ -17,6 +21,11 @@
       "id": "ai",
       "label": "Data / AI",
       "count": 3
+    },
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +40,16 @@
     0,
     0,
     1,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "4fd2ec17cdafd3452c84ac516e9b45b937c2f552",
+      "title": "Junior AI/ML Developer - Internal IT (f/m/x)",
+      "url": "",
+      "location": "Kraków",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "429455d845b400fea6de0dfe69fb0e8d1b2e5587",
       "title": "Junior Data Engineer (f/m/x)",

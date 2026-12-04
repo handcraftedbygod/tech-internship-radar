@@ -2,10 +2,10 @@
   "slug": "glovo",
   "name": "Glovo",
   "tier": null,
-  "currentOpenings": 24,
+  "currentOpenings": 25,
   "firstTrackedAt": "2026-08-24T21:11:48.426Z",
-  "totalPostings": 111,
-  "avgPostingDurationDays": 29.5,
+  "totalPostings": 113,
+  "avgPostingDurationDays": 30.3,
   "topLocations": [
     {
       "hub": "Barcelona",
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Madrid",
-      "count": 27
+      "count": 28
     },
     {
       "hub": "Lisbon",
@@ -21,19 +21,19 @@
     },
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 87
+      "count": 88
     },
     {
       "id": "biz",
       "label": "Business",
-      "count": 22
+      "count": 23
     },
     {
       "id": "ai",
@@ -58,9 +58,23 @@
     26,
     25,
     24,
-    3
+    5
   ],
   "recentPostings": [
+    {
+      "id": "5d0c412a0ebd43ae5907fc8d03c48535cb4f0d28",
+      "title": "Intern Account Manager Regions Spain",
+      "url": "https://careers.glovoapp.com/job/intern-account-manager-regions-spain-in-madrid-spain-jid-744000165088499/",
+      "location": "Madrid, Spain",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
+    {
+      "id": "9b7ba6b2c2ed634ce9969fac8c3617525f9346bc",
+      "title": "Intern Sales Top Accounts North Portugal",
+      "url": "https://careers.glovoapp.com/job/intern-sales-top-accounts-north-portugal-in-porto-portugal-jid-744000165086369/",
+      "location": "Porto, Portugal",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "1d3656b679f16c3dedb27992465d954cc89b07e5",
       "title": "Junior Learning Specialist Global",
@@ -116,20 +130,6 @@
       "url": "https://careers.glovoapp.com/job/junior-paid-social-meta-specialist-in-barcelona-spain-jid-744000163201149/",
       "location": "Barcelona, Spain",
       "firstSeenAt": "2026-11-23T14:03:22.430Z"
-    },
-    {
-      "id": "4c5c3f5c4f8b5d4e715ba2ee4ecfdfd7a03bae2f",
-      "title": "Intern Regions Spain",
-      "url": "https://careers.glovoapp.com/job/intern-regions-spain-in-las-palmas-de-gran-canaria-spain-jid-744000162726645/",
-      "location": "Las Palmas de Gran Canaria, Spain",
-      "firstSeenAt": "2026-11-21T12:08:56.322Z"
-    },
-    {
-      "id": "1f460e908bc91ea17730d9233e8a515359a5af98",
-      "title": "Junior Accountant O2C",
-      "url": "https://careers.glovoapp.com/job/junior-accountant-o2c-in-barcelona-spain-jid-744000162677962/",
-      "location": "Barcelona, Spain",
-      "firstSeenAt": "2026-11-20T12:32:34.034Z"
     }
   ]
 }

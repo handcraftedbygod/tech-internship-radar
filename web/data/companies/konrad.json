@@ -2,21 +2,21 @@
   "slug": "konrad",
   "name": "Konrad",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-09T11:10:10.640Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12.9,
   "topLocations": [
     {
       "hub": "London",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "561867f728392b3a4aff23a0f12afc450280e6f0",
+      "title": "Software Developer (Entry Level)",
+      "url": "",
+      "location": "London",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "86da578e6aab440aeccca1724ac81825c710ba22",
       "title": "Software Developer (Entry Level)",

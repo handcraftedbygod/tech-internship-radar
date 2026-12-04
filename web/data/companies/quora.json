@@ -2,14 +2,14 @@
   "slug": "quora",
   "name": "Quora",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-06T06:29:13.112Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 13.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
@@ -21,7 +21,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,16 @@
     0,
     1,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "4d49fe7eb636a1f7502420603f9f3c9e8a3956bc",
+      "title": "New Grad: Full Stack Software Engineer",
+      "url": "https://go.vansh.nyc/1PV",
+      "location": "Remote",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "332b1c49b354cb695c1eb9d52f14d41db1cf36c5",
       "title": "Machine Learning Engineer, New Grad - Quora (Remote)",

@@ -2,21 +2,21 @@
   "slug": "toppan-security",
   "name": "TOPPAN Security",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-04T08:34:08.869Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     1,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "4dd057729139f420d684b9f445d11f05719f3fe4",
+      "title": "Junior Solution QA Engineer",
+      "url": "",
+      "location": "Basingstoke, GB",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "b3af62f1723ffcba19892cc719d7b3501a7e8358",
       "title": "Junior Systems Engineer",

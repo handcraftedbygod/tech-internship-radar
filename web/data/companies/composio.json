@@ -2,21 +2,21 @@
   "slug": "composio",
   "name": "Composio",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-26T04:39:57.262Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 14.2,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "4a70d40a864fde812ab65438e53ee39129572d72",
+      "title": "New Grad: Forward Deployed Engineer",
+      "url": "https://go.vansh.nyc/1PU",
+      "location": "San Francisco, CA",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "c01d74bd74980d5feca483d1ea187a25ee7f88b5",
       "title": "Fullstack Engineering Internship, Product Team (Fall 2026 & Winter 2027)",

@@ -2,21 +2,21 @@
   "slug": "teamit",
   "name": "team.it",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-18T12:41:19.497Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "3a167f7e17346be398d423df110a7ba05f866e02",
+      "title": "Data Engineer (Junior) | Azure Databricks & ML",
+      "url": "",
+      "location": "Portugal",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "f3d75174800bf170a80117ab3f121976a25334f7",
       "title": "Junior Data Engineer",

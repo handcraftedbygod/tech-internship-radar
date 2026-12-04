@@ -2,14 +2,14 @@
   "slug": "sparta-global",
   "name": "Sparta Global",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-09T05:05:05.965Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     },
     {
       "hub": "London",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 5
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,16 @@
     0,
     0,
     3,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "54e7321bdad2b71d6da828fb957cffc3a4d62459",
+      "title": "Junior Software Developer - Telford 25th January",
+      "url": "",
+      "location": "Telford",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "d83e1f8364b30eca6dac5f91c0839e09772b43da",
       "title": "Junior Cyber Security Engineer - Manchester",

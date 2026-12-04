@@ -2,10 +2,10 @@
   "slug": "stripe",
   "name": "Stripe",
   "tier": "elite",
-  "currentOpenings": 25,
+  "currentOpenings": 8,
   "firstTrackedAt": "2026-07-24T18:21:15.798Z",
-  "totalPostings": 33,
-  "avgPostingDurationDays": 49.3,
+  "totalPostings": 34,
+  "avgPostingDurationDays": 69.4,
   "topLocations": [
     {
       "hub": "Toronto",
@@ -21,7 +21,7 @@
     },
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     },
     {
       "hub": "London",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 24
+      "count": 25
     },
     {
       "id": "ai",
@@ -62,9 +62,16 @@
     13,
     12,
     5,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "6413a62ff540e2995e67b38fecde5df3f806a4cc",
+      "title": "Software Engineer, New Grad",
+      "url": "",
+      "location": "Leinster, Ireland",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "e47c2a3dacbd7bdd7d4e0e90bdabbc26b2e87abc",
       "title": "Software Engineer, Intern (Summer or Winter)",
@@ -127,13 +134,6 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8333074",
       "location": "San Francisco, CA",
       "firstSeenAt": "2026-10-31T10:12:38.255Z"
-    },
-    {
-      "id": "468d677a65db2185c0237f9143e47f1f7b027596",
-      "title": "Security Engineer, New Grad",
-      "url": "https://stripe.com/jobs/search?gh_jid=8257892&utm_source=freehire.me",
-      "location": "Dublin",
-      "firstSeenAt": "2026-10-07T10:53:29.125Z"
     }
   ]
 }

@@ -2,21 +2,21 @@
   "slug": "lidl-dienstleistung",
   "name": "Lidl Dienstleistung GmbH & Co. KG",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-07T10:55:40.226Z",
-  "totalPostings": 1,
+  "totalPostings": 3,
   "avgPostingDurationDays": 13.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,23 @@
     0,
     0,
     1,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "633002addf97d7ccdff4dbe724ee7559892e03b9",
+      "title": "Praktikum Data Analytics & Digitalisierung",
+      "url": "https://www.absolventa.de/stellenangebote/13808232?utm_campaign=job&utm_medium=premiumcpc&utm_source=BAG&utm_content=job",
+      "location": "Neckarsulm",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
+    {
+      "id": "7ade6ad74328665d82f60d8a1860099d58ec2a43",
+      "title": "Praktikum Data Science & AI",
+      "url": "https://www.absolventa.de/stellenangebote/13808234?utm_campaign=job&utm_medium=premiumcpc&utm_source=BAG&utm_content=job",
+      "location": "Neckarsulm",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "d82d259f62f353a0e4b01d63adef76cdcd452c0a",
       "title": "Praktikum Data Science - Immobilien",

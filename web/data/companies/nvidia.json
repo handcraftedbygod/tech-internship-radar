@@ -2,14 +2,14 @@
   "slug": "nvidia",
   "name": "NVIDIA",
   "tier": "elite",
-  "currentOpenings": 10,
+  "currentOpenings": 14,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 64,
+  "totalPostings": 68,
   "avgPostingDurationDays": 11.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 49
+      "count": 52
     },
     {
       "hub": "Munich",
@@ -37,17 +37,17 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 11
+      "count": 12
     },
     {
       "id": "design",
       "label": "Design",
-      "count": 6
+      "count": 7
     },
     {
       "id": "hw",
       "label": "Hardware",
-      "count": 2
+      "count": 3
     },
     {
       "id": "biz",
@@ -67,9 +67,37 @@
     0,
     38,
     20,
-    4
+    8
   ],
   "recentPostings": [
+    {
+      "id": "15d0b300f11d6d7de5a0d80164c9ed567219e77f",
+      "title": "Developer Technology Intern, AI SoC Performance - 2027",
+      "url": "https://www.adzuna.de/details/5988307582?utm_medium=api&utm_source=aa2b179f",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
+    {
+      "id": "82dfe005d66d91d9dbdc8c4b927f24fce309d16b",
+      "title": "New Grad 2027: AI and Quant DevTech Engineer (Master's)",
+      "url": "https://go.vansh.nyc/1S8",
+      "location": "Santa Clara, CA, New York, NY",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
+    {
+      "id": "cb0f329453ca906f470277cb50f6e2688c3e2ef0",
+      "title": "New Grad 2027: C++ Software Engineer, Chip Design Tools",
+      "url": "https://go.vansh.nyc/1S7",
+      "location": "Santa Clara, CA",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
+    {
+      "id": "c0471b7c348d5220ed71b14ba6c5742180f31155",
+      "title": "New Grad 2027: Applied AI Engineer, Hardware Infrastructure",
+      "url": "https://go.vansh.nyc/1S6",
+      "location": "Santa Clara, CA",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "abf43f18a02716b1368b2c0479639f2a3f1d6037",
       "title": "Backend Compiler Engineer",
@@ -111,34 +139,6 @@
       "url": "https://go.vansh.nyc/1LG",
       "location": "Santa Clara, CA, Canada, United States",
       "firstSeenAt": "2026-11-28T12:46:08.980Z"
-    },
-    {
-      "id": "c5006fb6f99d1410859bf0ff01b11696955904dc",
-      "title": "Software Engineering Intern, Simulation Technology",
-      "url": "https://go.vansh.nyc/1J0",
-      "location": "Santa Clara, CA",
-      "firstSeenAt": "2026-11-25T13:55:54.997Z"
-    },
-    {
-      "id": "68ad578006efed1211e6fd4a8d33b4caf6961375",
-      "title": "Developer Technology Intern, AI",
-      "url": "https://go.vansh.nyc/1Im",
-      "location": "Santa Clara, CA",
-      "firstSeenAt": "2026-11-25T13:55:54.997Z"
-    },
-    {
-      "id": "00a02e11ee9be0a31230defba80864dd45f9d740",
-      "title": "Software Engineering Intern",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Germany-Munich/Software-Engineering-Intern_JR2029967?utm_source=freehire.me",
-      "location": "Germany, Munich",
-      "firstSeenAt": "2026-11-23T14:03:22.430Z"
-    },
-    {
-      "id": "55114631842d530a6f6ee59f7d5585e23403916a",
-      "title": "Technical Marketing Engineering Intern, Digital Biology and Scientific Computing",
-      "url": "https://go.vansh.nyc/1Gd",
-      "location": "Santa Clara, CA",
-      "firstSeenAt": "2026-11-22T12:18:53.586Z"
     }
   ]
 }

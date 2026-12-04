@@ -2,21 +2,21 @@
   "slug": "epicgames",
   "name": "Epicgames",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-26T04:39:57.262Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 8.1,
   "topLocations": [
     {
       "hub": "London",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "69d21e9b53dd63b769a3c272b3010099917c7642",
+      "title": "Machine Learning Intern",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/epicgames/machine-learning-intern-london-85995",
+      "location": "London",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "8df51ea8482f440ecbe28315cc7d849e784ea4bc",
       "title": "Machine Learning Intern",

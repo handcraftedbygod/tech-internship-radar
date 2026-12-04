@@ -2,14 +2,14 @@
   "slug": "space-dynamics-laboratory",
   "name": "Space Dynamics Laboratory",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-21T09:13:09.926Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 10.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "swe",
       "label": "Software",
       "count": 3
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     0,
     3,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "7decf187f31a11db3e95b969f0bd1a1de30d5e9a",
+      "title": "Applied Scientific AI and Machine Learning Intern",
+      "url": "https://go.vansh.nyc/1Ro",
+      "location": "Albuquerque, NM",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "927f435bdcc157e840fb55e19437de08d8e89cab",
       "title": "Software Engineer Intern",

@@ -2,21 +2,21 @@
   "slug": "interiapl",
   "name": "Interia.pl Group",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-12T05:32:37.326Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 12.2,
   "topLocations": [
     {
       "hub": "Krakow",
-      "count": 5
+      "count": 6
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 5
     },
     {
       "id": "biz",
@@ -36,9 +36,16 @@
     1,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "38a081c9086761d94c615eab7a2e33fc8a40dba0",
+      "title": "Junior Frontend Developer - Remote in Kraków, React/TS",
+      "url": "",
+      "location": "Kraków, Poland",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "d3284f9477b01fd3f44913e5bce614acf19ccad5",
       "title": "Junior Frontend Developer (Zespół PocztaWeb)",

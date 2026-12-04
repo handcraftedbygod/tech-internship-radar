@@ -2,9 +2,9 @@
   "slug": "emagine",
   "name": "emagine",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-08T04:55:09.600Z",
-  "totalPostings": 8,
+  "totalPostings": 9,
   "avgPostingDurationDays": 10,
   "topLocations": [
     {
@@ -18,13 +18,17 @@
     {
       "hub": "Lodz",
       "count": 2
+    },
+    {
+      "hub": "Paris",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 5
+      "count": 6
     },
     {
       "id": "ai",
@@ -49,9 +53,16 @@
     2,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "f2f2470144b0cba81485dc6d1836e25e6df88392",
+      "title": "Consultant Technique Junior Azure DevOps (h/f)",
+      "url": "",
+      "location": "Paris, France",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "75208cdf091bdbccdc6bdee9dbe31394b9002f8f",
       "title": "Junior Python Developer - Hybrid (Łódź)",

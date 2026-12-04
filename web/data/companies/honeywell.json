@@ -2,14 +2,14 @@
   "slug": "honeywell",
   "name": "Honeywell",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-30T10:44:41.092Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 8.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 5
+      "count": 6
     }
   ],
   "topDisciplines": [
@@ -22,6 +22,11 @@
       "id": "hw",
       "label": "Hardware",
       "count": 2
+    },
+    {
+      "id": "product",
+      "label": "Product",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -36,9 +41,16 @@
     0,
     1,
     3,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "536fd03479836806f21894f4e442650b9f803a8e",
+      "title": "Product Management Intern",
+      "url": "https://go.vansh.nyc/1RS",
+      "location": "Richardson, TX",
+      "firstSeenAt": "2026-12-04T05:03:26.558Z"
+    },
     {
       "id": "fa32446d9c7a0947b086f3c4ff50b203fe980e7b",
       "title": "Software Engineer Intern",
