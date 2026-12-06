@@ -1,5 +1,243 @@
 [
   {
+    "weekOf": "2026-11-29",
+    "newCount": 913,
+    "prevWeekCount": 952,
+    "pctChange": -4.1,
+    "totalTracked": 14794,
+    "topHubs": [
+      {
+        "hub": "Other",
+        "count": 550
+      },
+      {
+        "hub": "London",
+        "count": 70
+      },
+      {
+        "hub": "New York",
+        "count": 32
+      },
+      {
+        "hub": "San Francisco",
+        "count": 30
+      },
+      {
+        "hub": "Paris",
+        "count": 25
+      }
+    ],
+    "topCompanies": [
+      {
+        "slug": "robinhood",
+        "name": "Robinhood",
+        "count": 19
+      },
+      {
+        "slug": "noir",
+        "name": "Noir",
+        "count": 9
+      },
+      {
+        "slug": "nvidia",
+        "name": "NVIDIA",
+        "count": 9
+      },
+      {
+        "slug": "the-ninth-seat",
+        "name": "The Ninth Seat",
+        "count": 8
+      },
+      {
+        "slug": "engelhart",
+        "name": "Engelhart",
+        "count": 8
+      }
+    ],
+    "newCompanies": {
+      "totalCount": 272,
+      "sample": [
+        {
+          "slug": "10-netscout",
+          "name": "10 NetScout"
+        },
+        {
+          "slug": "1457-airbus-helicopters-espa-a-sa",
+          "name": "1457 Airbus Helicopters España, SA"
+        },
+        {
+          "slug": "7graus",
+          "name": "7Graus"
+        },
+        {
+          "slug": "acceldata",
+          "name": "Acceldata"
+        },
+        {
+          "slug": "activision",
+          "name": "Activision"
+        }
+      ]
+    },
+    "fastestGrowingDiscipline": {
+      "id": "design",
+      "label": "Design",
+      "pctChange": 150
+    },
+    "notableHiring": [
+      {
+        "slug": "robinhood",
+        "name": "Robinhood",
+        "badge": "NOTABLE",
+        "count": 19
+      },
+      {
+        "slug": "nvidia",
+        "name": "NVIDIA",
+        "badge": "FAANG",
+        "count": 9
+      },
+      {
+        "slug": "amazon",
+        "name": "Amazon",
+        "badge": "FAANG",
+        "count": 6
+      },
+      {
+        "slug": "spotify",
+        "name": "Spotify",
+        "badge": "NOTABLE",
+        "count": 5
+      },
+      {
+        "slug": "squarepoint-capital",
+        "name": "Squarepoint Capital",
+        "badge": "NOTABLE",
+        "count": 4
+      },
+      {
+        "slug": "snowflake",
+        "name": "Snowflake",
+        "badge": "NOTABLE",
+        "count": 4
+      },
+      {
+        "slug": "airbnb",
+        "name": "Airbnb",
+        "badge": "NOTABLE",
+        "count": 3
+      },
+      {
+        "slug": "imc",
+        "name": "Imc",
+        "badge": "NOTABLE",
+        "count": 2
+      },
+      {
+        "slug": "microsoft",
+        "name": "Microsoft",
+        "badge": "FAANG",
+        "count": 2
+      },
+      {
+        "slug": "palantir",
+        "name": "Palantir",
+        "badge": "FAANG",
+        "count": 2
+      },
+      {
+        "slug": "cloudflare",
+        "name": "Cloudflare",
+        "badge": "NOTABLE",
+        "count": 2
+      },
+      {
+        "slug": "datadog",
+        "name": "Datadog",
+        "badge": "NOTABLE",
+        "count": 1
+      },
+      {
+        "slug": "databricks",
+        "name": "databricks",
+        "badge": "FAANG",
+        "count": 1
+      },
+      {
+        "slug": "uber-freight",
+        "name": "Uber Freight",
+        "badge": "NOTABLE",
+        "count": 1
+      },
+      {
+        "slug": "qube-research-technologies",
+        "name": "Qube Research & Technologies",
+        "badge": "NOTABLE",
+        "count": 1
+      },
+      {
+        "slug": "apple",
+        "name": "Apple",
+        "badge": "FAANG",
+        "count": 1
+      },
+      {
+        "slug": "celonis",
+        "name": "Celonis",
+        "badge": "NOTABLE",
+        "count": 1
+      },
+      {
+        "slug": "stripe",
+        "name": "Stripe, Inc.",
+        "badge": "FAANG",
+        "count": 1
+      },
+      {
+        "slug": "salesforce",
+        "name": "Salesforce",
+        "badge": "NOTABLE",
+        "count": 1
+      },
+      {
+        "slug": "visa",
+        "name": "Visa",
+        "badge": "NOTABLE",
+        "count": 1
+      }
+    ],
+    "ycHiring": {
+      "europe": 30,
+      "northAmerica": 30
+    },
+    "topPay": {
+      "company": "NVIDIA",
+      "title": "New Grad 2027: AI and Quant DevTech Engineer (Master's)",
+      "url": "https://go.vansh.nyc/1S8",
+      "hub": "New York",
+      "currency": "usd",
+      "low": 136,
+      "high": 170
+    },
+    "headline": {
+      "company": "Amazon",
+      "title": "Software Engineering Intern",
+      "url": "https://go.vansh.nyc/1Sa",
+      "hub": "San Francisco",
+      "badge": "FAANG",
+      "currency": "usd",
+      "low": 54,
+      "high": 67
+    },
+    "earlyPick": {
+      "company": "Salesforce",
+      "title": "Summer 2027 Intern - Product Solutions & Strategy: Financial Services",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Solutions---Strategy--Financial-Services_JR369852-1",
+      "season": "Summer 2027",
+      "hub": "San Francisco"
+    }
+  },
+  {
     "weekOf": "2026-11-22",
     "newCount": 952,
     "prevWeekCount": 1284,
