@@ -2,21 +2,29 @@
   "slug": "spotify",
   "name": "Spotify",
   "tier": "notable",
-  "currentOpenings": 0,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-09-25T09:25:18.654Z",
-  "totalPostings": 2,
+  "totalPostings": 7,
   "avgPostingDurationDays": 14.1,
   "topLocations": [
     {
       "hub": "New York",
+      "count": 4
+    },
+    {
+      "hub": "London",
       "count": 2
+    },
+    {
+      "hub": "Stockholm",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 7
     }
   ],
   "hiringMonths": [
@@ -31,9 +39,44 @@
     2,
     0,
     0,
-    0
+    5
   ],
   "recentPostings": [
+    {
+      "id": "ad528b8769ca1daf8a814b34272cbbea5a65088a",
+      "title": "2027 Summer Internship, Research Scientist - PhD, Personalization (Stockholm)",
+      "url": "https://jobs.lever.co/spotify/2fa4af32-a782-4a77-b510-206ccf12f8b1",
+      "location": "Stockholm",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
+    {
+      "id": "022ca047f0ddf3d42231454e3aa7019fc16c5dd1",
+      "title": "2027 Summer Internship, Research Scientist - PhD, Personalization (New York City)",
+      "url": "https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
+    {
+      "id": "f0cbde78332e359c4bd7c7eada072e19dcba9c44",
+      "title": "2027 Summer Internship, Research Scientist - PhD, Personalization (London)",
+      "url": "https://jobs.lever.co/spotify/e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304",
+      "location": "London",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
+    {
+      "id": "37e7e1705fb3fa847301c50e5e94c50e17fc6ff5",
+      "title": "2027 Summer Internship, Research Scientist - PhD, Content Platform (New York City)",
+      "url": "https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
+    {
+      "id": "d26473f693da0f8f08fbc278e1d7d83c1226ddcd",
+      "title": "2027 Summer Internship, Research Scientist - PhD, Content Platform (London)",
+      "url": "https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f",
+      "location": "London",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "90e5e895cafa1816490b2b9424e1c90890104f88",
       "title": "RecSys 2026 — Intern",

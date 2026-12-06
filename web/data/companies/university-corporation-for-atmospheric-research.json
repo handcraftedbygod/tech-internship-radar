@@ -2,21 +2,21 @@
   "slug": "university-corporation-for-atmospheric-research",
   "name": "University Corporation for Atmospheric Research",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-05T12:11:49.862Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 13,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "217c941377b4921c8a2e48f0c27b7268519bd838",
+      "title": "NSF Unidata Student Intern",
+      "url": "https://go.vansh.nyc/1T9",
+      "location": "Boulder, CO",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "68080dbe39ba78b80b20a516918a6e13b49d8c2f",
       "title": "Undergraduate Program for Engineering Research (SUPER) Intern, Benchmark Application Programming Interface (API) for Weather Radar Products",

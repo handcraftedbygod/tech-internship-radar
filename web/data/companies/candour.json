@@ -2,21 +2,21 @@
   "slug": "candour",
   "name": "Candour",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-20T12:32:34.034Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "305cd2f49ea44916e99bc1730fad243df35cb43c",
+      "title": "Junior Software Engineer",
+      "url": "",
+      "location": "Bradford, England, United Kingdom",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "69817e9acd0ac19787873f07614b0818dc0dc8fb",
       "title": "Junior Infrastructure Engineer",

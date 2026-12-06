@@ -2,13 +2,17 @@
   "slug": "volvo",
   "name": "Volvo Group",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-10T14:17:00.003Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7.9,
   "topLocations": [
     {
       "hub": "Other",
+      "count": 1
+    },
+    {
+      "hub": "Dublin",
       "count": 1
     }
   ],
@@ -16,6 +20,11 @@
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +40,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "9bc6911379313a2470accaab32bc576693c2ff48",
+      "title": "Manufacturing Automation & Data Engineering Intern",
+      "url": "",
+      "location": "Dublin, Ireland",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "31bfab018ba0d04aa19997704b6ae4e9c09ee322",
       "title": "Volvo Group Graduate Program 2027 - Data Analyst",

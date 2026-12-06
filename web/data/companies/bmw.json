@@ -2,14 +2,14 @@
   "slug": "bmw",
   "name": "BMW AG",
   "tier": null,
-  "currentOpenings": 7,
+  "currentOpenings": 8,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 26,
+  "totalPostings": 27,
   "avgPostingDurationDays": 11.4,
   "topLocations": [
     {
       "hub": "Munich",
-      "count": 22
+      "count": 23
     },
     {
       "hub": "Other",
@@ -20,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 20
+      "count": 21
     },
     {
       "id": "swe",
@@ -40,9 +40,16 @@
     10,
     0,
     9,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "637e1e18e3a79f057e35223fb81aa6d8f9fe1dc1",
+      "title": "Intern Artificial Intelligence and Multi-Agent Systems (f/m/x)",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1661219-1-S",
+      "location": "München",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "d7e84f5d9a3dceeeede57e409deede90b304eef0",
       "title": "Praktikant Data Analytics & Financial Steering (w/m/x)",
@@ -105,13 +112,6 @@
       "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1655457-1-S",
       "location": "München",
       "firstSeenAt": "2026-11-20T12:32:34.034Z"
-    },
-    {
-      "id": "9e9e582f880da62f5f48ed66909ac1c546933f0d",
-      "title": "Praktikant Software Entwicklung in der Logistikplanung (w/m/x)",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1652196-1-S",
-      "location": "München",
-      "firstSeenAt": "2026-11-10T14:17:00.003Z"
     }
   ]
 }

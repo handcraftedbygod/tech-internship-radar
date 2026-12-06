@@ -2,21 +2,21 @@
   "slug": "hekla",
   "name": "Hekla",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-14T11:15:38.078Z",
-  "totalPostings": 2,
+  "totalPostings": 4,
   "avgPostingDurationDays": 9.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,23 @@
     0,
     0,
     2,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "36c8997261cb6960e8b9517eefe802b51b0c7abc",
+      "title": "Junior Data Engineer – ETL/Python, OZE (Hybrid)",
+      "url": "",
+      "location": "Poland",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
+    {
+      "id": "cc5444c5a6e3061626bf1c91391f5d89a41ebe4e",
+      "title": "Młodszy Inżynier Danych / Junior Data Engineer (k/m)",
+      "url": "",
+      "location": "Poland",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "b70e1a4d841bbc9db2548e4a49cfe7fa9fe6ffef",
       "title": "Młodszy Inżynier Danych / Junior Data Engineer",

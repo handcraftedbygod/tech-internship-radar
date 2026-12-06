@@ -2,9 +2,9 @@
   "slug": "sdg-group-espa-a",
   "name": "SDG Group España",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-09-21T09:38:26.661Z",
-  "totalPostings": 13,
+  "totalPostings": 14,
   "avgPostingDurationDays": 11.1,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Madrid",
-      "count": 4
+      "count": 5
     },
     {
       "hub": "Barcelona",
@@ -24,7 +24,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 13
+      "count": 14
     }
   ],
   "hiringMonths": [
@@ -39,9 +39,16 @@
     4,
     4,
     4,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "6a5ccba89228a6e6288b2fb16505036a1771782a",
+      "title": "Junior Data Engineer | Cloud & Analytics Career Launch",
+      "url": "",
+      "location": "Madrid, Spain",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "b0730018f10e66014572d6c28fada4bf2deab216",
       "title": "Junior Data Engineer: Hybrid Role with Fast-Track to Impact",
@@ -104,13 +111,6 @@
       "url": "https://es.whatjobs.com/pub_api__cpl__354980878__7107?geoID=3665&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
       "location": "Madrid, Spain",
       "firstSeenAt": "2026-10-01T10:45:16.393Z"
-    },
-    {
-      "id": "bdea361147830f0e39bcf4628df89abc20c69584",
-      "title": "Junior Data Engineer — Global Data & AI, Hybrid Growth",
-      "url": "https://es.whatjobs.com/pub_api__cpl__355312697__7107?geoID=5046&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
-      "location": "Barcelona, Spain",
-      "firstSeenAt": "2026-09-26T09:09:02.243Z"
     }
   ]
 }

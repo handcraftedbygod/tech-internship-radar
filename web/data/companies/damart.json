@@ -2,21 +2,21 @@
   "slug": "damart",
   "name": "Damart",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-01T22:17:19.392Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "98d2beeaab8032500bae1367eb9e7157528da6cc",
+      "title": "Junior Analyst Programmer",
+      "url": "",
+      "location": "Bingley, GB",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "2a5336b58b00ef87117c5757815cd0bf3c93e90a",
       "title": "Junior Analyst Programmer",

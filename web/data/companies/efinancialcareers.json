@@ -2,14 +2,14 @@
   "slug": "efinancialcareers",
   "name": "eFinancialCareers",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-22T09:03:32.137Z",
-  "totalPostings": 14,
+  "totalPostings": 15,
   "avgPostingDurationDays": 9.7,
   "topLocations": [
     {
       "hub": "London",
-      "count": 12
+      "count": 13
     },
     {
       "hub": "Paris",
@@ -25,7 +25,7 @@
     {
       "id": "quant",
       "label": "Quant",
-      "count": 5
+      "count": 6
     },
     {
       "id": "swe",
@@ -50,9 +50,16 @@
     5,
     5,
     4,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "c4a8498e3cde70fd5e5e3068c54bc990adfe7e87",
+      "title": "Junior C++ Quant Developer - Commodities- Global Hedge Fund",
+      "url": "",
+      "location": "London",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "53c6c7818228e25ba03e161e60fa87dc259db5ac",
       "title": "Junior Java Developer - Macquarie Group",
@@ -115,13 +122,6 @@
       "url": "https://www.reed.co.uk/jobs/junior-c-quant-developer-commodities-global-hedge-fund/57439071?utm_source=freehire.me",
       "location": "London",
       "firstSeenAt": "2026-10-12T11:42:11.675Z"
-    },
-    {
-      "id": "c78c30af4d1cfebe57db2ad10bbade70da4cd667",
-      "title": "Junior C++ Quant Developer - Commodities- Global Hedge Fund",
-      "url": "https://click.appcast.io/t/RSJtI4uuUO0pnOWZdRpXWJZmNpIDCwXWnrmrCI3PGKDbn1IoVvEIdcIsuhJfcGp1?utm_source=freehire.me",
-      "location": "London",
-      "firstSeenAt": "2026-09-27T09:51:48.688Z"
     }
   ]
 }

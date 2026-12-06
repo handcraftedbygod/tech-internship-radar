@@ -2,18 +2,22 @@
   "slug": "amazon",
   "name": "Amazon",
   "tier": "elite",
-  "currentOpenings": 4,
+  "currentOpenings": 9,
   "firstTrackedAt": "2026-09-18T08:48:05.182Z",
-  "totalPostings": 62,
+  "totalPostings": 68,
   "avgPostingDurationDays": 10.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 23
+      "count": 24
     },
     {
       "hub": "Seattle",
       "count": 14
+    },
+    {
+      "hub": "San Francisco",
+      "count": 9
     },
     {
       "hub": "London",
@@ -22,17 +26,13 @@
     {
       "hub": "Austin",
       "count": 5
-    },
-    {
-      "hub": "Vancouver",
-      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 40
+      "count": 46
     },
     {
       "id": "hw",
@@ -62,9 +62,51 @@
     1,
     41,
     20,
-    0
+    6
   ],
   "recentPostings": [
+    {
+      "id": "fc9aabd8a3bab232b1bf190f9dede608c7024d69",
+      "title": "Software Development Engineer, AWS Neuron Graph Compiler",
+      "url": "https://go.vansh.nyc/1SG",
+      "location": "Cupertino, CA",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
+    {
+      "id": "ba6945a67688c54d210e9565d3485b7b3c430e6b",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1T7",
+      "location": "San Francisco, CA",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
+    {
+      "id": "5f582be18e92c83d468efdc9cea9c84a9c3464fa",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1T3",
+      "location": "San Francisco, CA",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
+    {
+      "id": "f98b8dcd6a6b9a56eb545fd49ba06f29e876ce60",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1T2",
+      "location": "San Francisco, CA",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
+    {
+      "id": "50d14a81421b6e7f7c68e8652275025ec2bdec6b",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1T1",
+      "location": "San Francisco, CA",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
+    {
+      "id": "667ae2c10b48d9132bcb025954b9050eeb815656",
+      "title": "Software Engineering Intern",
+      "url": "https://go.vansh.nyc/1Sa",
+      "location": "San Francisco, CA",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "862b2ad0c51f22d8e0c86cbb1f55d667fa50675f",
       "title": "Associate Delivery Consultant Intern, AIML, AWS Professional Services",
@@ -92,48 +134,6 @@
       "url": "https://go.vansh.nyc/1Iu",
       "location": "Seattle, WA",
       "firstSeenAt": "2026-11-25T13:55:54.997Z"
-    },
-    {
-      "id": "952d4fdc7841221283cdb98d53d677f9f0c56e59",
-      "title": "New Grad 2027: Security Engineer",
-      "url": "https://go.vansh.nyc/1F6",
-      "location": "Seattle, WA",
-      "firstSeenAt": "2026-11-21T12:08:56.322Z"
-    },
-    {
-      "id": "26e84c637a5f1d8a410261c1bd60fbf313446cd6",
-      "title": "Post-Silicon Systems Validation Engineer I, Annapurna Labs",
-      "url": "https://go.vansh.nyc/1D3",
-      "location": "Austin, TX",
-      "firstSeenAt": "2026-11-20T12:32:34.034Z"
-    },
-    {
-      "id": "5800de55f6adab5382d98a250b70dd54714035d8",
-      "title": "New Grad 2027: Software Development Engineer, Robotics",
-      "url": "https://go.vansh.nyc/1C2",
-      "location": "Austin, TX",
-      "firstSeenAt": "2026-11-18T12:41:19.497Z"
-    },
-    {
-      "id": "898abcec75dd8cbc2a8b6df3d3043a2eea3b9176",
-      "title": "Data Engineer Internship",
-      "url": "https://www.amazon.jobs/en/jobs/10602219/data-engineer-internship?utm_source=freehire.me",
-      "location": "London, England, GBR",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "6c5476f2f2fd9b21c012fa7dfeef2892f0098516",
-      "title": "New Grad 2027: Software Development Engineer, Amazon Dedicated Cloud",
-      "url": "https://go.vansh.nyc/1sv",
-      "location": "Seattle, WA",
-      "firstSeenAt": "2026-11-11T16:23:27.197Z"
-    },
-    {
-      "id": "b73f40c068430b78f248b24ad0d1e621f819146f",
-      "title": "Software Development Engineer, SoC Hardware Abstraction Layer",
-      "url": "https://go.vansh.nyc/1k0",
-      "location": "Cupertino, CA",
-      "firstSeenAt": "2026-11-06T11:51:47.337Z"
     }
   ]
 }

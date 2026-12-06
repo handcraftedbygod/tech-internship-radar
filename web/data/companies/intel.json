@@ -2,14 +2,14 @@
   "slug": "intel",
   "name": "Intel",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-09T11:10:10.640Z",
-  "totalPostings": 35,
+  "totalPostings": 36,
   "avgPostingDurationDays": 10.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 27
+      "count": 28
     },
     {
       "hub": "Munich",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 22
+      "count": 23
     },
     {
       "id": "design",
@@ -53,9 +53,16 @@
     0,
     24,
     11,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "118a69072661dc400eee3f931523df16db1b0079",
+      "title": "Hybrid QA Automation & DevOps Engineering Intern",
+      "url": "",
+      "location": "Gdańsk, Poland",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "55a7d583f35885bec26180cf4b5d84e391fbe1cd",
       "title": "Design Verification Engineer Intern",
@@ -118,13 +125,6 @@
       "url": "https://go.vansh.nyc/1lS",
       "location": "Hillsboro, OR",
       "firstSeenAt": "2026-11-07T10:55:40.226Z"
-    },
-    {
-      "id": "fd5adb64eef0b2876fc44e6bc74986bef6cb778c",
-      "title": "Physical Design Clocking Engineer",
-      "url": "https://go.vansh.nyc/1gb",
-      "location": "Santa Clara, CA",
-      "firstSeenAt": "2026-11-04T11:53:30.631Z"
     }
   ]
 }

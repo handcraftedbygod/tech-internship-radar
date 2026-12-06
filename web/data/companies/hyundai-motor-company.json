@@ -2,25 +2,25 @@
   "slug": "hyundai-motor-company",
   "name": "Hyundai Motor Company",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-12-04T05:03:26.558Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
-      "id": "design",
-      "label": "Design",
-      "count": 1
-    },
-    {
       "id": "swe",
       "label": "Software",
+      "count": 2
+    },
+    {
+      "id": "design",
+      "label": "Design",
       "count": 1
     }
   ],
@@ -36,9 +36,16 @@
     0,
     0,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "d08d15298f3c7115cb1e28e37716cbb3b745ea0e",
+      "title": "Mobile App Validation Intern",
+      "url": "https://go.vansh.nyc/1St",
+      "location": "Superior Charter Township, MI",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "b6f51f82e6667a61e0eaabc90aaed1aaf0f57029",
       "title": "ADAS Software Engineer Intern",

@@ -2,21 +2,21 @@
   "slug": "sthree-germany",
   "name": "SThree Germany",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-09T05:05:05.965Z",
-  "totalPostings": 4,
+  "totalPostings": 7,
   "avgPostingDurationDays": 9.6,
   "topLocations": [
     {
       "hub": "Frankfurt",
-      "count": 4
+      "count": 7
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 7
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,30 @@
     0,
     0,
     3,
-    0
+    3
   ],
   "recentPostings": [
+    {
+      "id": "17b653bb53f0498bae6adad9a1a47d1d36622c30",
+      "title": "Junior PHP/KI Fullstack Developer (m/w/d) 55.000€",
+      "url": "https://www.adzuna.de/details/5990441675?utm_medium=api&utm_source=aa2b179f",
+      "location": "Fechenheim, Frankfurt am Main",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
+    {
+      "id": "5a3eee34ad5a44fa5b2bc8d27ec9afe5fecfc4e8",
+      "title": "Junior Native App Developer (m/w/d) 55.000€",
+      "url": "https://www.adzuna.de/details/5990441672?utm_medium=api&utm_source=aa2b179f",
+      "location": "Hausen, Frankfurt am Main",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
+    {
+      "id": "b73b0e8b64e512199a2aadf906061031ed691255",
+      "title": "Junior PHP/TypeScript Fullstack Developer (m/w/d) 55.000€",
+      "url": "https://www.adzuna.de/details/5990441680?utm_medium=api&utm_source=aa2b179f",
+      "location": "Griesheim, Frankfurt am Main",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "a0b77cbdbc26e99b9de3c3295b0db6d24ecd85c9",
       "title": "Junior PHP/TypeScript Fullstack Developer (m/w/d) 55.000€",

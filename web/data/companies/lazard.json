@@ -2,20 +2,25 @@
   "slug": "lazard",
   "name": "Lazard",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-04T05:03:26.558Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "New York",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "7e8d14b22a6e67495d5646cf6361586c4d59e9a1",
+      "title": "Data Governance Intern",
+      "url": "https://go.vansh.nyc/1T8",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "07c74affeb880d4c6bf087f48beb968742d9d08a",
       "title": "AI Engineer Intern",

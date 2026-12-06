@@ -2,14 +2,14 @@
   "slug": "the-home-depot",
   "name": "The Home Depot",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-11-28T12:46:08.980Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "swe",
       "label": "Software",
       "count": 2
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "2b4505a06b0b4d9d7a7f5fd38253c0c4ad1852fc",
+      "title": "AI Machine Learning Developer Intern",
+      "url": "https://go.vansh.nyc/1Td",
+      "location": "Canada",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "04dc05e1bb03932c53afe4b20e5da5056b15c8e3",
       "title": "Product & Engineering Co-op",

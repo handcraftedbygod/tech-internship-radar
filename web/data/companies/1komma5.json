@@ -2,21 +2,21 @@
   "slug": "1komma5",
   "name": "1KOMMA5˚",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-07-29T06:29:39.313Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 9.9,
   "topLocations": [
     {
       "hub": "Berlin",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "b282f9bcd1b3980381981a81c67373d0559de410",
+      "title": "Working Student Data Engineering & Analytics - Energy Operations (m/f/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/working-student-data-engineering-analytics-energy-operations-berlin-238747",
+      "location": "Berlin",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "a3a85c4b8ac1754bc312c8d387b156f54ce55d8f",
       "title": "(Junior) Data Engineer - Data Platform (m/f/d)",

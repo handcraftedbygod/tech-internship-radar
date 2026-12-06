@@ -2,21 +2,21 @@
   "slug": "cegedim",
   "name": "Cegedim",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-12T11:42:11.675Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 11.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 4
+      "count": 5
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     3,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "8c4e78b3532158ab685d1cc475ee215a57fa3258",
+      "title": "Junior AI Data Engineer – Build Smart Marketing Insights",
+      "url": "",
+      "location": "Boulogne Billancourt, France",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "cd2ed7bbab3320ccaf121b51e203221713ea1284",
       "title": "Junior Data Engineer - IA & Data Pipelines",

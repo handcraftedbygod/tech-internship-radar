@@ -2,14 +2,14 @@
   "slug": "applied-materials",
   "name": "Applied Materials",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-09-10T08:41:45.967Z",
-  "totalPostings": 20,
+  "totalPostings": 21,
   "avgPostingDurationDays": 9.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 19
+      "count": 20
     },
     {
       "hub": "Austin",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 15
+      "count": 16
     },
     {
       "id": "ai",
@@ -45,9 +45,16 @@
     1,
     15,
     4,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "0ff41a923ee8987a2ea66fc015df866f5597a46b",
+      "title": "Software Engineer",
+      "url": "https://go.vansh.nyc/1Tv",
+      "location": "Santa Clara, CA",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "f5b3ff9b3b7e34d2fbe0628f76e73853d884a08a",
       "title": "AI Engineer/Data Scientist",
@@ -109,13 +116,6 @@
       "title": "Software Engineer (Master's)",
       "url": "https://go.vansh.nyc/Bi",
       "location": "Chandler, AZ",
-      "firstSeenAt": "2026-10-25T08:58:32.015Z"
-    },
-    {
-      "id": "a42082f810a57243a6619b790f19b30fd06dabc8",
-      "title": "Business Intelligence Analyst I",
-      "url": "https://go.vansh.nyc/B5",
-      "location": "Santa Clara, CA",
       "firstSeenAt": "2026-10-25T08:58:32.015Z"
     }
   ]

@@ -2,21 +2,25 @@
   "slug": "tech-talent-id",
   "name": "Tech Talent ID",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-24T14:35:41.877Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 9.6,
   "topLocations": [
     {
       "hub": "London",
       "count": 2
+    },
+    {
+      "hub": "Other",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "d9ab5ea28ff5d836fe4c2a2bb3b7b351c81d14ca",
+      "title": "Junior Full-Stack Developer - Vue.js, CSS, SaSS - hybrid",
+      "url": "",
+      "location": "Glasgow, United Kingdom",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "15166ff29e27da481dd7cb49422f4888ab92e6b2",
       "title": "Junior Full-Stack Developer - Vue.Js, CSS, Sass - Hybrid",

@@ -2,13 +2,17 @@
   "slug": "enfos",
   "name": "ENFOS",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-04T11:53:30.631Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 14,
   "topLocations": [
     {
       "hub": "Chicago",
+      "count": 1
+    },
+    {
+      "hub": "Other",
       "count": 1
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "37762f23d48e149d467182a64cf659cc3fe386ed",
+      "title": "Software Engineer Intern (Summer 2027)",
+      "url": "https://www.adzuna.co.uk/jobs/details/5991246162?utm_medium=api&utm_source=aa2b179f",
+      "location": "UK",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "aa2489ec9bb42e6d31a346a0c6a81d1964b6ecf2",
       "title": "Software Engineer Intern",

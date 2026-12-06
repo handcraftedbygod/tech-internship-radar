@@ -2,13 +2,17 @@
   "slug": "scania",
   "name": "Scania",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-03T11:39:05.497Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7.1,
   "topLocations": [
     {
       "hub": "Other",
+      "count": 1
+    },
+    {
+      "hub": "Stockholm",
       "count": 1
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "eacaf83dfe42f5558f846573fc3c9250d8c1762d",
+      "title": "Junior .NET Developer — Build Software for the Future of Transport",
+      "url": "",
+      "location": "Stockholms län, Sweden",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "9e893d011f150274058ec1766bd691b20c9d4d9e",
       "title": "Junior Developer- rivolta in particolare ad appart. a cat. protette art. 18 della legge 68/99",

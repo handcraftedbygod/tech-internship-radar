@@ -2,14 +2,14 @@
   "slug": "boeing",
   "name": "Boeing",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-06T06:29:13.112Z",
-  "totalPostings": 14,
-  "avgPostingDurationDays": 10.7,
+  "totalPostings": 16,
+  "avgPostingDurationDays": 11,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 13
+      "count": 15
     },
     {
       "hub": "Seattle",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 9
+      "count": 11
     },
     {
       "id": "design",
@@ -50,9 +50,23 @@
     0,
     6,
     7,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "835965bb53470a60d4bd2a30cc12911a31282e9f",
+      "title": "Simulation Software Engineer (Entry level)",
+      "url": "",
+      "location": "Crawley",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
+    {
+      "id": "28e8a350e9624b8a55c94f470c85bd5ccc006add",
+      "title": "Simulation Software Engineer (Entry level)",
+      "url": "https://www.adzuna.co.uk/jobs/details/5990936008?utm_medium=api&utm_source=aa2b179f",
+      "location": "UK",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "351bb463e9442ab186d1ab63739e29e29cbe1502",
       "title": "Intern Software Engineer",
@@ -108,20 +122,6 @@
       "url": "https://go.vansh.nyc/X2",
       "location": "Maryland Heights, MO",
       "firstSeenAt": "2026-10-28T10:22:09.805Z"
-    },
-    {
-      "id": "7073e8cade4678ca807242fbacbc0dfa16ac5aee",
-      "title": "Entry-Level Software Engineer",
-      "url": "https://go.vansh.nyc/Bv",
-      "location": "Maryland Heights, MO",
-      "firstSeenAt": "2026-10-25T08:58:32.015Z"
-    },
-    {
-      "id": "8510b2dfc01380b8cf1c41048669f788dd339e61",
-      "title": "Associate Flight Test Data Processing Software Engineer",
-      "url": "https://go.vansh.nyc/AW",
-      "location": "Berkeley, MO",
-      "firstSeenAt": "2026-10-25T08:58:32.015Z"
     }
   ]
 }

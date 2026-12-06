@@ -2,20 +2,25 @@
   "slug": "crane",
   "name": "Crane Co.",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-01T22:17:19.392Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "41887de59d183078a71c3cc3655585d9c8ab341b",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1Tp",
+      "location": "Lynnwood, WA",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "bfe600d6e4608a14fdfe45659f977cbf6eb01fe2",
       "title": "Data Analytics Intern, IT Programs",

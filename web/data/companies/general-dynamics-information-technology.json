@@ -2,14 +2,14 @@
   "slug": "general-dynamics-information-technology",
   "name": "General Dynamics Information Technology",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-09-25T09:25:18.654Z",
-  "totalPostings": 15,
+  "totalPostings": 16,
   "avgPostingDurationDays": 10.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 12
+      "count": 13
     },
     {
       "hub": "Paris",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 9
+      "count": 10
     },
     {
       "id": "ai",
@@ -45,9 +45,16 @@
     5,
     3,
     7,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "0db678fddde4c4469d2d675b0849fbd434fa4287",
+      "title": "Security Technical Intern",
+      "url": "https://go.vansh.nyc/1Ta",
+      "location": "Windsor Mill, MD",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "749bc0492d27d0d29e7332c7beb0e54eb7d42776",
       "title": "Artificial Intelligence/Machine Learning Software Development and Engineer Intern",
@@ -110,13 +117,6 @@
       "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Technical-Intern---AI-and-Estimation_RQ230646",
       "location": "Falls Church, VA",
       "firstSeenAt": "2026-10-22T09:11:21.738Z"
-    },
-    {
-      "id": "12a0ccb5ca449f7c5e6ee70945f655ef4438d1a0",
-      "title": "Software Developer Intern",
-      "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-NJ-Egg-Harbor-Township/GDIT-Summer-Internship-Program---Summer-2027-Software-Development-Internship--_RQ230643",
-      "location": "Egg Harbor Township, NJ",
-      "firstSeenAt": "2026-10-21T09:13:09.926Z"
     }
   ]
 }

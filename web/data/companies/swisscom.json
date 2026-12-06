@@ -2,21 +2,25 @@
   "slug": "swisscom",
   "name": "Swisscom",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 6,
   "firstTrackedAt": "2026-08-22T04:33:07.684Z",
-  "totalPostings": 28,
+  "totalPostings": 30,
   "avgPostingDurationDays": 10,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 28
+      "count": 29
+    },
+    {
+      "hub": "Zurich",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 19
+      "count": 21
     },
     {
       "id": "ai",
@@ -36,9 +40,23 @@
     8,
     14,
     5,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "0784be10ffb4cd8af7c62073408ab26614d33e0e",
+      "title": "Junior DevOps Engineer – Enterprise Security Automation",
+      "url": "",
+      "location": "Zürich, Switzerland",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
+    {
+      "id": "d1b54d7ff82234b42fcbe5ad2497411734019d3f",
+      "title": "IT Internship: Backend Engineer",
+      "url": "https://www.arbeitnow.nl/jobs/companies/swisscom/it-internship-backend-engineer-rotterdam-367215",
+      "location": "Rotterdam, Zuid-Holland, Netherlands",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "d5beff925ec59dc8311987f01a2fc019f9bfe7de",
       "title": "Junior IAM DevOps Engineer (DS/IDM)",
@@ -92,20 +110,6 @@
       "id": "6da1bdee406fe3b80520e4512055fc88c13ccfac",
       "title": "IT Internship - Backend Engineer: Improving Reliability & Automation in a Cloud‑Native DevOps Platform",
       "url": "https://www.arbeitnow.nl/jobs/companies/swisscom/it-internship-backend-engineer-improving-reliability-automation-in-a-cloudnative-devops-platform-rotterdam-253809",
-      "location": "Rotterdam, Zuid-Holland, Netherlands",
-      "firstSeenAt": "2026-10-13T11:27:20.761Z"
-    },
-    {
-      "id": "40e35f53513d6b33740b594a92625d69d765a6fc",
-      "title": "IT Internship - Cloud Engineer",
-      "url": "https://www.arbeitnow.nl/jobs/companies/swisscom/it-internship-cloud-engineer-rotterdam-232605",
-      "location": "Rotterdam, Zuid-Holland, Netherlands",
-      "firstSeenAt": "2026-10-13T11:27:20.761Z"
-    },
-    {
-      "id": "f7cf202adf1dfedabcc77d52155292582af74737",
-      "title": "IT Internship - Fullstack Engineer: Cloud-Native Platform Engineering & Developer Experience",
-      "url": "https://www.arbeitnow.nl/jobs/companies/swisscom/it-internship-fullstack-engineer-cloud-native-platform-engineering-developer-experience-rotterdam-128138",
       "location": "Rotterdam, Zuid-Holland, Netherlands",
       "firstSeenAt": "2026-10-13T11:27:20.761Z"
     }

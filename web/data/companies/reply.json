@@ -2,14 +2,14 @@
   "slug": "reply",
   "name": "Reply",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-10T05:27:06.486Z",
-  "totalPostings": 9,
+  "totalPostings": 10,
   "avgPostingDurationDays": 8.6,
   "topLocations": [
     {
       "hub": "Paris",
-      "count": 6
+      "count": 7
     },
     {
       "hub": "Katowice",
@@ -28,7 +28,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 7
+      "count": 8
     },
     {
       "id": "swe",
@@ -48,9 +48,16 @@
     0,
     0,
     6,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "80ced971b0caa6b45cfe9c1f16cbb19dd2904f89",
+      "title": "Junior Data Engineer (H/F/D)",
+      "url": "",
+      "location": "Paris, France",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "958572d52f404cf47464409543f9782cb04d9329",
       "title": "Junior Data Engineer - Pipelines & Dashboards",

@@ -2,13 +2,17 @@
   "slug": "gbfoods",
   "name": "GBfoods",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-03T03:29:49.062Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Barcelona",
+      "count": 1
+    },
+    {
+      "hub": "Other",
       "count": 1
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "9b63bb34a9e820bb75eafcb5eb4a312634458330",
+      "title": "Junior Data Engineer, Modern Cloud Data & Analytics",
+      "url": "",
+      "location": "BELLPRAT, Spain",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "b3f97b68f40dd0fbe255d0fcbae8ddba3ae143d3",
       "title": "Junior Data Engineer",

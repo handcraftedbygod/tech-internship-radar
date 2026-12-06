@@ -2,20 +2,25 @@
   "slug": "preference-model",
   "name": "Preference Model",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-04T11:53:30.631Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 14,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "e8e26045b93e11e1a72db14cabccbb1857e15c87",
+      "title": "Research Fellow, Alignment & Safety",
+      "url": "https://go.vansh.nyc/1Tb",
+      "location": "San Francisco, CA",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "0ca0716aaef1783731cf546cd6883ad950a5aa33",
       "title": "New Grad: Member of Technical Staff - Machine Learning Capabilities",
