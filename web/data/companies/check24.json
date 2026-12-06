@@ -2,18 +2,18 @@
   "slug": "check24",
   "name": "Check24",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-08-02T06:33:18.541Z",
-  "totalPostings": 22,
+  "totalPostings": 25,
   "avgPostingDurationDays": 11.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 11
+      "count": 12
     },
     {
       "hub": "Munich",
-      "count": 7
+      "count": 9
     },
     {
       "hub": "Frankfurt",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 20
+      "count": 23
     },
     {
       "id": "ai",
@@ -52,9 +52,30 @@
     8,
     0,
     2,
-    1
+    4
   ],
   "recentPostings": [
+    {
+      "id": "f5a357e4fb6cb47b9cfa9556af4b3683adf80e5b",
+      "title": "(Junior) PHP Fullstack Entwickler (m/w/d) Mietwagen International",
+      "url": "https://www.adzuna.de/land/ad/5989400045?se=yNEp0A_w8RGpc-gAMNoaGg&utm_medium=api&utm_source=aa2b179f&v=564DA8BC303E8FA31DC575A7046ED0A34B10B5C9",
+      "location": "München, München (Kreis)",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
+    {
+      "id": "122fb3c3a8c0d3c342ce95e6216961e3deb34702",
+      "title": "(Junior) Software Developer (m/w/d) Go / Golang – Mietwagen International",
+      "url": "https://www.adzuna.de/land/ad/5990005297?se=JpnWhHTw8RGIcuhQ5mYYug&utm_medium=api&utm_source=aa2b179f&v=B5A9D58AF16799DC2E7AA57DA106E40AF8D15C2F",
+      "location": "München, München (Kreis)",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
+    {
+      "id": "9cd3fe301ee3b25625926a7aa9fb88e09718c992",
+      "title": "(Junior) Software Developer (m/w/d) Go / Golang – Mietwagen International",
+      "url": "https://www.adzuna.de/land/ad/5992138140?se=rP2b9m_x8RGhyeQxwmvaPQ&utm_medium=api&utm_source=aa2b179f&v=8BABCF34930F825226CF0ADD0D4224DC0E615BA9",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "3309ad8475969e74c51b1555a9286ae84ad929d6",
       "title": "(Junior) Full Stack Entwickler (m/w/d) Ferienwohnungen",
@@ -103,27 +124,6 @@
       "url": "https://www.adzuna.de/land/ad/5879376848?se=gDtoXtyt8RG674nn_gfysw&utm_medium=api&utm_source=freehire.me&v=2AF6C2A794F7D98B84800731FBD84F3C2493D2AB",
       "location": "Hamburg, Deutschland",
       "firstSeenAt": "2026-09-14T09:36:22.352Z"
-    },
-    {
-      "id": "42ed25b1f783474dec3a67fb8d46f3cac30cfc30",
-      "title": "Junior Software Engineer (m/w/d) Greenfield, InsurTech",
-      "url": "https://www.adzuna.de/land/ad/5879376848?se=Cm9peKmt8RGWn_T67fT_Ug&utm_medium=api&utm_source=freehire.me&v=2AF6C2A794F7D98B84800731FBD84F3C2493D2AB",
-      "location": "Hamburg, Deutschland",
-      "firstSeenAt": "2026-09-11T08:36:12.324Z"
-    },
-    {
-      "id": "ecefdd719d8a8e334de3ac0cbc5de3e125a10741",
-      "title": "(Junior) Data Scientist (m/f/d) Search / AI Forge",
-      "url": "https://jobs.smartrecruiters.com/CHECK24/744000148153035",
-      "location": "München, Bayern, Germany",
-      "firstSeenAt": "2026-09-08T08:38:59.782Z"
-    },
-    {
-      "id": "8495ee6d7cb04339d536fd88776a3cc346befd8e",
-      "title": "(Junior) Data Analyst & Project Manager (m/w/d) - Hotel",
-      "url": "https://aijobs.net/job/junior-data-analyst-project-manager-mwd-hotel-munster-nordrhein-westfalen-germany-312195/?utm_source=freehire.me",
-      "location": "Münster, Nordrhein-Westfalen, Germany",
-      "firstSeenAt": "2026-09-02T08:26:00.692Z"
     }
   ]
 }

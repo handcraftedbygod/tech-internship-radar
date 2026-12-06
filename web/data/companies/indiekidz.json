@@ -2,14 +2,14 @@
   "slug": "indiekidz",
   "name": "IndieKidz GmbH",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-11T05:08:26.876Z",
-  "totalPostings": 8,
+  "totalPostings": 9,
   "avgPostingDurationDays": 9.5,
   "topLocations": [
     {
       "hub": "Berlin",
-      "count": 7
+      "count": 8
     },
     {
       "hub": "Other",
@@ -25,7 +25,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -40,9 +40,16 @@
     4,
     2,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "d4f099c9575b83c2a79f12c8ca218d2020176710",
+      "title": "Mandatory/Voluntary Internship(Unpaid): Full-Stack Developer(Agentic) for AI SaaS",
+      "url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/mandatory-voluntary-internshipunpaid-agentic-backend-full-stack-developer-for-ai-saas-berlin-19037",
+      "location": "Berlin",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "162c980449750d1d9cc0bd6154ec7c2cafa7bfbe",
       "title": "Junior Software Test (QA) Automation Engineer - AI Startup (Remote)",

@@ -2,14 +2,14 @@
   "slug": "moloco",
   "name": "Moloco",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 6,
   "firstTrackedAt": "2026-12-01T22:17:19.392Z",
-  "totalPostings": 4,
+  "totalPostings": 6,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Seattle",
-      "count": 2
+      "count": 4
     },
     {
       "hub": "Other",
@@ -20,12 +20,12 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     },
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -40,9 +40,23 @@
     0,
     0,
     0,
-    4
+    6
   ],
   "recentPostings": [
+    {
+      "id": "9afe1d2201869202bc9261f3fee327d7fda22421",
+      "title": "Software Engineer Intern (2027 Summer U.S.)   ",
+      "url": "",
+      "location": "Menlo Park, California, United States; Seattle, Washington, United States",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
+    {
+      "id": "6b7f582046902545bbde26d41341b4f7af37d9e0",
+      "title": "Machine Learning Engineer Intern (2027 Summer U.S.)   ",
+      "url": "",
+      "location": "Menlo Park, California, United States; Seattle, Washington, United States",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "5cd35be44cb214d5c3c3a430516f0c62e57f72b1",
       "title": "Machine Learning Engineer Intern (2027 Summer U.S.)   ",

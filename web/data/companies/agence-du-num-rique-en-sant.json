@@ -2,21 +2,21 @@
   "slug": "agence-du-num-rique-en-sant",
   "name": "Agence du Numérique en Santé",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-26T13:34:44.534Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 7.6,
   "topLocations": [
     {
       "hub": "Paris",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "61da22bc1d4abae88662ef04b0fcfc2d27d89290",
+      "title": "Stagiaire Data Analyst – Reporting & Automatisation H/F",
+      "url": "https://www.arbeitnow.fr/jobs/companies/agence-du-numerique-en-sante/stagiaire-data-analyst-reporting-automatisation-h-f-paris-104423",
+      "location": "Paris, Île-de-France, France",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "26fc624284fa84f63199f653de63c99deb6002c6",
       "title": "Stagiaire Data Analyst - Référentiel FINESS H/F",

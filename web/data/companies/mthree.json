@@ -2,26 +2,26 @@
   "slug": "mthree",
   "name": "mthree",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 6,
   "firstTrackedAt": "2026-08-09T05:05:05.965Z",
-  "totalPostings": 7,
+  "totalPostings": 9,
   "avgPostingDurationDays": 9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 7
+      "count": 9
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 5
+      "count": 6
     },
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,23 @@
     0,
     0,
     4,
-    1
+    3
   ],
   "recentPostings": [
+    {
+      "id": "bdbcad1cb0e5b8a0af5d345f2fbc01fdcef1d94c",
+      "title": "Junior Data Engineer - Cloud Data Pipelines (Onsite UK)",
+      "url": "",
+      "location": "Glasgow, United Kingdom",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
+    {
+      "id": "36cf50b99b5c96324f500e549ce88f6c0b730a8b",
+      "title": "Junior Software Engineer",
+      "url": "",
+      "location": "Rochester, England, United Kingdom",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "b756fe5aabf6baf862cd0c0653a29e98487323d3",
       "title": "Junior Software Developer - Rochester",

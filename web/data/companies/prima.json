@@ -2,21 +2,21 @@
   "slug": "prima",
   "name": "Prima",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-19T04:37:06.222Z",
-  "totalPostings": 7,
+  "totalPostings": 9,
   "avgPostingDurationDays": 11.3,
   "topLocations": [
     {
       "hub": "London",
-      "count": 7
+      "count": 9
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 6
+      "count": 8
     },
     {
       "id": "ai",
@@ -36,9 +36,23 @@
     0,
     3,
     1,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "2f90cd2dbc6dd5143011349a0e50fc10c75316cd",
+      "title": "Junior Software Engineer",
+      "url": "",
+      "location": "London",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
+    {
+      "id": "89f272df52e22096d05f3a714c6830acbe63c43a",
+      "title": "Junior Software Engineer",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/prima/junior-software-engineer-london-175754",
+      "location": "London",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "22c1c5d7747b13e3f3e5538dc8f85790019930ba",
       "title": "Junior Software Engineer",

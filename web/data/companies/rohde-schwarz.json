@@ -2,14 +2,14 @@
   "slug": "rohde-schwarz",
   "name": "Rohde & Schwarz",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-07T10:41:15.202Z",
-  "totalPostings": 6,
+  "totalPostings": 7,
   "avgPostingDurationDays": 22.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     },
     {
       "hub": "Munich",
@@ -26,6 +26,11 @@
       "id": "ai",
       "label": "Data / AI",
       "count": 2
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -40,9 +45,16 @@
     4,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "514308df67e2443bccd7a79aa5c8c72fcd3cd3d6",
+      "title": "Werkstudent Hardware Complexity Management mit Schwerpunkt Data Analytics (m/w/d)",
+      "url": "https://www.adzuna.de/land/ad/5992142831?se=zIuR82_x8RGvlI6bCQEXiQ&utm_medium=api&utm_source=aa2b179f&v=F321CC6CA8C63CC22E26F28D45B19564FA738FE7",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "5aa82e66267bb6c0f3aac72f6b9d3661e43e1073",
       "title": "Intern EMC Software Development (m/f/d)",

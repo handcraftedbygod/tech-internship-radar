@@ -2,14 +2,14 @@
   "slug": "visa",
   "name": "Visa",
   "tier": "notable",
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-09-18T08:48:05.182Z",
-  "totalPostings": 78,
+  "totalPostings": 79,
   "avgPostingDurationDays": 12.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 57
+      "count": 58
     },
     {
       "hub": "Austin",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 61
+      "count": 62
     },
     {
       "id": "ai",
@@ -67,9 +67,16 @@
     32,
     37,
     9,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "82bf1baa6f3d77eff681ef3c8485686679c7581e",
+      "title": "Associate Cybersecurity Engineer Intern",
+      "url": "https://go.vansh.nyc/1Sj",
+      "location": "Ashburn, VA",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "d1f2be921f47e76f45b4deab521d2020adc35494",
       "title": "Consulting & Analytics Summer Intern",
@@ -132,13 +139,6 @@
       "url": "https://www.themuse.com/jobs/visa/software-engineer-intern-foster-city-2027-037543",
       "location": "Foster City, CA",
       "firstSeenAt": "2026-11-04T11:53:30.631Z"
-    },
-    {
-      "id": "98525ea3427bdef90472b0de107199e468435594",
-      "title": "2027 Sophomore Internship Program - Software Engineer Intern, Bellevue",
-      "url": "https://www.themuse.com/jobs/visa/2027-sophomore-internship-program-software-engineer-intern-bellevue-de272a",
-      "location": "Bellevue, WA",
-      "firstSeenAt": "2026-10-31T10:12:38.255Z"
     }
   ]
 }

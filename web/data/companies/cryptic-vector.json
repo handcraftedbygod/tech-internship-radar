@@ -2,21 +2,25 @@
   "slug": "cryptic-vector",
   "name": "Cryptic Vector",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-24T08:40:19.613Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 7.6,
   "topLocations": [
     {
       "hub": "Other",
       "count": 2
+    },
+    {
+      "hub": "Boston",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     2,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "839aa12167e3013aacec9f538c0fb5d8a6086a34",
+      "title": "Cyber Engineering Intern",
+      "url": "https://go.vansh.nyc/1Ss",
+      "location": "Atlanta, GA, Boston, MA, Cincinnati, OH, Dayton, OH, Fredericksburg, VA",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "2739a4c0f1171e1ee5b1f711ed4d5a934b100258",
       "title": "Full Stack Developer Intern",

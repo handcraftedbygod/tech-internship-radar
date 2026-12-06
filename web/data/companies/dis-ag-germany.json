@@ -2,14 +2,14 @@
   "slug": "dis-ag-germany",
   "name": "DIS AG Germany",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-09-25T09:25:18.654Z",
-  "totalPostings": 13,
+  "totalPostings": 15,
   "avgPostingDurationDays": 11,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 10
+      "count": 12
     },
     {
       "hub": "Frankfurt",
@@ -24,7 +24,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 13
+      "count": 15
     }
   ],
   "hiringMonths": [
@@ -39,9 +39,23 @@
     2,
     6,
     5,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "cb01f93274ce8eb60098f1aba8758740f956037d",
+      "title": "Junior Software Developer (m/w/d) (Softwareentwickler/in)",
+      "url": "",
+      "location": "Dresden, Germany",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
+    {
+      "id": "948c3f8b3a2c5bfdb6c668ffe5dc514632f3fdfa",
+      "title": "Junior Software Developer (m/w/d) (Softwareentwickler/in)",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyODgtNTAxODczMzU4My1TIDE?lang=en",
+      "location": "Germany",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "e1cf06ca7a04d16757edde94480027dbb9f22771",
       "title": "Junior Software Developer (m/w/d) (Softwareentwickler/in)",
@@ -97,20 +111,6 @@
       "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyODgtNDk2MzE4NTgyOC1TIDE?lang=en",
       "location": "Germany",
       "firstSeenAt": "2026-10-14T09:19:46.299Z"
-    },
-    {
-      "id": "8004ff0b19c601ff68dc2dff57326afb0e0e37ee",
-      "title": "Junior Software Developer (m/w/d) (Softwareentwickler/in)",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyODgtNDk2MzE4Njg3NS1TIDE?lang=en",
-      "location": "Germany",
-      "firstSeenAt": "2026-10-14T09:19:46.299Z"
-    },
-    {
-      "id": "88349299745c74fbd53b468067b03a89f0c663a7",
-      "title": "Junior Java Developer (m/w/d) (Softwareentwickler/in)",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyODgtNDk1NDY1OTQ3MC1TIDE?lang=en&utm_source=freehire.me",
-      "location": "Dresden, Germany",
-      "firstSeenAt": "2026-10-06T11:19:20.947Z"
     }
   ]
 }

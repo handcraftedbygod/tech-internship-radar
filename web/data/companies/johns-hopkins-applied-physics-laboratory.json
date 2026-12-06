@@ -2,21 +2,21 @@
   "slug": "johns-hopkins-applied-physics-laboratory",
   "name": "Johns Hopkins Applied Physics Laboratory",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-10-23T09:07:55.300Z",
-  "totalPostings": 13,
+  "totalPostings": 14,
   "avgPostingDurationDays": 10.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 13
+      "count": 14
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 11
+      "count": 12
     },
     {
       "id": "ai",
@@ -36,9 +36,16 @@
     0,
     3,
     8,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "295b21f106285c981d6ebffa6b5b3512c5fcaf45",
+      "title": "Distributed Tactical Awareness & Decision-Making Group Intern",
+      "url": "https://go.vansh.nyc/1SJ",
+      "location": "Laurel, MD",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "b6818642f0d2a1713ce72af8e022638d9bf94f4a",
       "title": "New Grad: Mission Modeling Analyst",
@@ -99,13 +106,6 @@
       "id": "b1194d9af0005508f6e6cc9f4269a0100d058037",
       "title": "AI & Data Science Intern, Analytic Capabilities",
       "url": "https://go.vansh.nyc/1xh",
-      "location": "United States",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "74c92a41083b739700f20cec7f81a1b9fe939d55",
-      "title": "Reverse Engineer Intern, Systems Exploitation",
-      "url": "https://go.vansh.nyc/1xg",
       "location": "United States",
       "firstSeenAt": "2026-11-13T11:54:08.620Z"
     }

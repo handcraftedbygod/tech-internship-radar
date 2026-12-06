@@ -2,21 +2,21 @@
   "slug": "gravitas-recruitment-group-global",
   "name": "Gravitas Recruitment Group (Global) Ltd",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-18T12:41:19.497Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 11,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "5ff728386f6985e9d7d7be8b1a0e4fd1bf44d9df",
+      "title": "Junior Software Engineer",
+      "url": "",
+      "location": "Kingston upon Hull, England Metropolitan Area",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "412ad9b5b665a355b3927b547a25de16996557ff",
       "title": "Junior Software Developer (C#.NET, SQL)",

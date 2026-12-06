@@ -2,14 +2,14 @@
   "slug": "titan-os",
   "name": "Titan OS",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-23T09:07:55.300Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 7.3,
   "topLocations": [
     {
       "hub": "Barcelona",
-      "count": 4
+      "count": 5
     },
     {
       "hub": "Other",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 5
+      "count": 6
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,16 @@
     0,
     1,
     4,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "6822abf677ebf954b9ee0c12945b6a5a3ab4089f",
+      "title": "Backend Developer Intern: Build APIs for a TV Platform",
+      "url": "",
+      "location": "Barcelona, Spain",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "368dea0124c721fa4e55d95d9415cb68fd85bf9f",
       "title": "Backend Developer Intern",

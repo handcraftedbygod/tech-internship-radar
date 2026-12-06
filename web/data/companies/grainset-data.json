@@ -2,14 +2,14 @@
   "slug": "grainset-data",
   "name": "Grainset Data",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-11-10T14:17:00.003Z",
-  "totalPostings": 11,
+  "totalPostings": 14,
   "avgPostingDurationDays": 7.6,
   "topLocations": [
     {
       "hub": "Munich",
-      "count": 4
+      "count": 6
     },
     {
       "hub": "Berlin",
@@ -21,19 +21,19 @@
     },
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 7
+      "count": 9
     },
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 4
+      "count": 5
     }
   ],
   "hiringMonths": [
@@ -48,9 +48,30 @@
     0,
     0,
     7,
-    4
+    7
   ],
   "recentPostings": [
+    {
+      "id": "925910f06601318867a13f41a90c07bafba2f975",
+      "title": "Junior SQL Developer",
+      "url": "https://www.adzuna.de/details/5990519333?utm_medium=api&utm_source=aa2b179f",
+      "location": "Hamburg-Altstadt, Hamburg",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
+    {
+      "id": "a5ea30ff7081504aa36b9b07799d6f4832b0ea7d",
+      "title": "Junior BI Developer",
+      "url": "https://www.adzuna.de/details/5990519490?utm_medium=api&utm_source=aa2b179f",
+      "location": "Altstadt-Lehel, München",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
+    {
+      "id": "37a040e79ba81a25df767a565ffae60c57cc85a2",
+      "title": "Junior Data Engineer",
+      "url": "https://www.adzuna.de/details/5991968160?utm_medium=api&utm_source=aa2b179f",
+      "location": "Altstadt-Lehel, München",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "fa05380ded3e5ce159caffd4b53325b806434878",
       "title": "Junior Database Developer",
@@ -99,27 +120,6 @@
       "url": "https://www.adzuna.de/details/5973563509?utm_medium=api&utm_source=freehire.me",
       "location": "Altstadt-Lehel, München",
       "firstSeenAt": "2026-11-21T12:08:56.322Z"
-    },
-    {
-      "id": "59752eb331235c8686b4a830145c6364116f1243",
-      "title": "Junior Data Warehouse Developer",
-      "url": "https://www.adzuna.de/details/5971099560?utm_medium=api&utm_source=freehire.me",
-      "location": "Altstadt, Düsseldorf",
-      "firstSeenAt": "2026-11-19T12:32:20.459Z"
-    },
-    {
-      "id": "271c8ec3e17b4f634d9f35dac6916e5934496060",
-      "title": "Junior SQL Developer",
-      "url": "https://www.adzuna.de/details/5969810232?utm_medium=api&utm_source=freehire.me",
-      "location": "Mitte, Berlin",
-      "firstSeenAt": "2026-11-18T12:41:19.497Z"
-    },
-    {
-      "id": "9da840a375cc909f4a89525bd56e4ee27e4115bd",
-      "title": "Junior Data Platform Engineer",
-      "url": "https://www.adzuna.de/details/5968617085?utm_medium=api&utm_source=freehire.me",
-      "location": "Altstadt-Lehel, München",
-      "firstSeenAt": "2026-11-17T12:49:11.259Z"
     }
   ]
 }

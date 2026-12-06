@@ -2,14 +2,14 @@
   "slug": "the-ninth-seat",
   "name": "The Ninth Seat",
   "tier": null,
-  "currentOpenings": 6,
+  "currentOpenings": 8,
   "firstTrackedAt": "2026-11-08T11:04:42.595Z",
-  "totalPostings": 12,
+  "totalPostings": 14,
   "avgPostingDurationDays": 7.8,
   "topLocations": [
     {
       "hub": "Munich",
-      "count": 4
+      "count": 5
     },
     {
       "hub": "Frankfurt",
@@ -21,14 +21,14 @@
     },
     {
       "hub": "Berlin",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 12
+      "count": 14
     }
   ],
   "hiringMonths": [
@@ -43,9 +43,23 @@
     0,
     0,
     6,
-    6
+    8
   ],
   "recentPostings": [
+    {
+      "id": "02d09c8be11ed698477702dea32b393840b40d73",
+      "title": "Junior Cloud Engineer",
+      "url": "https://www.adzuna.de/details/5990519176?utm_medium=api&utm_source=aa2b179f",
+      "location": "Wedding, Berlin",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
+    {
+      "id": "98c7da7de35c0cf5ed39bd23163bfddaf32505e9",
+      "title": "Junior Systems Engineer",
+      "url": "https://www.adzuna.de/details/5991968094?utm_medium=api&utm_source=aa2b179f",
+      "location": "Altstadt-Lehel, München",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "43ac8a6cb4137c4078ba5489bec750eeae57e287",
       "title": "Junior Network Engineer",
@@ -101,20 +115,6 @@
       "url": "https://www.adzuna.de/details/5977866257?utm_medium=api&utm_source=aa2b179f",
       "location": "Altstadt, Frankfurt am Main",
       "firstSeenAt": "2026-11-25T13:55:54.997Z"
-    },
-    {
-      "id": "4a0b81d81c6c5b5dc4f055d11def6891e3d9cbb8",
-      "title": "Junior Infrastructure Engineer",
-      "url": "https://www.adzuna.de/details/5977866348?utm_medium=api&utm_source=aa2b179f",
-      "location": "Altstadt, Frankfurt am Main",
-      "firstSeenAt": "2026-11-25T13:55:54.997Z"
-    },
-    {
-      "id": "5e3ac14c5fa0144b531c17f3a6ac528b3a6afdbb",
-      "title": "Junior Network Engineer",
-      "url": "https://www.adzuna.de/details/5968616968?utm_medium=api&utm_source=freehire.me",
-      "location": "Altstadt-Lehel, München",
-      "firstSeenAt": "2026-11-17T12:49:11.259Z"
     }
   ]
 }

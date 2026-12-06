@@ -1,22 +1,22 @@
 {
   "slug": "betway",
-  "name": "Betway",
+  "name": "Betway Group",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-19T13:17:09.570Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 12,
   "topLocations": [
     {
       "hub": "London",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     2,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "7bd17dd017316ab38b78d6c9a986199f1a37f84d",
+      "title": "Junior Data Scientist",
+      "url": "https://www.adzuna.co.uk/jobs/details/5990952810?utm_medium=api&utm_source=aa2b179f",
+      "location": "St Pancras, Central London",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "f125c8b77cddae234ded6c37493e77c8e8678de2",
       "title": "Junior Data Scientist",

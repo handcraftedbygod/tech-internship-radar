@@ -2,21 +2,21 @@
   "slug": "skuu",
   "name": "SKUU",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-22T09:11:21.738Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 4
+      "count": 5
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     2,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "21857f1847327eb86c5cf26e31c8a0e3f8de6cd4",
+      "title": "Data Engineering Internship Design the data layer behind 21.5 million product variants.",
+      "url": "",
+      "location": "Netherlands",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "bcec7e6cf24fa8bc348a0c1895e89effdc760a3a",
       "title": "Data Engineering Internship",

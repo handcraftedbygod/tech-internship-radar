@@ -2,13 +2,17 @@
   "slug": "horizon-trading-solutions",
   "name": "Horizon Trading Solutions",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-20T12:32:34.034Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 13.7,
   "topLocations": [
     {
       "hub": "Montreal",
+      "count": 1
+    },
+    {
+      "hub": "Paris",
       "count": 1
     }
   ],
@@ -16,6 +20,11 @@
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "biz",
+      "label": "Business",
       "count": 1
     }
   ],
@@ -31,9 +40,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "cd38e20fabcd34268917ab283ed9daf720e1aaa6",
+      "title": "Junior Legal - IT/Software & Contracts ( M/F) ",
+      "url": "",
+      "location": "Paris, Paris, France",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "f0b6834ba273a5bb1840b399587ec79ef1e3d8bf",
       "title": "Java Developer Intern",

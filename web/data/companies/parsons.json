@@ -2,26 +2,26 @@
   "slug": "parsons",
   "name": "Parsons",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-22T09:11:21.738Z",
-  "totalPostings": 5,
+  "totalPostings": 7,
   "avgPostingDurationDays": 10.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 5
+      "count": 7
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     },
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     },
     {
       "id": "hw",
@@ -41,9 +41,23 @@
     0,
     1,
     4,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "4c06b3852cb83db071d6a63a3bc5ca0f3ce3089f",
+      "title": "Computer Engineering Intern",
+      "url": "https://go.vansh.nyc/1Tn",
+      "location": "Remote, United States",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
+    {
+      "id": "962f03a54f27902867de3dbbe2f249e348cedcd4",
+      "title": "Data Science Intern",
+      "url": "https://go.vansh.nyc/1Tm",
+      "location": "Huntsville, AL",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "4ad203de2e40d368827459d041489c28c4c4fe15",
       "title": "Associate Software Engineer",

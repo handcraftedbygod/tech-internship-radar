@@ -2,25 +2,25 @@
   "slug": "monolithic-power-systems",
   "name": "Monolithic Power Systems",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-20T04:37:20.742Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 11.5,
   "topLocations": [
     {
-      "hub": "San Francisco",
+      "hub": "Barcelona",
       "count": 2
     },
     {
-      "hub": "Barcelona",
-      "count": 1
+      "hub": "San Francisco",
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,16 @@
     0,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "c18cf1a44b7cc6d5e6b6cf4b6189cbc1d4c7f7de",
+      "title": "Frontend & Full-Stack Software Engineer Intern - Barcelona",
+      "url": "",
+      "location": "Barcelona, Spain",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "e60d3849a2c47414e400a8e148be6eaf70693003",
       "title": "Applications Engineer Intern",

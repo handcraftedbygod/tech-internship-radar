@@ -2,21 +2,21 @@
   "slug": "taktile",
   "name": "Taktile",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-15T08:53:46.789Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 12,
   "topLocations": [
     {
       "hub": "Berlin",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     3,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "ab55d1e2d97dc1fa76bce4a5c1f76e8d2e04f1a5",
+      "title": "Software Engineer Internship for HPI Students",
+      "url": "https://www.arbeitnow.com/jobs/companies/taktile/software-engineer-internship-for-hpi-students-berlin-209918",
+      "location": "Berlin Office",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "541486fe3c0ea2c72bc185c66c61fa3d8ace1f4d",
       "title": "Software Engineer Internship for HPI Students",

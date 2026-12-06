@@ -2,10 +2,10 @@
   "slug": "salesforce",
   "name": "Salesforce",
   "tier": "notable",
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-07-31T06:42:23.386Z",
-  "totalPostings": 44,
-  "avgPostingDurationDays": 17.7,
+  "totalPostings": 45,
+  "avgPostingDurationDays": 15.6,
   "topLocations": [
     {
       "hub": "Dublin",
@@ -13,7 +13,7 @@
     },
     {
       "hub": "San Francisco",
-      "count": 11
+      "count": 12
     },
     {
       "hub": "New York",
@@ -30,13 +30,13 @@
   ],
   "topDisciplines": [
     {
-      "id": "biz",
-      "label": "Business",
-      "count": 20
-    },
-    {
       "id": "swe",
       "label": "Software",
+      "count": 21
+    },
+    {
+      "id": "biz",
+      "label": "Business",
       "count": 20
     },
     {
@@ -57,9 +57,16 @@
     6,
     25,
     8,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "047eadaf7f3564f4e3200e1b197fbcaa50f7a6c8",
+      "title": "Summer 2027 Intern - Product Solutions & Strategy: Financial Services",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Solutions---Strategy--Financial-Services_JR369852-1",
+      "location": "California - San Francisco",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "5ccfb28de960a67555f143f0af142f2e70075f10",
       "title": "Solution Engineer Intern France - February 2027",
@@ -122,13 +129,6 @@
       "url": "https://go.vansh.nyc/10J",
       "location": "San Francisco, CA, Seattle, WA",
       "firstSeenAt": "2026-10-31T10:12:38.255Z"
-    },
-    {
-      "id": "61f1d690ed1ad17085ac58a2c1d3f06edbcf3491",
-      "title": "Summer 2027 Intern - Pro Serve Strategy & Change Management",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/Summer-2027-Intern---Pro-Serve-Strategy---Change-Management_JR366222-2",
-      "location": "Illinois - Chicago",
-      "firstSeenAt": "2026-10-29T10:44:48.298Z"
     }
   ]
 }

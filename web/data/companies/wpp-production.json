@@ -2,21 +2,21 @@
   "slug": "wpp-production",
   "name": "WPP Production",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-28T15:57:00.356Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 27.8,
   "topLocations": [
     {
       "hub": "Madrid",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     1,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "168ecaf6e82457c7f95120ab179a4116d62f462c",
+      "title": "Trainee Frontend Developer - €300 A Month - Part Time - No Experience Required",
+      "url": "",
+      "location": "Madrid, Spain",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "d945a659e17c60df6f1b81b03c40fe027f7a4080",
       "title": "Trainee Frontend Developer",

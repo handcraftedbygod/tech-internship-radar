@@ -1,14 +1,18 @@
 {
   "slug": "kseye",
-  "name": "KSEYE Group",
+  "name": "KSEYE",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-21T12:08:56.322Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 11.6,
   "topLocations": [
     {
       "hub": "Other",
+      "count": 1
+    },
+    {
+      "hub": "London",
       "count": 1
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "1b692666595af591bee6f75409897980e239adc1",
+      "title": "Junior Software Developer",
+      "url": "",
+      "location": "London NW6 4RR",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "4921dfc9512503c264b931509cfbc12373f68056",
       "title": "Junior Software Developer",

@@ -2,9 +2,9 @@
   "slug": "waymo",
   "name": "Waymo",
   "tier": null,
-  "currentOpenings": 5,
+  "currentOpenings": 6,
   "firstTrackedAt": "2026-09-02T08:26:00.692Z",
-  "totalPostings": 37,
+  "totalPostings": 38,
   "avgPostingDurationDays": 19.7,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "London",
-      "count": 8
+      "count": 9
     },
     {
       "hub": "San Francisco",
@@ -28,7 +28,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 28
+      "count": 29
     },
     {
       "id": "swe",
@@ -48,9 +48,16 @@
     7,
     23,
     7,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "5af35c0830872904eac05b9e4b207589bd2e7d20",
+      "title": "2027 Summer Intern, PhD, Machine Learning, Simulation Realism",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/waymo/2027-summer-intern-phd-machine-learning-simulation-realism-london-178841",
+      "location": "London",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "a32780027a5c7f1ce9c4e653ac9ca1e63ae8b0f1",
       "title": "2027 Summer Intern, PhD, Machine Learning - Simulation & Closed-Loop Training",
@@ -111,13 +118,6 @@
       "id": "412e02189b7976b806797eeb9e9658a9fd6d7e09",
       "title": " 2027 Summer Intern, MS/PhD, Machine Learning, Simulator Evaluation",
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8202801",
-      "location": "Mountain View, CA",
-      "firstSeenAt": "2026-10-15T08:53:46.789Z"
-    },
-    {
-      "id": "d604ce7403450ad73d7b7950fe072c3d88c801af",
-      "title": "2027 Summer Intern, PhD, Machine Learning, Computer Vision",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8202025",
       "location": "Mountain View, CA",
       "firstSeenAt": "2026-10-15T08:53:46.789Z"
     }

@@ -2,14 +2,14 @@
   "slug": "nvidia",
   "name": "NVIDIA",
   "tier": "elite",
-  "currentOpenings": 14,
+  "currentOpenings": 13,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 68,
-  "avgPostingDurationDays": 11.7,
+  "totalPostings": 69,
+  "avgPostingDurationDays": 11.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 52
+      "count": 53
     },
     {
       "hub": "Munich",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 43
+      "count": 44
     },
     {
       "id": "ai",
@@ -67,9 +67,16 @@
     0,
     38,
     20,
-    8
+    9
   ],
   "recentPostings": [
+    {
+      "id": "42b08dae5202740703630647061407bf59757844",
+      "title": "New Grad 2027: Developer Technology Engineer, Compute Compression and Data Processing (Master's)",
+      "url": "https://go.vansh.nyc/1Sd",
+      "location": "Santa Clara, CA",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "15d0b300f11d6d7de5a0d80164c9ed567219e77f",
       "title": "Developer Technology Intern, AI SoC Performance - 2027",
@@ -130,13 +137,6 @@
       "id": "4eecbff0ff7417639bf24a760d3df823ef35de68",
       "title": "Developer Technology Intern",
       "url": "https://go.vansh.nyc/1LH",
-      "location": "Santa Clara, CA, Canada, United States",
-      "firstSeenAt": "2026-11-28T12:46:08.980Z"
-    },
-    {
-      "id": "d1a189abad024757c95cd75e74276f4e887f1870",
-      "title": "Software Engineer Intern, Simulation Technology",
-      "url": "https://go.vansh.nyc/1LG",
       "location": "Santa Clara, CA, Canada, United States",
       "firstSeenAt": "2026-11-28T12:46:08.980Z"
     }

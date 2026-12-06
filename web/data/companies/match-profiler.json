@@ -2,21 +2,21 @@
   "slug": "match-profiler",
   "name": "Match Profiler",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-10T14:17:00.003Z",
-  "totalPostings": 3,
+  "totalPostings": 5,
   "avgPostingDurationDays": 7.7,
   "topLocations": [
     {
       "hub": "Lisbon",
-      "count": 3
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 5
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,23 @@
     0,
     0,
     3,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "c42b63f4e3495fb26f22701ca2d1323080468ada",
+      "title": "Junior React Python Developer (m/f) - Híbrido (Lisboa)",
+      "url": "",
+      "location": "Lisboa",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
+    {
+      "id": "528e90693dc1b175878ff9565f06297c0b11fb92",
+      "title": "Junior Outsystems Developer (m/f) - Híbrido (Lisboa)",
+      "url": "",
+      "location": "Lisboa",
+      "firstSeenAt": "2026-12-06T12:58:45.089Z"
+    },
     {
       "id": "a81c436e748b1d2112f69eee46d0540bcb94454b",
       "title": "Junior Cybersecurity Engineer",
