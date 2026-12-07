@@ -2,21 +2,21 @@
   "slug": "swisscom-schweiz",
   "name": "Swisscom (Schweiz) AG",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-24T21:11:48.426Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 13.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "3ea31680e792c94fc5934771dd348ec3cd060971",
+      "title": "Junior Security Automation & DevOps Engineer — Flexible Work",
+      "url": "",
+      "location": "Switzerland",
+      "firstSeenAt": "2026-12-07T14:45:46.268Z"
+    },
     {
       "id": "e629d72aeff7567af62b02ecf86b9d8b249742d1",
       "title": "Junior DevOps Engineer: Cloud Automation with M365",

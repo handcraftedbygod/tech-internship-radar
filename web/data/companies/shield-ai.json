@@ -2,14 +2,14 @@
   "slug": "shield-ai",
   "name": "Shield AI",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-22T09:11:21.738Z",
-  "totalPostings": 13,
+  "totalPostings": 14,
   "avgPostingDurationDays": 10.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 12
+      "count": 13
     },
     {
       "hub": "Seattle",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 11
+      "count": 12
     },
     {
       "id": "ai",
@@ -45,9 +45,16 @@
     0,
     4,
     9,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "6bdfb937f0f42fcb928a95f505000139a3c52f8e",
+      "title": "New Grad 2027: Engineer I, Software Integration",
+      "url": "https://go.vansh.nyc/1TQ",
+      "location": "Arlington, VA",
+      "firstSeenAt": "2026-12-07T14:45:46.268Z"
+    },
     {
       "id": "fc4dc0490fd2254e19362883aaa19b0d23eb76fb",
       "title": "New Grad 2027: Engineer II, Software - Ground Control Station - Full Stack",
@@ -110,13 +117,6 @@
       "url": "https://go.vansh.nyc/1bm",
       "location": "Dallas, TX",
       "firstSeenAt": "2026-11-03T11:39:05.497Z"
-    },
-    {
-      "id": "a1f771e332f25466efb558cdb9eeb0b771bf0904",
-      "title": "New Grad: Engineer I, Software Test and Automation",
-      "url": "https://go.vansh.nyc/XO",
-      "location": "Washington, DC, San Diego, CA, Dallas, TX",
-      "firstSeenAt": "2026-10-29T10:44:48.298Z"
     }
   ]
 }

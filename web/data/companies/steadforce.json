@@ -2,21 +2,25 @@
   "slug": "steadforce",
   "name": "Steadforce",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-22T04:33:07.684Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 10.1,
   "topLocations": [
     {
       "hub": "Other",
       "count": 2
+    },
+    {
+      "hub": "Munich",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "f7503bdb232a36770a9014d8e0d03a143daac08d",
+      "title": "Junior Software Engineer Schwerpunkt Projektmanagement (m/w/d)",
+      "url": "",
+      "location": "80686 München",
+      "firstSeenAt": "2026-12-07T14:45:46.268Z"
+    },
     {
       "id": "b6f3d923fca36e5f2d3f72ee333e24ba2b01e2f3",
       "title": "Junior Software Engineer Schwerpunkt Projektmanagement (m/w/d) (Softwareentwickler/in)",

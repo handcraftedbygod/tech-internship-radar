@@ -2,9 +2,9 @@
   "slug": "squarepoint-capital",
   "name": "Squarepoint Capital",
   "tier": "trading",
-  "currentOpenings": 4,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 21,
+  "totalPostings": 22,
   "avgPostingDurationDays": 45,
   "topLocations": [
     {
@@ -18,13 +18,17 @@
     {
       "hub": "Warsaw",
       "count": 1
+    },
+    {
+      "hub": "Montreal",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 18
+      "count": 19
     },
     {
       "id": "quant",
@@ -44,9 +48,16 @@
     0,
     1,
     8,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "7a367c29080fecdcf46a0fc6c8e44ce70e405ef1",
+      "title": "Software Developer Intern",
+      "url": "https://go.vansh.nyc/1Tw",
+      "location": "Montreal, Canada",
+      "firstSeenAt": "2026-12-07T14:45:46.268Z"
+    },
     {
       "id": "224340a00e6fa671b7208b7c65edbca3413c884f",
       "title": "Junior Software Engineer, KDB+/Q - Trading Data & Infra",
@@ -108,13 +119,6 @@
       "title": "Junior Quant Developer",
       "url": "https://www.squarepoint-capital.com/open-opportunities?id=6034466&gh_jid=6034466&utm_source=freehire.me",
       "location": "London, Montreal, Singapore",
-      "firstSeenAt": "2026-11-01T11:04:08.160Z"
-    },
-    {
-      "id": "0ebe2aa2a3030d3d07d428cb816241bb4c5a5e72",
-      "title": "Junior SRE",
-      "url": "https://www.squarepoint-capital.com/open-opportunities?id=6380892&gh_jid=6380892&utm_source=freehire.me",
-      "location": "New York, London, Singapore",
       "firstSeenAt": "2026-11-01T11:04:08.160Z"
     }
   ]

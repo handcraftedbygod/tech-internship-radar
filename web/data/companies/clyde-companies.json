@@ -2,14 +2,14 @@
   "slug": "clyde-companies",
   "name": "Clyde Companies",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-13T11:54:08.620Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 13.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "swe",
       "label": "Software",
       "count": 3
+    },
+    {
+      "id": "biz",
+      "label": "Business",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     0,
     0,
     3,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "606896fef867bcc6c6af9e71bcfdd21f4ec20447",
+      "title": "Enterprise Business Solutions Intern",
+      "url": "https://go.vansh.nyc/1TM",
+      "location": "Lindon, UT",
+      "firstSeenAt": "2026-12-07T14:45:46.268Z"
+    },
     {
       "id": "b3bd08fb46f22887de84261075bda8af67163fe2",
       "title": "Cyber Security Intern",

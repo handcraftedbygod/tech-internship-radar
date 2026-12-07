@@ -2,14 +2,14 @@
   "slug": "kla",
   "name": "KLA",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 27,
+  "totalPostings": 28,
   "avgPostingDurationDays": 10.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 26
+      "count": 27
     },
     {
       "hub": "Austin",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 20
+      "count": 21
     },
     {
       "id": "ai",
@@ -55,9 +55,16 @@
     0,
     15,
     11,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "85e00cd2569db7b95ced666762777947b9bf7f8a",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1TH",
+      "location": "Milpitas, CA",
+      "firstSeenAt": "2026-12-07T14:45:46.268Z"
+    },
     {
       "id": "8a442632eca8da29fe2639b95d5e81afe919694a",
       "title": "Engineering AI Analytics for Robotics Intern",
@@ -119,13 +126,6 @@
       "title": "Software Engineer Intern",
       "url": "https://go.vansh.nyc/1b9",
       "location": "Austin, TX",
-      "firstSeenAt": "2026-11-03T11:39:05.497Z"
-    },
-    {
-      "id": "4625fa26118b83275d6d429a80f34c504161dc0f",
-      "title": "Software Engineer Intern",
-      "url": "https://go.vansh.nyc/19L",
-      "location": "Totowa, NJ",
       "firstSeenAt": "2026-11-03T11:39:05.497Z"
     }
   ]

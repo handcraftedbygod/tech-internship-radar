@@ -2,14 +2,14 @@
   "slug": "check24",
   "name": "Check24",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-08-02T06:33:18.541Z",
-  "totalPostings": 25,
+  "totalPostings": 26,
   "avgPostingDurationDays": 11.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 12
+      "count": 13
     },
     {
       "hub": "Munich",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 23
+      "count": 24
     },
     {
       "id": "ai",
@@ -52,9 +52,16 @@
     8,
     0,
     2,
-    4
+    5
   ],
   "recentPostings": [
+    {
+      "id": "94d02e349e0ea9293285fab689ae0847a6a8a91d",
+      "title": "(Junior) Software Developer (m/w/d) Go / Golang – Mietwagen International",
+      "url": "https://www.adzuna.de/land/ad/5992138140?se=3OzzZdTx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=aa2b179f&v=8BABCF34930F825226CF0ADD0D4224DC0E615BA9",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-07T14:45:46.268Z"
+    },
     {
       "id": "f5a357e4fb6cb47b9cfa9556af4b3683adf80e5b",
       "title": "(Junior) PHP Fullstack Entwickler (m/w/d) Mietwagen International",
@@ -117,13 +124,6 @@
       "url": "https://www.adzuna.de/land/ad/5889688539?se=0ED2csCz8RGW4u_fCws9RQ&utm_medium=api&utm_source=freehire.me&v=552149F1F22ED768950AAD1CDB0D5097797F155C",
       "location": "Frankfurt am Main, Hessen",
       "firstSeenAt": "2026-09-20T09:06:52.490Z"
-    },
-    {
-      "id": "68a6cbe1192bb3e7a89a1b9b28971b45af10b422",
-      "title": "Junior Software Engineer (m/w/d) Greenfield, InsurTech",
-      "url": "https://www.adzuna.de/land/ad/5879376848?se=gDtoXtyt8RG674nn_gfysw&utm_medium=api&utm_source=freehire.me&v=2AF6C2A794F7D98B84800731FBD84F3C2493D2AB",
-      "location": "Hamburg, Deutschland",
-      "firstSeenAt": "2026-09-14T09:36:22.352Z"
     }
   ]
 }

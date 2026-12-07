@@ -2,14 +2,14 @@
   "slug": "mercedes-benz",
   "name": "Mercedes-Benz Group AG",
   "tier": null,
-  "currentOpenings": 6,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 67,
+  "totalPostings": 68,
   "avgPostingDurationDays": 12.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 54
+      "count": 55
     },
     {
       "hub": "Stuttgart",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 34
+      "count": 35
     },
     {
       "id": "ai",
@@ -57,9 +57,16 @@
     10,
     14,
     22,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "8ed4bf3faaf994b138916488bf5aba357ff0fedc",
+      "title": "Praktikant*in Software-Projektmanagement, Datenanalyse & Automatisierung im elektrifizierten Antriebsstrang",
+      "url": "",
+      "location": "Sindelfingen, Germany",
+      "firstSeenAt": "2026-12-07T14:45:46.268Z"
+    },
     {
       "id": "18716789c05c1cb1908d20b73771fee1ac3e241b",
       "title": "Praktikant*in Charging, Software-Updates und Testing an zukünftigen Elektrofahrzeugen",
@@ -121,13 +128,6 @@
       "title": "Praktikant*in Data Analytics & Dashboard Management – MO360 Cloud Platform",
       "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1655502-1-S",
       "location": "Böblingen",
-      "firstSeenAt": "2026-11-20T12:32:34.034Z"
-    },
-    {
-      "id": "85db8810228c2f8ef28f8e38e5b8caf1060ee7dd",
-      "title": "Intern AI-Assisted Software Engineering for Automotive UX/UI",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1655532-1-S",
-      "location": "Sindelfingen",
       "firstSeenAt": "2026-11-20T12:32:34.034Z"
     }
   ]
