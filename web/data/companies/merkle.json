@@ -2,21 +2,21 @@
   "slug": "merkle",
   "name": "Merkle",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-13T05:41:36.924Z",
-  "totalPostings": 11,
+  "totalPostings": 12,
   "avgPostingDurationDays": 10.2,
   "topLocations": [
     {
       "hub": "Barcelona",
-      "count": 11
+      "count": 12
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 11
+      "count": 12
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     5,
     2,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "4ff5ffc18e2bc1e2bcff3936556dc6a9a654d44a",
+      "title": "Junior Java Backend Developer | Hybrid in Barcelona",
+      "url": "",
+      "location": "Barcelona, Spain",
+      "firstSeenAt": "2026-12-07T14:45:46.268Z"
+    },
     {
       "id": "3f98f5190fbb5298f148fb9120512735c885421f",
       "title": "Junior Java Developer",
@@ -96,13 +103,6 @@
       "url": "https://es.whatjobs.com/pub_api__cpl__341184189__7107?geoID=5046&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
       "location": "Barcelona, Spain",
       "firstSeenAt": "2026-09-02T08:26:00.692Z"
-    },
-    {
-      "id": "c1fb2c99f563d18110892f3087e733c519c32433",
-      "title": "Junior Java Developer",
-      "url": "https://es.whatjobs.com/pub_api__cpl__342358191__7107?geoID=5046&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
-      "location": "Barcelona, Spain",
-      "firstSeenAt": "2026-08-16T04:35:44.674Z"
     }
   ]
 }

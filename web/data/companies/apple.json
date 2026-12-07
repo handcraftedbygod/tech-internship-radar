@@ -2,9 +2,9 @@
   "slug": "apple",
   "name": "Apple",
   "tier": "elite",
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-09-18T08:48:05.182Z",
-  "totalPostings": 37,
+  "totalPostings": 38,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
@@ -12,11 +12,11 @@
       "count": 13
     },
     {
-      "hub": "Munich",
-      "count": 7
+      "hub": "London",
+      "count": 8
     },
     {
-      "hub": "London",
+      "hub": "Munich",
       "count": 7
     },
     {
@@ -37,7 +37,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 12
+      "count": 13
     },
     {
       "id": "design",
@@ -57,9 +57,16 @@
     2,
     21,
     13,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "bb885b9495cd0460f94a323bc464a35de8123f58",
+      "title": "Internship - Applied Machine Learning - Developer Publications Intelligence",
+      "url": "",
+      "location": "London",
+      "firstSeenAt": "2026-12-07T14:45:46.268Z"
+    },
     {
       "id": "a8ee66b0bb8166bbaf300a467b89abc684d9f3c6",
       "title": "iOS Software Engineering Intern, Wallet & Apple Pay - London, UK",
@@ -122,13 +129,6 @@
       "url": "https://jobs.apple.com/en-us/details/200694490/internship-pro-apps-machine-learning-ecosystem-engineer?utm_source=freehire.me",
       "location": "London",
       "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "d9c3d9f4d01e12f2e81eb226cd92178d09c9920f",
-      "title": "Virtualisation Software Engineering Internship, CoreOS",
-      "url": "https://jobs.apple.com/en-us/details/200694316/virtualisation-software-engineering-internship-coreos?utm_source=freehire.me",
-      "location": "London",
-      "firstSeenAt": "2026-11-11T16:23:27.197Z"
     }
   ]
 }

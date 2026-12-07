@@ -2,21 +2,21 @@
   "slug": "ncr-voyix",
   "name": "NCR Voyix",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-03T09:43:01.413Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "c0229e92b64def8652a5f5574d26dd8d0e7edbca",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1TP",
+      "location": "Atlanta, GA",
+      "firstSeenAt": "2026-12-07T14:45:46.268Z"
+    },
     {
       "id": "f400a733309edc9a9bfad9b4cdac1db4d4b89324",
       "title": "Junior DevOps Engineer",

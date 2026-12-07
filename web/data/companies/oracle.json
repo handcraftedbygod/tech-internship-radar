@@ -2,21 +2,21 @@
   "slug": "oracle",
   "name": "Oracle",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-14T11:15:38.078Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "f1e28b486b9869fd61d2ad8362c5eddd935807e8",
+      "title": "Site Reliability Engineer 1",
+      "url": "https://go.vansh.nyc/1TG",
+      "location": "Nashville, TN",
+      "firstSeenAt": "2026-12-07T14:45:46.268Z"
+    },
     {
       "id": "89078c13755fcc32943513306f0e19d52d09f6b4",
       "title": "New Grad 2027: Site Reliability Engineer, OCI",

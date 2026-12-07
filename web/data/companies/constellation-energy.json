@@ -2,20 +2,25 @@
   "slug": "constellation-energy",
   "name": "Constellation Energy",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-05T12:11:49.862Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 14,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "0804df81f7f41c4616205c7e9df0375c578b8354",
+      "title": "AI Analyst Co-op",
+      "url": "https://go.vansh.nyc/1TS",
+      "location": "Baltimore, MD",
+      "firstSeenAt": "2026-12-07T14:45:46.268Z"
+    },
     {
       "id": "5640be06ea2ac722d4980ea4bd071979e6dd98bc",
       "title": "Renewable Energy Intern",

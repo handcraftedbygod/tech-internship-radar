@@ -2,14 +2,14 @@
   "slug": "capital-blue-cross",
   "name": "Capital Blue Cross",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-11-27T13:32:33.915Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
@@ -19,13 +19,13 @@
       "count": 2
     },
     {
-      "id": "biz",
-      "label": "Business",
-      "count": 1
-    },
-    {
       "id": "swe",
       "label": "Software",
+      "count": 2
+    },
+    {
+      "id": "biz",
+      "label": "Business",
       "count": 1
     }
   ],
@@ -41,9 +41,16 @@
     0,
     0,
     4,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "ba32374ce1322b32541d68ff6910ae3fcc641874",
+      "title": "AI-Assisted Development Intern",
+      "url": "https://go.vansh.nyc/1Tx",
+      "location": "Harrisburg, PA",
+      "firstSeenAt": "2026-12-07T14:45:46.268Z"
+    },
     {
       "id": "74ec79acd7cfeffe61e342f59df60ea44916d150",
       "title": "Cybersecurity Intern",

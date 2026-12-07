@@ -2,14 +2,14 @@
   "slug": "miratech",
   "name": "Miratech",
   "tier": null,
-  "currentOpenings": 9,
+  "currentOpenings": 8,
   "firstTrackedAt": "2026-09-08T08:38:59.782Z",
-  "totalPostings": 11,
-  "avgPostingDurationDays": 10.3,
+  "totalPostings": 13,
+  "avgPostingDurationDays": 9.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 5
+      "count": 7
     },
     {
       "hub": "Warsaw",
@@ -28,7 +28,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 11
+      "count": 13
     }
   ],
   "hiringMonths": [
@@ -43,9 +43,23 @@
     1,
     0,
     5,
-    5
+    7
   ],
   "recentPostings": [
+    {
+      "id": "7e1e4e86aeb4293490e9af5b942dd5e3e39cf7c4",
+      "title": "Junior Data Engineer (Azure Databricks)",
+      "url": "",
+      "location": "Poland, pl",
+      "firstSeenAt": "2026-12-07T14:45:46.268Z"
+    },
+    {
+      "id": "f9adbd00cbeeffb5e324185e5e04d3af77bcd2a2",
+      "title": "Remote Cloud Data Engineer Trainee – Azure & Databricks",
+      "url": "",
+      "location": "Spain",
+      "firstSeenAt": "2026-12-07T14:45:46.268Z"
+    },
     {
       "id": "d719f82918079cfb48a8babb6f6d76d98cb55d66",
       "title": "Data Engineer Trainee",
@@ -101,20 +115,6 @@
       "url": "",
       "location": "Madrid, Spain",
       "firstSeenAt": "2026-11-28T12:46:08.980Z"
-    },
-    {
-      "id": "db348c95e3d6b4cae1c03bfce5c0ad07ec172113",
-      "title": "Remote Data Engineer Trainee: Cloud & Lakehouse Path",
-      "url": "",
-      "location": "Wrocław, Poland",
-      "firstSeenAt": "2026-11-28T12:46:08.980Z"
-    },
-    {
-      "id": "66cbc36d5d974c26840f4422b33953dee6103b0f",
-      "title": "Data Engineer Trainee",
-      "url": "",
-      "location": "València, Valencian Community",
-      "firstSeenAt": "2026-11-25T13:55:54.997Z"
     }
   ]
 }

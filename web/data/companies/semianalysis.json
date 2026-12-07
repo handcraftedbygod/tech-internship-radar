@@ -2,13 +2,17 @@
   "slug": "semianalysis",
   "name": "SemiAnalysis",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-11T16:23:27.197Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12.9,
   "topLocations": [
     {
       "hub": "Chicago",
+      "count": 1
+    },
+    {
+      "hub": "San Francisco",
       "count": 1
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "9724e9f33fe61bb63127185dbc9747ee5ee8dc06",
+      "title": "AI Tokenomics Intern",
+      "url": "https://go.vansh.nyc/1TB",
+      "location": "San Francisco, CA",
+      "firstSeenAt": "2026-12-07T14:45:46.268Z"
+    },
     {
       "id": "457ca43a7adc0b70a5eacc91693f1c7c0e0c6a5b",
       "title": "Data Engineer Intern",

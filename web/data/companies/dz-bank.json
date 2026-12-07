@@ -2,13 +2,17 @@
   "slug": "dz-bank",
   "name": "DZ BANK AG",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-06T12:58:45.089Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
+      "count": 1
+    },
+    {
+      "hub": "Frankfurt",
       "count": 1
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "75d3b3becc78d4a6d22aa15778f1404ff8d23faa",
+      "title": "Junior Data Analyst - Datenqualität & KI im Risikocontrolling m/w/d",
+      "url": "",
+      "location": "Frankfurt am Main, Hessen",
+      "firstSeenAt": "2026-12-07T14:45:46.268Z"
+    },
     {
       "id": "9c996b95c7c927cbc8bc9dfe2a17cb558248f5ad",
       "title": "Junior Data Analyst - Datenqualität & KI im Risikocontrolling m/w/d (Betriebswirt/in (Hochschule) - Bank und Finanzdienstleistungen)",

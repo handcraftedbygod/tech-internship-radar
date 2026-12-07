@@ -2,14 +2,14 @@
   "slug": "microsoft",
   "name": "Microsoft",
   "tier": "elite",
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-05T06:26:39.961Z",
-  "totalPostings": 26,
+  "totalPostings": 27,
   "avgPostingDurationDays": 11.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 24
+      "count": 25
     },
     {
       "hub": "Dublin",
@@ -24,7 +24,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 17
+      "count": 18
     },
     {
       "id": "ai",
@@ -59,9 +59,16 @@
     0,
     10,
     13,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "41682e072b840b97b4d6c3fc3ddc1da21160f61e",
+      "title": "New Grad 2027: Software Engineering, CoreAI",
+      "url": "https://go.vansh.nyc/1TU",
+      "location": "Remote",
+      "firstSeenAt": "2026-12-07T14:45:46.268Z"
+    },
     {
       "id": "f8f030535187c8db835a10815af4ea73190982e1",
       "title": "UX Engineer Intern",
@@ -124,13 +131,6 @@
       "url": "https://go.vansh.nyc/1wj",
       "location": "Redmond, WA",
       "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "1d7eae61ec9d21fcbaf4d470b70f1eab21a8ade0",
-      "title": "Software Engineering INTERN",
-      "url": "https://apply.careers.microsoft.com/careers/job/1970393557044053?utm_source=freehire.me",
-      "location": "Finland, Satakunta, Tampere",
-      "firstSeenAt": "2026-11-11T16:23:27.197Z"
     }
   ]
 }

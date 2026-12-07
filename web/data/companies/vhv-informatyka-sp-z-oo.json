@@ -2,21 +2,21 @@
   "slug": "vhv-informatyka-sp-z-oo",
   "name": "VHV Informatyka Sp. z o.o.",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-03T09:43:01.413Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 13.4,
   "topLocations": [
     {
       "hub": "Warsaw",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     2,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "a1ccf32533fc7023395007543ab341cb8925ee6a",
+      "title": "Junior Java Backend Developer",
+      "url": "",
+      "location": "Warszawa, Poland",
+      "firstSeenAt": "2026-12-07T14:45:46.268Z"
+    },
     {
       "id": "6af8f72f1722cfa90b3904ce4d9233053ee37fcd",
       "title": "Junior Java Backend Developer @ VHV Informatyka Sp. z o.o.",
