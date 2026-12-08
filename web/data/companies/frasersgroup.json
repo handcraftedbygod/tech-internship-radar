@@ -2,21 +2,21 @@
   "slug": "frasersgroup",
   "name": "frasersgroup",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-14T11:15:38.078Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 11.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "b19a236bd8450b18ab6271b22252a592422cea91",
+      "title": "Junior Data Analyst",
+      "url": "",
+      "location": "Shirebrook, England, gb",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "4bcd3e27b54ee61d1a76312a982d8a0b02f39ab6",
       "title": "Trainee Data Analyst - Elevation Programme",

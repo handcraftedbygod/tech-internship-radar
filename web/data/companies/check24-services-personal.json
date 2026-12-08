@@ -2,14 +2,14 @@
   "slug": "check24-services-personal",
   "name": "CHECK24 Services Personal GmbH",
   "tier": null,
-  "currentOpenings": 5,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-08-23T04:36:48.924Z",
-  "totalPostings": 33,
+  "totalPostings": 35,
   "avgPostingDurationDays": 15.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 23
+      "count": 25
     },
     {
       "hub": "Munich",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 22
+      "count": 24
     },
     {
       "id": "ai",
@@ -53,9 +53,23 @@
     17,
     2,
     9,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "8556f8bb717d2b79c0e0d5d0a34233b5c85404c6",
+      "title": "Werkstudent (m/w/d) Fullstack Entwicklung Mietwagen",
+      "url": "",
+      "location": "Augsburg, Bayern, BAYERN, DEUTSCHLAND",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
+    {
+      "id": "112f849f14c322db77730f42783abad5823d1c6f",
+      "title": "Werkstudent (m/w/d) Fullstack Entwicklung Mietwagen",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20208-c59500b0a4c2ce223fc-S",
+      "location": "Augsburg, Bayern",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "ab0fa19741f1d9a72a0855499f20d14bbe1b7afc",
       "title": "(Junior) Fullstack Developer (m/f/d) Umweltbonus (Fullstack-Entwickler/in)",
@@ -111,20 +125,6 @@
       "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20208-34848b83fcdf49c3999-S?utm_source=freehire.me",
       "location": "Augsburg, Bayern, BAYERN, DEUTSCHLAND",
       "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "b3292e570cd6bfa414562b9769d3e10b34df9efe",
-      "title": "(Junior) Fullstack Developer (m/f/d) Umweltbonus",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20208-b4bf2068074b4066b3c-S?utm_source=freehire.me",
-      "location": "München, BAYERN, DEUTSCHLAND",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "f8fccd7d4673544e2229e7120f1f49f9acfd2502",
-      "title": "(Junior) Full Stack Developer (m/w/d) Individualreisen (Fullstack-Entwickler/in)",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MjAyMDgtZjQwOWIxNGJmNjkxNDE2YjlhYy1TIDE?lang=en",
-      "location": "Germany",
-      "firstSeenAt": "2026-10-06T11:19:20.947Z"
     }
   ]
 }

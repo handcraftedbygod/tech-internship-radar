@@ -2,21 +2,21 @@
   "slug": "rewe-digital",
   "name": "REWE digital GmbH",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 11.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 5
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     1,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "f4297eabd47aa0be013af67a201a2208e67cd484",
+      "title": "Werkstudent Fullstack Software Developer (m/w/d)",
+      "url": "https://www.adzuna.de/details/5993618098?utm_medium=api&utm_source=aa2b179f",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "5cbaa52438cfabed1d6952b142c41099c18dcec5",
       "title": "Werkstudent Fullstack Software Developer (m/w/d)",

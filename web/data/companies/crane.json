@@ -2,25 +2,25 @@
   "slug": "crane",
   "name": "Crane Co.",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-12-01T22:17:19.392Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
-      "id": "ai",
-      "label": "Data / AI",
-      "count": 1
-    },
-    {
       "id": "swe",
       "label": "Software",
+      "count": 2
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -36,9 +36,16 @@
     0,
     0,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "acaf3e8c15d6923841b8a6b47f90689db8a3be71",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1Ux",
+      "location": "Saddle Brook, NJ",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "41887de59d183078a71c3cc3655585d9c8ab341b",
       "title": "Software Engineer Intern",

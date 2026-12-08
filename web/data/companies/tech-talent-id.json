@@ -4,8 +4,8 @@
   "tier": null,
   "currentOpenings": 2,
   "firstTrackedAt": "2026-11-24T14:35:41.877Z",
-  "totalPostings": 3,
-  "avgPostingDurationDays": 9.6,
+  "totalPostings": 4,
+  "avgPostingDurationDays": 11.3,
   "topLocations": [
     {
       "hub": "London",
@@ -13,14 +13,14 @@
     },
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,16 @@
     0,
     0,
     2,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "1fb12a18a53e5f43e01ecf3204bf7814b70c7af8",
+      "title": "We’re Hiring: Junior Full-Stack Developer - Vue.js, CSS, SaSS - hybrid",
+      "url": "",
+      "location": "Glasgow, United Kingdom",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "d9ab5ea28ff5d836fe4c2a2bb3b7b351c81d14ca",
       "title": "Junior Full-Stack Developer - Vue.js, CSS, SaSS - hybrid",

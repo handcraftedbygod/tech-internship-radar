@@ -2,13 +2,17 @@
   "slug": "lanteris-space",
   "name": "Lanteris Space",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-13T11:54:08.620Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
       "hub": "Other",
+      "count": 1
+    },
+    {
+      "hub": "San Francisco",
       "count": 1
     }
   ],
@@ -16,6 +20,11 @@
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +40,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "257bd0bdcd1ef02d59cef4486c1e56b0ecbf70ab",
+      "title": "Quality Engineering Intern, AI Integration & Data Analytics",
+      "url": "https://go.vansh.nyc/1Um",
+      "location": "San Jose, CA, Palo Alto, CA",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "a842ce72e21722914ae5c4848c4e7ccf813899f6",
       "title": "Simulation Software Engineer",

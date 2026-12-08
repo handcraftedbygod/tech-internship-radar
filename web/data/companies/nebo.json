@@ -2,21 +2,21 @@
   "slug": "nebo",
   "name": "Nebo",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-05T12:11:49.862Z",
-  "totalPostings": 3,
+  "totalPostings": 5,
   "avgPostingDurationDays": 14,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 5
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,23 @@
     0,
     0,
     3,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "5c673759ae73702df4132c62eabc6683ebb10bd4",
+      "title": "Full Stack Engineering",
+      "url": "https://go.vansh.nyc/1Ud",
+      "location": "Atlanta, GA",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
+    {
+      "id": "bd23162b7c7ee228252c76193ddabac644fbc151",
+      "title": "Full Stack Engineering Intern",
+      "url": "https://go.vansh.nyc/1Uf",
+      "location": "Atlanta, GA",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "04f07c8ec8968041556e6e963d92238ea15c91fc",
       "title": "Back-End Engineering Intern",

@@ -2,18 +2,18 @@
   "slug": "waymo",
   "name": "Waymo",
   "tier": null,
-  "currentOpenings": 6,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-09-02T08:26:00.692Z",
-  "totalPostings": 38,
-  "avgPostingDurationDays": 19.7,
+  "totalPostings": 40,
+  "avgPostingDurationDays": 18.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 17
+      "count": 18
     },
     {
       "hub": "London",
-      "count": 9
+      "count": 10
     },
     {
       "hub": "San Francisco",
@@ -28,7 +28,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 29
+      "count": 31
     },
     {
       "id": "swe",
@@ -48,9 +48,23 @@
     7,
     23,
     7,
-    1
+    3
   ],
   "recentPostings": [
+    {
+      "id": "0b721153467101a804a683c012e0328191562f4d",
+      "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8458009",
+      "location": "Mountain View, CA",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
+    {
+      "id": "fb8ae478ca3e35d645a93dfbf1e4cd5a7e971293",
+      "title": "2027 Summer Intern, PhD, Machine Learning, Simulation Realism",
+      "url": "",
+      "location": "London",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "5af35c0830872904eac05b9e4b207589bd2e7d20",
       "title": "2027 Summer Intern, PhD, Machine Learning, Simulation Realism",
@@ -106,20 +120,6 @@
       "url": "https://www.arbeitnow.co.uk/jobs/companies/waymo/2027-summer-intern-ms-phd-machine-learning-simulation-realism-london-169277",
       "location": "London",
       "firstSeenAt": "2026-11-08T11:04:42.595Z"
-    },
-    {
-      "id": "b21b957054b36c1a731075d82c068a98901bf257",
-      "title": "2027 Summer Intern, MS/PhD, Product Data Science",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8199365",
-      "location": "San Francisco, CA",
-      "firstSeenAt": "2026-10-15T08:53:46.789Z"
-    },
-    {
-      "id": "412e02189b7976b806797eeb9e9658a9fd6d7e09",
-      "title": " 2027 Summer Intern, MS/PhD, Machine Learning, Simulator Evaluation",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8202801",
-      "location": "Mountain View, CA",
-      "firstSeenAt": "2026-10-15T08:53:46.789Z"
     }
   ]
 }

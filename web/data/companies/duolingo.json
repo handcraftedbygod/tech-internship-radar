@@ -2,25 +2,25 @@
   "slug": "duolingo",
   "name": "Duolingo",
   "tier": "notable",
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-09-16T09:06:53.007Z",
-  "totalPostings": 11,
-  "avgPostingDurationDays": 21.4,
+  "totalPostings": 14,
+  "avgPostingDurationDays": 24.3,
   "topLocations": [
+    {
+      "hub": "Other",
+      "count": 8
+    },
     {
       "hub": "New York",
       "count": 6
-    },
-    {
-      "hub": "Other",
-      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 6
     },
     {
       "id": "ai",
@@ -35,7 +35,7 @@
     {
       "id": "design",
       "label": "Design",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -50,9 +50,30 @@
     3,
     5,
     3,
-    0
+    3
   ],
   "recentPostings": [
+    {
+      "id": "8f2c9ec3a7b8cd27b041a47edc86c9f2ca1e053a",
+      "title": "Technical Animator, Thrive Intern",
+      "url": "https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002",
+      "location": "Pittsburgh, PA",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
+    {
+      "id": "9702af1a061b2e2950aafff83c7500584d34530c",
+      "title": "Motion Designer Thrive Intern",
+      "url": "https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002",
+      "location": "Detroit, MI",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
+    {
+      "id": "bc37cd9158ba575252c77e95f0f152b6caa347f2",
+      "title": "Creative Technology, Thrive Intern",
+      "url": "https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002",
+      "location": "Pittsburgh, PA",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "712a801652de5dbb49df1f0b5789406829253eaf",
       "title": "Product Designer, Thrive Intern",
@@ -101,27 +122,6 @@
       "url": "https://careers.duolingo.com/jobs/8888721002?gh_jid=8888721002",
       "location": "New York, NY; Pittsburgh, PA",
       "firstSeenAt": "2026-10-16T08:47:32.449Z"
-    },
-    {
-      "id": "f848f855a02d5acb3fb323ae84dcc9af8bfdaf83",
-      "title": "Illustrator, Intern",
-      "url": "https://careers.duolingo.com/jobs/8863967002?gh_jid=8863967002",
-      "location": "Detroit, MI",
-      "firstSeenAt": "2026-10-06T11:19:20.947Z"
-    },
-    {
-      "id": "f2cfb4bef89a4f18ce860dbd0ac2de42e7fc3bbb",
-      "title": "Software Engineer, Thrive Intern",
-      "url": "https://careers.duolingo.com/jobs/8806114002?gh_jid=8806114002",
-      "location": "Pittsburgh, PA",
-      "firstSeenAt": "2026-09-16T09:06:53.007Z"
-    },
-    {
-      "id": "08a78c612d62b24ed7107c41691cb76bae3a4bad",
-      "title": "Software Engineer, Intern",
-      "url": "https://careers.duolingo.com/jobs/8805925002?gh_jid=8805925002",
-      "location": "New York, NY; Pittsburgh, PA; Seattle, WA",
-      "firstSeenAt": "2026-09-16T09:06:53.007Z"
     }
   ]
 }

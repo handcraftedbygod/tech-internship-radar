@@ -2,14 +2,14 @@
   "slug": "proofpoint",
   "name": "Proofpoint",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-12-03T03:29:49.062Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "swe",
       "label": "Software",
       "count": 2
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     0,
     0,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "befc9308ce371787d934948f114e35447f4e92f8",
+      "title": "AI Engineer Intern",
+      "url": "https://go.vansh.nyc/1Uu",
+      "location": "Sunnyvale, CA",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "9164a59b0f7389b0584cde4070e93095538a4c43",
       "title": "Software Engineering Intern, Agentic Security",

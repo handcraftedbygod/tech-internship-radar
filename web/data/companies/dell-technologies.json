@@ -2,21 +2,21 @@
   "slug": "dell-technologies",
   "name": "Dell Technologies",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-04T11:53:30.631Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 13,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "c68707b7eff17c07502db5c41fb76d7380bc5514",
+      "title": "New Grad 2027: ISG Software Engineer 1",
+      "url": "https://go.vansh.nyc/1UM",
+      "location": "Hopkinton, MA",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "df981a90d72fa5592bf9a38d80773cd10bc48f0d",
       "title": "Software Engineering Undergraduate Intern, CSG",

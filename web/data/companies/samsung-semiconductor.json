@@ -2,14 +2,14 @@
   "slug": "samsung-semiconductor",
   "name": "Samsung Semiconductor",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-10-31T10:12:38.255Z",
-  "totalPostings": 10,
+  "totalPostings": 11,
   "avgPostingDurationDays": 13.3,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 9
+      "count": 10
     },
     {
       "hub": "Other",
@@ -25,7 +25,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     },
     {
       "id": "hw",
@@ -50,9 +50,16 @@
     0,
     1,
     8,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "b483e5f5d18a5dd4a50ba267295be68cfb325e9c",
+      "title": "Generative AI Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1UO",
+      "location": "San Jose, CA",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "23540f6af6d7cd44ff817370fde93bc2ec14da8c",
       "title": "AI Storage Systems Engineering Intern",
@@ -115,13 +122,6 @@
       "url": "https://go.vansh.nyc/17G",
       "location": "San Jose, CA",
       "firstSeenAt": "2026-11-01T11:04:08.160Z"
-    },
-    {
-      "id": "ec71df0aa12287e153aed07069135e8eed315915",
-      "title": "SRAM Design Engineer Intern",
-      "url": "https://go.vansh.nyc/10P",
-      "location": "San Jose, CA",
-      "firstSeenAt": "2026-10-31T10:12:38.255Z"
     }
   ]
 }

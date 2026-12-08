@@ -2,20 +2,25 @@
   "slug": "eurofins",
   "name": "Eurofins",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-04T11:53:30.631Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 13,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "biz",
       "label": "Business",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "844b1134aa2b8b57af49f7900247ade812365fca",
+      "title": "6-month internship - AI & Software Engineering",
+      "url": "",
+      "location": "Nantes, Pays de la Loire, fr",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "b81bce6b753f8d89d89d88f0ca3959327d5506e7",
       "title": "Business Intelligence Intern",

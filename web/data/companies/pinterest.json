@@ -2,14 +2,14 @@
   "slug": "pinterest",
   "name": "Pinterest",
   "tier": "notable",
-  "currentOpenings": 5,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-10-03T09:43:01.413Z",
-  "totalPostings": 27,
+  "totalPostings": 29,
   "avgPostingDurationDays": 31.4,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 7
+      "count": 9
     },
     {
       "hub": "Zurich",
@@ -32,7 +32,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 12
+      "count": 14
     },
     {
       "id": "swe",
@@ -67,9 +67,23 @@
     0,
     18,
     9,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "d734b0718a20220a126ab9ff6680388fe9897ab5",
+      "title": "Software Engineer Intern, AI Enablement",
+      "url": "https://go.vansh.nyc/1U7",
+      "location": "San Francisco, CA, Seattle, WA",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
+    {
+      "id": "426826ad25aa9d76017dca263cbeade9ee479ea3",
+      "title": "Software Engineer Intern, AI Enablement (USA)",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
+      "location": "San Francisco, CA, US; Seattle, WA, US",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "ed5389a7a6716521906cd3be2dc86137d2af2848",
       "title": "Software Engineer Intern",
@@ -125,20 +139,6 @@
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8334878",
       "location": "San Francisco, CA, US; Remote, CA, US",
       "firstSeenAt": "2026-11-07T10:55:40.226Z"
-    },
-    {
-      "id": "d85357a872301b00797fff0f85d5b1647393c2bd",
-      "title": "Content Enablement Intern 2027 (USA)",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8334884",
-      "location": "San Francisco, CA, US; Remote, US",
-      "firstSeenAt": "2026-11-05T12:11:49.862Z"
-    },
-    {
-      "id": "10ec099a3b65725d95df4b56667314f566349441",
-      "title": "Solutions Engineer Intern 2027 (USA)",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214788",
-      "location": "San Francisco, CA, US; Remote, US",
-      "firstSeenAt": "2026-10-09T11:10:10.640Z"
     }
   ]
 }

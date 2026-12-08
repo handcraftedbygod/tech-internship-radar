@@ -2,9 +2,9 @@
   "slug": "soprasteria1",
   "name": "SopraSteria1",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-11T05:08:26.876Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 8.8,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
@@ -25,7 +25,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -40,9 +40,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "38990cf83e55aef5158b7061ed8b5282b3bc2dd1",
+      "title": "Junior Consultant Data Science & AI (m/w/d)",
+      "url": "",
+      "location": "bundesweit, de",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "5b8fae1c0630c4c035af235d020be9a88f38ad7c",
       "title": "Junior Data Engineer for Live Intelligence (m/w/d)",

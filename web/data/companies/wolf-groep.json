@@ -2,21 +2,25 @@
   "slug": "wolf-groep",
   "name": "Wolf Groep",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-12-06T12:58:45.089Z",
-  "totalPostings": 2,
+  "totalPostings": 5,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 4
+    },
+    {
+      "hub": "Amsterdam",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 5
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,30 @@
     0,
     0,
     0,
-    2
+    5
   ],
   "recentPostings": [
+    {
+      "id": "d1f3a7dec4940f442a7ba8c1537d96679f61bd8a",
+      "title": "Junior Software Engineer Industriële Automatisering",
+      "url": "",
+      "location": "Den Haag",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
+    {
+      "id": "9cbedf3341dca2e8bc0741f3c9c3336ac8a7532d",
+      "title": "Junior PLC Software Engineer",
+      "url": "",
+      "location": "Amsterdam",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
+    {
+      "id": "727d8b2fbfe09ae21930b4789290a54972d1c0cc",
+      "title": "Junior Software Engineer Industriële Automatisering",
+      "url": "",
+      "location": "Nijmegen",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "42cdb6d09c25e363418b0a269f5aa6d18afcd38d",
       "title": "Junior Software Engineer Industriële Automatisering",

@@ -2,9 +2,9 @@
   "slug": "fortray-global-service",
   "name": "Fortray Global Service Limited",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-17T12:49:11.259Z",
-  "totalPostings": 4,
+  "totalPostings": 6,
   "avgPostingDurationDays": 8.4,
   "topLocations": [
     {
@@ -13,14 +13,14 @@
     },
     {
       "hub": "Dublin",
-      "count": 1
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 6
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,23 @@
     0,
     0,
     4,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "a95c45584af6a2d69bc2a2840a8072df292e82fb",
+      "title": "Junior Cloud Engineer",
+      "url": "",
+      "location": "Dublin, County Dublin, Ireland",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
+    {
+      "id": "7461f86cb44ebc7703c6379ae690a1b9a44c7247",
+      "title": "Junior DevOps Engineer",
+      "url": "",
+      "location": "Dublin, County Dublin, Ireland",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "fdc72ef49236750580be861a3c5c814aef32cffd",
       "title": "Junior Data Analyst: Dashboards, SQL & Insights",

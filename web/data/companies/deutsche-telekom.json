@@ -2,14 +2,14 @@
   "slug": "deutsche-telekom",
   "name": "Deutsche Telekom",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-12T05:32:37.326Z",
-  "totalPostings": 18,
+  "totalPostings": 19,
   "avgPostingDurationDays": 12.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 16
+      "count": 17
     },
     {
       "hub": "Madrid",
@@ -25,7 +25,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 5
     }
   ],
   "hiringMonths": [
@@ -40,9 +40,16 @@
     11,
     3,
     1,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "316f1b69347c733448be178c4d6b86a0fb995235",
+      "title": "Praktikum Unternehmenskommunikation – Cybersecurity (Leiter/in - Unternehmenskommunikation)",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTI0NDQtNTYzNDY1Mzc1MDk1MjcxLURULVMgMQ?lang=en",
+      "location": "Germany",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "4ae398a97cda86b07a0b35c4fc8988c6c595e022",
       "title": "Software engineering Intern",
@@ -104,13 +111,6 @@
       "title": "Junior Data Engineer — GCP, Python & Airflow (Hybrid)",
       "url": "https://es.whatjobs.com/pub_api__cpl__352295813__7107?geoID=4679&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
       "location": "Reus, Spain",
-      "firstSeenAt": "2026-09-18T08:48:05.182Z"
-    },
-    {
-      "id": "add913845d27540ddb3b62ca34f5579100fdadbb",
-      "title": "Junior Data Engineer: GCP, PySpark & Airflow | Hybrid",
-      "url": "https://es.whatjobs.com/pub_api__cpl__352274861__7107?geoID=9919&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
-      "location": "A Coruña, Spain",
       "firstSeenAt": "2026-09-18T08:48:05.182Z"
     }
   ]

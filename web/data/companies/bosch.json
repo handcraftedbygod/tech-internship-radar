@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 4,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 47,
+  "totalPostings": 48,
   "avgPostingDurationDays": 10,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 38
+      "count": 39
     },
     {
       "hub": "Stuttgart",
@@ -37,7 +37,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 21
+      "count": 22
     },
     {
       "id": "hw",
@@ -62,9 +62,16 @@
     5,
     13,
     8,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "4524a25e36b37fb13c71759ca91cdad3380a78a5",
+      "title": "Praktikum in Data Analytics und Automation",
+      "url": "",
+      "location": "Wernau (Neckar), BW, de",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "89f9995bbaaa52dd04bd2e1450f29cd13a944384",
       "title": "Extracurricular Internship: Data Engineering - Cloud Platform (f/m/div.)",
@@ -127,13 +134,6 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162039594-werkstudent-data-analytics-business-intelligence-w-m-div-?utm_source=freehire.me",
       "location": "Gunzenhausen, BY, de",
       "firstSeenAt": "2026-11-17T12:49:11.259Z"
-    },
-    {
-      "id": "9b0fea3f2937e7fe1cba9f286c9b58dbe8743ddd",
-      "title": "Werkstudent Data Engineering & Backend (w/m/div.)",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161444639-werkstudent-data-engineering-backend-w-m-div-?utm_source=freehire.me",
-      "location": "Wernau (Neckar), BW, de",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
     }
   ]
 }

@@ -2,25 +2,25 @@
   "slug": "quantumdiamonds",
   "name": "Quantumdiamonds",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-22T09:11:21.738Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
       "hub": "Munich",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
-      "id": "ai",
-      "label": "Data / AI",
-      "count": 1
-    },
-    {
       "id": "swe",
       "label": "Software",
+      "count": 2
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -36,9 +36,16 @@
     0,
     2,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "290017503ba5bdecd54233b32f2884f776cd2639",
+      "title": "Research Software Engineering Intern (f/m/d)",
+      "url": "",
+      "location": "Munich HQ",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "ebcf654989fd8647e72ca805bfe27cff777504fc",
       "title": "Research Software Engineering Intern (f/m/d)",

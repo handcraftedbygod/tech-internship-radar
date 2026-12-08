@@ -2,9 +2,9 @@
   "slug": "mongodb",
   "name": "MongoDB",
   "tier": null,
-  "currentOpenings": 8,
+  "currentOpenings": 11,
   "firstTrackedAt": "2026-10-09T11:10:10.640Z",
-  "totalPostings": 10,
+  "totalPostings": 13,
   "avgPostingDurationDays": 37.2,
   "topLocations": [
     {
@@ -13,11 +13,11 @@
     },
     {
       "hub": "New York",
-      "count": 3
+      "count": 5
     },
     {
       "hub": "San Francisco",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
@@ -29,12 +29,12 @@
     {
       "id": "biz",
       "label": "Business",
-      "count": 2
+      "count": 4
     },
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -49,9 +49,30 @@
     0,
     5,
     3,
-    2
+    5
   ],
   "recentPostings": [
+    {
+      "id": "e6067afac2eed6ecd31d4253116b508cb8ec9bef",
+      "title": "2027 - Tax Intern, New York City",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8462947",
+      "location": "New York City",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
+    {
+      "id": "5982d3880c346720109f7418dc6690e7c21aa897",
+      "title": "2027 - Finance Intern, San Francisco",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8462946",
+      "location": "San Francisco",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
+    {
+      "id": "51dc4dd3f00d01614100284385ace27c65cef98a",
+      "title": "2027 - AI and People Transformation Intern, NYC",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
+      "location": "New York City",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "4c448f1ec454d973cd0380bcd68b88b2b3316388",
       "title": "2027 - Summer Software Engineer Intern, Dublin",
@@ -100,27 +121,6 @@
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8267099",
       "location": "Dublin",
       "firstSeenAt": "2026-10-24T08:40:19.613Z"
-    },
-    {
-      "id": "5e4e8e8398c215aa991ef659f90c3048ec044903",
-      "title": "2027 - Software Engineering Intern, AMER",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8209134",
-      "location": "Austin; New York City; San Francisco",
-      "firstSeenAt": "2026-10-24T08:40:19.613Z"
-    },
-    {
-      "id": "f3c0c292b70503f5dcd7e3a3b7244d0cb9198edd",
-      "title": "2027 - Software Engineer Intern, Dublin - 6 Month Internship",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8258279&utm_source=freehire.me",
-      "location": "Dublin",
-      "firstSeenAt": "2026-10-12T11:42:11.675Z"
-    },
-    {
-      "id": "ff064521f1053b54243612c55255f33e7e90be11",
-      "title": "2027 - Software Engineer Intern, Dublin - 6 Month Internship",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8258279",
-      "location": "Dublin",
-      "firstSeenAt": "2026-10-09T11:10:10.640Z"
     }
   ]
 }

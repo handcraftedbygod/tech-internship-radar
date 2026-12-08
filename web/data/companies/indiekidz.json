@@ -2,9 +2,9 @@
   "slug": "indiekidz",
   "name": "IndieKidz GmbH",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-11T05:08:26.876Z",
-  "totalPostings": 10,
+  "totalPostings": 11,
   "avgPostingDurationDays": 9.5,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
@@ -25,7 +25,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 3
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -40,9 +40,16 @@
     4,
     2,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "252fc7b63a4d525f40598fc63cd9bcfe75432a2c",
+      "title": "Mandatory/Voluntary Internship(Unpaid): Full-Stack Developer(Agentic) for AI Saa",
+      "url": "",
+      "location": "Germany",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "35e11ca40595b87e0e7296a906e02f6ee1f48c19",
       "title": "Mandatory/Voluntary Internship(Unpaid): Agentic Backend / Full-Stack Developer f",
@@ -105,13 +112,6 @@
       "url": "https://himalayas.app/companies/indiekidz/jobs/mandatory-internship-unpaid-agentic-backend-full-stack-developer-nodejs-type?utm_source=freehire.me",
       "location": "Germany",
       "firstSeenAt": "2026-08-13T05:41:36.924Z"
-    },
-    {
-      "id": "2ab2927b1618d90273fb3dd83e0faa1896679af9",
-      "title": "Mandatory Internship(Unpaid): Agentic Backend / Full-Stack Developer(NodeJS/Typescript) for AI SaaS",
-      "url": "https://www.adzuna.de/details/5834905199?utm_medium=api&utm_source=freehire.me",
-      "location": "Wedding, Berlin",
-      "firstSeenAt": "2026-08-11T05:08:26.876Z"
     }
   ]
 }

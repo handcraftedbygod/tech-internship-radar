@@ -2,9 +2,9 @@
   "slug": "sopra-steria",
   "name": "Sopra Steria",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-12T05:32:37.326Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 9.5,
   "topLocations": [
     {
@@ -14,13 +14,17 @@
     {
       "hub": "Madrid",
       "count": 1
+    },
+    {
+      "hub": "Other",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     },
     {
       "id": "biz",
@@ -40,9 +44,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "3b6bbba580cfc7caaf5ba06e5b46646712072dbb",
+      "title": "Junior Full-Stack Developer | Hybrid Automotive Projects",
+      "url": "",
+      "location": "Valencia, Spain",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "3af26208f7d0f9653343afb7d1f9b3b7641531dc",
       "title": "Junior Java Developer: Training, Growth & Global Projects",
