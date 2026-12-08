@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 1,
   "firstTrackedAt": "2026-11-01T11:04:08.160Z",
-  "totalPostings": 2,
-  "avgPostingDurationDays": 12,
+  "totalPostings": 3,
+  "avgPostingDurationDays": 13,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "swe",
       "label": "Software",
       "count": 2
+    },
+    {
+      "id": "product",
+      "label": "Product",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "5b916c71cf9d101530c3bcf9fac0032e0d0b6cc3",
+      "title": "Product Management (Sales & Marketing) Intern",
+      "url": "https://go.vansh.nyc/1Uh",
+      "location": "McLean, VA",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "e4adce8d975485ba88b17c4b23106bd0a2e2c7ec",
       "title": "Software Test Engineer I",

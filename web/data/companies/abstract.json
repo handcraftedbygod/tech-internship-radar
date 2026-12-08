@@ -2,21 +2,21 @@
   "slug": "abstract",
   "name": "Abstract",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-09T08:39:56.533Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 14,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     1,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "b48eea6515e44d29580ec4c99834d11bc82510ca",
+      "title": "Junior C++ Software Developer ⏤ Remote Contractor",
+      "url": "",
+      "location": "Germany",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "016da00a7a05462d3017dbda1cfd0da6622fde2a",
       "title": "Junior C++ Software Developer ⏤ Remote Contractor",

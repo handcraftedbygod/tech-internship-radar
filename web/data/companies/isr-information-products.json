@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 1,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 42,
+  "totalPostings": 43,
   "avgPostingDurationDays": 9.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 29
+      "count": 30
     },
     {
       "hub": "Berlin",
@@ -25,7 +25,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 11
+      "count": 12
     }
   ],
   "hiringMonths": [
@@ -40,9 +40,16 @@
     2,
     5,
     6,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "0fe11a9df63f8b0edef4c69cf84947a0f0a33d70",
+      "title": "Junior DevOps Engineer Infrastruktur Monitoring Automatisierung (m/w/d) - ISR Information Products AG",
+      "url": "https://www.adzuna.de/details/5993471838?utm_medium=api&utm_source=aa2b179f",
+      "location": "Münster, Nordrhein-Westfalen",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "fb60852cc7137a0a436c1a1ed5bad5a63bf9167d",
       "title": "Junior AWS DevOps Engineer Automatisierung (m/w/d)",
@@ -105,13 +112,6 @@
       "url": "https://www.adzuna.de/details/5939348020?utm_medium=api&utm_source=freehire.me",
       "location": "Münster, Nordrhein-Westfalen",
       "firstSeenAt": "2026-10-24T08:40:19.613Z"
-    },
-    {
-      "id": "a97ea8c982dd077a38f6e72fa4bb44df41342cee",
-      "title": "Junior DevOps Engineer Infrastruktur Monitoring Automatisierung (m/w/d)",
-      "url": "https://www.adzuna.de/land/ad/5925833981?se=mMsobGXH8RGgLOK4tK8EzQ&utm_medium=api&utm_source=freehire.me&v=79CC0AD5680D33D81D877DAD63C9CB371655E510",
-      "location": "Münster, Nordrhein-Westfalen",
-      "firstSeenAt": "2026-10-18T08:35:22.194Z"
     }
   ]
 }

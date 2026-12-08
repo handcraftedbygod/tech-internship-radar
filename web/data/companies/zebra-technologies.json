@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 3,
   "firstTrackedAt": "2026-10-21T09:13:09.926Z",
-  "totalPostings": 10,
-  "avgPostingDurationDays": 8.7,
+  "totalPostings": 11,
+  "avgPostingDurationDays": 9.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 10
+      "count": 11
     }
   ],
   "topDisciplines": [
@@ -27,6 +27,11 @@
       "id": "product",
       "label": "Product",
       "count": 1
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -41,9 +46,16 @@
     0,
     2,
     6,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "517d7470d5fce1ec0ba9418464dc3b674432b8ef",
+      "title": "Firmware/Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1Uv",
+      "location": "Lincolnshire, IL",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "4fa5eec20a07779367c9fdf509310f766fd686c9",
       "title": "Machine Learning Engineer Intern, WLAN Engineer, Mobile Computing",
@@ -106,13 +118,6 @@
       "url": "https://go.vansh.nyc/bE",
       "location": "Holtsville, NY",
       "firstSeenAt": "2026-10-25T08:58:32.015Z"
-    },
-    {
-      "id": "7c2f3418d0af70a698dbb4def50a1d697fb41067",
-      "title": "Software Engineer Intern",
-      "url": "https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103625",
-      "location": "Holtsville, NY",
-      "firstSeenAt": "2026-10-21T09:13:09.926Z"
     }
   ]
 }

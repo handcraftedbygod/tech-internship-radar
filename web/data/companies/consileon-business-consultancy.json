@@ -2,14 +2,14 @@
   "slug": "consileon-business-consultancy",
   "name": "Consileon Business Consultancy GmbH",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 9.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "swe",
       "label": "Software",
       "count": 4
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     2,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "cec576f7e02578de54e0f54297741507729f808e",
+      "title": "Praktikant oder Werkstudent (w/m/d) Automotive – Artificial Intelligence (AI)",
+      "url": "",
+      "location": "Germany",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "4492be17d2e245532759db76ce6ca91020ba775f",
       "title": "Fullstack Entwickler Junior (w/m/d)",

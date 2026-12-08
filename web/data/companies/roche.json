@@ -2,14 +2,14 @@
   "slug": "roche",
   "name": "Roche",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 11,
+  "totalPostings": 12,
   "avgPostingDurationDays": 10.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 8
+      "count": 9
     },
     {
       "hub": "Barcelona",
@@ -29,7 +29,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 5
+      "count": 6
     }
   ],
   "hiringMonths": [
@@ -44,9 +44,16 @@
     0,
     5,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "2b28378028bcd80d5547f0d3115345c788c460d8",
+      "title": "Machine Learning & AI Intern – Drug Discovery (Basel, 6 months)",
+      "url": "",
+      "location": "Basel, Basel-City",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "87fd9f4cd40387d9572857ac4ce4eb25a01b4218",
       "title": "Praktikum Quality Control Support & Data Analytics (d/f/m) (Kaiseraugst, 6 Monate)",
@@ -109,13 +116,6 @@
       "url": "https://careers.roche.com/global/en/job/ROCHGLOBAL202608120310EXTERNALENGLOBAL?utm_source=freehire.me",
       "location": "Sant Cugat del Vallès, Barcelona",
       "firstSeenAt": "2026-08-13T05:41:36.924Z"
-    },
-    {
-      "id": "a2b224f1b42a46ae618f4916102c96c963c2a644",
-      "title": "Software Test Engineer Intern",
-      "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Sant-Cugat-del-Valls/Software-Test-Engineer-Intern_202608-120310?utm_source=freehire.me",
-      "location": "Sant Cugat del Vallès",
-      "firstSeenAt": "2026-08-08T04:55:09.600Z"
     }
   ]
 }

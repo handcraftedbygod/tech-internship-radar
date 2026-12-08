@@ -2,21 +2,21 @@
   "slug": "cct",
   "name": "CCT",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-04T11:53:30.631Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 14,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "724d22cb10b2e820d33be0daabf66a6feb829133",
+      "title": "Systems Consultant",
+      "url": "https://go.vansh.nyc/1Uc",
+      "location": "Tulsa, OK",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "0eb3401b48e39987f5fff557d736234c52db6fe3",
       "title": "Technical Consultant",

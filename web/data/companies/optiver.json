@@ -2,25 +2,25 @@
   "slug": "optiver",
   "name": "Optiver",
   "tier": "trading",
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-19T04:37:06.222Z",
-  "totalPostings": 2,
+  "totalPostings": 4,
   "avgPostingDurationDays": 105.3,
   "topLocations": [
     {
       "hub": "Amsterdam",
-      "count": 1
+      "count": 2
     },
     {
       "hub": "London",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,23 @@
     0,
     0,
     0,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "36b0075895dc894072f8ac55924b905d12060452",
+      "title": "Software Engineer Internship (2027 Start)",
+      "url": "",
+      "location": "London, England, United Kingdom",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
+    {
+      "id": "6e19517183311f292f2031e8014ec0dcbeff255e",
+      "title": "Software Engineer Internship (2027 Start)",
+      "url": "",
+      "location": "Amsterdam, North Holland, Netherlands",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "6beb02d5ce00b1510e8c8abd69ff29a387dd41fc",
       "title": "Software Engineer Internship (2027 Start)",

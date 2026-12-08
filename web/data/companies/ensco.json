@@ -2,21 +2,21 @@
   "slug": "ensco",
   "name": "Ensco",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-31T10:12:38.255Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 10.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "4d0869636ff883e3eb25dabe4a10e6276f2eb175",
+      "title": "Junior Scientific Data Analyst",
+      "url": "https://www.adzuna.co.uk/jobs/details/5993467594?utm_medium=api&utm_source=aa2b179f",
+      "location": "UK",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "9a57e8a44e3d004cd12c19c39108295a34bd4feb",
       "title": "Information Security Intern",

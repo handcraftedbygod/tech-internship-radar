@@ -2,21 +2,21 @@
   "slug": "innowise",
   "name": "Innowise",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 15,
+  "totalPostings": 19,
   "avgPostingDurationDays": 9.7,
   "topLocations": [
     {
       "hub": "Warsaw",
-      "count": 15
+      "count": 19
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 9
+      "count": 13
     },
     {
       "id": "ai",
@@ -36,9 +36,37 @@
     4,
     4,
     5,
-    0
+    4
   ],
   "recentPostings": [
+    {
+      "id": "e380bdb2ed11c2656b853f9774556de314bb4b6a",
+      "title": "Trainee Java Developer (with German)",
+      "url": "",
+      "location": "Warsaw, Poland",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
+    {
+      "id": "d630fe8a8f4cf494db444cc501ca791740169d9c",
+      "title": "Trainee DevOps Engineer (with German)",
+      "url": "",
+      "location": "Warsaw, Poland",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
+    {
+      "id": "4533dda5ecaacefbc993fbf13fa0ad9fc79cc8ef",
+      "title": "Trainee SAP ABAP Developer (With German)",
+      "url": "",
+      "location": "Warsaw, Poland",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
+    {
+      "id": "1da3f316f1af5493fd3ca01deceec5f41ba8d850",
+      "title": "Trainee Node Developer (with German)",
+      "url": "",
+      "location": "Warsaw, Poland",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "4408a8a1b266ca0ac54fddc2b4c38addac06683d",
       "title": "Trainee Python developer (with German)",
@@ -80,34 +108,6 @@
       "url": "https://nofluffjobs.com/job/trainee-net-developer-with-german-innowise-warsaw?utm_source=freehire.me",
       "location": "Warsaw, Poland",
       "firstSeenAt": "2026-10-21T09:13:09.926Z"
-    },
-    {
-      "id": "52f88c5c53a10ba0a19adf5da02779d8d51ecff8",
-      "title": "Trainee BI/Data Analyst (with German)",
-      "url": "https://nofluffjobs.com/job/trainee-bi-data-analyst-with-german-innowise-warsaw?utm_source=freehire.me",
-      "location": "Warsaw, Poland",
-      "firstSeenAt": "2026-10-07T10:53:29.125Z"
-    },
-    {
-      "id": "b711e91144adb6140b6166f3004eb49a183c1984",
-      "title": "Trainee Python developer (with German)",
-      "url": "https://nofluffjobs.com/job/trainee-python-developer-with-german-innowise-warsaw?utm_source=freehire.me",
-      "location": "Warsaw, Poland",
-      "firstSeenAt": "2026-10-07T10:53:29.125Z"
-    },
-    {
-      "id": "c1530d1717835fb87dc01b3ba2c0d2041a576084",
-      "title": "Trainee Go developer",
-      "url": "https://nofluffjobs.com/job/trainee-go-developer-innowise-warsaw-3?utm_source=freehire.me",
-      "location": "Warsaw, Poland",
-      "firstSeenAt": "2026-10-06T11:19:20.947Z"
-    },
-    {
-      "id": "de4c7d75b8b6b7af7c7f874c3cd04fb0787cc238",
-      "title": "Trainee Data Engineer (with German)",
-      "url": "https://pl.whatjobs.com/pub_api__cpl__29877962__7143?geoID=2873&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
-      "location": "Warszawa, Poland",
-      "firstSeenAt": "2026-09-24T13:06:51.115Z"
     }
   ]
 }

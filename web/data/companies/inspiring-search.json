@@ -2,14 +2,18 @@
   "slug": "inspiring-search",
   "name": "Inspiring Search",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-19T04:37:06.222Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 13.2,
   "topLocations": [
     {
       "hub": "Other",
       "count": 3
+    },
+    {
+      "hub": "London",
+      "count": 1
     }
   ],
   "topDisciplines": [
@@ -17,6 +21,11 @@
       "id": "swe",
       "label": "Software",
       "count": 3
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +40,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "bf86fbc3f2c2869702fdcfb0ffa7fb0e74a341f0",
+      "title": "Data Science Intern",
+      "url": "",
+      "location": "London Area, United Kingdom",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "9700be5153168eb52be7077cee0895091035cae4",
       "title": "Junior Full-stack Web Developer",

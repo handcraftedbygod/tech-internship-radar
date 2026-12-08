@@ -2,21 +2,21 @@
   "slug": "bristol-myers-squibb",
   "name": "Bristol Myers Squibb",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-19T12:32:20.459Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 13.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "1aa258f2731c65bf4a0c038f5fdb77b3473f6ac8",
+      "title": "Agentic AI & Enterprise Workflow Automation Intern",
+      "url": "https://go.vansh.nyc/1UG",
+      "location": "Remote, United States, Princeton, NJ",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "484e601a852b393baa4cd0d76fd76370a16d2532",
       "title": "Undergrad Data Science Intern",

@@ -2,20 +2,25 @@
   "slug": "enbw-energie-baden-w-rttemberg",
   "name": "EnBW Energie Baden-Württemberg AG",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-04T11:53:30.631Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "6da8e9da1d298745077aa2d441aca91feaa18eb2",
+      "title": "Werkstudent Controlling B2C – Data Analytics, Reporting & Vertriebsanalyse (w/m/d)",
+      "url": "",
+      "location": "Köln",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "25440132400a66c2ccde2ecb503490dcbda3a939",
       "title": "Junior Fullstack Developer (m/f/d)",

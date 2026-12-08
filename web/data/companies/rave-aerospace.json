@@ -2,21 +2,21 @@
   "slug": "rave-aerospace",
   "name": "RAVE Aerospace",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-11-04T11:53:30.631Z",
-  "totalPostings": 1,
+  "totalPostings": 4,
   "avgPostingDurationDays": 14,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,30 @@
     0,
     0,
     1,
-    0
+    3
   ],
   "recentPostings": [
+    {
+      "id": "5232547e2995758042ede65c65d9931c739edc51",
+      "title": "Software Engineering Intern, Test Automation",
+      "url": "https://go.vansh.nyc/1UC",
+      "location": "Laramie, WY",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
+    {
+      "id": "4cd2f040761a216caad7d1d4f4ebbcd85a3a918e",
+      "title": "Software Engineering Intern, Test Automation",
+      "url": "https://go.vansh.nyc/1Uz",
+      "location": "Laramie, WY",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
+    {
+      "id": "b786aa0ccc543984a62de979f60b44db5eaa616d",
+      "title": "Software Engineering Intern",
+      "url": "https://go.vansh.nyc/1Uw",
+      "location": "Brea, CA",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "bdb3443768526c47b9719006902cd577b4b35455",
       "title": "Software Engineering Intern",

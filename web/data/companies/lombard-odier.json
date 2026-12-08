@@ -2,21 +2,21 @@
   "slug": "lombard-odier",
   "name": "Lombard Odier",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-17T12:49:11.259Z",
-  "totalPostings": 21,
+  "totalPostings": 23,
   "avgPostingDurationDays": 8.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 21
+      "count": 23
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 16
+      "count": 18
     },
     {
       "id": "swe",
@@ -36,9 +36,23 @@
     0,
     0,
     21,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "6250236af16ee08ee9be084cb18da1baed4dc0b5",
+      "title": "Internship - Data Engineer - Optimization of Data Delivery",
+      "url": "",
+      "location": "Genève, Switzerland",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
+    {
+      "id": "c5eb1a0b0191f15dd18342a78100413d0bea7ac9",
+      "title": "Internship – Data Engineer - Accelerating Adoption Of Microsoft Fabric",
+      "url": "",
+      "location": "Geneva, Switzerland",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "75fcf32bf20ce5d71ade0151e9663d0f54aa9161",
       "title": "Software Engineer Internship – Global Markets Services AI Project",
@@ -92,20 +106,6 @@
       "id": "2f25bfa0b12fb95de6ae67a36f081d517c3c756a",
       "title": "AI Software Engineer Intern - Non-Regression Tests",
       "url": "https://swissdevjobs.ch/jobs/Lombard-Odier-AI-Software-Engineer-Intern---Non-Regression-Tests?utm_source=freehire.me",
-      "location": "Geneva",
-      "firstSeenAt": "2026-11-21T12:08:56.322Z"
-    },
-    {
-      "id": "dd40211781c3525953c39fc8fb517ad943e293db",
-      "title": "Machine Learning Engineer Intern – Dashboard Ranking",
-      "url": "https://swissdevjobs.ch/jobs/Lombard-Odier-Machine-Learning-Engineer-Intern--Dashboard-Ranking?utm_source=freehire.me",
-      "location": "Geneva",
-      "firstSeenAt": "2026-11-21T12:08:56.322Z"
-    },
-    {
-      "id": "a07be2e849ca744117ed2a6f311cc6cea70534c6",
-      "title": "AI Software Engineer Intern – Agentic Sandbox Platform",
-      "url": "https://swissdevjobs.ch/jobs/Lombard-Odier-AI-Software-Engineer-Intern--Agentic-Sandbox-Platform?utm_source=freehire.me",
       "location": "Geneva",
       "firstSeenAt": "2026-11-21T12:08:56.322Z"
     }

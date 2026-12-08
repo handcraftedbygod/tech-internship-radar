@@ -2,20 +2,25 @@
   "slug": "antdata",
   "name": "Antdata",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-08T04:55:09.600Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "bef9d585aced4678c0a026ab03daf2c6c93a98fc",
+      "title": "Junior Data Engineer",
+      "url": "",
+      "location": "Poznań",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "260cc1ffaa78e9ef797078296b8d5ee66cd69e15",
       "title": "Data Analyst (Junior Power BI Developer)",

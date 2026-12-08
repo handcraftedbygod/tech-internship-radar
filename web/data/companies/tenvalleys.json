@@ -2,14 +2,14 @@
   "slug": "tenvalleys",
   "name": "Tenvalleys",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-29T10:26:55.144Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 10.2,
   "topLocations": [
     {
       "hub": "Warsaw",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
@@ -21,7 +21,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,16 @@
     1,
     1,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "48e670ba3932c35c7be181249c016cb482741bf0",
+      "title": "Junior Backend Developer — Build Real-World AI Features",
+      "url": "",
+      "location": "Warszawa, Poland",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "786181178e0395f802df87bae6caf90ef43f0ec7",
       "title": "Junior Backend Developer — AI-Powered Features",

@@ -2,21 +2,21 @@
   "slug": "indra",
   "name": "Indra Group",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-17T12:49:11.259Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7.1,
   "topLocations": [
     {
       "hub": "Madrid",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "9ab25bc0a4ec2d4e9aba91956213d205ae276b30",
+      "title": "Desarrollador Java Backend Junior",
+      "url": "",
+      "location": "Madrid, Spain",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "a161b2aef9345d42fef28eb8e555af32a4fce5e3",
       "title": "Administrador/a Devops Cloud Junior",

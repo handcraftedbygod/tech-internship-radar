@@ -2,11 +2,15 @@
   "slug": "kpmg",
   "name": "KPMG",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-09-08T08:38:59.782Z",
-  "totalPostings": 4,
+  "totalPostings": 7,
   "avgPostingDurationDays": 30.4,
   "topLocations": [
+    {
+      "hub": "Montreal",
+      "count": 3
+    },
     {
       "hub": "Toronto",
       "count": 2
@@ -25,6 +29,11 @@
       "id": "ai",
       "label": "Data / AI",
       "count": 4
+    },
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -39,9 +48,30 @@
     2,
     1,
     0,
-    1
+    4
   ],
   "recentPostings": [
+    {
+      "id": "df85b6a465fa4082ae2b0114b0cb94b243230cb4",
+      "title": "Cybersecurity Incident Response Intern",
+      "url": "https://go.vansh.nyc/1TZ",
+      "location": "Montreal, Canada, Quebec City, Canada",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
+    {
+      "id": "18dd9a197dc213a2f1b173ebae4bc1d524c10058",
+      "title": "Cyber Security Intern",
+      "url": "https://go.vansh.nyc/1TW",
+      "location": "Montreal, Canada, Brossard, Canada, Mount Royal, Canada, Saint-Laurent, Canada, Terrebonne, Canada",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
+    {
+      "id": "e536967bd21ebe7b932c0b1bb1e7731aca64bfcc",
+      "title": "Cyber Security Intern, Risk Services",
+      "url": "https://go.vansh.nyc/1TV",
+      "location": "Montreal, Canada",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "6aa50492a5615f890c07e05d4360fb7ada1744ed",
       "title": "AI Builder Co-op",

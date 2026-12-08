@@ -2,14 +2,14 @@
   "slug": "arm",
   "name": "ARM",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-24T13:06:51.115Z",
-  "totalPostings": 8,
+  "totalPostings": 9,
   "avgPostingDurationDays": 11.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 7
+      "count": 8
     },
     {
       "hub": "Munich",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 5
+      "count": 6
     },
     {
       "id": "ai",
@@ -40,9 +40,16 @@
     2,
     6,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "bed0c54de8f36935373880383689d92c6e0e67ab",
+      "title": "Software Engineer Intern",
+      "url": "",
+      "location": "Sophia Antipolis, France",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "8d1754836c35c2d0ba6109649d498f673b309d79",
       "title": "CPU Software Intern for Verification",

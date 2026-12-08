@@ -2,21 +2,21 @@
   "slug": "viasat",
   "name": "ViaSat",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-05T12:11:49.862Z",
-  "totalPostings": 4,
-  "avgPostingDurationDays": 12,
+  "totalPostings": 5,
+  "avgPostingDurationDays": 12.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     },
     {
       "id": "hw",
@@ -36,9 +36,16 @@
     0,
     0,
     4,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "561a405c68d73af4ac08db4d2bf425e00cff3c5f",
+      "title": "Cybersecurity Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1UL",
+      "location": "Carlsbad, CA",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "3c95f94f1027224671c65ccf168745e38657ae16",
       "title": "Embedded Software Engineer Intern, Government",

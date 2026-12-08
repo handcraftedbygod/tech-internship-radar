@@ -4,19 +4,19 @@
   "tier": null,
   "currentOpenings": 1,
   "firstTrackedAt": "2026-10-01T10:45:16.393Z",
-  "totalPostings": 2,
-  "avgPostingDurationDays": 12,
+  "totalPostings": 3,
+  "avgPostingDurationDays": 11.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     1,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "f3fd6a5815f96ba6f96e1e6bb139444a4a082173",
+      "title": "Junior DevOps Engineer",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5993499565?se=qscZvs_y8RGIp-gOppKEZg&utm_medium=api&utm_source=aa2b179f&v=E4EEBDFF88C91182D1DC1B78ADB6E0A16FB6327C",
+      "location": "Berkshire, South East England",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "c9ea98ed25bd3e2f8be269d0d3a09b5d8002df6e",
       "title": "Trainee Systems Engineer - LEAP Programme",

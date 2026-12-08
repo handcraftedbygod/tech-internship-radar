@@ -2,14 +2,14 @@
   "slug": "aerovironment",
   "name": "AeroVironment",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 9,
-  "avgPostingDurationDays": 9.8,
+  "totalPostings": 11,
+  "avgPostingDurationDays": 10,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 9
+      "count": 11
     }
   ],
   "topDisciplines": [
@@ -21,7 +21,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,23 @@
     0,
     7,
     2,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "9ddecd22a447be078b304e8ecfa5aeed538a5950",
+      "title": "Data Analytics and Generative AI Intern",
+      "url": "https://go.vansh.nyc/1UK",
+      "location": "Simi Valley, CA",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
+    {
+      "id": "8dc12903d903dd9dc43d69c657c0125a69d524cc",
+      "title": "Data Analytics and GenAI Intern",
+      "url": "https://go.vansh.nyc/1UJ",
+      "location": "Albuquerque, NM",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "e856a548e5c7d1e1a58d90d217633f83c0276c8e",
       "title": "Cyber Intern",
@@ -94,13 +108,6 @@
       "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Minneapolis-MN/Software-Engineering-Intern_8940",
       "location": "Minneapolis, MN",
       "firstSeenAt": "2026-10-21T09:13:09.926Z"
-    },
-    {
-      "id": "764f43d1d0842d0dfa2fc5957b29b465b31d11ee",
-      "title": "Software Engineering Intern",
-      "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Moorpark-CA/Software-Engineering-Intern_9094",
-      "location": "Moorpark, CA",
-      "firstSeenAt": "2026-10-18T08:35:22.194Z"
     }
   ]
 }

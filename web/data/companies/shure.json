@@ -2,14 +2,14 @@
   "slug": "shure",
   "name": "Shure",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-07T10:55:40.226Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 13.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
@@ -19,13 +19,13 @@
       "count": 2
     },
     {
-      "id": "hw",
-      "label": "Hardware",
-      "count": 1
-    },
-    {
       "id": "ai",
       "label": "Data / AI",
+      "count": 2
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
       "count": 1
     }
   ],
@@ -41,9 +41,16 @@
     0,
     0,
     3,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "fe9cf52b0444b89e4f69c7c70b781cf8a5c0cdbe",
+      "title": "Artificial Intelligence (AI) Engineering Intern",
+      "url": "https://go.vansh.nyc/1TX",
+      "location": "Niles, IL",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "aeec27d5bb090f5cd92760001cf79aca3419ae36",
       "title": "Data Engineering Intern",

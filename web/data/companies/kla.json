@@ -2,14 +2,14 @@
   "slug": "kla",
   "name": "KLA",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 28,
+  "totalPostings": 29,
   "avgPostingDurationDays": 10.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 27
+      "count": 28
     },
     {
       "hub": "Austin",
@@ -25,7 +25,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 3
+      "count": 4
     },
     {
       "id": "design",
@@ -55,9 +55,16 @@
     0,
     15,
     11,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "b955f68f260ef7e731eee8e3de2c39c71826b86f",
+      "title": "AI and Machine Learning Engineering Intern, Multiple Teams",
+      "url": "https://go.vansh.nyc/1U0",
+      "location": "Milpitas, CA",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "85e00cd2569db7b95ced666762777947b9bf7f8a",
       "title": "Software Engineer Intern",
@@ -119,13 +126,6 @@
       "title": "PLM BI & Analytics Intern",
       "url": "https://go.vansh.nyc/1dm",
       "location": "Ann Arbor, MI",
-      "firstSeenAt": "2026-11-03T11:39:05.497Z"
-    },
-    {
-      "id": "2871032d6cd9fe4119de166ac476a08710421d1c",
-      "title": "Software Engineer Intern",
-      "url": "https://go.vansh.nyc/1b9",
-      "location": "Austin, TX",
       "firstSeenAt": "2026-11-03T11:39:05.497Z"
     }
   ]

@@ -2,14 +2,14 @@
   "slug": "northrop-grumman",
   "name": "Northrop Grumman",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 50,
+  "totalPostings": 51,
   "avgPostingDurationDays": 9.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 50
+      "count": 51
     }
   ],
   "topDisciplines": [
@@ -21,7 +21,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 5
+      "count": 6
     },
     {
       "id": "hw",
@@ -41,9 +41,16 @@
     0,
     23,
     25,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "ff21f4338ce177bab8593e8d3e9a3efb3871830d",
+      "title": "AI and Data Analyst Intern",
+      "url": "https://go.vansh.nyc/1UI",
+      "location": "Falls Church, VA",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "42fc235709c6f42f4e3de66c91e8b6beb16e630d",
       "title": "New Grad 2027: Software Engineer",
@@ -106,13 +113,6 @@
       "url": "https://go.vansh.nyc/1yD",
       "location": "Mcclellan, CA",
       "firstSeenAt": "2026-11-14T11:15:38.078Z"
-    },
-    {
-      "id": "a0750af1b18a2b42017b7c459387a477bca06a17",
-      "title": "New Grad 2027: Associate Cyber Systems Engineer",
-      "url": "https://go.vansh.nyc/1iB",
-      "location": "Roy, UT",
-      "firstSeenAt": "2026-11-06T11:51:47.337Z"
     }
   ]
 }

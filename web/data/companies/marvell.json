@@ -2,14 +2,14 @@
   "slug": "marvell",
   "name": "Marvell",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-22T09:11:21.738Z",
-  "totalPostings": 7,
+  "totalPostings": 9,
   "avgPostingDurationDays": 9.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 5
+      "count": 7
     },
     {
       "hub": "Toronto",
@@ -20,12 +20,12 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     },
     {
       "id": "design",
       "label": "Design",
-      "count": 2
+      "count": 3
     },
     {
       "id": "ai",
@@ -45,9 +45,23 @@
     0,
     5,
     2,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "47ca14de716b5e4c793dea6eb0ea541b0c24a56c",
+      "title": "RTL Design Intern",
+      "url": "https://go.vansh.nyc/1Uq",
+      "location": "Santa Clara, CA",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
+    {
+      "id": "e466606423cc20fc626d25787cb110b3373afea0",
+      "title": "Synthesis and STA Intern",
+      "url": "https://go.vansh.nyc/1Uo",
+      "location": "Santa Clara, CA",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "5cbc1ac917927d8ba325e7b7e715981d4ba52cc8",
       "title": "MS AI Infrastructure Engineer Intern",

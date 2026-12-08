@@ -2,9 +2,9 @@
   "slug": "corriculo",
   "name": "Corriculo Ltd",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-23T09:07:55.300Z",
-  "totalPostings": 6,
+  "totalPostings": 8,
   "avgPostingDurationDays": 11.6,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Other",
-      "count": 1
+      "count": 3
     }
   ],
   "topDisciplines": [
@@ -25,6 +25,11 @@
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 2
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
       "count": 2
     }
   ],
@@ -40,9 +45,23 @@
     0,
     4,
     2,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "39599924c02d94d79e7752c2240b862896404568",
+      "title": "Junior Embedded Software Developer, C#, Robotics, COR7780",
+      "url": "",
+      "location": "Witney",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
+    {
+      "id": "fe7e0a5f1d2115016b6fa344f15687810c48be37",
+      "title": "Junior Embedded Software Developer, C#, Robotics, COR7780",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5993639441?se=2hOiYwLz8RGUvt2Y577uLA&utm_medium=api&utm_source=aa2b179f&v=755E98EF75529C98A25CEA31A045CDC1B10ED15F",
+      "location": "Witney, Oxfordshire",
+      "firstSeenAt": "2026-12-08T15:15:13.557Z"
+    },
     {
       "id": "7434152446f6d4eff98a3e39198ee1f4920cea5a",
       "title": "Junior Software Engineer: Python/SQL & AI Tools, London",
