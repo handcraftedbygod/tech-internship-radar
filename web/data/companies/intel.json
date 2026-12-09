@@ -2,14 +2,14 @@
   "slug": "intel",
   "name": "Intel",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-09T11:10:10.640Z",
-  "totalPostings": 36,
+  "totalPostings": 37,
   "avgPostingDurationDays": 10.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 28
+      "count": 29
     },
     {
       "hub": "Munich",
@@ -33,7 +33,7 @@
     {
       "id": "design",
       "label": "Design",
-      "count": 9
+      "count": 10
     },
     {
       "id": "ai",
@@ -53,9 +53,16 @@
     0,
     24,
     11,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "bc10b0c0132aed57ef7985dc7de312b13e3a8cdc",
+      "title": "Design Verification Engineer",
+      "url": "https://go.vansh.nyc/1V1",
+      "location": "Santa Clara, CA",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "118a69072661dc400eee3f931523df16db1b0079",
       "title": "Hybrid QA Automation & DevOps Engineering Intern",
@@ -117,13 +124,6 @@
       "title": "Software Design Engineer Intern for Physical Design (m/f/d)",
       "url": "https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Software-Design-Engineer-Intern-for-Physical-Design--m-f-d-_JR0288937?utm_source=freehire.me",
       "location": "Germany, Munich",
-      "firstSeenAt": "2026-11-07T10:55:40.226Z"
-    },
-    {
-      "id": "3a7c6cff3003e38e84fd958afc4d19132265ab76",
-      "title": "New Grad 2027: Software Performance Engineer (Master's)",
-      "url": "https://go.vansh.nyc/1lS",
-      "location": "Hillsboro, OR",
       "firstSeenAt": "2026-11-07T10:55:40.226Z"
     }
   ]

@@ -2,21 +2,21 @@
   "slug": "takeda",
   "name": "Takeda",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-08T15:15:13.557Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "525756223e2204a788b3383a5fa7ad6ed9733b24",
+      "title": "R&D Quality Data Science Intern",
+      "url": "https://go.vansh.nyc/1V2",
+      "location": "Lexington, MA",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "b5acaf2c442d2530e7ce4d037c8dee25b75ebce6",
       "title": "Process Data Engineer Intern",

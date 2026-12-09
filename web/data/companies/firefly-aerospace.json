@@ -2,21 +2,21 @@
   "slug": "firefly-aerospace",
   "name": "Firefly Aerospace",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-13T11:54:08.620Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 11.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "bd47d49bcfc539b9a576f1331166a6fd4105dc4d",
+      "title": "Guidance, Navigation, & Controls (GNC) Intern",
+      "url": "https://go.vansh.nyc/1Vp",
+      "location": "Cedar Park, TX",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "e642a07b0f8b10c87fc26303b3ce03dbb37f8837",
       "title": "Software Engineering Intern",

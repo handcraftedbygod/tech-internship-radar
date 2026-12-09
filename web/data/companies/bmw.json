@@ -2,14 +2,14 @@
   "slug": "bmw",
   "name": "BMW AG",
   "tier": null,
-  "currentOpenings": 8,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 28,
-  "avgPostingDurationDays": 11.5,
+  "totalPostings": 29,
+  "avgPostingDurationDays": 11.6,
   "topLocations": [
     {
       "hub": "Munich",
-      "count": 24
+      "count": 25
     },
     {
       "hub": "Other",
@@ -20,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 22
+      "count": 23
     },
     {
       "id": "swe",
@@ -40,9 +40,16 @@
     10,
     0,
     9,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "fd3207d4a79e76bfe1114704e5b1369574960534",
+      "title": "Praktikant Data Analytics und Customer Insights in der Fahrzeugentwicklung (w/m/x)",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1662550-1-S",
+      "location": "München",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "b5c65dbd3b68aebe27b2e53b38f197fd51b717a9",
       "title": "Werkstudent Datenerfassung und Data Engineering in der Fahrzeugentwicklung (w/m/x)",
@@ -105,13 +112,6 @@
       "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1657055-1-S",
       "location": "München",
       "firstSeenAt": "2026-11-24T14:35:41.877Z"
-    },
-    {
-      "id": "4c457fe8a18dc0e657c6ceeabf7a872cf685b901",
-      "title": "Intern Machine Learning for CAD Understanding and Engineering AI (w/m/x)",
-      "url": "https://www.jobleads.com/de/job/intern-machine-learning-for-cad-understanding-and-engineering-ai-w-m-x--munchen--e9a67034c8e02fd6bcbc1ddd11b7223a1?utm_source=freehire.me",
-      "location": "München, Bayern",
-      "firstSeenAt": "2026-11-22T12:18:53.586Z"
     }
   ]
 }

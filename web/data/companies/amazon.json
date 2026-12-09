@@ -2,9 +2,9 @@
   "slug": "amazon",
   "name": "Amazon",
   "tier": "elite",
-  "currentOpenings": 8,
+  "currentOpenings": 9,
   "firstTrackedAt": "2026-09-18T08:48:05.182Z",
-  "totalPostings": 68,
+  "totalPostings": 69,
   "avgPostingDurationDays": 10.6,
   "topLocations": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "hub": "San Francisco",
-      "count": 9
+      "count": 10
     },
     {
       "hub": "London",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 46
+      "count": 47
     },
     {
       "id": "hw",
@@ -62,9 +62,16 @@
     1,
     41,
     20,
-    6
+    7
   ],
   "recentPostings": [
+    {
+      "id": "aaa0680e80a90b91224ffd989bc1f363db1e3a73",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1Vm",
+      "location": "San Francisco, CA",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "fc9aabd8a3bab232b1bf190f9dede608c7024d69",
       "title": "Software Development Engineer, AWS Neuron Graph Compiler",
@@ -125,13 +132,6 @@
       "id": "51301df86421f914c42a0d45ab12cab416fdb5f6",
       "title": "New Grad 2027: Front-End Engineer",
       "url": "https://go.vansh.nyc/1Iv",
-      "location": "Seattle, WA",
-      "firstSeenAt": "2026-11-25T13:55:54.997Z"
-    },
-    {
-      "id": "e774953c3ac682035407476da3cda8845ab23b10",
-      "title": "Front-End Engineer Intern",
-      "url": "https://go.vansh.nyc/1Iu",
       "location": "Seattle, WA",
       "firstSeenAt": "2026-11-25T13:55:54.997Z"
     }

@@ -2,30 +2,30 @@
   "slug": "ferchau-gmbh-niederlassung-karlsruhe-city",
   "name": "FERCHAU GmbH Niederlassung Karlsruhe City",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-08-03T06:58:28.460Z",
-  "totalPostings": 67,
+  "totalPostings": 72,
   "avgPostingDurationDays": 12.3,
   "topLocations": [
     {
-      "hub": "Karlsruhe",
-      "count": 34
+      "hub": "Other",
+      "count": 38
     },
     {
-      "hub": "Other",
-      "count": 33
+      "hub": "Karlsruhe",
+      "count": 34
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 52
+      "count": 56
     },
     {
       "id": "hw",
       "label": "Hardware",
-      "count": 15
+      "count": 16
     }
   ],
   "hiringMonths": [
@@ -40,9 +40,44 @@
     15,
     13,
     13,
-    0
+    5
   ],
   "recentPostings": [
+    {
+      "id": "ac803c4e786184e78f999e11cf5169004360fd07",
+      "title": "(Junior) DevOps Engineer (m/w/d) (DevOps Engineer)",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyNjUtNDQ1MTI2X0pCNTMxNzk5NS1TIDE?lang=en",
+      "location": "Germany",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
+    {
+      "id": "a5245be723c72137dd178b492efbd51829d52210",
+      "title": "(Junior) Software Developer C#.NET (m/w/d) (Softwareentwickler/in)",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyNjUtNDQ1MTUzX0pCNTMxNzk5Ny1TIDE?lang=en",
+      "location": "Germany",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
+    {
+      "id": "86a6636363005508c683075f34af8f44ff3dcec7",
+      "title": "(Junior) Software Developer Java (m/w/d) (Softwareentwickler/in)",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyNjUtNDQ2NDEzX0pCNTMxODA1NC1TIDE?lang=en",
+      "location": "Germany",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
+    {
+      "id": "45fb7036cf02b409779ea9def4c0a5b837f75104",
+      "title": "(Junior) Embedded Software Developer C/C++ (m/w/d) (Softwareentwickler/in)",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyNjUtNDQ2NDM3X0pCNTMxODA1Ni1TIDE?lang=en",
+      "location": "Germany",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
+    {
+      "id": "ac2e3d778efd7506cecfcd55d286f5670609772e",
+      "title": "(Junior) Software Developer Python (m/w/d) (Softwareentwickler/in)",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyNjUtNDQ2NDEwX0pCNTMxODA1My1TIDE?lang=en",
+      "location": "Germany",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "942c9417441b598b342e3be96500aead3ec290d3",
       "title": "(Junior) DevOps Engineer (m/w/d) (DevOps Engineer)",
@@ -77,41 +112,6 @@
       "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyNjUtNDQ3NTQxX0pCNTI5Nzc4NS1TIDE?lang=en",
       "location": "Germany",
       "firstSeenAt": "2026-11-15T11:47:58.663Z"
-    },
-    {
-      "id": "65142709d2800da8fc35555ead123cb5198af277",
-      "title": "(Junior) Embedded Software Developer C/C++ (m/w/d) (Softwareentwickler/in)",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyNjUtNDQ2NDM3X0pCNTI5Nzc2Mi1TIDE?lang=en",
-      "location": "Germany",
-      "firstSeenAt": "2026-11-15T11:47:58.663Z"
-    },
-    {
-      "id": "58711ca75c0e971c60389c79a96631a4bfbc0d59",
-      "title": "(Junior) DevOps Engineer (m/w/d)",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-445126_JB5297696-S?utm_source=freehire.me",
-      "location": "Karlsruhe, Baden, BADEN_WUERTTEMBERG, DEUTSCHLAND",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "64c33bcd4534656b31567ddae4ae26371b8df59a",
-      "title": "(Junior) Software Developer C#.NET (m/w/d)",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-445153_JB5297698-S?utm_source=freehire.me",
-      "location": "Karlsruhe, Baden, BADEN_WUERTTEMBERG, DEUTSCHLAND",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "f9c3cf1a266a65cf17aaf247269564cfabf7a998",
-      "title": "(Junior) Testingenieur / Software Tester (m/w/d)",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-447541_JB5297785-S?utm_source=freehire.me",
-      "location": "Karlsruhe, Baden, BADEN_WUERTTEMBERG, DEUTSCHLAND",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "af3cef327ecb32e9748fe5e3d616533863061fbc",
-      "title": "(Junior) Backend-Entwickler (m/w/d)",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-445951_JB5297731-S?utm_source=freehire.me",
-      "location": "Karlsruhe, Baden, BADEN_WUERTTEMBERG, DEUTSCHLAND",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
     }
   ]
 }

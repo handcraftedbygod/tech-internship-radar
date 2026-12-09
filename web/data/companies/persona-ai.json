@@ -2,21 +2,21 @@
   "slug": "persona-ai",
   "name": "Persona AI",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-11-10T14:17:00.003Z",
-  "totalPostings": 1,
+  "totalPostings": 4,
   "avgPostingDurationDays": 13,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,30 @@
     0,
     0,
     1,
-    0
+    3
   ],
   "recentPostings": [
+    {
+      "id": "3ca65ded0035b928e087b9359ac1ea931c922cf8",
+      "title": "Reinforcement Learning Engineer Intern",
+      "url": "https://go.vansh.nyc/1VX",
+      "location": "Houston, TX, Pensacola, FL",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
+    {
+      "id": "85b7c9af308f95132aa01e660b1011568c6a2465",
+      "title": "Data Collection Engineer Intern",
+      "url": "https://go.vansh.nyc/1VV",
+      "location": "Houston, TX",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
+    {
+      "id": "79c6d628e4d887c6391ffe11a3bd7dcd9e42941f",
+      "title": "Perception Engineer Intern",
+      "url": "https://go.vansh.nyc/1VU",
+      "location": "Pensacola, FL, Houston, TX",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "388b11d9aa8f0820fc4f7d2f79f8ed0d714a7610",
       "title": "Humanoid Robotics Software Intern",

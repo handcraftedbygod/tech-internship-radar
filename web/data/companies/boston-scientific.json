@@ -2,14 +2,14 @@
   "slug": "boston-scientific",
   "name": "Boston Scientific",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-19T04:37:06.222Z",
-  "totalPostings": 14,
+  "totalPostings": 15,
   "avgPostingDurationDays": 11.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 12
+      "count": 13
     },
     {
       "hub": "Madrid",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 7
+      "count": 8
     },
     {
       "id": "ai",
@@ -45,9 +45,16 @@
     0,
     8,
     5,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "7fb2e639d1466fab9156060ff0ee116a08c23199",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1Vk",
+      "location": "Arden Hills, MN",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "496002c7148795024b868a319fb5dd98f2fd2439",
       "title": "Software Test Engineer Co-op",
@@ -110,13 +117,6 @@
       "url": "https://go.vansh.nyc/YD",
       "location": "Arden Hills, MN",
       "firstSeenAt": "2026-10-29T10:44:48.298Z"
-    },
-    {
-      "id": "4b1d8dc7af8ba281485ce0acacf1ff339b1bb965",
-      "title": "R&D Software Engineer Intern",
-      "url": "https://go.vansh.nyc/cr",
-      "location": "Arden Hills, MN",
-      "firstSeenAt": "2026-10-25T08:58:32.015Z"
     }
   ]
 }

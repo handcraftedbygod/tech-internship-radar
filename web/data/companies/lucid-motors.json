@@ -2,14 +2,14 @@
   "slug": "lucid-motors",
   "name": "Lucid Motors",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-13T05:41:36.924Z",
-  "totalPostings": 12,
+  "totalPostings": 13,
   "avgPostingDurationDays": 14.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 11
+      "count": 12
     },
     {
       "hub": "Amsterdam",
@@ -30,7 +30,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -45,9 +45,16 @@
     0,
     0,
     10,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "e3bd0b00d75776202f0e8b26802c5379e2994cca",
+      "title": "IT AI Engineering Intern",
+      "url": "https://go.vansh.nyc/1V4",
+      "location": "Newark, CA",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "dee73a9c2f18490580b624f785ebd73312ae0a33",
       "title": "IT Infrastructure Intern",
@@ -108,13 +115,6 @@
       "id": "e9bbc3d76ac55a8d7f2f5fe1e8bff5e360a06ae8",
       "title": "AI & Data Intern, Applied AI/Machine Learning",
       "url": "https://go.vansh.nyc/1DI",
-      "location": "Newark, CA",
-      "firstSeenAt": "2026-11-20T12:32:34.034Z"
-    },
-    {
-      "id": "8074790f019f8b6bd9421a8365830327fa2b97a6",
-      "title": "Software Engineer Intern, SDET",
-      "url": "https://go.vansh.nyc/1Dw",
       "location": "Newark, CA",
       "firstSeenAt": "2026-11-20T12:32:34.034Z"
     }

@@ -2,14 +2,14 @@
   "slug": "t-mobile",
   "name": "T-Mobile",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-10-22T09:11:21.738Z",
-  "totalPostings": 27,
+  "totalPostings": 28,
   "avgPostingDurationDays": 11.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 26
+      "count": 27
     },
     {
       "hub": "New York",
@@ -25,7 +25,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 6
+      "count": 7
     },
     {
       "id": "product",
@@ -50,9 +50,16 @@
     0,
     6,
     19,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "707769da95bb2dde4c20487b058ffc5ac48a3f6b",
+      "title": "Software Engineering Intern, AI & Data Intelligence",
+      "url": "https://go.vansh.nyc/1Vu",
+      "location": "Bellevue, WA",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "ff07de4a90bf2b1de76da9558be919e19d4ab287",
       "title": "AI Platform Engineering Intern",
@@ -115,13 +122,6 @@
       "url": "https://go.vansh.nyc/1qv",
       "location": "Frisco, TX, Atlanta, GA",
       "firstSeenAt": "2026-11-11T16:23:27.197Z"
-    },
-    {
-      "id": "8e6964354f2fd0952ccad2ecef8a2496b580547f",
-      "title": "Software Engineer Intern",
-      "url": "https://go.vansh.nyc/1mJ",
-      "location": "Atlanta, GA",
-      "firstSeenAt": "2026-11-08T11:04:42.595Z"
     }
   ]
 }

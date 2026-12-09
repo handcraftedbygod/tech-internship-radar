@@ -2,9 +2,9 @@
   "slug": "renesas-electronics",
   "name": "Renesas Electronics",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-24T08:40:19.613Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 7.8,
   "topLocations": [
     {
@@ -12,11 +12,11 @@
       "count": 2
     },
     {
-      "hub": "Other",
-      "count": 1
+      "hub": "Austin",
+      "count": 2
     },
     {
-      "hub": "Austin",
+      "hub": "Other",
       "count": 1
     }
   ],
@@ -29,6 +29,11 @@
     {
       "id": "hw",
       "label": "Hardware",
+      "count": 1
+    },
+    {
+      "id": "design",
+      "label": "Design",
       "count": 1
     }
   ],
@@ -44,9 +49,16 @@
     0,
     2,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "3dfb315dfa4f54f49becbe0df2dc06804dbb0f46",
+      "title": "Digital Design Engineer",
+      "url": "https://go.vansh.nyc/1Vy",
+      "location": "Austin, TX",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "41a072a24b2bd118f2e21532d64e965ef68b96c8",
       "title": "Firmware Engineering Intern",

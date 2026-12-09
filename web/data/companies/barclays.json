@@ -2,14 +2,18 @@
   "slug": "barclays",
   "name": "Barclays",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-31T10:12:38.255Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 11.1,
   "topLocations": [
     {
       "hub": "New York",
       "count": 2
+    },
+    {
+      "hub": "Other",
+      "count": 1
     }
   ],
   "topDisciplines": [
@@ -21,6 +25,11 @@
     {
       "id": "quant",
       "label": "Quant",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -36,9 +45,16 @@
     0,
     1,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "e7d2d5f7ac4ec592338f9b7ad27abdcd2ef36b18",
+      "title": "2027 Customer and Digital - Data Science Summer Internship Programme Glasgow",
+      "url": "",
+      "location": "Glasgow, United Kingdom",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "15463587b39f2bf566ae8d0e9dcdc6830c073b04",
       "title": "Markets Quantitative Analyst Intern",

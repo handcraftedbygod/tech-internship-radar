@@ -2,25 +2,25 @@
   "slug": "qts",
   "name": "QTS",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
-      "id": "biz",
-      "label": "Business",
-      "count": 1
-    },
-    {
       "id": "swe",
       "label": "Software",
+      "count": 2
+    },
+    {
+      "id": "biz",
+      "label": "Business",
       "count": 1
     }
   ],
@@ -36,9 +36,16 @@
     0,
     1,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "4b4c6ae3f8100600b63e2e36183c5fac6499ad67",
+      "title": "Software Product Development Intern",
+      "url": "https://go.vansh.nyc/1VY",
+      "location": "Ashburn, VA",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "7b8fa2a24b22b55bf1f2f6b3c3961e8457cb3189",
       "title": "Software Engineering & DevOps Intern",

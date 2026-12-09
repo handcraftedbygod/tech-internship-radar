@@ -2,25 +2,25 @@
   "slug": "alan",
   "name": "Alan",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-08-28T15:57:00.356Z",
-  "totalPostings": 16,
+  "totalPostings": 18,
   "avgPostingDurationDays": 12.7,
   "topLocations": [
     {
       "hub": "Paris",
-      "count": 12
+      "count": 13
     },
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 9
+      "count": 11
     },
     {
       "id": "biz",
@@ -40,9 +40,23 @@
     4,
     6,
     5,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "66b4eb5a016117c638cbe472deb91f1fa7b1619c",
+      "title": "Security Engineer Junior - GRC",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/security-engineer-junior-grc-anywhere-in-france-89646",
+      "location": "Anywhere in France",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
+    {
+      "id": "856305ff7507f4250b7148e3f62576ce4b4542be",
+      "title": "CTO Founder Associate - internship",
+      "url": "https://jobs.ashbyhq.com/alan/7a2ae8a0-484e-4b74-9b74-09c294ba3e16",
+      "location": "Paris, France",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "4a6683dcfeac8967fc7295b03a08400ae687fcfc",
       "title": "Sales Graduate Program 🇫🇷 ",
@@ -98,20 +112,6 @@
       "url": "https://jobs.ashbyhq.com/alan/4196504b-488f-4376-bc56-eba9889fd763",
       "location": "Paris",
       "firstSeenAt": "2026-10-27T09:37:35.915Z"
-    },
-    {
-      "id": "d62f75323af5eadd69e35bfb611e74b110de4d64",
-      "title": "Security Engineer Junior - GRC",
-      "url": "https://jobs.ashbyhq.com/alan/41224533-6e1c-45a5-9c18-7b1c3104c92d?utm_source=freehire.me",
-      "location": "Anywhere in France",
-      "firstSeenAt": "2026-10-24T08:40:19.613Z"
-    },
-    {
-      "id": "6baba25048d241f1a43b60c66353ef72d2411ce9",
-      "title": "Security Engineer Junior - GRC",
-      "url": "https://www.arbeitnow.fr/jobs/companies/alan/security-engineer-junior-grc-anywhere-in-france-76041",
-      "location": "Anywhere in France",
-      "firstSeenAt": "2026-10-21T09:13:09.926Z"
     }
   ]
 }

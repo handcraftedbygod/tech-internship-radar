@@ -2,21 +2,21 @@
   "slug": "bulls-media-worldgroup",
   "name": "Bulls Media Worldgroup",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-17T12:49:11.259Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 7.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "bc94eef15ade72cb72e1066ec3bdf3e3c5bc4596",
+      "title": "Junior+ Full Stack Developer",
+      "url": "",
+      "location": "Kyiv, Kyiv City, Ukraine",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "a77e2a8a1f59051cf45940327c763849405a725e",
       "title": "Junior DevOps",

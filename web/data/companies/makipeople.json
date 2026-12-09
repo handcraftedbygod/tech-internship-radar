@@ -2,21 +2,21 @@
   "slug": "makipeople",
   "name": "MakiPeople",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-20T09:09:33.484Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
       "hub": "Paris",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     3,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "ba9117a531b52663cb15f9874f479a2dea05a56e",
+      "title": "Workplace & Security Engineer - Final Year Intern",
+      "url": "https://www.arbeitnow.fr/jobs/companies/makipeople/workplace-security-engineer-final-year-intern-paris-108805",
+      "location": "Paris",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "3a944fc73dacf4c1c7cd81569d163d16669dd8a8",
       "title": "Workplace & Security Engineer - Final Year Intern",

@@ -2,17 +2,17 @@
   "slug": "sierra",
   "name": "Sierra",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-01T09:11:49.631Z",
-  "totalPostings": 14,
+  "totalPostings": 15,
   "avgPostingDurationDays": 12.6,
   "topLocations": [
     {
-      "hub": "San Francisco",
-      "count": 7
+      "hub": "London",
+      "count": 8
     },
     {
-      "hub": "London",
+      "hub": "San Francisco",
       "count": 7
     }
   ],
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 14
+      "count": 15
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,16 @@
     4,
     8,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "1b28195dcabd44f288a9eb20af218d9837dda53a",
+      "title": "Software Engineer Intern, Agent (London 2027)",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/sierra/software-engineer-intern-agent-london-2027-178696",
+      "location": "London",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "fbf0b4049f9ae2d0d79bc7489c28edb1cc7e628d",
       "title": "New Grad 2027: APX",
@@ -98,13 +105,6 @@
       "id": "8ea23fa18faa1b43d4371454ef88d8e4a48f5dcb",
       "title": "Software Engineer Intern, Agent (London 2027)",
       "url": "https://jobs.ashbyhq.com/sierra/7af8aa4e-ba84-49ba-bc53-19358f4564ff",
-      "location": "London",
-      "firstSeenAt": "2026-10-21T09:13:09.926Z"
-    },
-    {
-      "id": "8c565564eb65f3a1f877bed0955f6afded903118",
-      "title": "Software Engineer, Agent (New Grad)",
-      "url": "https://jobs.ashbyhq.com/sierra/0ff928f7-cca0-4d2b-ae64-c07277ff5252",
       "location": "London",
       "firstSeenAt": "2026-10-21T09:13:09.926Z"
     }

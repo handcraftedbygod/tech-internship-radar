@@ -2,9 +2,9 @@
   "slug": "netcom-online-learning",
   "name": "Netcom Online Learning",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 6,
   "firstTrackedAt": "2026-08-09T05:05:05.965Z",
-  "totalPostings": 67,
+  "totalPostings": 69,
   "avgPostingDurationDays": 9.6,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "London",
-      "count": 14
+      "count": 16
     }
   ],
   "topDisciplines": [
@@ -21,6 +21,11 @@
       "id": "swe",
       "label": "Software",
       "count": 67
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -35,9 +40,23 @@
     10,
     0,
     43,
-    1
+    3
   ],
   "recentPostings": [
+    {
+      "id": "b2b977c8efc10b21dcea34c4e17fd7f89848fc72",
+      "title": "AI &amp; No-Code Developer Trainee",
+      "url": "",
+      "location": "London",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
+    {
+      "id": "0cd87645f8aeb8d1d8c8797b8c0d027543ad3418",
+      "title": "AI Developer Trainee",
+      "url": "",
+      "location": "London",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "e0c647f0128ca164d7f5c410905547983fbaf0c9",
       "title": "Cyber Security Engineer - Trainee",
@@ -93,20 +112,6 @@
       "url": "https://www.adzuna.co.uk/jobs/land/ad/5980709021?se=nJpGBcLq8RGz7qtuJxjbRg&utm_medium=api&utm_source=aa2b179f&v=6CB89151BB2A0E87727738020B39C32530A320CE",
       "location": "London, UK",
       "firstSeenAt": "2026-11-28T12:46:08.980Z"
-    },
-    {
-      "id": "3e92e1cb7089a354e5bcb92661c4cc031f6c3ebe",
-      "title": "Cyber Security Engineer: Trainee",
-      "url": "https://www.reed.co.uk/jobs/cyber-security-engineer-trainee/57618470",
-      "location": "London",
-      "firstSeenAt": "2026-11-27T13:32:33.915Z"
-    },
-    {
-      "id": "f5c28dd3b4203e4107784bbe03bb8f8d88057193",
-      "title": "Cyber Security Engineer - Trainee",
-      "url": "https://www.reed.co.uk/jobs/cyber-security-engineer-trainee/57618472",
-      "location": "London",
-      "firstSeenAt": "2026-11-27T13:32:33.915Z"
     }
   ]
 }

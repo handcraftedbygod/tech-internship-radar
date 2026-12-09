@@ -2,14 +2,14 @@
   "slug": "waymo",
   "name": "Waymo",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-09-02T08:26:00.692Z",
-  "totalPostings": 40,
+  "totalPostings": 42,
   "avgPostingDurationDays": 18.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 18
+      "count": 20
     },
     {
       "hub": "London",
@@ -28,7 +28,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 31
+      "count": 33
     },
     {
       "id": "swe",
@@ -48,9 +48,23 @@
     7,
     23,
     7,
-    3
+    5
   ],
   "recentPostings": [
+    {
+      "id": "6ef5d4f811d1fd3d0fa9333fc5f18563ed5ca0f4",
+      "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
+      "location": "Mountain View, CA",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
+    {
+      "id": "ba1a8cd8db5b84c9816d0a5155409f7f8866df27",
+      "title": "Machine Learning Engineer Intern",
+      "url": "https://go.vansh.nyc/1Vb",
+      "location": "Mountain View, CA",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "0b721153467101a804a683c012e0328191562f4d",
       "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
@@ -106,20 +120,6 @@
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8351210",
       "location": "Mountain View, CA",
       "firstSeenAt": "2026-11-25T13:55:54.997Z"
-    },
-    {
-      "id": "f16019c082ba16e1a74f583af329d9eff1d37f8a",
-      "title": "Software Engineer Intern, Multiverse",
-      "url": "https://go.vansh.nyc/1qh",
-      "location": "San Francisco, CA",
-      "firstSeenAt": "2026-11-10T14:17:00.003Z"
-    },
-    {
-      "id": "269e98f72d6d5f19a203656ecb1702af265d9840",
-      "title": "2027 Summer Intern, MS/PhD, Machine Learning, Simulation Realism",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/waymo/2027-summer-intern-ms-phd-machine-learning-simulation-realism-london-169277",
-      "location": "London",
-      "firstSeenAt": "2026-11-08T11:04:42.595Z"
     }
   ]
 }

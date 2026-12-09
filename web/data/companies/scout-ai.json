@@ -2,14 +2,14 @@
   "slug": "scout-ai",
   "name": "Scout AI",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-24T08:40:19.613Z",
-  "totalPostings": 5,
-  "avgPostingDurationDays": 9.6,
+  "totalPostings": 6,
+  "avgPostingDurationDays": 11.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 5
+      "count": 6
     }
   ],
   "topDisciplines": [
@@ -22,6 +22,11 @@
       "id": "swe",
       "label": "Software",
       "count": 2
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -36,9 +41,16 @@
     0,
     2,
     2,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "62bac29da04adf232f652e4efc2a4c8053e6833d",
+      "title": "Embedded Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1Vt",
+      "location": "Sunnyvale, CA",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "e0006af33c70508c86ac62a77ddf81cea9289344",
       "title": "New Grad 2027: Software Engineer, Agent Harnessing",
