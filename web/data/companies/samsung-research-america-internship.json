@@ -2,17 +2,26 @@
   "slug": "samsung-research-america-internship",
   "name": "Samsung Research America Internship",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-04T11:53:30.631Z",
-  "totalPostings": 1,
+  "totalPostings": 3,
   "avgPostingDurationDays": 7.2,
   "topLocations": [
+    {
+      "hub": "San Francisco",
+      "count": 2
+    },
     {
       "hub": "Other",
       "count": 1
     }
   ],
   "topDisciplines": [
+    {
+      "id": "design",
+      "label": "Design",
+      "count": 2
+    },
     {
       "id": "ai",
       "label": "Data / AI",
@@ -31,9 +40,23 @@
     0,
     0,
     1,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "2826056ca7592abfd8478b8f898cb1824df78501",
+      "title": "Computational Designer Intern",
+      "url": "https://go.vansh.nyc/1V8",
+      "location": "San Francisco, CA",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
+    {
+      "id": "cc1101d0f273d97aba94190fe27ae8e0feca4924",
+      "title": "Computational Designer, 3D Specialist Intern",
+      "url": "https://go.vansh.nyc/1V7",
+      "location": "San Francisco, CA",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "212b3e3211aa672282f73e5ffee92e28a8497689",
       "title": "Agentic AI Solutions Intern",

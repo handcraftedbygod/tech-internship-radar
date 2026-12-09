@@ -2,14 +2,14 @@
   "slug": "axpo",
   "name": "Axpo",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-10-20T09:09:33.484Z",
-  "totalPostings": 3,
+  "totalPostings": 5,
   "avgPostingDurationDays": 9.1,
   "topLocations": [
     {
       "hub": "Madrid",
-      "count": 3
+      "count": 5
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "swe",
       "label": "Software",
       "count": 3
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,23 @@
     0,
     1,
     0,
-    2
+    4
   ],
   "recentPostings": [
+    {
+      "id": "4167fb187b2f3c8f23da08c1deec16ec0a8ee164",
+      "title": "Junior Data Engineer, Biomethane & Energy Data Platform",
+      "url": "",
+      "location": "Madrid, Spain",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
+    {
+      "id": "345a3f3cbed7ae26102933db6ec10db4654d8204",
+      "title": "Junior Data Engineer (f/m/d)",
+      "url": "",
+      "location": "Madrid, Spain",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "53d23a2056c1c563dd5641400cce498e8ec7640b",
       "title": "Dynamics Junior Developer -  Microsoft  Power Platform  (f/m/d)",

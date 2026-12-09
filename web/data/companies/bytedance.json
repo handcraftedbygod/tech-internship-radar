@@ -2,18 +2,18 @@
   "slug": "bytedance",
   "name": "ByteDance",
   "tier": null,
-  "currentOpenings": 5,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-08-05T06:26:39.961Z",
-  "totalPostings": 119,
+  "totalPostings": 121,
   "avgPostingDurationDays": 13,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 91
+      "count": 92
     },
     {
       "hub": "Seattle",
-      "count": 25
+      "count": 26
     },
     {
       "hub": "New York",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 73
+      "count": 75
     },
     {
       "id": "ai",
@@ -53,9 +53,23 @@
     0,
     0,
     108,
-    5
+    7
   ],
   "recentPostings": [
+    {
+      "id": "46be33e7dea46fe7e87933c613144e54e8e5dafd",
+      "title": "New Grad 2027: Software Engineer (GPU Resource Efficiency)",
+      "url": "https://go.vansh.nyc/1VF",
+      "location": "Seattle, WA",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
+    {
+      "id": "a78337709a5f2b3c768c6324230706f751c1a5b5",
+      "title": "New Grad 2027: Software Engineer (GPU Resource Efficiency)",
+      "url": "https://go.vansh.nyc/1VE",
+      "location": "San Jose, CA",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "49646b57da6c6d79d2c309cf019da65a35756133",
       "title": "Software Engineer Intern, Infrastructure Distributed Storage",
@@ -109,20 +123,6 @@
       "id": "8b93b6f9992e6c105c052138bfe6c844f46139ed",
       "title": "New Grad 2027: Software Engineer, Traffic Infrastructure",
       "url": "https://go.vansh.nyc/15D",
-      "location": "San Jose, CA",
-      "firstSeenAt": "2026-11-01T11:04:08.160Z"
-    },
-    {
-      "id": "794cdb71c6fdf5995202790cba38ed56306d35a4",
-      "title": "New Grad 2027: Test Software Engineer, Douyin Research and Development Middle Platform",
-      "url": "https://go.vansh.nyc/15C",
-      "location": "San Jose, CA",
-      "firstSeenAt": "2026-11-01T11:04:08.160Z"
-    },
-    {
-      "id": "1c2d5ec192d43791defff5bffc4c0a18e9bdbb6b",
-      "title": "New Grad 2027: Software Development Engineer (Intent-Based Networking)",
-      "url": "https://go.vansh.nyc/15B",
       "location": "San Jose, CA",
       "firstSeenAt": "2026-11-01T11:04:08.160Z"
     }

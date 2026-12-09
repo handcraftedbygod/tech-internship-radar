@@ -2,18 +2,18 @@
   "slug": "keysight-technologies",
   "name": "Keysight Technologies",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-10-19T13:17:09.570Z",
-  "totalPostings": 25,
+  "totalPostings": 27,
   "avgPostingDurationDays": 10.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 24
+      "count": 25
     },
     {
       "hub": "Austin",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
@@ -23,6 +23,11 @@
       "count": 15
     },
     {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 5
+    },
+    {
       "id": "design",
       "label": "Design",
       "count": 4
@@ -30,11 +35,6 @@
     {
       "id": "hw",
       "label": "Hardware",
-      "count": 3
-    },
-    {
-      "id": "ai",
-      "label": "Data / AI",
       "count": 3
     }
   ],
@@ -50,9 +50,23 @@
     0,
     14,
     8,
-    3
+    5
   ],
   "recentPostings": [
+    {
+      "id": "e0ca707643960b1d48c8aa856915de34065dce6a",
+      "title": "Process AI Automation Intern",
+      "url": "https://go.vansh.nyc/1VW",
+      "location": "Austin, TX",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
+    {
+      "id": "c02f0d10a2679a007d1eeba32d4e60d284cf49d4",
+      "title": "AI and Business Analytics Intern",
+      "url": "https://go.vansh.nyc/1Ve",
+      "location": "Santa Rosa, CA",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "17a3e9b5ea5dab892b64c70c6722cf557e4a54f6",
       "title": "Software Engineer Intern",
@@ -108,20 +122,6 @@
       "url": "https://go.vansh.nyc/1xT",
       "location": "Atlanta, GA",
       "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "783bed7804465a3ab2e2045190116c0743e93816",
-      "title": "Embedded Software Engineer Intern",
-      "url": "https://go.vansh.nyc/1pK",
-      "location": "Cambridge, MA",
-      "firstSeenAt": "2026-11-10T14:17:00.003Z"
-    },
-    {
-      "id": "9f4000b25b1e9ef90b433ffc9a404974f5a23d62",
-      "title": "R&D DSP/FPGA Design Automation Intern",
-      "url": "https://go.vansh.nyc/1hn",
-      "location": "Santa Rosa, CA",
-      "firstSeenAt": "2026-11-05T12:11:49.862Z"
     }
   ]
 }

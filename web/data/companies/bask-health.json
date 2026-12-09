@@ -2,21 +2,21 @@
   "slug": "bask-health",
   "name": "Bask Health",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-11T16:23:27.197Z",
-  "totalPostings": 12,
+  "totalPostings": 13,
   "avgPostingDurationDays": 12.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 12
+      "count": 13
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 7
+      "count": 8
     },
     {
       "id": "product",
@@ -46,9 +46,16 @@
     0,
     0,
     12,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "247af200549e27c152a29671801384f5e8fb763c",
+      "title": "Junior Platform Engineer, Backend & Developer Tools",
+      "url": "",
+      "location": "Málaga, Spain",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "886b846266d2150e4bbf473b7870df1e6feb6d7f",
       "title": "Junior Design Engineer",
@@ -109,13 +116,6 @@
       "id": "e517d4e50286d50810c890c2355bdfbd48005738",
       "title": "Product Engineering Intern",
       "url": "https://go.vansh.nyc/1vy",
-      "location": "Remote, United States",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "b6f5a5f0484b5f4d7e85fa3b838610c51b8cb4db",
-      "title": "Backend Engineer Intern",
-      "url": "https://go.vansh.nyc/1vx",
       "location": "Remote, United States",
       "firstSeenAt": "2026-11-13T11:54:08.620Z"
     }

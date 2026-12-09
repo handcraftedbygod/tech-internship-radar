@@ -2,21 +2,21 @@
   "slug": "javelin-global-commodities",
   "name": "Javelin Global Commodities",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-18T08:48:05.182Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 9,
   "topLocations": [
     {
       "hub": "London",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     1,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "0a927a728375d276942f7c3e5f4642532c458026",
+      "title": "Summer Intern: Software Engineering",
+      "url": "",
+      "location": "London",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "3971b433f53b826774346d948d74c2b479a11f6a",
       "title": "Summer Intern: Software Engineering",

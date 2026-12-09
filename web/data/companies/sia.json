@@ -2,14 +2,14 @@
   "slug": "sia",
   "name": "Sia",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-21T04:38:19.902Z",
-  "totalPostings": 13,
+  "totalPostings": 14,
   "avgPostingDurationDays": 10.3,
   "topLocations": [
     {
       "hub": "Paris",
-      "count": 13
+      "count": 14
     }
   ],
   "topDisciplines": [
@@ -21,7 +21,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 3
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,16 @@
     1,
     4,
     1,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "8ca8fe6e63bab36c9f20afbc560fa4360ac41b2a",
+      "title": "Junior Consultant - Cybersecurity & AI Trust",
+      "url": "",
+      "location": "Paris, Île-de-France, France",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "d6e20b796b18cb6ffc2c1e3e6d9e9fd2eb333c35",
       "title": "Final year internship - Data Scientist & AI Consultant",
@@ -101,13 +108,6 @@
       "url": "https://jobs.smartrecruiters.com/Sia/744000145544719-final-year-internship-data-scientist-ai-consultant?utm_source=freehire.me",
       "location": "Paris, IDF, fr",
       "firstSeenAt": "2026-08-28T15:57:00.356Z"
-    },
-    {
-      "id": "88086b99720a651c4f858aa0852f9372c86b99a9",
-      "title": "Final year internship - Marketing Data Scientist",
-      "url": "https://jobs.smartrecruiters.com/Sia/744000145545719-final-year-internship-marketing-data-scientist?utm_source=freehire.me",
-      "location": "Paris, IDF, fr",
-      "firstSeenAt": "2026-08-26T04:39:57.262Z"
     }
   ]
 }

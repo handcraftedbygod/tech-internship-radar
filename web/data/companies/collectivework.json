@@ -2,14 +2,14 @@
   "slug": "collectivework",
   "name": "Collective.work",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-09-18T08:48:05.182Z",
-  "totalPostings": 33,
+  "totalPostings": 34,
   "avgPostingDurationDays": 10.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 33
+      "count": 34
     }
   ],
   "topDisciplines": [
@@ -21,7 +21,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 13
+      "count": 14
     },
     {
       "id": "design",
@@ -41,9 +41,16 @@
     4,
     8,
     21,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "e4110edd34c9f503c2b4bb65e8744e3e599e9561",
+      "title": "Data Analyst Junior - Freelance (H/F)",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/OTYxNjEwMCA5?lang=en",
+      "location": "France",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "b1817b7476917b281b2eb70ad40a888e88041b2e",
       "title": "Data Engineer DevOps Junior (1-3 ans) - Azure / Terraform / Fabric @ Marseille - Freelance (H/F)",
@@ -104,13 +111,6 @@
       "id": "7ec53c850becefcca2423faddfe1b3b7989c487d",
       "title": "Ingénieur DevOps Junior - Systèmes & Réseaux (F/H) - Freelance",
       "url": "https://europa.eu/eures/portal/jv-se/jv-details/ODkxNTkzNiA5?lang=en&utm_source=freehire.me",
-      "location": "France",
-      "firstSeenAt": "2026-11-17T12:49:11.259Z"
-    },
-    {
-      "id": "40eaed17545eca020320508814d62db8067e2a73",
-      "title": "Ingénieur DevOps Junior - Systèmes & Réseaux (F/H) - Freelance",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/ODkxNTkzNiA5?lang=en",
       "location": "France",
       "firstSeenAt": "2026-11-17T12:49:11.259Z"
     }

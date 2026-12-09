@@ -2,25 +2,25 @@
   "slug": "icapital-network",
   "name": "iCapital Network",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-12-08T15:15:13.557Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "New York",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
-      "id": "ai",
-      "label": "Data / AI",
-      "count": 1
-    },
-    {
       "id": "swe",
       "label": "Software",
+      "count": 2
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -36,9 +36,16 @@
     0,
     0,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "d12f59ba1b802b3d4442c747c47d58e5c15d7e97",
+      "title": "Post-Investments Technology Intern",
+      "url": "https://go.vansh.nyc/1VQ",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "a01a5323c94eefb35db5d94f0bf2fa442b2e6599",
       "title": "Platform Infrastructure Intern",

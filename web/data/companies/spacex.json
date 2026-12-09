@@ -2,14 +2,14 @@
   "slug": "spacex",
   "name": "SpaceX",
   "tier": "elite",
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-04T06:27:05.825Z",
-  "totalPostings": 12,
+  "totalPostings": 13,
   "avgPostingDurationDays": 27.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 8
+      "count": 9
     },
     {
       "hub": "San Francisco",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 11
+      "count": 12
     },
     {
       "id": "ai",
@@ -40,9 +40,16 @@
     0,
     1,
     8,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "5a1cd46feace03b92d6f36c2208bb5415b3e9f9c",
+      "title": "Software Engineer, Thermal & Fluid Analysis",
+      "url": "https://go.vansh.nyc/1VM",
+      "location": "Remote",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "81d026d5c5a013542c2539c0faaa9e1d0ca25c14",
       "title": "Software Engineer, Alerts",
@@ -105,13 +112,6 @@
       "url": "https://go.vansh.nyc/BJ",
       "location": "Hawthorne, CA",
       "firstSeenAt": "2026-10-26T09:43:59.686Z"
-    },
-    {
-      "id": "57fdc02c2fa09d75dd954dc6f7b1ef3236543c25",
-      "title": "Software Engineer Intern, Fleet Health Instrumentation",
-      "url": "https://job-boards.greenhouse.io/spacex/jobs/8621756002",
-      "location": "Remote",
-      "firstSeenAt": "2026-08-07T05:39:42.829Z"
     }
   ]
 }

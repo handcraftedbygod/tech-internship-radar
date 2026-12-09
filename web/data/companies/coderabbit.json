@@ -2,21 +2,21 @@
   "slug": "coderabbit",
   "name": "CodeRabbit",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-26T13:34:44.534Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 8.1,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     3,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "777e821da0bdaaee7951410641581a205e2b2ac9",
+      "title": "Software Engineer - Intern",
+      "url": "https://jobs.ashbyhq.com/coderabbit/3e1860f2-46d9-4141-8618-ea8491e2723a/application",
+      "location": "San Francisco, CA",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "d419c5e48f14c008c9ece681a8a30b5701dfce90",
       "title": "Software Engineer - Intern ",

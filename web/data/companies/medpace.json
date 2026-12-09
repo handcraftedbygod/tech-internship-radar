@@ -2,21 +2,21 @@
   "slug": "medpace",
   "name": "Medpace",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-13T11:54:08.620Z",
-  "totalPostings": 7,
+  "totalPostings": 9,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 7
+      "count": 9
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 6
+      "count": 8
     },
     {
       "id": "ai",
@@ -36,9 +36,23 @@
     0,
     0,
     7,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "8729f12fbf2c95e343f348f9dd42f3de058ee222",
+      "title": "Information Security Intern",
+      "url": "https://go.vansh.nyc/1VH",
+      "location": "Cincinnati, OH",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
+    {
+      "id": "d0a731d96e15ccc23b2f9e74ffc43ad182a214e1",
+      "title": "Software Development Co-op",
+      "url": "https://go.vansh.nyc/1UV",
+      "location": "Cincinnati, OH",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "1f5ae4f21d5642bc2df7279265bdd6d3d530ba75",
       "title": "Clinical Intelligence Intern",

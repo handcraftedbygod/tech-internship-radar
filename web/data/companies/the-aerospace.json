@@ -2,14 +2,14 @@
   "slug": "the-aerospace",
   "name": "The Aerospace Corporation",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-22T09:11:21.738Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 9.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "hw",
       "label": "Hardware",
       "count": 2
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     0,
     2,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "c976fa90028bcc6feed85b01438d0e5b4bd460fb",
+      "title": "Data Engineer Intern",
+      "url": "https://go.vansh.nyc/1Vz",
+      "location": "Chantilly, VA",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "ea1bdb85b21ffb5fa630c4fada07ddffcf230ef6",
       "title": "Embedded Software Engineer Intern, Multiple Teams",

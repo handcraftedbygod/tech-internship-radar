@@ -2,14 +2,18 @@
   "slug": "cas-training",
   "name": "CAS Training",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-28T10:36:11.914Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 14,
   "topLocations": [
     {
       "hub": "Madrid",
       "count": 2
+    },
+    {
+      "hub": "Other",
+      "count": 1
     }
   ],
   "topDisciplines": [
@@ -17,6 +21,11 @@
       "id": "ai",
       "label": "Data / AI",
       "count": 2
+    },
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +40,16 @@
     1,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "8856f3b9d33b867bd24034815fb0f403ce8de229",
+      "title": "Desarrollador/a Junior Full Stack Java – BBVA | 100% Remoto",
+      "url": "",
+      "location": "Spain",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "f472fb78bb9e38c0147d98d58f3e1d5c318db85a",
       "title": "Desarrollador/a Junior/Data Engineer (Scala & Spark)",

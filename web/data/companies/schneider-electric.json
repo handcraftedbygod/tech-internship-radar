@@ -2,14 +2,14 @@
   "slug": "schneider-electric",
   "name": "Schneider Electric",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-25T04:39:11.466Z",
-  "totalPostings": 6,
+  "totalPostings": 8,
   "avgPostingDurationDays": 17.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 6
     },
     {
       "hub": "Barcelona",
@@ -24,12 +24,17 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 5
     },
     {
       "id": "biz",
       "label": "Business",
       "count": 2
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -44,9 +49,23 @@
     0,
     2,
     2,
-    1
+    3
   ],
   "recentPostings": [
+    {
+      "id": "afaca194bb2e66e4c288dfef62419b829c93a435",
+      "title": "Firmware/Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1VR",
+      "location": "Cedar Rapids, IA",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
+    {
+      "id": "c01007f4dce81ee588517653ffc8cdc2e5c97af6",
+      "title": "Security Analyst Co-op",
+      "url": "https://go.vansh.nyc/1VL",
+      "location": "Andover, MA",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "02257d5c064c7b6e1693a798eefa56f7bfc18886",
       "title": "Digital Security Intern",

@@ -2,14 +2,14 @@
   "slug": "ericsson",
   "name": "Ericsson",
   "tier": null,
-  "currentOpenings": 5,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 48,
-  "avgPostingDurationDays": 9.7,
+  "totalPostings": 49,
+  "avgPostingDurationDays": 9.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 23
+      "count": 24
     },
     {
       "hub": "Stockholm",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 42
+      "count": 43
     },
     {
       "id": "ai",
@@ -57,9 +57,16 @@
     5,
     7,
     27,
-    4
+    5
   ],
   "recentPostings": [
+    {
+      "id": "80581d3cde556e64b3c89eca94e602d8b95110b0",
+      "title": "Integration Engineer Intern",
+      "url": "https://go.vansh.nyc/1VK",
+      "location": "Plano, TX",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "20c750914c195b2befcd30995bdbe55223a04128",
       "title": "Cybersecurity Intern",
@@ -120,13 +127,6 @@
       "id": "be6415781f483ef4c739008d3c20021a178e0cd1",
       "title": "Junior DevOps Engineer - CI/CD for 6G UE Simulator (Hybrid)",
       "url": "https://pl.whatjobs.com/pub_api__cpl__37960040__7143?utm_campaign=publisher&utm_medium=api&geoID=1182&utm_source=freehire.me",
-      "location": "Kraków, Poland",
-      "firstSeenAt": "2026-11-25T13:55:54.997Z"
-    },
-    {
-      "id": "ddcd6ef1fd986d0c6d9d1bc7349bd98c4562f67e",
-      "title": "Junior DevOps Engineer for 6G UE Simulator (Hybrid)",
-      "url": "",
       "location": "Kraków, Poland",
       "firstSeenAt": "2026-11-25T13:55:54.997Z"
     }

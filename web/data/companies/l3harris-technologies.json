@@ -2,21 +2,21 @@
   "slug": "l3harris-technologies",
   "name": "L3Harris Technologies",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-10-21T09:13:09.926Z",
-  "totalPostings": 35,
+  "totalPostings": 36,
   "avgPostingDurationDays": 11.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 35
+      "count": 36
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 32
+      "count": 33
     },
     {
       "id": "hw",
@@ -36,9 +36,16 @@
     0,
     19,
     14,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "977f71d80bc961bf566a7518ff565295ddb1f380",
+      "title": "Software/Cloud Engineer Intern",
+      "url": "https://go.vansh.nyc/1Vw",
+      "location": "Melbourne, FL",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "dda56e307e494f58a979c09a4db3830fa72c801d",
       "title": "Associate, Software Engineer",
@@ -100,13 +107,6 @@
       "title": "Associate, Software Engineering",
       "url": "https://go.vansh.nyc/1pC",
       "location": "Anaheim, CA",
-      "firstSeenAt": "2026-11-10T14:17:00.003Z"
-    },
-    {
-      "id": "667374e86c77d0191b5ee2f284142fe6dce8bb5e",
-      "title": "Software Engineering Intern",
-      "url": "https://go.vansh.nyc/1pY",
-      "location": "Rochester, NY",
       "firstSeenAt": "2026-11-10T14:17:00.003Z"
     }
   ]

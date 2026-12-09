@@ -2,14 +2,14 @@
   "slug": "woven-by-toyota",
   "name": "Woven by Toyota",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-12-08T15:15:13.557Z",
-  "totalPostings": 2,
+  "totalPostings": 4,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "London",
-      "count": 1
+      "count": 3
     },
     {
       "hub": "San Francisco",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 3
     },
     {
       "id": "ai",
@@ -40,9 +40,23 @@
     0,
     0,
     0,
-    2
+    4
   ],
   "recentPostings": [
+    {
+      "id": "cdb96746772455a90cd6f5d3633148033cce197e",
+      "title": "Software Engineer, Data Search (Internship)",
+      "url": "",
+      "location": "London",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
+    {
+      "id": "6478eb5ee1f256c68e387fb8bbfb4bab2cc6bf22",
+      "title": "Software Engineer, Data Search (Internship)",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/woven-by-toyota/software-engineer-data-search-internship-london-143097",
+      "location": "London",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "6676f87527b467825100b9e5bd7f61c4ebcb32bb",
       "title": "Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship)",

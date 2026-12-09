@@ -2,21 +2,21 @@
   "slug": "newsbreak",
   "name": "NewsBreak",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-12-04T05:03:26.558Z",
-  "totalPostings": 1,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,23 @@
     0,
     0,
     0,
-    1
+    3
   ],
   "recentPostings": [
+    {
+      "id": "7351c56a8c2e98359b7f9be8922db39892e66ffa",
+      "title": "New Grad: Data Infrastructure Engineer",
+      "url": "https://go.vansh.nyc/1VB",
+      "location": "Mountain View, CA",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
+    {
+      "id": "1e1a3d49041f2d4410cb625795d769334ec36e6c",
+      "title": "New Grad: Data Infra Engineer",
+      "url": "https://go.vansh.nyc/1VA",
+      "location": "Mountain View, CA",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "8b9fb522ff21b794534838de15aeb4646ba8a7cb",
       "title": "New Grad: Data Infra Engineer",

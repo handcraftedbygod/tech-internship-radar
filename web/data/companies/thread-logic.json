@@ -4,23 +4,23 @@
   "tier": null,
   "currentOpenings": 2,
   "firstTrackedAt": "2026-11-25T13:55:54.997Z",
-  "totalPostings": 3,
-  "avgPostingDurationDays": 7.6,
+  "totalPostings": 4,
+  "avgPostingDurationDays": 7.7,
   "topLocations": [
     {
-      "hub": "Other",
+      "hub": "Berlin",
       "count": 2
     },
     {
-      "hub": "Berlin",
-      "count": 1
+      "hub": "Other",
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,16 @@
     0,
     0,
     1,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "6153cff2c63333ea592494efdd54eddc40ac974a",
+      "title": "Junior Software Engineer",
+      "url": "https://www.adzuna.de/details/5995533749?utm_medium=api&utm_source=aa2b179f",
+      "location": "Wedding, Berlin",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "b42b9867a3d2f9890b9cac7fef2799cf94ccdc31",
       "title": "Junior ERP Developer",

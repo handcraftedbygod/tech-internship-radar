@@ -2,9 +2,9 @@
   "slug": "apple",
   "name": "Apple",
   "tier": "elite",
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-09-18T08:48:05.182Z",
-  "totalPostings": 38,
+  "totalPostings": 39,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "hub": "Zurich",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
@@ -37,7 +37,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 13
+      "count": 14
     },
     {
       "id": "design",
@@ -57,9 +57,16 @@
     2,
     21,
     13,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "b3b1a62bff07c809cff0593209a528088c365a07",
+      "title": "Machine Learning Engineer Intern (Search) MLPT",
+      "url": "",
+      "location": "Zurich",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "bb885b9495cd0460f94a323bc464a35de8123f58",
       "title": "Internship - Applied Machine Learning - Developer Publications Intelligence",
@@ -120,13 +127,6 @@
       "id": "eb4833d0b4656628ee6e51deb46adbedfd9731c8",
       "title": "Virtualization Software Engineering Internship, CoreOS",
       "url": "https://jobs.apple.com/en-us/details/200694316/virtualization-software-engineering-internship-coreos?utm_source=freehire.me",
-      "location": "London",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "a45fd1ca35bae40e20d4880b5ac969398b4a8440",
-      "title": "Internship - Pro Apps Machine Learning Ecosystem Engineer",
-      "url": "https://jobs.apple.com/en-us/details/200694490/internship-pro-apps-machine-learning-ecosystem-engineer?utm_source=freehire.me",
       "location": "London",
       "firstSeenAt": "2026-11-13T11:54:08.620Z"
     }

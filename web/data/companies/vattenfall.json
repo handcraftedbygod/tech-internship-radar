@@ -1,15 +1,15 @@
 {
   "slug": "vattenfall",
-  "name": "Vattenfall AB",
+  "name": "Vattenfall",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-04T08:34:08.869Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 12.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     },
     {
       "hub": "Berlin",
@@ -20,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 3
+      "count": 4
     },
     {
       "id": "biz",
@@ -40,9 +40,16 @@
     5,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "a8725c52a2d04e8578566dfce60c766c4cb5bb5e",
+      "title": "Working Student Weather Data Science (f/m/d)",
+      "url": "",
+      "location": "Hamburg, HH, de",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "9e3624dcad26368ea6032d01b21de4625188d3f6",
       "title": "International Trainee - Hydro Power Optimisation and Data Analytics Engineer",

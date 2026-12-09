@@ -2,21 +2,21 @@
   "slug": "williams-international",
   "name": "Williams International",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-21T12:08:56.322Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 15,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "b5eff3e4c84949dfee3c9e30df03276c49cc4b39",
+      "title": "Full Stack Developer Intern",
+      "url": "https://go.vansh.nyc/1Vs",
+      "location": "Pontiac, MI",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "2b79b89ebdff13cd90cc1435e6ef7cad5f8d793a",
       "title": "Engineer Software/Controls - Rotation",

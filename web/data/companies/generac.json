@@ -2,21 +2,25 @@
   "slug": "generac",
   "name": "Generac",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-21T09:13:09.926Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 9.1,
   "topLocations": [
     {
       "hub": "Other",
       "count": 2
+    },
+    {
+      "hub": "Toronto",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     2,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "53a223d9b94b1f602dabc19e054dacbebcc994e4",
+      "title": "Software Engineer Co-op",
+      "url": "https://go.vansh.nyc/1VC",
+      "location": "Toronto, Canada",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "a16fb2821dd0d86a648fd38c25a52aedb3568e1f",
       "title": "Micro-Grid Systems Engineering Intern",

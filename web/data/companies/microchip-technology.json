@@ -2,17 +2,17 @@
   "slug": "microchip-technology",
   "name": "Microchip Technology",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-22T09:11:21.738Z",
-  "totalPostings": 6,
+  "totalPostings": 7,
   "avgPostingDurationDays": 11.8,
   "topLocations": [
     {
-      "hub": "San Francisco",
-      "count": 3
+      "hub": "Other",
+      "count": 4
     },
     {
-      "hub": "Other",
+      "hub": "San Francisco",
       "count": 3
     }
   ],
@@ -25,6 +25,11 @@
     {
       "id": "design",
       "label": "Design",
+      "count": 1
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
       "count": 1
     }
   ],
@@ -40,9 +45,16 @@
     0,
     2,
     4,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "2054106aff03fab2305ff7bf38bed6454521c2a0",
+      "title": "Junior Embedded Software Engineer",
+      "url": "",
+      "location": "Whiteley",
+      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+    },
     {
       "id": "6586213a472790130ac44a4698bd323a4a20896e",
       "title": "ASIC Verification Engineer Intern",
