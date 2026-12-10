@@ -2,21 +2,21 @@
   "slug": "university-of-edinburgh",
   "name": "University of Edinburgh",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-03T03:29:49.062Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "a22056e162abc7f2e8a743f2af250519f351560d",
+      "title": "Junior Web Developer",
+      "url": "",
+      "location": "Edinburgh, United Kingdom",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "c57be34b601030bb8b04a0656ca190eced2793a2",
       "title": "Junior Web Developer",

@@ -2,18 +2,18 @@
   "slug": "salesforce",
   "name": "Salesforce",
   "tier": "notable",
-  "currentOpenings": 6,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-07-31T06:42:23.386Z",
-  "totalPostings": 47,
+  "totalPostings": 48,
   "avgPostingDurationDays": 15.7,
   "topLocations": [
     {
-      "hub": "Dublin",
+      "hub": "San Francisco",
       "count": 13
     },
     {
-      "hub": "San Francisco",
-      "count": 12
+      "hub": "Dublin",
+      "count": 13
     },
     {
       "hub": "New York",
@@ -30,13 +30,13 @@
   ],
   "topDisciplines": [
     {
-      "id": "biz",
-      "label": "Business",
-      "count": 21
-    },
-    {
       "id": "swe",
       "label": "Software",
+      "count": 22
+    },
+    {
+      "id": "biz",
+      "label": "Business",
       "count": 21
     },
     {
@@ -57,9 +57,16 @@
     6,
     25,
     8,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "441a07786a7b32bf4908749aa9c1f803d85b8734",
+      "title": "DevOps Engineer Intern, Security & Government",
+      "url": "https://go.vansh.nyc/1X0",
+      "location": "San Francisco, CA, Bellevue, WA",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "4768d80ef4a22fe9fd614947dabf5ce1fb9cf104",
       "title": "New Grad 2027: AI Builder",
@@ -122,13 +129,6 @@
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Fin-Engineering-Intern_JR367686",
       "location": "Ireland - Dublin",
       "firstSeenAt": "2026-11-11T16:23:27.197Z"
-    },
-    {
-      "id": "a2320229f201ad0f5537713ef1a41e144e48e5a3",
-      "title": "Systems Engineering Associate",
-      "url": "https://go.vansh.nyc/1jP",
-      "location": "Dallas, TX",
-      "firstSeenAt": "2026-11-06T11:51:47.337Z"
     }
   ]
 }

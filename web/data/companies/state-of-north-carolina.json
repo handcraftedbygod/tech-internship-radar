@@ -2,20 +2,25 @@
   "slug": "state-of-north-carolina",
   "name": "State of North Carolina",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-08T15:15:13.557Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "4ec637f7ad71abd71b4870acc3263a5cf54ed3c9",
+      "title": "From Pixels to Populations Intern, Computer Vision and Camera Traps for Mammal Reproduction",
+      "url": "https://go.vansh.nyc/1X1",
+      "location": "United States",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "7e2444c1f6f7e947a70c1983f7a497797825f155",
       "title": "Application Development Intern",

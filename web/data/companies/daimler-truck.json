@@ -2,21 +2,21 @@
   "slug": "daimler-truck",
   "name": "Daimler Truck",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-28T10:22:09.805Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 10.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 5
+      "count": 6
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 5
     },
     {
       "id": "ai",
@@ -36,9 +36,16 @@
     0,
     2,
     3,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "cd090507d5d6cb438a8e5ebbfecc7a7c233c85ff",
+      "title": "Praktikum (w/m/d) Fullstack-Webentwicklung für EE-Prozesstooling und Messdatenanalyse - Next Generation Reisebus - Sommersemester 2027",
+      "url": "https://www.adzuna.de/land/ad/5997209758?se=PpPXiZT08RGlS_ufbkt3EA&utm_medium=api&utm_source=aa2b179f&v=53683D244DB8BA888B0D700BD7EA87A7DEF87094",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "bfab53ad1424e11d2aecc62d8d3efb32b4a5b6ba",
       "title": "IT Developer Analyst Intern",

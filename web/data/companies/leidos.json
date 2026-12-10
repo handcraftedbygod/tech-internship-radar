@@ -2,21 +2,21 @@
   "slug": "leidos",
   "name": "Leidos",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-23T04:36:48.924Z",
-  "totalPostings": 33,
+  "totalPostings": 34,
   "avgPostingDurationDays": 10.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 33
+      "count": 34
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 22
+      "count": 23
     },
     {
       "id": "ai",
@@ -41,9 +41,16 @@
     1,
     10,
     11,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "fd3c77af6a56c6537c7b7ef546285456d64bd2b6",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1WF",
+      "location": "Lawton, OK",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "daab56f308dbe05e48311fc96b4acbaefc0b74ea",
       "title": "Site Reliability Engineering Metrics Analyst Intern",
@@ -105,13 +112,6 @@
       "title": "Systems, Integration and Software Engineer Intern",
       "url": "https://www.themuse.com/jobs/leidos/systems-integration-and-software-engineer-intern-b3f22f",
       "location": "Atlantic City, NJ",
-      "firstSeenAt": "2026-11-04T11:53:30.631Z"
-    },
-    {
-      "id": "12a1ec125453b3228db272aff8c98aa45f731e28",
-      "title": "Software Engineering Intern",
-      "url": "https://www.themuse.com/jobs/leidos/software-engineering-intern-c8ae15",
-      "location": "Arlington, VA",
       "firstSeenAt": "2026-11-04T11:53:30.631Z"
     }
   ]

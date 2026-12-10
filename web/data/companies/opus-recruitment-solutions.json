@@ -2,21 +2,21 @@
   "slug": "opus-recruitment-solutions",
   "name": "Opus Recruitment Solutions Ltd",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-23T14:03:22.430Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 9.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 5
+      "count": 6
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 5
+      "count": 6
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     5,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "f10418301d3d37f689acc5f2e51bc99ea7338a64",
+      "title": "Junior DevOps Engineer - Hybrid, On-Call, NHS Impact",
+      "url": "",
+      "location": "Reading, United Kingdom",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "b363971b41466e28c5b376226a3bce20a50c4869",
       "title": "Junior DevOps (Support) Engineer",

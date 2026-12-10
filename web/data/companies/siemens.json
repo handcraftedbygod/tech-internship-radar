@@ -2,14 +2,14 @@
   "slug": "siemens",
   "name": "Siemens AG",
   "tier": null,
-  "currentOpenings": 6,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-08-08T04:55:09.600Z",
-  "totalPostings": 67,
+  "totalPostings": 68,
   "avgPostingDurationDays": 10.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 45
+      "count": 46
     },
     {
       "hub": "Munich",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 30
+      "count": 31
     },
     {
       "id": "ai",
@@ -58,9 +58,16 @@
     15,
     14,
     15,
-    6
+    7
   ],
   "recentPostings": [
+    {
+      "id": "7c033186acbe8fec872b1f76154ae50208cce10b",
+      "title": "Working Student (f/m/d) Communications for Grid Software",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1662580-1-S",
+      "location": "Erlangen",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "49e9419b11498948b424e3b0bdf052cbaa3ccd9b",
       "title": "Werkstudent (w/m/d) Projektsupport, Artificial Intelligence & Digital Tools (Metro-Projekte)",
@@ -123,13 +130,6 @@
       "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1657637-1-S",
       "location": "Nürnberg, Mittelfranken",
       "firstSeenAt": "2026-11-26T13:34:44.534Z"
-    },
-    {
-      "id": "681c7bfca42fa8588c8f39ad1b4157c526694c17",
-      "title": "Werkstudent (w/m/d) Management Support & Artificial Intelligence",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1654788-1-S",
-      "location": "Fürth, Odenwald",
-      "firstSeenAt": "2026-11-20T12:32:34.034Z"
     }
   ]
 }

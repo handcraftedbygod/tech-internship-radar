@@ -2,21 +2,25 @@
   "slug": "telemedi-assistance-digital-health-platform",
   "name": "Telemedi - assistance & digital health platform",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-14T11:15:38.078Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 9.1,
   "topLocations": [
     {
       "hub": "Other",
       "count": 2
+    },
+    {
+      "hub": "Warsaw",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "e12ea69ae24fee925704cfaa6566864e5b71aaeb",
+      "title": "QA Engineer (Junior)",
+      "url": "",
+      "location": "Warsaw, Mazowieckie, Poland",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "cd37d1bf310b4ae0a47cddfb9c8123271a28f7b1",
       "title": "Junior Agentic Full-Stack Developer — Build with AI",

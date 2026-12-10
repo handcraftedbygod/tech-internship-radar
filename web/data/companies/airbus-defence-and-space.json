@@ -2,14 +2,14 @@
   "slug": "airbus-defence-and-space",
   "name": "Airbus Defence and Space GmbH",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 29,
+  "totalPostings": 30,
   "avgPostingDurationDays": 11.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 25
+      "count": 26
     },
     {
       "hub": "Munich",
@@ -24,7 +24,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 17
+      "count": 18
     },
     {
       "id": "ai",
@@ -54,9 +54,16 @@
     7,
     5,
     9,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "555490ebfefdfebd54fd27579a27d08de55b2ecd",
+      "title": "Junior Software Development Engineer (d/m/w)",
+      "url": "",
+      "location": "Immenstaad am Bodensee, BADEN_WUERTTEMBERG, DEUTSCHLAND",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "c415b6ce3c74385cb6efb589e7014869d4c7e496",
       "title": "Praktikant (d/m/w) Softwareentwicklung und 3D-Design für das Software-Unity (Medieninformatiker/in)",
@@ -119,13 +126,6 @@
       "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16947-981061354-S",
       "location": "Manching",
       "firstSeenAt": "2026-11-04T11:53:30.631Z"
-    },
-    {
-      "id": "a7bced4f1ef90e0420a1b4dc0587ba83e2b7f503",
-      "title": "Werkstudent Software development (d/f/m) (Ingenieur/in - Luft- und Raumfahrttechnik)",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTY5NDctOTc3NzU3NTE2LVMgMQ?lang=en",
-      "location": "Germany",
-      "firstSeenAt": "2026-10-21T09:13:09.926Z"
     }
   ]
 }

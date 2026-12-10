@@ -2,14 +2,14 @@
   "slug": "waymo",
   "name": "Waymo",
   "tier": null,
-  "currentOpenings": 5,
+  "currentOpenings": 6,
   "firstTrackedAt": "2026-09-02T08:26:00.692Z",
-  "totalPostings": 42,
+  "totalPostings": 43,
   "avgPostingDurationDays": 18.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 20
+      "count": 21
     },
     {
       "hub": "London",
@@ -33,7 +33,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 9
+      "count": 10
     }
   ],
   "hiringMonths": [
@@ -48,9 +48,16 @@
     7,
     23,
     7,
-    5
+    6
   ],
   "recentPostings": [
+    {
+      "id": "e7dc5ae7457aef8db58f04ade9bd2810afe0bc2d",
+      "title": "Infrastructure Software Engineer Intern, Simulation",
+      "url": "https://go.vansh.nyc/1W7",
+      "location": "Mountain View, CA",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "6ef5d4f811d1fd3d0fa9333fc5f18563ed5ca0f4",
       "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
@@ -111,13 +118,6 @@
       "id": "7ed9d2e440e0aaa4ba96c2c50d32ea03b84fbc35",
       "title": "2027 Summer Intern, Machine Learning, MS/PhD, Simulation Realism (World Model) ",
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8358262",
-      "location": "Mountain View, CA",
-      "firstSeenAt": "2026-11-25T13:55:54.997Z"
-    },
-    {
-      "id": "397ba2e416de1a59ef86cba0e6330194f10e5438",
-      "title": "2027 Summer Intern, PhD, Machine Learning - Generative World Models & Controllable Simulation",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8351210",
       "location": "Mountain View, CA",
       "firstSeenAt": "2026-11-25T13:55:54.997Z"
     }

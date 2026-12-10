@@ -2,13 +2,17 @@
   "slug": "claranet",
   "name": "Claranet",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12,
   "topLocations": [
     {
       "hub": "Lisbon",
+      "count": 1
+    },
+    {
+      "hub": "Other",
       "count": 1
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "8f93ef521e3128fd57d353680c3aa3c95f51acb9",
+      "title": "Junior Security Engineer Analyst",
+      "url": "",
+      "location": "Porto, Portugal",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "6e02faf3c6e8e0ed4cef001b0147f565c46df013",
       "title": "Network Engineer Junior",

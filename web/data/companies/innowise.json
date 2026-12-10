@@ -2,26 +2,26 @@
   "slug": "innowise",
   "name": "Innowise",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 19,
+  "totalPostings": 22,
   "avgPostingDurationDays": 9.7,
   "topLocations": [
     {
       "hub": "Warsaw",
-      "count": 19
+      "count": 22
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 13
+      "count": 15
     },
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 6
+      "count": 7
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,30 @@
     4,
     4,
     5,
-    4
+    7
   ],
   "recentPostings": [
+    {
+      "id": "932f52173e1ce25663423f7cdf37a47f284c538f",
+      "title": "Trainee .NET developer (with German)",
+      "url": "",
+      "location": "Warsaw, Poland",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
+    {
+      "id": "8501aad29b40733a07c637349415651e4bb5e3cd",
+      "title": "Trainee AI Low-code Developer (Copilot Studio) with German",
+      "url": "",
+      "location": "Warsaw, Poland",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
+    {
+      "id": "1b3396273b995a85d30fd28b49eab5ad76a2cf80",
+      "title": "Trainee Java Developer (with German) @ Innowise",
+      "url": "",
+      "location": "Warszawa, Poland",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "e380bdb2ed11c2656b853f9774556de314bb4b6a",
       "title": "Trainee Java Developer (with German)",
@@ -87,27 +108,6 @@
       "url": "https://pl.whatjobs.com/pub_api__cpl__36251089__7143?utm_campaign=publisher&utm_medium=api&geoID=2873&utm_source=freehire.me",
       "location": "Warszawa, Poland",
       "firstSeenAt": "2026-11-14T11:15:38.078Z"
-    },
-    {
-      "id": "dc154b92be2efe9eca74e283153048c85d630833",
-      "title": "Trainee Data Engineer (with German)",
-      "url": "https://pl.whatjobs.com/pub_api__cpl__36247295__7143?utm_campaign=publisher&utm_medium=api&geoID=2873&utm_source=freehire.me",
-      "location": "Warszawa, Poland",
-      "firstSeenAt": "2026-11-14T11:15:38.078Z"
-    },
-    {
-      "id": "0c716c7d44b3ec0119a8c085cea245f62ee4fa5a",
-      "title": "Trainee React developer",
-      "url": "https://nofluffjobs.com/job/trainee-react-developer-innowise-warsaw-6?utm_source=freehire.me",
-      "location": "Warsaw, Poland",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "419701212b74486a87795326b8a7e0eb110dca17",
-      "title": "Trainee .NET developer (with German)",
-      "url": "https://nofluffjobs.com/job/trainee-net-developer-with-german-innowise-warsaw?utm_source=freehire.me",
-      "location": "Warsaw, Poland",
-      "firstSeenAt": "2026-10-21T09:13:09.926Z"
     }
   ]
 }

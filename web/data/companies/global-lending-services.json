@@ -2,21 +2,21 @@
   "slug": "global-lending-services",
   "name": "Global Lending Services",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-06T12:58:45.089Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "f7131747b0358afe99c9d4635e734b96411698bc",
+      "title": "New Grad 2027: Software Developer",
+      "url": "https://go.vansh.nyc/1Wi",
+      "location": "Greenville, SC",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "d46c10ca94f956e236bb0ed17e70a73587f988a1",
       "title": "Data Developer",

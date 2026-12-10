@@ -2,14 +2,14 @@
   "slug": "glovo",
   "name": "Glovo",
   "tier": null,
-  "currentOpenings": 23,
+  "currentOpenings": 24,
   "firstTrackedAt": "2026-08-24T21:11:48.426Z",
-  "totalPostings": 113,
-  "avgPostingDurationDays": 30.5,
+  "totalPostings": 116,
+  "avgPostingDurationDays": 30,
   "topLocations": [
     {
       "hub": "Barcelona",
-      "count": 69
+      "count": 72
     },
     {
       "hub": "Madrid",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 88
+      "count": 91
     },
     {
       "id": "biz",
@@ -58,9 +58,30 @@
     26,
     25,
     24,
-    5
+    8
   ],
   "recentPostings": [
+    {
+      "id": "38f41c9da683e631f410e228615bc9eedb2fed50",
+      "title": "Junior PRL",
+      "url": "https://careers.glovoapp.com/job/junior-prl-in-barcelona-spain-jid-744000166451690/",
+      "location": "Barcelona, Spain",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
+    {
+      "id": "bd9bd977690744fa5e319a785cf336bfac11e0a0",
+      "title": "Junior Occupational Health and Safety",
+      "url": "https://careers.glovoapp.com/job/junior-occupational-health-and-safety-in-barcelona-spain-jid-744000166451674/",
+      "location": "Barcelona, Spain",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
+    {
+      "id": "75713b8cef6b24ec8affc07724c18014f0352f36",
+      "title": "Tech Internship Program (They/She/He)",
+      "url": "https://careers.glovoapp.com/job/tech-internship-program-they-she-he-in-barcelona-spain-jid-744000166499940/",
+      "location": "Barcelona, Spain",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "5d0c412a0ebd43ae5907fc8d03c48535cb4f0d28",
       "title": "Intern Account Manager Regions Spain",
@@ -109,27 +130,6 @@
       "url": "https://careers.glovoapp.com/job/junior-strategic-account-manager-madrid-in-madrid-spain-jid-744000163523827/",
       "location": "Madrid, Spain",
       "firstSeenAt": "2026-11-25T13:55:54.997Z"
-    },
-    {
-      "id": "a596032e851e421947f5945acee6d50b4d54eead",
-      "title": "Junior Account Manager - Madrid",
-      "url": "https://careers.glovoapp.com/job/junior-account-manager-madrid-in-madrid-spain-jid-744000163522195/",
-      "location": "Madrid, Spain",
-      "firstSeenAt": "2026-11-25T13:55:54.997Z"
-    },
-    {
-      "id": "a2edaa169b6cd75048149a23628031b481c44dcc",
-      "title": "Intern Account Manager SMB Spain",
-      "url": "https://careers.glovoapp.com/job/intern-account-manager-smb-spain-in-madrid-spain-jid-744000163668759/",
-      "location": "Madrid, Spain",
-      "firstSeenAt": "2026-11-25T13:55:54.997Z"
-    },
-    {
-      "id": "d8e83a9256c41330102a5777737cfad182f80b17",
-      "title": "Junior Paid Social & Meta Specialist",
-      "url": "https://careers.glovoapp.com/job/junior-paid-social-meta-specialist-in-barcelona-spain-jid-744000163201149/",
-      "location": "Barcelona, Spain",
-      "firstSeenAt": "2026-11-23T14:03:22.430Z"
     }
   ]
 }

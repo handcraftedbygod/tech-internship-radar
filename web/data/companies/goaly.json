@@ -2,21 +2,21 @@
   "slug": "goaly",
   "name": "Goaly",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-01T11:04:08.160Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "0a6db16154ca6a57cc5f63454d7db43438b2af9d",
+      "title": "Applied AI Engineer Intern",
+      "url": "https://go.vansh.nyc/1We",
+      "location": "Palo Alto, CA",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "004db5c86a78fc642b40c5b24762fde02469147d",
       "title": "Applied AI Engineer",

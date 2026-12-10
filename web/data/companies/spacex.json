@@ -2,14 +2,14 @@
   "slug": "spacex",
   "name": "SpaceX",
   "tier": "elite",
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-04T06:27:05.825Z",
-  "totalPostings": 13,
+  "totalPostings": 14,
   "avgPostingDurationDays": 27.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 9
+      "count": 10
     },
     {
       "hub": "San Francisco",
@@ -25,7 +25,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -40,9 +40,16 @@
     0,
     1,
     8,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "5627c1e814be3b958a24e4e09f2e15139217806c",
+      "title": "AI Software Engineer (Starship Launch Engineering)",
+      "url": "https://go.vansh.nyc/1WC",
+      "location": "Starbase, TX",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "5a1cd46feace03b92d6f36c2208bb5415b3e9f9c",
       "title": "Software Engineer, Thermal & Fluid Analysis",
@@ -105,13 +112,6 @@
       "url": "https://go.vansh.nyc/1dT",
       "location": "Palo Alto, CA",
       "firstSeenAt": "2026-11-04T11:53:30.631Z"
-    },
-    {
-      "id": "ba38616610c9caadcba94491771dd7387d75dc96",
-      "title": "AI Software Engineer, Vehicle Engineering",
-      "url": "https://go.vansh.nyc/BJ",
-      "location": "Hawthorne, CA",
-      "firstSeenAt": "2026-10-26T09:43:59.686Z"
     }
   ]
 }

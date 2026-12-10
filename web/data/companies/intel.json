@@ -2,14 +2,14 @@
   "slug": "intel",
   "name": "Intel",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-10-09T11:10:10.640Z",
-  "totalPostings": 37,
+  "totalPostings": 38,
   "avgPostingDurationDays": 10.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 29
+      "count": 30
     },
     {
       "hub": "Munich",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 23
+      "count": 24
     },
     {
       "id": "design",
@@ -53,9 +53,16 @@
     0,
     24,
     11,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "d7816480db8000eab7e6d6ea43fe0f4647cc9e0b",
+      "title": "Software Application Development Engineer",
+      "url": "https://go.vansh.nyc/1Wm",
+      "location": "Hillsboro, OR",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "bc10b0c0132aed57ef7985dc7de312b13e3a8cdc",
       "title": "Design Verification Engineer",
@@ -118,13 +125,6 @@
       "url": "https://go.vansh.nyc/1q8",
       "location": "Santa Clara, CA",
       "firstSeenAt": "2026-11-10T14:17:00.003Z"
-    },
-    {
-      "id": "c65c0d2eef939facbd144a2f57339ce423e033b9",
-      "title": "Software Design Engineer Intern for Physical Design (m/f/d)",
-      "url": "https://intel.wd1.myworkdayjobs.com/External/job/Germany-Munich/Software-Design-Engineer-Intern-for-Physical-Design--m-f-d-_JR0288937?utm_source=freehire.me",
-      "location": "Germany, Munich",
-      "firstSeenAt": "2026-11-07T10:55:40.226Z"
     }
   ]
 }
