@@ -2,21 +2,25 @@
   "slug": "aderen",
   "name": "Aderen",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-27T09:37:35.915Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 7.6,
   "topLocations": [
     {
       "hub": "Madrid",
       "count": 2
+    },
+    {
+      "hub": "Other",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     1,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "0979fe94fef2898e3207fbdc59177e9b07cb9715",
+      "title": "Junior Java Developer",
+      "url": "",
+      "location": "Málaga, Spain",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "9e3c9881adbbe4ee9d310195b9b42183ff0c79ba",
       "title": "Junior Java Developer",

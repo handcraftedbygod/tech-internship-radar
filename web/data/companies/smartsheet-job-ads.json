@@ -2,21 +2,21 @@
   "slug": "smartsheet-job-ads",
   "name": "Smartsheet Job Ads",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-12-08T15:15:13.557Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 5
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    4
+    5
   ],
   "recentPostings": [
+    {
+      "id": "023a12e35fb478f0d189da4ffad60620b925fb2d",
+      "title": "Software Engineering Intern, Agent Engineering",
+      "url": "https://go.vansh.nyc/1Wc",
+      "location": "Bellevue, WA",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "8958df467eb358d6f0ca3c7ebe4553719957e9d9",
       "title": "Software Engineering Intern, Knowledge Graph",

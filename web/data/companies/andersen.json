@@ -2,17 +2,17 @@
   "slug": "andersen",
   "name": "Andersen",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-27T13:32:33.915Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 9,
   "topLocations": [
     {
-      "hub": "Warsaw",
-      "count": 1
+      "hub": "Other",
+      "count": 2
     },
     {
-      "hub": "Other",
+      "hub": "Warsaw",
       "count": 1
     }
   ],
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,16 @@
     0,
     0,
     1,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "7dd057a2b8a7e688e315b2a583a3a0837a835998",
+      "title": "Cybersecurity Project Manager (Internship)",
+      "url": "",
+      "location": "Poland, Hungary, Germany",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "294b83f571f16f4133a6612e519d7c94c34b9d9c",
       "title": "Cybersecurity Project Manager (Internship)",

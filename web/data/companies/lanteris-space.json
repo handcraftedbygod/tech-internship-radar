@@ -2,17 +2,17 @@
   "slug": "lanteris-space",
   "name": "Lanteris Space",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-11-13T11:54:08.620Z",
-  "totalPostings": 2,
+  "totalPostings": 4,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
-      "hub": "Other",
-      "count": 1
+      "hub": "San Francisco",
+      "count": 3
     },
     {
-      "hub": "San Francisco",
+      "hub": "Other",
       "count": 1
     }
   ],
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 3
     },
     {
       "id": "ai",
@@ -40,9 +40,23 @@
     0,
     0,
     1,
-    1
+    3
   ],
   "recentPostings": [
+    {
+      "id": "4da5f07fb3e1928284adec23b0938e721cd79782",
+      "title": "Flight Software Engineering Intern",
+      "url": "https://go.vansh.nyc/1Wb",
+      "location": "Palo Alto, CA",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
+    {
+      "id": "b10ea96ee0a5075b54f4e0513d74266df10f37d2",
+      "title": "Flight Software Intern, Integrated Computer Unit (ICU)",
+      "url": "https://go.vansh.nyc/1Wa",
+      "location": "Palo Alto, CA",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "257bd0bdcd1ef02d59cef4486c1e56b0ecbf70ab",
       "title": "Quality Engineering Intern, AI Integration & Data Analytics",

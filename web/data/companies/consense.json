@@ -2,21 +2,21 @@
   "slug": "consense",
   "name": "ConSense",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-08T04:55:09.600Z",
-  "totalPostings": 2,
+  "totalPostings": 4,
   "avgPostingDurationDays": 14,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 3
     },
     {
       "id": "product",
@@ -36,9 +36,23 @@
     1,
     0,
     0,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "65678d5ab8d8f45f98fda4422c57de66c5fde19e",
+      "title": "Junior Software Trainer & Consultant (m/w/d) (IT-Berater/in)",
+      "url": "",
+      "location": "Aachen, Germany",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
+    {
+      "id": "05dd8afc7506472ad17ee78a4d300c30ff526f7f",
+      "title": "Junior Software Trainer & Consultant (m/w/d) (IT-Berater/in)",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTM2NDQtMzE1NzkzLVMgMQ?lang=en",
+      "location": "Germany",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "69af6304fccedec36ae99004aa19d11ee13dc412",
       "title": "Junior Product Manager Software (m/w/d) (Produktmanager/in)",

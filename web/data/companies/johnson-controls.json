@@ -2,21 +2,21 @@
   "slug": "johnson-controls",
   "name": "Johnson Controls",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-29T10:44:48.298Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 7.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     1,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "2b8f38574a75aae4c2c781347ab7c33f37de6168",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1WW",
+      "location": "Glendale, WI",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "00593dbc57f5b4fe6bbca3ab59270e4267697187",
       "title": "New Grad: Nextgen Software Engineer",

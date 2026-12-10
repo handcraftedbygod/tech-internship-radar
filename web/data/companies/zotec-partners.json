@@ -2,21 +2,21 @@
   "slug": "zotec-partners",
   "name": "Zotec Partners",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-13T11:54:08.620Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 11.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     },
     {
       "id": "ai",
@@ -36,9 +36,16 @@
     0,
     0,
     4,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "8c0a33daba9d4a3ba24586664ce4f2f569297d3c",
+      "title": "Information Security Intern",
+      "url": "https://go.vansh.nyc/1W2",
+      "location": "Carmel, IN",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "6e6bec5d962a55e1d5dab9adbd12c9bab2d9bed2",
       "title": "Security Platform Engineer I – Splunk, Analytics & Automation",

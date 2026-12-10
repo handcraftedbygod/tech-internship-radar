@@ -2,14 +2,14 @@
   "slug": "amazon",
   "name": "Amazon",
   "tier": "elite",
-  "currentOpenings": 9,
+  "currentOpenings": 13,
   "firstTrackedAt": "2026-09-18T08:48:05.182Z",
-  "totalPostings": 69,
+  "totalPostings": 73,
   "avgPostingDurationDays": 10.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 24
+      "count": 26
     },
     {
       "hub": "Seattle",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 47
+      "count": 51
     },
     {
       "id": "hw",
@@ -62,9 +62,37 @@
     1,
     41,
     20,
-    7
+    11
   ],
   "recentPostings": [
+    {
+      "id": "257d84fbc71b613a7c1aaadcabb07dff206884de",
+      "title": "New Grad 2027: Software Development Engineer, Robotics Manipulation and Automation",
+      "url": "https://go.vansh.nyc/1X2",
+      "location": "North Reading, MA",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
+    {
+      "id": "a1ade7dba19fc953c27331891880849b8c7fb395",
+      "title": "New Grad 2027: Forward Deployed Engineer, AWS SDE",
+      "url": "https://go.vansh.nyc/1W9",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
+    {
+      "id": "0c70831bb0d3b970fb793814a3bdd5bc0fec8ae8",
+      "title": "New Grad 2027: Forward Deployed Engineer, AWS SDE",
+      "url": "https://go.vansh.nyc/1W8",
+      "location": "Arlington, VA",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
+    {
+      "id": "6486d85170d603654c0437821fc58d08bb674f11",
+      "title": "Robotics Software Development Engineer Intern",
+      "url": "https://go.vansh.nyc/1Ws",
+      "location": "Toronto, Canada",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "aaa0680e80a90b91224ffd989bc1f363db1e3a73",
       "title": "Software Engineer Intern",
@@ -106,34 +134,6 @@
       "url": "https://go.vansh.nyc/1T1",
       "location": "San Francisco, CA",
       "firstSeenAt": "2026-12-06T12:58:45.089Z"
-    },
-    {
-      "id": "667ae2c10b48d9132bcb025954b9050eeb815656",
-      "title": "Software Engineering Intern",
-      "url": "https://go.vansh.nyc/1Sa",
-      "location": "San Francisco, CA",
-      "firstSeenAt": "2026-12-06T12:58:45.089Z"
-    },
-    {
-      "id": "862b2ad0c51f22d8e0c86cbb1f55d667fa50675f",
-      "title": "Associate Delivery Consultant Intern, AIML, AWS Professional Services",
-      "url": "https://go.vansh.nyc/1M1",
-      "location": "Montreal, Canada",
-      "firstSeenAt": "2026-11-28T12:46:08.980Z"
-    },
-    {
-      "id": "849245d1c82c2fd0c841407fdd03cdf2c9eedd5c",
-      "title": "Associate Delivery Consultant Intern, AIML, AWS Professional Services",
-      "url": "https://go.vansh.nyc/1M0",
-      "location": "Toronto, Canada",
-      "firstSeenAt": "2026-11-28T12:46:08.980Z"
-    },
-    {
-      "id": "51301df86421f914c42a0d45ab12cab416fdb5f6",
-      "title": "New Grad 2027: Front-End Engineer",
-      "url": "https://go.vansh.nyc/1Iv",
-      "location": "Seattle, WA",
-      "firstSeenAt": "2026-11-25T13:55:54.997Z"
     }
   ]
 }

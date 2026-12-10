@@ -2,9 +2,9 @@
   "slug": "apple",
   "name": "Apple",
   "tier": "elite",
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-09-18T08:48:05.182Z",
-  "totalPostings": 39,
+  "totalPostings": 40,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
@@ -12,12 +12,12 @@
       "count": 13
     },
     {
-      "hub": "London",
+      "hub": "Munich",
       "count": 8
     },
     {
-      "hub": "Munich",
-      "count": 7
+      "hub": "London",
+      "count": 8
     },
     {
       "hub": "Paris",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 22
+      "count": 23
     },
     {
       "id": "ai",
@@ -57,9 +57,16 @@
     2,
     21,
     13,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "581a03c4c6e414871a3b29967228e7f3d9f4ffb3",
+      "title": "Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation, WTE",
+      "url": "",
+      "location": "Munich",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "b3b1a62bff07c809cff0593209a528088c365a07",
       "title": "Machine Learning Engineer Intern (Search) MLPT",
@@ -122,13 +129,6 @@
       "url": "https://jobs.apple.com/en-us/details/200695428/software-engineering-intern-file-previewing-editing-quick-look-and-preview?utm_source=freehire.me",
       "location": "Paris",
       "firstSeenAt": "2026-11-18T12:41:19.497Z"
-    },
-    {
-      "id": "eb4833d0b4656628ee6e51deb46adbedfd9731c8",
-      "title": "Virtualization Software Engineering Internship, CoreOS",
-      "url": "https://jobs.apple.com/en-us/details/200694316/virtualization-software-engineering-internship-coreos?utm_source=freehire.me",
-      "location": "London",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
     }
   ]
 }

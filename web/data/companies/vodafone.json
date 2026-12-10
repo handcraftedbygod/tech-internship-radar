@@ -2,9 +2,9 @@
   "slug": "vodafone",
   "name": "Vodafone",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 8,
+  "totalPostings": 9,
   "avgPostingDurationDays": 10.7,
   "topLocations": [
     {
@@ -12,11 +12,11 @@
       "count": 3
     },
     {
-      "hub": "Stuttgart",
-      "count": 2
+      "hub": "London",
+      "count": 3
     },
     {
-      "hub": "London",
+      "hub": "Stuttgart",
       "count": 2
     },
     {
@@ -38,7 +38,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -53,9 +53,16 @@
     0,
     0,
     3,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "80bab2ea18cbaa03e0870dc508cd30d0481cac69",
+      "title": "VodafoneThree - Junior Software Engineer",
+      "url": "",
+      "location": "London",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "e2cb9a9061f70c6cf321d070f5b73c3bddd6664e",
       "title": "VodafoneThree - Junior Software Engineer",

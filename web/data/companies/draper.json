@@ -2,21 +2,21 @@
   "slug": "draper",
   "name": "Draper",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-23T04:36:48.924Z",
-  "totalPostings": 8,
+  "totalPostings": 9,
   "avgPostingDurationDays": 11.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 8
+      "count": 9
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 6
+      "count": 7
     },
     {
       "id": "hw",
@@ -41,9 +41,16 @@
     0,
     2,
     4,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "b4596e7b62b000b7f382afba4154337f772c4a2f",
+      "title": "Software Engineering Intern",
+      "url": "https://go.vansh.nyc/1WZ",
+      "location": "Cambridge, MA",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "6d50beb478b2a21d6af2fefe85f2b5556f98dcca",
       "title": "Machine Intelligence Intern",

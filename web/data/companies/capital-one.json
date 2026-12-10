@@ -2,14 +2,14 @@
   "slug": "capital-one",
   "name": "Capital One",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-22T04:33:07.684Z",
-  "totalPostings": 5,
+  "totalPostings": 7,
   "avgPostingDurationDays": 11.1,
   "topLocations": [
     {
       "hub": "Toronto",
-      "count": 5
+      "count": 7
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "swe",
       "label": "Software",
       "count": 5
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,23 @@
     0,
     2,
     0,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "92dd741399fdb343fab2566928e313fb9fa474e3",
+      "title": "Data Analytics Engineering Intern",
+      "url": "https://go.vansh.nyc/1WS",
+      "location": "Toronto, Canada",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
+    {
+      "id": "1f2ab36e60cbef93fed63bb42507ea706e9ce3cd",
+      "title": "Data Scientist Intern",
+      "url": "https://go.vansh.nyc/1WR",
+      "location": "Toronto, Canada",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "7446051a11e99fa8b5c1677ecacefab2d863d4f7",
       "title": "Associate Software Engineer, Card Expansion",

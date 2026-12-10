@@ -2,14 +2,14 @@
   "slug": "cr-dit-agricole-sa",
   "name": "Crédit Agricole S.A.",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-29T10:44:48.298Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 8.3,
   "topLocations": [
     {
       "hub": "Paris",
-      "count": 2
+      "count": 3
     },
     {
       "hub": "Other",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     },
     {
       "id": "ai",
@@ -40,9 +40,16 @@
     0,
     1,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "6456e8e53a21ca00a2b04df6854735a0d0626714",
+      "title": "Stage - Data Analyst and Project Management Internship H/F",
+      "url": "",
+      "location": "Europe, France, Ile-de-France, 75 - Paris",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "42e0ceeeec6ac75da2e341a2eb61307092cab547",
       "title": "Stagiaire - Data Science & IA H/F",

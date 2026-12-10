@@ -2,21 +2,21 @@
   "slug": "vinci-airports-holding",
   "name": "VINCI Airports Holding",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-17T04:41:48.092Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 28.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     },
     {
       "id": "ai",
@@ -36,9 +36,16 @@
     0,
     1,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "bf772ddfb7db18920ea5b4c86923829b4d67420f",
+      "title": "Stagiaire Data Analyst – Commercial Data Performance F/H",
+      "url": "",
+      "location": "Nanterre",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "611d790cec81b577a72700ed6eda9128b38b856e",
       "title": "Stagiaire Data Analyst – Commercial Data Performance F/H",

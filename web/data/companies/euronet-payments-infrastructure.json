@@ -2,20 +2,25 @@
   "slug": "euronet-payments-infrastructure",
   "name": "Euronet Payments Infrastructure",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-15T11:47:58.663Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7,
   "topLocations": [
     {
       "hub": "Warsaw",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "d50fd1e1dfc7b887ac1c46257b3d0a9abcf6462d",
+      "title": "Junior/ Medior System Engineer - Software Implementation",
+      "url": "",
+      "location": "Warsaw, Mazowieckie, Poland",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "31f6330161917cc55947d54dd5f2dc436ad9528a",
       "title": "Junior Data Scientist",

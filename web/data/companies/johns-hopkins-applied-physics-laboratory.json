@@ -2,21 +2,21 @@
   "slug": "johns-hopkins-applied-physics-laboratory",
   "name": "Johns Hopkins Applied Physics Laboratory",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-10-23T09:07:55.300Z",
-  "totalPostings": 14,
+  "totalPostings": 15,
   "avgPostingDurationDays": 10.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 14
+      "count": 15
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 12
+      "count": 13
     },
     {
       "id": "ai",
@@ -36,9 +36,16 @@
     0,
     3,
     8,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "22445b105ab82722aa192be0d6e427a88788f82e",
+      "title": "Security Analyst Intern",
+      "url": "https://go.vansh.nyc/1W5",
+      "location": "Laurel, MD",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "295b21f106285c981d6ebffa6b5b3512c5fcaf45",
       "title": "Distributed Tactical Awareness & Decision-Making Group Intern",
@@ -99,13 +106,6 @@
       "id": "b8ce7a6cbcfa7aad99af0bfd3845749c1b5099cc",
       "title": "Reverse Engineer Intern, Offensive Cyber Capabilities",
       "url": "https://go.vansh.nyc/1xi",
-      "location": "United States",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "b1194d9af0005508f6e6cc9f4269a0100d058037",
-      "title": "AI & Data Science Intern, Analytic Capabilities",
-      "url": "https://go.vansh.nyc/1xh",
       "location": "United States",
       "firstSeenAt": "2026-11-13T11:54:08.620Z"
     }

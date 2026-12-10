@@ -2,21 +2,25 @@
   "slug": "wpp-media",
   "name": "WPP Media Limited",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-17T12:49:11.259Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 7.1,
   "topLocations": [
     {
       "hub": "Paris",
       "count": 4
+    },
+    {
+      "hub": "London",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 4
+      "count": 5
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     0,
     4,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "8c0b19bf50a853144f0ffe6c882faf450d7dd36e",
+      "title": "Associate, Data Engineering, UK (Entry Level) ",
+      "url": "",
+      "location": "London, United Kingdom",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "03fcf0e8209625147b171b1f179dfeda2b34229a",
       "title": "Junior AdTech Data Engineer - Hybrid (2 days remote)",

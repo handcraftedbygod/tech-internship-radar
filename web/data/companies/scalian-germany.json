@@ -1,14 +1,22 @@
 {
   "slug": "scalian-germany",
-  "name": "Scalian Germany",
+  "name": "Scalian Germany AG",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-10-30T10:44:41.092Z",
-  "totalPostings": 1,
+  "totalPostings": 4,
   "avgPostingDurationDays": 7,
   "topLocations": [
     {
+      "hub": "Other",
+      "count": 2
+    },
+    {
       "hub": "Hannover",
+      "count": 1
+    },
+    {
+      "hub": "Stuttgart",
       "count": 1
     }
   ],
@@ -16,7 +24,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -31,9 +39,30 @@
     0,
     1,
     0,
-    0
+    3
   ],
   "recentPostings": [
+    {
+      "id": "0788a97cc5970f8f6c58b60af9b47e103de02c83",
+      "title": "Junior Consultant Fullstack-Developer (m/w/d)* (Fullstack-Entwickler/in)",
+      "url": "",
+      "location": "Stuttgart, Germany",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
+    {
+      "id": "5ab91b6c2be77ef4bf68624355f47a9a0c1bf48d",
+      "title": "Junior Consultant Fullstack Development (m/w/d)* (Fullstack-Entwickler/in)",
+      "url": "",
+      "location": "Köln, Germany",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
+    {
+      "id": "f464b3e5224394e872753d7e9ff02b288dc305ee",
+      "title": "Junior Consultant Fullstack-Developer (m/w/d)* (Fullstack-Entwickler/in)",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTM2MzUtY2U0Nzc0NjlfSkI1MzA1NzA0LVMgMQ?lang=en",
+      "location": "Germany",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "94fc850a7251a070c85dd6e6a3443225c3d46f8e",
       "title": "Werkstudent Cybersecurity  (m/w/d)*",

@@ -2,14 +2,14 @@
   "slug": "axa",
   "name": "AXA",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-10T05:27:06.486Z",
-  "totalPostings": 12,
+  "totalPostings": 13,
   "avgPostingDurationDays": 10.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 7
+      "count": 8
     },
     {
       "hub": "Paris",
@@ -24,7 +24,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 11
+      "count": 12
     },
     {
       "id": "swe",
@@ -44,9 +44,16 @@
     4,
     5,
     1,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "28579b7fe117dca1847e7933ec0752d82cc157ba",
+      "title": "Trainee Aktuariat & Data Science (m/w/d)",
+      "url": "",
+      "location": "Standort Köln",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "a62eb58cbc5772c6205dbc060f646f808b776c42",
       "title": "AXA Health International - Data Scientist Intern F/H",
@@ -109,13 +116,6 @@
       "url": "https://de-ch.whatjobs.com/pub_api__cpl__43038426__7095?geoID=30&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
       "location": "Winterthur, Switzerland",
       "firstSeenAt": "2026-09-16T09:06:53.007Z"
-    },
-    {
-      "id": "4f4fa6ca8f8c28e2603eefaca361a9de4e1ea92f",
-      "title": "Internship as Data Engineer at AXA Group Risk Management (all genders)",
-      "url": "https://de-ch.whatjobs.com/pub_api__cpl__42582781__7095?geoID=30&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
-      "location": "Winterthur, Switzerland",
-      "firstSeenAt": "2026-09-07T10:41:15.202Z"
     }
   ]
 }

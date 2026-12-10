@@ -2,14 +2,14 @@
   "slug": "mollie",
   "name": "Mollie",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-23T04:36:48.924Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 11.6,
   "topLocations": [
     {
       "hub": "Amsterdam",
-      "count": 3
+      "count": 4
     },
     {
       "hub": "Lisbon",
@@ -18,14 +18,14 @@
   ],
   "topDisciplines": [
     {
-      "id": "swe",
-      "label": "Software",
+      "id": "design",
+      "label": "Design",
       "count": 2
     },
     {
-      "id": "design",
-      "label": "Design",
-      "count": 1
+      "id": "swe",
+      "label": "Software",
+      "count": 2
     },
     {
       "id": "biz",
@@ -45,9 +45,16 @@
     0,
     1,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "4ac041e3861602bda42196cceb572b8ca344e14e",
+      "title": "Regional Marketing Intern - Benelux",
+      "url": "https://jobs.ashbyhq.com/mollie/222e098a-60a3-4af8-85b7-a992a65212dc",
+      "location": "Amsterdam",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "51ab54c0ef0f51fa72ec2f8158c927e4ef9d34e9",
       "title": "Junior Employment Counsel",

@@ -2,21 +2,21 @@
   "slug": "ncr-atleos",
   "name": "NCR Atleos",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-05T12:11:49.862Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 11.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     },
     {
       "id": "ai",
@@ -36,9 +36,16 @@
     0,
     0,
     3,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "9422f31b8080825c74cfd8f92e1dc3885896f1c8",
+      "title": "Junior Software Engineer",
+      "url": "",
+      "location": "Dundee DD2 4SW",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "77b76c6a47bd1e12b4c26e0d2ac741189877d8f4",
       "title": "Junior Software Engineer – Data Analytics & Insights",

@@ -2,14 +2,14 @@
   "slug": "lucid-motors",
   "name": "Lucid Motors",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-13T05:41:36.924Z",
-  "totalPostings": 13,
+  "totalPostings": 14,
   "avgPostingDurationDays": 14.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 12
+      "count": 13
     },
     {
       "hub": "Amsterdam",
@@ -31,6 +31,11 @@
       "id": "ai",
       "label": "Data / AI",
       "count": 2
+    },
+    {
+      "id": "biz",
+      "label": "Business",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -45,9 +50,16 @@
     0,
     0,
     10,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "1de07f377eb5b9084ad7ec184ae0cf275cd79f17",
+      "title": "IT Salesforce Engineering Intern",
+      "url": "https://go.vansh.nyc/1Wo",
+      "location": "Newark, CA",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "e3bd0b00d75776202f0e8b26802c5379e2994cca",
       "title": "IT AI Engineering Intern",
@@ -108,13 +120,6 @@
       "id": "33d8aec6bba692d4776facfaee4ec76e8cdcdc6e",
       "title": "OTA Test and Validation Automation Intern",
       "url": "https://go.vansh.nyc/1DJ",
-      "location": "Newark, CA",
-      "firstSeenAt": "2026-11-20T12:32:34.034Z"
-    },
-    {
-      "id": "e9bbc3d76ac55a8d7f2f5fe1e8bff5e360a06ae8",
-      "title": "AI & Data Intern, Applied AI/Machine Learning",
-      "url": "https://go.vansh.nyc/1DI",
       "location": "Newark, CA",
       "firstSeenAt": "2026-11-20T12:32:34.034Z"
     }

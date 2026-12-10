@@ -2,9 +2,9 @@
   "slug": "avanade",
   "name": "Avanade",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-09T11:10:10.640Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 9,
   "topLocations": [
     {
@@ -12,11 +12,11 @@
       "count": 2
     },
     {
-      "hub": "Paris",
-      "count": 1
+      "hub": "Krakow",
+      "count": 2
     },
     {
-      "hub": "Krakow",
+      "hub": "Paris",
       "count": 1
     }
   ],
@@ -24,7 +24,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 3
+      "count": 4
     },
     {
       "id": "swe",
@@ -44,9 +44,16 @@
     0,
     1,
     2,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "ab15317dc04b8c200479cd9ac2e8b9aaf657761c",
+      "title": "Junior Data Engineer",
+      "url": "",
+      "location": "Kraków, Poland",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "11069fde4bf90b15b48e290cb68d84037e7a87f2",
       "title": "Junior Data Engineer",

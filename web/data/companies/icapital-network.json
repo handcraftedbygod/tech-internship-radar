@@ -2,26 +2,26 @@
   "slug": "icapital-network",
   "name": "iCapital Network",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-12-08T15:15:13.557Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "New York",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
-      "id": "swe",
-      "label": "Software",
+      "id": "ai",
+      "label": "Data / AI",
       "count": 2
     },
     {
-      "id": "ai",
-      "label": "Data / AI",
-      "count": 1
+      "id": "swe",
+      "label": "Software",
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,16 @@
     0,
     0,
     0,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "cfee75e4879313005f4f26c96dd549e57518c705",
+      "title": "AI Intern",
+      "url": "https://go.vansh.nyc/1Wf",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "d12f59ba1b802b3d4442c747c47d58e5c15d7e97",
       "title": "Post-Investments Technology Intern",

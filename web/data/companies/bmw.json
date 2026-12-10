@@ -2,14 +2,14 @@
   "slug": "bmw",
   "name": "BMW AG",
   "tier": null,
-  "currentOpenings": 5,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 29,
+  "totalPostings": 31,
   "avgPostingDurationDays": 11.6,
   "topLocations": [
     {
       "hub": "Munich",
-      "count": 25
+      "count": 27
     },
     {
       "hub": "Other",
@@ -20,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 23
+      "count": 25
     },
     {
       "id": "swe",
@@ -40,9 +40,23 @@
     10,
     0,
     9,
-    4
+    6
   ],
   "recentPostings": [
+    {
+      "id": "8cf2452c33248e678c02ff585dd2102d85857b21",
+      "title": "Werkstudent Data Analytics & Data Engineering (w/m/x)",
+      "url": "",
+      "location": "München, BAYERN, DEUTSCHLAND",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
+    {
+      "id": "d798fdaf8d901f382d95fa35ba2a86eee3027af2",
+      "title": "Werkstudent Data Analytics & Data Engineering (w/m/x)",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1662998-1-S",
+      "location": "München",
+      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+    },
     {
       "id": "fd3207d4a79e76bfe1114704e5b1369574960534",
       "title": "Praktikant Data Analytics und Customer Insights in der Fahrzeugentwicklung (w/m/x)",
@@ -98,20 +112,6 @@
       "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1657980-1-S",
       "location": "Regensburg",
       "firstSeenAt": "2026-11-27T13:32:33.915Z"
-    },
-    {
-      "id": "97e1eedbd1e9a29fef31ae495e15f2ed159060f9",
-      "title": "Praktikant Qualitätsmanagement Digitalisierung, KI und Data Analytics (w/m/x)",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1657526-1-S",
-      "location": "Dingolfing",
-      "firstSeenAt": "2026-11-26T13:34:44.534Z"
-    },
-    {
-      "id": "93a183b4d4532c00e4645768682d53eba8ad614b",
-      "title": "Praktikant Automatisierung, Data Analytics & AI im Finance (w/m/x)",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1657055-1-S",
-      "location": "München",
-      "firstSeenAt": "2026-11-24T14:35:41.877Z"
     }
   ]
 }
