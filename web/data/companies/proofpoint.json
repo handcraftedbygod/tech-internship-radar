@@ -2,25 +2,29 @@
   "slug": "proofpoint",
   "name": "Proofpoint",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-12-03T03:29:49.062Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
       "count": 4
+    },
+    {
+      "hub": "Toronto",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
-      "id": "swe",
-      "label": "Software",
-      "count": 2
-    },
-    {
       "id": "ai",
       "label": "Data / AI",
+      "count": 3
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 2
     }
   ],
@@ -36,9 +40,16 @@
     0,
     0,
     0,
-    4
+    5
   ],
   "recentPostings": [
+    {
+      "id": "51a164b3c6a1e9ca23791b6fa5e0936794ace120",
+      "title": "AI Integration Intern",
+      "url": "https://go.vansh.nyc/1Xt",
+      "location": "Toronto, Canada",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "b3aaa74e6634936f8a0929dc4adcb32d897404d7",
       "title": "AI Platform Engineer Intern, Enterprise AI Enablement",

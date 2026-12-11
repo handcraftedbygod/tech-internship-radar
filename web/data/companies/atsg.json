@@ -2,21 +2,21 @@
   "slug": "atsg",
   "name": "ATSG",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-12-06T12:58:45.089Z",
-  "totalPostings": 1,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,23 @@
     0,
     0,
     0,
-    1
+    3
   ],
   "recentPostings": [
+    {
+      "id": "248ab6cdffa41b889c823db2710860372337bb8d",
+      "title": "Digital Banking Intern",
+      "url": "https://go.vansh.nyc/1Yh",
+      "location": "Charlotte, NC",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
+    {
+      "id": "b568be86a4c5832b60a8d1cb7441f837276c2d22",
+      "title": "Data Intern",
+      "url": "https://go.vansh.nyc/1Yg",
+      "location": "United States",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "0acf9a4e817623da767d6f0683a5de0e627478e4",
       "title": "Cybersecurity Intern, ATG",

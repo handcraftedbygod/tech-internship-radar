@@ -2,14 +2,14 @@
   "slug": "bosch",
   "name": "Bosch Group",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 48,
+  "totalPostings": 49,
   "avgPostingDurationDays": 9.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 39
+      "count": 40
     },
     {
       "hub": "Stuttgart",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 23
+      "count": 24
     },
     {
       "id": "ai",
@@ -62,9 +62,16 @@
     5,
     13,
     8,
-    4
+    5
   ],
   "recentPostings": [
+    {
+      "id": "67cb954ea5a8bec81a284f19089fd51e094503b9",
+      "title": "A.I. Integration Intern",
+      "url": "https://go.vansh.nyc/1X8",
+      "location": "Albion, IN",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "4524a25e36b37fb13c71759ca91cdad3380a78a5",
       "title": "Praktikum in Data Analytics und Automation",
@@ -126,13 +133,6 @@
       "title": "Extracurricular Internship - DevOps & GenAI Engineer for Quality (f/m/div.)",
       "url": "https://pt.whatjobs.com/pub_api__cpl__16908802__7145?utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
       "location": "Portugal",
-      "firstSeenAt": "2026-11-17T12:49:11.259Z"
-    },
-    {
-      "id": "0ca190af9b154663a1191cb1f53ac514999f59f9",
-      "title": "Werkstudent Data Analytics & Business Intelligence (w/m/div.)",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162039594-werkstudent-data-analytics-business-intelligence-w-m-div-?utm_source=freehire.me",
-      "location": "Gunzenhausen, BY, de",
       "firstSeenAt": "2026-11-17T12:49:11.259Z"
     }
   ]

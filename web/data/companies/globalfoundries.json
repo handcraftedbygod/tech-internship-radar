@@ -2,14 +2,14 @@
   "slug": "globalfoundries",
   "name": "GlobalFoundries",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-21T09:13:09.926Z",
-  "totalPostings": 24,
+  "totalPostings": 25,
   "avgPostingDurationDays": 10.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 18
+      "count": 19
     },
     {
       "hub": "Austin",
@@ -29,7 +29,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 6
+      "count": 7
     },
     {
       "id": "design",
@@ -59,9 +59,16 @@
     0,
     13,
     11,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "d24e6f2dcca9e1d8fb44ed4c5bc226a708235b68",
+      "title": "Intern - AI Runtime Software",
+      "url": "",
+      "location": "Eindhoven, Netherlands",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "fcc32e5ca73bd2e13dd7a1a6e6fd2db1d8d4304a",
       "title": "AI-Enabled PDK Development Intern",
@@ -124,13 +131,6 @@
       "url": "https://go.vansh.nyc/1qc",
       "location": "Plano, TX",
       "firstSeenAt": "2026-11-10T14:17:00.003Z"
-    },
-    {
-      "id": "f8cdf8a1780cb5eb2b4394f6fe3a53656230f093",
-      "title": "New Grad 2027: Design Verification Engineer",
-      "url": "https://go.vansh.nyc/1bo",
-      "location": "Plano, TX",
-      "firstSeenAt": "2026-11-03T11:39:05.497Z"
     }
   ]
 }

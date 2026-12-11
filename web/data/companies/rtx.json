@@ -2,14 +2,14 @@
   "slug": "rtx",
   "name": "RTX",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-08-05T06:26:39.961Z",
-  "totalPostings": 76,
+  "totalPostings": 77,
   "avgPostingDurationDays": 10.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 75
+      "count": 76
     },
     {
       "hub": "San Francisco",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 65
+      "count": 66
     },
     {
       "id": "hw",
@@ -50,9 +50,16 @@
     0,
     30,
     41,
-    4
+    5
   ],
   "recentPostings": [
+    {
+      "id": "bdb60022e12aafd4f2951b52d83d813db3e93c8f",
+      "title": "Networking Research Engineer Intern",
+      "url": "https://go.vansh.nyc/1Xh",
+      "location": "Cambridge, MA",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "20b191f12a9c545f485d368340f6abd0fdad35c7",
       "title": "Digital Technology Intern",
@@ -115,13 +122,6 @@
       "url": "https://go.vansh.nyc/1HO",
       "location": "Indianapolis, IN",
       "firstSeenAt": "2026-11-24T14:35:41.877Z"
-    },
-    {
-      "id": "c1b3c3bfdbaa08916f9fda9d7d089283b7857b2e",
-      "title": "Software Engineer I",
-      "url": "https://go.vansh.nyc/1EN",
-      "location": "Cedar Rapids, IA",
-      "firstSeenAt": "2026-11-21T12:08:56.322Z"
     }
   ]
 }

@@ -2,13 +2,17 @@
   "slug": "amazon-uk-services",
   "name": "Amazon UK Services Ltd.",
   "tier": "elite",
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-28T10:22:09.805Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 9.1,
   "topLocations": [
     {
       "hub": "London",
+      "count": 1
+    },
+    {
+      "hub": "Other",
       "count": 1
     }
   ],
@@ -16,6 +20,11 @@
     {
       "id": "hw",
       "label": "Hardware",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -31,9 +40,16 @@
     0,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "7b43ed89dac6c953b9f554fef5a870c4fe526a78",
+      "title": "2027 Software Dev Engineer Intern - Edinburgh",
+      "url": "",
+      "location": "Edinburgh",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "8e356050d3ee1fea98fbfeac734eec3c7d05cf2d",
       "title": "2027 Software Dev Engineer Intern (Embedded Systems) - UK",

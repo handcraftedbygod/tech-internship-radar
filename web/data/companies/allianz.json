@@ -2,14 +2,14 @@
   "slug": "allianz",
   "name": "Allianz",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-08-08T04:55:09.600Z",
-  "totalPostings": 8,
+  "totalPostings": 12,
   "avgPostingDurationDays": 17.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 8
     },
     {
       "hub": "Munich",
@@ -28,12 +28,12 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 5
+      "count": 8
     },
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     },
     {
       "id": "quant",
@@ -53,9 +53,37 @@
     3,
     2,
     1,
-    0
+    4
   ],
   "recentPostings": [
+    {
+      "id": "354f434dd4767fc3617f164a1da9c74fc25a2d1c",
+      "title": "New Grad 2027: TechSTART Associate",
+      "url": "https://go.vansh.nyc/1Y1",
+      "location": "Minneapolis, MN",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
+    {
+      "id": "7894c21a14c21951cf1aecf9c91f788249d99e3a",
+      "title": "Digital Platforms Intern",
+      "url": "https://go.vansh.nyc/1Ya",
+      "location": "Richmond, VA",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
+    {
+      "id": "71237a894aa111cb4df2fbdaaa5223c9069d3b1b",
+      "title": "Data Science Intern",
+      "url": "https://go.vansh.nyc/1Y7",
+      "location": "Richmond, VA",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
+    {
+      "id": "208b8891022ad33f7a1bbcf0e9323926731ae609",
+      "title": "AIM Investment Systems Analyst Intern",
+      "url": "https://go.vansh.nyc/1Y6",
+      "location": "Minneapolis, MN",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "8e1ec491a9d6c1da21b20081fbce1bec02c18bab",
       "title": "Junior Data Analyst mit Fokus Compliance im Einzelleben (w/m/d)",
@@ -97,20 +125,6 @@
       "url": "https://careers.allianz.com/global/en/job/AISAIPGB96118EXTERNALENGLOBAL?utm_source=freehire.me",
       "location": "BARCELONA, Barcelona",
       "firstSeenAt": "2026-09-02T08:26:00.692Z"
-    },
-    {
-      "id": "08405ab51d2892a5da8bb2f224063ae155c409ce",
-      "title": "Working Student Data Engineering (m/f/d)",
-      "url": "https://careers.allianz.com/global/en/job/AISAIPGB102980EXTERNALENGLOBAL?utm_source=freehire.me",
-      "location": "Unterföhring (bei München)",
-      "firstSeenAt": "2026-08-12T05:32:37.326Z"
-    },
-    {
-      "id": "876f50cce210ae5852ea1dbcc962b8ec3b6c3e43",
-      "title": "Intern in Software and Data Engineering (m/f/d)",
-      "url": "https://careers.allianz.com/global/en/job/AISAIPGB103951EXTERNALENGLOBAL?utm_source=freehire.me",
-      "location": "München",
-      "firstSeenAt": "2026-08-08T04:55:09.600Z"
     }
   ]
 }

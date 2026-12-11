@@ -4,8 +4,8 @@
   "tier": "notable",
   "currentOpenings": 3,
   "firstTrackedAt": "2026-10-03T09:43:01.413Z",
-  "totalPostings": 29,
-  "avgPostingDurationDays": 36.8,
+  "totalPostings": 30,
+  "avgPostingDurationDays": 35.9,
   "topLocations": [
     {
       "hub": "San Francisco",
@@ -32,7 +32,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 14
+      "count": 15
     },
     {
       "id": "swe",
@@ -67,9 +67,16 @@
     0,
     18,
     9,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "79880fcd295598871b0fc90de00c614ec067a2cc",
+      "title": "Software Engineer Intern, AI Enablement",
+      "url": "https://www.adzuna.co.uk/jobs/details/5997991925?utm_medium=api&utm_source=aa2b179f",
+      "location": "UK",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "d734b0718a20220a126ab9ff6680388fe9897ab5",
       "title": "Software Engineer Intern, AI Enablement",
@@ -132,13 +139,6 @@
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8350814",
       "location": "San Francisco, CA, US; Remote, US",
       "firstSeenAt": "2026-11-10T14:17:00.003Z"
-    },
-    {
-      "id": "b39780f03a53f32ff1ab52c9b8dc2b24193f535d",
-      "title": "Strategy & Operations Intern 2027 (USA)",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8334878",
-      "location": "San Francisco, CA, US; Remote, CA, US",
-      "firstSeenAt": "2026-11-07T10:55:40.226Z"
     }
   ]
 }

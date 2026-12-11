@@ -2,25 +2,25 @@
   "slug": "qinetiq",
   "name": "QinetiQ",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-17T12:49:11.259Z",
-  "totalPostings": 2,
+  "totalPostings": 4,
   "avgPostingDurationDays": 12,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
-      "id": "biz",
-      "label": "Business",
-      "count": 1
-    },
-    {
       "id": "swe",
       "label": "Software",
+      "count": 3
+    },
+    {
+      "id": "biz",
+      "label": "Business",
       "count": 1
     }
   ],
@@ -36,9 +36,23 @@
     0,
     0,
     2,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "0d82c03fafd4fd9b78fb8e0f85b0d704d0c99561",
+      "title": "Inzpire - Junior Systems Engineer (Test) x 2",
+      "url": "",
+      "location": "Lincoln",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
+    {
+      "id": "b73df3376129b8d2f7f4888c3b88003bfcbbbaf4",
+      "title": "Inzpire - Junior Systems Engineer (Test)",
+      "url": "",
+      "location": "Lincoln",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "6ae3e5559d8449a51a8ec34620e46429b2033826",
       "title": "Software Engineer Intern",

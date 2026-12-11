@@ -4,12 +4,16 @@
   "tier": null,
   "currentOpenings": 2,
   "firstTrackedAt": "2026-11-20T12:32:34.034Z",
-  "totalPostings": 4,
-  "avgPostingDurationDays": 14.4,
+  "totalPostings": 5,
+  "avgPostingDurationDays": 14,
   "topLocations": [
     {
       "hub": "Other",
       "count": 4
+    },
+    {
+      "hub": "Toronto",
+      "count": 1
     }
   ],
   "topDisciplines": [
@@ -21,7 +25,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -36,9 +40,16 @@
     0,
     0,
     3,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "2a8722435457dfe20126184c0f9a4108e869caed",
+      "title": "AI Application Developer (Master's)",
+      "url": "https://go.vansh.nyc/1X7",
+      "location": "Toronto, Canada",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "81d07e498a3c42320cd42d7d08cdfafc58261eb4",
       "title": "Data Analyst (Master's)",

@@ -4,19 +4,19 @@
   "tier": null,
   "currentOpenings": 1,
   "firstTrackedAt": "2026-12-04T05:03:26.558Z",
-  "totalPostings": 1,
-  "avgPostingDurationDays": null,
+  "totalPostings": 2,
+  "avgPostingDurationDays": 7.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "04adbf11db4269f875e58547e1d4201d9eba987a",
+      "title": "Junior C++ Developer",
+      "url": "",
+      "location": "Aveiro, Portugal",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "4ff890701e78688e9ce1c1809277b6420f1c3298",
       "title": "Junior QA Engineer",

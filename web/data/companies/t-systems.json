@@ -2,21 +2,25 @@
   "slug": "t-systems",
   "name": "T-Systems",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-17T12:49:11.259Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 8,
   "topLocations": [
     {
       "hub": "Other",
       "count": 4
+    },
+    {
+      "hub": "Madrid",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     },
     {
       "id": "biz",
@@ -36,9 +40,16 @@
     0,
     0,
     4,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "4191c9e93ad32159939386388228c52f39490808",
+      "title": "Junior Full-Stack Developer (m/f/d)",
+      "url": "",
+      "location": "Madrid, Spain",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "091adee3e1fe058650939ff3646f64768317071e",
       "title": "Junior Full-Stack Developer (M/F/D)",

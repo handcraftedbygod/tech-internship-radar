@@ -2,21 +2,21 @@
   "slug": "dropbox",
   "name": "Dropbox",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-08T08:38:59.782Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 13,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     1,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "21777808a3f6b2c3d99de619a86480e24f0606dc",
+      "title": "Global Collections Analyst Intern",
+      "url": "https://jobs.dropbox.com/listing/8471857?gh_jid=8471857",
+      "location": "Remote - Ireland",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "b2eb1a3814674cfdbb3ae7cfea1d872b3424f84a",
       "title": "Software Engineering Intern (Summer 2027)",

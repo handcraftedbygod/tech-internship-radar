@@ -2,14 +2,14 @@
   "slug": "adobe",
   "name": "Adobe",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-20T09:09:33.484Z",
-  "totalPostings": 12,
+  "totalPostings": 13,
   "avgPostingDurationDays": 9.5,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 8
+      "count": 9
     },
     {
       "hub": "Other",
@@ -30,6 +30,11 @@
       "id": "ai",
       "label": "Data / AI",
       "count": 6
+    },
+    {
+      "id": "design",
+      "label": "Design",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -44,9 +49,16 @@
     0,
     10,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "6e0b99a2e4fdae3172f96eb2d3461b8ed63e243f",
+      "title": "Design Engineer Intern",
+      "url": "https://go.vansh.nyc/1XW",
+      "location": "San Francisco, CA, San Jose, CA",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "d1e8a11795e74e882ca10eff5e2cc1b49969f89e",
       "title": "New Grad 2027: Research Scientist (Master's)",
@@ -107,13 +119,6 @@
       "id": "83c2c4c623b0359e70c6bb6e9069e2a74a6e322d",
       "title": "Data, AI & Innovation Intern",
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Data--AI---Innovation_R172997",
-      "location": "San Jose, CA",
-      "firstSeenAt": "2026-10-21T09:13:09.926Z"
-    },
-    {
-      "id": "d5374ebb0ea8871dc9f9ebd4ac4acdeaf3b9a927",
-      "title": "AI & Architecture Intern",
-      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---AI---Architecture_R172998",
       "location": "San Jose, CA",
       "firstSeenAt": "2026-10-21T09:13:09.926Z"
     }

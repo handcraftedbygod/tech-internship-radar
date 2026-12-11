@@ -4,12 +4,12 @@
   "tier": "elite",
   "currentOpenings": 13,
   "firstTrackedAt": "2026-09-18T08:48:05.182Z",
-  "totalPostings": 73,
-  "avgPostingDurationDays": 10.6,
+  "totalPostings": 75,
+  "avgPostingDurationDays": 10.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 26
+      "count": 28
     },
     {
       "hub": "Seattle",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 51
+      "count": 53
     },
     {
       "id": "hw",
@@ -62,9 +62,23 @@
     1,
     41,
     20,
-    11
+    13
   ],
   "recentPostings": [
+    {
+      "id": "5d0f0760e19951f141dc23dc3c7a6aa6ee116ec2",
+      "title": "2027 Software Dev Engineer Intern - Edinburgh",
+      "url": "",
+      "location": "Edinburgh, Scotland, GBR",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
+    {
+      "id": "d597fdd98db134fe2bf3b45e618b820af15500d6",
+      "title": "Application-Specific Integrated Circuit (ASIC) Engineer Intern, Project Leo",
+      "url": "https://go.vansh.nyc/1XU",
+      "location": "Redmond, WA",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "257d84fbc71b613a7c1aaadcabb07dff206884de",
       "title": "New Grad 2027: Software Development Engineer, Robotics Manipulation and Automation",
@@ -118,20 +132,6 @@
       "id": "5f582be18e92c83d468efdc9cea9c84a9c3464fa",
       "title": "Software Engineer Intern",
       "url": "https://go.vansh.nyc/1T3",
-      "location": "San Francisco, CA",
-      "firstSeenAt": "2026-12-06T12:58:45.089Z"
-    },
-    {
-      "id": "f98b8dcd6a6b9a56eb545fd49ba06f29e876ce60",
-      "title": "Software Engineer Intern",
-      "url": "https://go.vansh.nyc/1T2",
-      "location": "San Francisco, CA",
-      "firstSeenAt": "2026-12-06T12:58:45.089Z"
-    },
-    {
-      "id": "50d14a81421b6e7f7c68e8652275025ec2bdec6b",
-      "title": "Software Engineer Intern",
-      "url": "https://go.vansh.nyc/1T1",
       "location": "San Francisco, CA",
       "firstSeenAt": "2026-12-06T12:58:45.089Z"
     }

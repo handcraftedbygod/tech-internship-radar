@@ -2,14 +2,14 @@
   "slug": "citigroup",
   "name": "Citigroup",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-12T11:42:11.675Z",
-  "totalPostings": 8,
+  "totalPostings": 9,
   "avgPostingDurationDays": 10.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 6
+      "count": 7
     },
     {
       "hub": "Warsaw",
@@ -24,7 +24,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 7
+      "count": 8
     },
     {
       "id": "ai",
@@ -44,9 +44,16 @@
     0,
     4,
     4,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "e98369c73bdf64b3c09e993e1f0972acab6c9002",
+      "title": "Junior Fullstack Java Developer",
+      "url": "https://www.adzuna.co.uk/jobs/details/5998946535?utm_medium=api&utm_source=aa2b179f",
+      "location": "Belfast, Northern Ireland",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "c35599f7160f511dc4e490944e8a102a05fc525f",
       "title": "Junior Fullstack Java Developer",
