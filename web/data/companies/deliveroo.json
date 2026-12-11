@@ -2,21 +2,21 @@
   "slug": "deliveroo",
   "name": "Deliveroo",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-09-21T09:38:26.661Z",
-  "totalPostings": 10,
+  "totalPostings": 11,
   "avgPostingDurationDays": 11,
   "topLocations": [
     {
       "hub": "London",
-      "count": 10
+      "count": 11
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 10
+      "count": 11
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     1,
     1,
     8,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "645b3844ad096a9a5b4082c9ca2412576a242c08",
+      "title": "Software Engineering Summer Internship 2027 (London)",
+      "url": "https://www.adzuna.co.uk/jobs/details/5999386011?utm_medium=api&utm_source=aa2b179f",
+      "location": "Bankside, South East London",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "8703552fda7e74b9c3d2d90d5482ed2d388b1b19",
       "title": "Software Engineer, New Grad",
@@ -96,13 +103,6 @@
       "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8202627?utm_source=freehire.me",
       "location": "London, United Kingdom - Deliveroo",
       "firstSeenAt": "2026-10-27T09:37:35.915Z"
-    },
-    {
-      "id": "6f4985c56235f1f95276d3443098d9daad85a6eb",
-      "title": "Software Engineer, New Grad",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/software-engineer-new-grad-london-363",
-      "location": "London",
-      "firstSeenAt": "2026-09-21T09:38:26.661Z"
     }
   ]
 }

@@ -2,21 +2,21 @@
   "slug": "general-dynamics-mission-systems",
   "name": "General Dynamics Mission Systems",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 29,
+  "totalPostings": 30,
   "avgPostingDurationDays": 11.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 29
+      "count": 30
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 24
+      "count": 25
     },
     {
       "id": "hw",
@@ -46,9 +46,16 @@
     0,
     9,
     17,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "d0f32d3caa30df41e6a010d0ab6970b80052a771",
+      "title": "Software Test Engineering Intern",
+      "url": "https://go.vansh.nyc/1Xb",
+      "location": "Dedham, MA",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "6ea0b6cd572bfdec11346b3140bfd7711dcfd253",
       "title": "Software Engineer Intern",
@@ -109,13 +116,6 @@
       "id": "3d087466c07bd684c7ae13e0bc942484bf6dcd02",
       "title": "Ontology and Semantic Engineering Intern",
       "url": "https://go.vansh.nyc/1pS",
-      "location": "Chantilly, VA, Pittsfield, MA, Scottsdale, AZ",
-      "firstSeenAt": "2026-11-10T14:17:00.003Z"
-    },
-    {
-      "id": "2ac7f7e48377efd81bfe8d7518b554e48d0a4749",
-      "title": "Ontology Data Analysis and Validation Intern",
-      "url": "https://go.vansh.nyc/1pQ",
       "location": "Chantilly, VA, Pittsfield, MA, Scottsdale, AZ",
       "firstSeenAt": "2026-11-10T14:17:00.003Z"
     }

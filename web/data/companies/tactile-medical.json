@@ -2,14 +2,14 @@
   "slug": "tactile-medical",
   "name": "Tactile Medical",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-12-06T12:58:45.089Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
@@ -21,6 +21,11 @@
     {
       "id": "biz",
       "label": "Business",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -36,9 +41,16 @@
     0,
     0,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "de08ae79e2a80a763c24629eecc971f6a0212552",
+      "title": "Integration Engineer Intern",
+      "url": "https://go.vansh.nyc/1Xo",
+      "location": "Minneapolis, MN",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "b8156145fb7dfedf4aaa6b74d874ec8e8b7f0ecd",
       "title": "Salesforce Software Engineer Intern",

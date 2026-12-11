@@ -2,21 +2,21 @@
   "slug": "skyworks",
   "name": "Skyworks",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-10T19:18:14.641Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "fabf6e45c1a0d0c8d451d8cb6c0bbbb70b0d45fe",
+      "title": "Validation Automation Intern",
+      "url": "https://go.vansh.nyc/1Xv",
+      "location": "Hillsboro, OR",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "4ee2106153394ea3ddf4c9fea0f56487193a6fbf",
       "title": "RISC-5 Processing Intern",

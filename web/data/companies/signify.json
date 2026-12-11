@@ -2,20 +2,25 @@
   "slug": "signify",
   "name": "Signify",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-25T09:25:18.654Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 11.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     1,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "d4a4d3f92fd23ac17c9b5bbffb4bc2632e5a9c8f",
+      "title": "Intern artificial intelligence Hue Quality",
+      "url": "",
+      "location": "Eindhoven, North Brabant",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "65ac8b082ec25505e1bd2033958c76f4b440e1b8",
       "title": "Data Analyst Intern",

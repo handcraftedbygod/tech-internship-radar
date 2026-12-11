@@ -2,21 +2,21 @@
   "slug": "etched",
   "name": "Etched",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-04T11:53:30.631Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 14,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "c6b9af47a39a36d92d6dabd6d5449f6201429637",
+      "title": "Datapath Architecture Intern",
+      "url": "https://go.vansh.nyc/1Xg",
+      "location": "San Jose, CA",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "4dfd2c266b4fc0ae416e676becde0462f6ef2944",
       "title": "IA Research Engineer Intern, Kernels",

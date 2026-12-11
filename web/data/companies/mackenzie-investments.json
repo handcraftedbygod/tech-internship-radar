@@ -2,13 +2,17 @@
   "slug": "mackenzie-investments",
   "name": "Mackenzie Investments",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-11-21T12:08:56.322Z",
-  "totalPostings": 1,
+  "totalPostings": 4,
   "avgPostingDurationDays": 12.7,
   "topLocations": [
     {
       "hub": "Toronto",
+      "count": 3
+    },
+    {
+      "hub": "Other",
       "count": 1
     }
   ],
@@ -16,6 +20,11 @@
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 3
+    },
+    {
+      "id": "quant",
+      "label": "Quant",
       "count": 1
     }
   ],
@@ -31,9 +40,30 @@
     0,
     0,
     1,
-    0
+    3
   ],
   "recentPostings": [
+    {
+      "id": "5942c1215dca6ae0fbe7276947e62d19cb8c1f86",
+      "title": "Data Engineering Intern, Pod Data Enablement",
+      "url": "https://go.vansh.nyc/1XD",
+      "location": "Toronto, Canada",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
+    {
+      "id": "7c944b7a5634d4e8ef3748c5deee9d814312be89",
+      "title": "Quantitative Developer Intern, Investment Management Fixed Income Platform Engineering",
+      "url": "https://go.vansh.nyc/1Xq",
+      "location": "Canada",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
+    {
+      "id": "d99e09b0447cb1202307dfc8792b1fb8835b0134",
+      "title": "Data Science Intern",
+      "url": "https://go.vansh.nyc/1Xp",
+      "location": "Toronto, Canada",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "0da91a5724d423801a56ad8ae244b509a78e73e4",
       "title": "AI Program Intern",

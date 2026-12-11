@@ -2,14 +2,14 @@
   "slug": "synopsys",
   "name": "Synopsys",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-10-30T10:44:41.092Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 13.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 5
+      "count": 6
     }
   ],
   "topDisciplines": [
@@ -21,6 +21,11 @@
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
       "count": 1
     }
   ],
@@ -36,9 +41,16 @@
     0,
     1,
     1,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "d2399637b8d05761e9227565b85fffbca8b6b269",
+      "title": "Hardware-Assisted Verification & Agentic AI Intern",
+      "url": "https://go.vansh.nyc/1Xw",
+      "location": "Sunnyvale, CA",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "fae608e9822641838bb6ef256b8081771f83c2a0",
       "title": "DME Intern",

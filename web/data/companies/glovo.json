@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 24,
   "firstTrackedAt": "2026-08-24T21:11:48.426Z",
-  "totalPostings": 116,
-  "avgPostingDurationDays": 30,
+  "totalPostings": 117,
+  "avgPostingDurationDays": 29.7,
   "topLocations": [
     {
       "hub": "Barcelona",
-      "count": 72
+      "count": 73
     },
     {
       "hub": "Madrid",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 91
+      "count": 92
     },
     {
       "id": "biz",
@@ -58,9 +58,16 @@
     26,
     25,
     24,
-    8
+    9
   ],
   "recentPostings": [
+    {
+      "id": "5832fa2658504a5b53acf25c09fa7fef831acc0e",
+      "title": "Intern Catalog Content Global HQ",
+      "url": "https://careers.glovoapp.com/job/intern-catalog-content-global-hq-in-barcelona-spain-jid-744000166706077/",
+      "location": "Barcelona, Spain",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "38f41c9da683e631f410e228615bc9eedb2fed50",
       "title": "Junior PRL",
@@ -123,13 +130,6 @@
       "url": "https://careers.glovoapp.com/job/tech-internship-program-they-she-he-in-barcelona-spain-jid-744000164188729/",
       "location": "Barcelona, Spain",
       "firstSeenAt": "2026-11-30T14:59:26.802Z"
-    },
-    {
-      "id": "81d8ddff3fc92429ba14501d5e8df37023c8cb42",
-      "title": "Junior Strategic Account Manager - Madrid",
-      "url": "https://careers.glovoapp.com/job/junior-strategic-account-manager-madrid-in-madrid-spain-jid-744000163523827/",
-      "location": "Madrid, Spain",
-      "firstSeenAt": "2026-11-25T13:55:54.997Z"
     }
   ]
 }

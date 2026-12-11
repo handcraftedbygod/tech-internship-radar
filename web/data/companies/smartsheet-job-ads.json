@@ -2,21 +2,26 @@
   "slug": "smartsheet-job-ads",
   "name": "Smartsheet Job Ads",
   "tier": null,
-  "currentOpenings": 5,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-12-08T15:15:13.557Z",
-  "totalPostings": 5,
+  "totalPostings": 7,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 5
+      "count": 7
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 5
+      "count": 6
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,23 @@
     0,
     0,
     0,
-    5
+    7
   ],
   "recentPostings": [
+    {
+      "id": "69c53883dffcfef588c1c911aecb32610ea43d8a",
+      "title": "Software Engineering Intern, AI Experience Team",
+      "url": "https://go.vansh.nyc/1Ym",
+      "location": "Bellevue, WA",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
+    {
+      "id": "8c211ddbea9a56bec9d25ac6344456c5e19264ff",
+      "title": "Software Engineering Intern, Resource Management Team",
+      "url": "https://go.vansh.nyc/1X9",
+      "location": "Bellevue, WA",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "023a12e35fb478f0d189da4ffad60620b925fb2d",
       "title": "Software Engineering Intern, Agent Engineering",

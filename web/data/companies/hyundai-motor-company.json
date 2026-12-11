@@ -2,14 +2,14 @@
   "slug": "hyundai-motor-company",
   "name": "Hyundai Motor Company",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-12-04T05:03:26.558Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
@@ -21,6 +21,11 @@
     {
       "id": "design",
       "label": "Design",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -36,9 +41,16 @@
     0,
     0,
     0,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "93eab5b97b9208288c89c62b9f39e68558a9037b",
+      "title": "ADAS Perception & Machine Learning Engineering Intern",
+      "url": "https://go.vansh.nyc/1Xr",
+      "location": "Superior Township, MI",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "d08d15298f3c7115cb1e28e37716cbb3b745ea0e",
       "title": "Mobile App Validation Intern",

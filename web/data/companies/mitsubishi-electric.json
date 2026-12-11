@@ -2,21 +2,21 @@
   "slug": "mitsubishi-electric",
   "name": "Mitsubishi Electric",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-24T14:35:41.877Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 8.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "8f32dfe67f4147a48de41ea9ee91e1824dde13c6",
+      "title": "Junior Software Developer",
+      "url": "",
+      "location": "Hatfield, Hertfordshire",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "43d51f342a63165ddd8cc6fc141bb04cbd511747",
       "title": "Junior .NET Developer for Cloud & Web Apps (Hybrid)",

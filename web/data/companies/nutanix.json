@@ -2,13 +2,17 @@
   "slug": "nutanix",
   "name": "Nutanix",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-23T09:07:55.300Z",
-  "totalPostings": 2,
+  "totalPostings": 4,
   "avgPostingDurationDays": 8.6,
   "topLocations": [
     {
       "hub": "Vancouver",
+      "count": 2
+    },
+    {
+      "hub": "Other",
       "count": 2
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,23 @@
     0,
     2,
     0,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "f35b16e2489ab038f8cf80c35df0f62a2e25569b",
+      "title": "Junior Software Engineer (Virtualisation/Systems Engineering)",
+      "url": "",
+      "location": "Cambridge, United Kingdom",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
+    {
+      "id": "4ca56031d03372a819ce6741f203ce4da80b5021",
+      "title": "Junior Software Engineer (Virtualisation/Systems Engineering)",
+      "url": "https://www.adzuna.co.uk/jobs/details/5998948493?utm_medium=api&utm_source=aa2b179f",
+      "location": "Cambridge, Cambridgeshire",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "778ef3763af2db7ec533d707e844ef71cb4a7ba6",
       "title": "Software Developer Co-op",

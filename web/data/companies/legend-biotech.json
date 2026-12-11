@@ -2,21 +2,26 @@
   "slug": "legend-biotech",
   "name": "Legend Biotech",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-21T09:13:09.926Z",
-  "totalPostings": 2,
+  "totalPostings": 4,
   "avgPostingDurationDays": 9.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,23 @@
     0,
     2,
     0,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "703787938349e2fa2130b6d1ebf88b4a3fe48a60",
+      "title": "Master Data Management & Governance Intern",
+      "url": "https://go.vansh.nyc/1Xn",
+      "location": "Raritan, NJ",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
+    {
+      "id": "6a7484609c1329f2ae2a202b1b0ea9ad2deeabd2",
+      "title": "Data Science Intern, Omics",
+      "url": "https://go.vansh.nyc/1Xi",
+      "location": "United States",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "28904807e7583f1c968c08bc3de982e67a36b9ff",
       "title": "Data Intern",

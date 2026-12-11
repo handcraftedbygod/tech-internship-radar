@@ -2,9 +2,9 @@
   "slug": "deloitte",
   "name": "Deloitte",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 10,
+  "totalPostings": 11,
   "avgPostingDurationDays": 12.5,
   "topLocations": [
     {
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 6
+      "count": 7
     },
     {
       "id": "ai",
@@ -57,9 +57,16 @@
     4,
     0,
     4,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "578973a7eb8486a248d165765a2f5417190f0616",
+      "title": "Analyst Intern, Software Engineering, Innovation CoE",
+      "url": "https://go.vansh.nyc/1XX",
+      "location": "Toronto, Canada",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "7d308f1f2c09c63423a4d3040af29f65d6e292c2",
       "title": "New Grad 2027: Tech & Transformation, Engineering",
@@ -122,13 +129,6 @@
       "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15794-471579_50440-1-S",
       "location": "Berlin",
       "firstSeenAt": "2026-09-01T09:11:49.631Z"
-    },
-    {
-      "id": "03d7eb37e144c3562c68be9c7e5ccc348c2a5c4c",
-      "title": "Praktikant / Werkstudent Data Analytics - Innovation & Transformation (m/w/d)",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15794-471478_50313-1-S",
-      "location": "Düsseldorf",
-      "firstSeenAt": "2026-08-07T05:39:42.829Z"
     }
   ]
 }

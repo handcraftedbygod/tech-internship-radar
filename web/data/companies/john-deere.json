@@ -2,14 +2,14 @@
   "slug": "john-deere",
   "name": "John Deere",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-01T10:45:16.393Z",
-  "totalPostings": 9,
+  "totalPostings": 10,
   "avgPostingDurationDays": 10.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 8
+      "count": 9
     },
     {
       "hub": "Austin",
@@ -20,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 5
+      "count": 6
     },
     {
       "id": "product",
@@ -45,9 +45,16 @@
     0,
     6,
     2,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "953ec5a7159ac4e1f323aea9206e2de4f82d33db",
+      "title": "Data Science and Engineering Student Intern",
+      "url": "https://go.vansh.nyc/1Xe",
+      "location": "Urbandale, IA, Ames, IA",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "091cb7bea970f842b05bb2932796794ba8087539",
       "title": "Part-Time Student Intern, Data Science and Analytics",

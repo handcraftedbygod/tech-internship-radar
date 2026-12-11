@@ -2,14 +2,14 @@
   "slug": "lucid-motors",
   "name": "Lucid Motors",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-08-13T05:41:36.924Z",
-  "totalPostings": 14,
+  "totalPostings": 15,
   "avgPostingDurationDays": 14.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 13
+      "count": 14
     },
     {
       "hub": "Amsterdam",
@@ -23,13 +23,13 @@
       "count": 9
     },
     {
-      "id": "hw",
-      "label": "Hardware",
-      "count": 2
-    },
-    {
       "id": "ai",
       "label": "Data / AI",
+      "count": 3
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
       "count": 2
     },
     {
@@ -50,9 +50,16 @@
     0,
     0,
     10,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "3258a15a38f5ecc7d56c05750d7e05f7aed1e555",
+      "title": "ADAS Product Benchmarking & Analytics Intern",
+      "url": "https://go.vansh.nyc/1Xu",
+      "location": "Newark, CA",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "1de07f377eb5b9084ad7ec184ae0cf275cd79f17",
       "title": "IT Salesforce Engineering Intern",
@@ -113,13 +120,6 @@
       "id": "c4194817ce5fc4c2bbc5729378ebb0a233d6dc27",
       "title": "Software QA Engineer Intern, Infotainment",
       "url": "https://go.vansh.nyc/1DK",
-      "location": "Newark, CA",
-      "firstSeenAt": "2026-11-20T12:32:34.034Z"
-    },
-    {
-      "id": "33d8aec6bba692d4776facfaee4ec76e8cdcdc6e",
-      "title": "OTA Test and Validation Automation Intern",
-      "url": "https://go.vansh.nyc/1DJ",
       "location": "Newark, CA",
       "firstSeenAt": "2026-11-20T12:32:34.034Z"
     }

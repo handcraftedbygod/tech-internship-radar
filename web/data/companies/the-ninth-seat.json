@@ -2,9 +2,9 @@
   "slug": "the-ninth-seat",
   "name": "The Ninth Seat",
   "tier": null,
-  "currentOpenings": 5,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-11-08T11:04:42.595Z",
-  "totalPostings": 15,
+  "totalPostings": 16,
   "avgPostingDurationDays": 7.8,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Frankfurt",
-      "count": 4
+      "count": 5
     },
     {
       "hub": "Other",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 15
+      "count": 16
     }
   ],
   "hiringMonths": [
@@ -43,9 +43,16 @@
     0,
     0,
     6,
-    9
+    10
   ],
   "recentPostings": [
+    {
+      "id": "58dae1ca67d3fae92ee16842281aff1afac6272f",
+      "title": "Junior DevOps Engineer",
+      "url": "https://www.adzuna.de/details/5999017898?utm_medium=api&utm_source=aa2b179f",
+      "location": "Altstadt, Frankfurt am Main",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "396baa6e7c25e8515a128e389ac879b6b6cc4adb",
       "title": "Junior Cloud Engineer",
@@ -108,13 +115,6 @@
       "url": "https://www.adzuna.de/details/5983921328?utm_medium=api&utm_source=aa2b179f",
       "location": "Altstadt, Frankfurt am Main",
       "firstSeenAt": "2026-12-01T22:17:19.392Z"
-    },
-    {
-      "id": "5102e732a34da452fdb4e8ac879e5f88bf119249",
-      "title": "Junior Systems Engineer",
-      "url": "https://www.adzuna.de/details/5977864916?utm_medium=api&utm_source=aa2b179f",
-      "location": "Hamburg-Altstadt, Hamburg",
-      "firstSeenAt": "2026-11-25T13:55:54.997Z"
     }
   ]
 }

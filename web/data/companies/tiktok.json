@@ -2,14 +2,14 @@
   "slug": "tiktok",
   "name": "TikTok",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-02T06:33:18.541Z",
-  "totalPostings": 292,
+  "totalPostings": 293,
   "avgPostingDurationDays": 13.4,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 236
+      "count": 237
     },
     {
       "hub": "Seattle",
@@ -29,7 +29,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 112
+      "count": 113
     },
     {
       "id": "biz",
@@ -54,9 +54,16 @@
     9,
     3,
     166,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "871d940be002a2ae2484c43329889d0d685e031b",
+      "title": "Machine Learning Engineer Intern, Global Monetization Product and Technology",
+      "url": "https://go.vansh.nyc/1XH",
+      "location": "San Jose, CA",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "5cf4a3b734322ae486d87047753d8d1a907357c9",
       "title": "Machine Learning Engineer Intern, Data-Global E-Commerce-Search",
@@ -117,13 +124,6 @@
       "id": "0f03f13ee277b7849b88d2a91afc4c6a906c67f2",
       "title": "New Grad 2027: Big Data Engineer, TikTok Recommendation Architecture",
       "url": "https://go.vansh.nyc/17m",
-      "location": "San Jose, CA",
-      "firstSeenAt": "2026-11-01T11:04:08.160Z"
-    },
-    {
-      "id": "59b64e8fc22b01eb16479c3004ecc5f997daa609",
-      "title": "New Grad 2027: Software Engineer, Recommendation Infrastructure",
-      "url": "https://go.vansh.nyc/17l",
       "location": "San Jose, CA",
       "firstSeenAt": "2026-11-01T11:04:08.160Z"
     }

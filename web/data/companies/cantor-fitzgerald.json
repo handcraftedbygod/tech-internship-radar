@@ -2,9 +2,9 @@
   "slug": "cantor-fitzgerald",
   "name": "Cantor Fitzgerald",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-11T05:08:26.876Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
@@ -14,13 +14,17 @@
     {
       "hub": "Warsaw",
       "count": 1
+    },
+    {
+      "hub": "London",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -35,9 +39,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "8da78cc8de3e7dcb14d056e2726ab7ba18e1ae1b",
+      "title": "Real Estate Data Analyst - Internship Programme 2027",
+      "url": "",
+      "location": "London, Greater London, United Kingdom",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "946ac1540013623457f8a198984e8530540378e3",
       "title": "Technology Infrastructure & Automation Intern",

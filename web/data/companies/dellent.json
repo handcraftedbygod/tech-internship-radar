@@ -2,17 +2,22 @@
   "slug": "dellent",
   "name": "Dellent",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-11-17T12:49:11.259Z",
-  "totalPostings": 3,
+  "totalPostings": 5,
   "avgPostingDurationDays": 7.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 5
     }
   ],
   "topDisciplines": [
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 3
+    },
     {
       "id": "biz",
       "label": "Business",
@@ -21,11 +26,6 @@
     {
       "id": "hw",
       "label": "Hardware",
-      "count": 1
-    },
-    {
-      "id": "swe",
-      "label": "Software",
       "count": 1
     }
   ],
@@ -41,9 +41,23 @@
     0,
     0,
     1,
-    2
+    4
   ],
   "recentPostings": [
+    {
+      "id": "2a154600337472bbb8af3621ada2853339bfdac2",
+      "title": "Junior Java Developer (AI)",
+      "url": "",
+      "location": "Aveiro",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
+    {
+      "id": "93dcbacc10d2cf0162e9f0bcaf686d4c6721af6c",
+      "title": "Junior Frontend Developer (AI)",
+      "url": "",
+      "location": "Aveiro",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "69df1ab68783caf3a1f6d74f1b2d6bec880d8e57",
       "title": "Junior Angular Frontend Developer",

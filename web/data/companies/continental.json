@@ -2,9 +2,9 @@
   "slug": "continental",
   "name": "Continental",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-05T06:26:39.961Z",
-  "totalPostings": 6,
+  "totalPostings": 7,
   "avgPostingDurationDays": 11.6,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
@@ -25,7 +25,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -40,9 +40,16 @@
     0,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "dc2e9a9717d2bc8cda86865c1292e6ed2fd888ac",
+      "title": "Junior Data Scientist",
+      "url": "",
+      "location": "Lousado, Braga, pt",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "158d49b201a5bafa5ce0c5ee21582d8bb4bf7217",
       "title": "Junior Data Scientist",

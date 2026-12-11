@@ -2,21 +2,21 @@
   "slug": "caci",
   "name": "CACI",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-13T11:27:20.761Z",
-  "totalPostings": 12,
+  "totalPostings": 13,
   "avgPostingDurationDays": 11.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 12
+      "count": 13
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 11
+      "count": 12
     },
     {
       "id": "hw",
@@ -36,9 +36,16 @@
     0,
     4,
     7,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "ee565b17f32ab6a72d1cae9ff434de4bdd5f9467",
+      "title": "Junior Software Architect",
+      "url": "",
+      "location": "Bristol, England, GB",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "59ca3c9d6ecb70f3ac97956122d997ba72ff417c",
       "title": "Digital Signal Processing Intern",
@@ -101,13 +108,6 @@
       "url": "https://go.vansh.nyc/YV",
       "location": "Rochester, NY",
       "firstSeenAt": "2026-10-30T10:44:41.092Z"
-    },
-    {
-      "id": "73cd23c5f9d2bd68130fcc7456748a62766927f1",
-      "title": "Software Engineering Intern",
-      "url": "https://go.vansh.nyc/VM",
-      "location": "Sarasota, FL",
-      "firstSeenAt": "2026-10-28T10:22:09.805Z"
     }
   ]
 }

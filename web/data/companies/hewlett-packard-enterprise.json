@@ -2,14 +2,14 @@
   "slug": "hewlett-packard-enterprise",
   "name": "Hewlett Packard Enterprise",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-02T08:26:00.692Z",
-  "totalPostings": 20,
+  "totalPostings": 21,
   "avgPostingDurationDays": 10.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 17
+      "count": 18
     },
     {
       "hub": "Montreal",
@@ -24,7 +24,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 13
+      "count": 14
     },
     {
       "id": "hw",
@@ -54,9 +54,16 @@
     5,
     11,
     4,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "ebf9bdd3102ca3d52a85c89f3654ff19046c9819",
+      "title": "Cloud Developer Intern",
+      "url": "https://go.vansh.nyc/1XO",
+      "location": "Sunnyvale, CA",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "ace06ade23f018adc1a7fb54c528e76f1ffa5283",
       "title": "Cloud Security Engagement Intern",
@@ -118,13 +125,6 @@
       "title": "Software Development Intern, AI-Assisted Development",
       "url": "https://go.vansh.nyc/eg",
       "location": "Saint-Laurent, Montreal, QC, Canada",
-      "firstSeenAt": "2026-10-25T08:58:32.015Z"
-    },
-    {
-      "id": "f5229665603a062d87aa115e0ff1baa5a6a88873",
-      "title": "Embedded Software Engineer Intern",
-      "url": "https://go.vansh.nyc/dn",
-      "location": "Roseville, CA",
       "firstSeenAt": "2026-10-25T08:58:32.015Z"
     }
   ]

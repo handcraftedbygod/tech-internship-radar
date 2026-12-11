@@ -2,21 +2,21 @@
   "slug": "g-research",
   "name": "G-Research",
   "tier": "trading",
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-22T09:03:32.137Z",
-  "totalPostings": 6,
+  "totalPostings": 7,
   "avgPostingDurationDays": 11,
   "topLocations": [
     {
       "hub": "London",
-      "count": 6
+      "count": 7
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 5
+      "count": 6
     },
     {
       "id": "ai",
@@ -36,9 +36,16 @@
     1,
     1,
     4,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "2a7699eb644cc43009cb440da5677d6fd9e8c4f5",
+      "title": "Infrastructure Software Engineering Internship",
+      "url": "https://www.adzuna.co.uk/jobs/details/5999887822?utm_medium=api&utm_source=aa2b179f",
+      "location": "London, UK",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "5dbb12083e358c730ad36087bd3aa3e1e00020df",
       "title": "Infrastructure Software Engineering Internship",

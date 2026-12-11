@@ -2,21 +2,21 @@
   "slug": "vt-industries",
   "name": "VT Industries",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-21T12:08:56.322Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 15,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "d35d604682caa7a39702281d060ee2fa9743c1b9",
+      "title": "Software QA Intern",
+      "url": "https://go.vansh.nyc/1Yo",
+      "location": "Holstein, IA",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "5ff0dc075ae94218fe931cb1335c5e27a0de6db5",
       "title": "Software Development Intern",

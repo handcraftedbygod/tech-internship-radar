@@ -2,20 +2,25 @@
   "slug": "post-holdings",
   "name": "Post Holdings",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-10T19:18:14.641Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "8af5cca397ce0c89e09cb05c53ab87447efeb455",
+      "title": "SAP Programming/ABAP Intern",
+      "url": "https://go.vansh.nyc/1Xl",
+      "location": "Hopkins, MN",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "e8887c070ce63d607402842be40534a52c4fcbe6",
       "title": "Applied Analytics Intern",

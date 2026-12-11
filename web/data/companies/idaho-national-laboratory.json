@@ -2,21 +2,21 @@
   "slug": "idaho-national-laboratory",
   "name": "Idaho National Laboratory",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-11-13T11:54:08.620Z",
-  "totalPostings": 11,
+  "totalPostings": 12,
   "avgPostingDurationDays": 12.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 11
+      "count": 12
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 10
+      "count": 11
     },
     {
       "id": "biz",
@@ -36,9 +36,16 @@
     0,
     0,
     9,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "51a4ef61a559d96d9ffdd047d48dbbd619d615b2",
+      "title": "Large Language Models (LLM) Testing and Analysis Intern",
+      "url": "https://go.vansh.nyc/1X5",
+      "location": "Idaho Falls, ID",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "0db31a013ce8cc30a2307a32b061e441b39d5695",
       "title": "Computational Science and AI/SI Intern",
@@ -99,13 +106,6 @@
       "id": "bcb0e34fb2276d5fb180e41cbc0ea501c9f6b20b",
       "title": "Electric Vehicle Charging Data Analysis Intern",
       "url": "https://go.vansh.nyc/1B6",
-      "location": "Idaho Falls, ID",
-      "firstSeenAt": "2026-11-17T12:49:11.259Z"
-    },
-    {
-      "id": "bacffdb3d591aed10800f3a5888471a88fe60138",
-      "title": "Cybersecurity Operations Intern",
-      "url": "https://go.vansh.nyc/1Am",
       "location": "Idaho Falls, ID",
       "firstSeenAt": "2026-11-17T12:49:11.259Z"
     }

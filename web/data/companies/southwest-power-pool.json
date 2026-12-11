@@ -2,25 +2,25 @@
   "slug": "southwest-power-pool",
   "name": "Southwest Power Pool",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-21T12:08:56.322Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 15,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
-      "id": "biz",
-      "label": "Business",
-      "count": 1
-    },
-    {
       "id": "swe",
       "label": "Software",
+      "count": 2
+    },
+    {
+      "id": "biz",
+      "label": "Business",
       "count": 1
     }
   ],
@@ -36,9 +36,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "650c6e433de3ec6646d5823e52b189583c7213b8",
+      "title": "Programmer/Developer Intern, IT Corporate Applications",
+      "url": "https://go.vansh.nyc/1Xj",
+      "location": "Little Rock, AR",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "06735ddb7b1613ae5859f7493ed5769f291edda0",
       "title": "Identity and Access Management (IAM) Analyst Intern, Information Security and Access Management",

@@ -2,21 +2,21 @@
   "slug": "n-ix",
   "name": "N-iX",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 7,
+  "totalPostings": 8,
   "avgPostingDurationDays": 17.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 7
+      "count": 8
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 5
+      "count": 6
     },
     {
       "id": "swe",
@@ -36,9 +36,16 @@
     1,
     1,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "ed8a252fe9cbdf8d39027e153d928eb38672b6d1",
+      "title": "Junior Data Engineer (Databricks) (#6025)",
+      "url": "",
+      "location": "Poland",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "383b520964b2e99f8794232956f7e1e25310bd13",
       "title": "Junior Data Engineer (Databricks) ",

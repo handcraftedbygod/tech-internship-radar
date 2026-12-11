@@ -2,9 +2,9 @@
   "slug": "bending-spoons",
   "name": "Bending Spoons",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-21T04:38:19.902Z",
-  "totalPostings": 6,
+  "totalPostings": 7,
   "avgPostingDurationDays": 12.9,
   "topLocations": [
     {
@@ -16,11 +16,11 @@
       "count": 2
     },
     {
-      "hub": "Barcelona",
-      "count": 1
+      "hub": "London",
+      "count": 2
     },
     {
-      "hub": "London",
+      "hub": "Barcelona",
       "count": 1
     }
   ],
@@ -29,6 +29,11 @@
       "id": "ai",
       "label": "Data / AI",
       "count": 6
+    },
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -43,9 +48,16 @@
     4,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "7f4da56f18bf9672216c54852014369a749aef52",
+      "title": "Software engineer, summer intern, London",
+      "url": "",
+      "location": "London",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "425153bbc548c0c51596dc6978539d6df03d0890",
       "title": "Junior Data Scientist: Build Scalable Pipelines & AI",

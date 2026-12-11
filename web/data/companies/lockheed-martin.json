@@ -2,21 +2,21 @@
   "slug": "lockheed-martin",
   "name": "Lockheed Martin",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-10-27T09:37:35.915Z",
-  "totalPostings": 11,
+  "totalPostings": 13,
   "avgPostingDurationDays": 12.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 11
+      "count": 13
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 8
+      "count": 10
     },
     {
       "id": "hw",
@@ -41,9 +41,23 @@
     0,
     3,
     7,
-    1
+    3
   ],
   "recentPostings": [
+    {
+      "id": "6fa304b8fb814337cd69b37250ad84d9825d9c26",
+      "title": "Software Engineer Intern, Simulation",
+      "url": "https://go.vansh.nyc/1XB",
+      "location": "Orlando, FL",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
+    {
+      "id": "f436eca17b3de2ad15f006c02713e2ff339e9bf6",
+      "title": "Classified Cyber Security Intern",
+      "url": "https://go.vansh.nyc/1Xx",
+      "location": "Orlando, FL",
+      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+    },
     {
       "id": "b514105c26dd177ae616da566282ee21e5c7574f",
       "title": "AI Intern, IT Health Digital Solutions",
@@ -99,20 +113,6 @@
       "url": "https://go.vansh.nyc/1pZ",
       "location": "Bethesda, MD, Rockville, MD",
       "firstSeenAt": "2026-11-10T14:17:00.003Z"
-    },
-    {
-      "id": "7c4aa1c56934ec7d883e33b87e950bb268e04bfb",
-      "title": "Software Engineer Intern",
-      "url": "https://go.vansh.nyc/XV",
-      "location": "Littleton, CO",
-      "firstSeenAt": "2026-10-29T10:44:48.298Z"
-    },
-    {
-      "id": "19c97fcee8febbf0f6d447e8398ee6041c2717c4",
-      "title": "Software Engineer Intern",
-      "url": "https://go.vansh.nyc/Xr",
-      "location": "Sunnyvale, CA",
-      "firstSeenAt": "2026-10-29T10:44:48.298Z"
     }
   ]
 }
