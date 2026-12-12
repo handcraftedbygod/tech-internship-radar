@@ -2,14 +2,14 @@
   "slug": "pinterest",
   "name": "Pinterest",
   "tier": "notable",
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-10-03T09:43:01.413Z",
-  "totalPostings": 30,
+  "totalPostings": 31,
   "avgPostingDurationDays": 35.9,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 9
+      "count": 10
     },
     {
       "hub": "Zurich",
@@ -67,9 +67,16 @@
     0,
     18,
     9,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "42e13622e553809869e8bd0abd3aafa53a15d261",
+      "title": "Product Manager Intern 2027 (USA)",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443069",
+      "location": "San Francisco, CA, US",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
     {
       "id": "79880fcd295598871b0fc90de00c614ec067a2cc",
       "title": "Software Engineer Intern, AI Enablement",
@@ -132,13 +139,6 @@
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214783",
       "location": "San Francisco, CA, US; Remote, US",
       "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "ecf8e5dec33315228396a69507c661fa860923de",
-      "title": "Product Design Intern (USA)",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8350814",
-      "location": "San Francisco, CA, US; Remote, US",
-      "firstSeenAt": "2026-11-10T14:17:00.003Z"
     }
   ]
 }

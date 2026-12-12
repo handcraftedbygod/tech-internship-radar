@@ -2,14 +2,14 @@
   "slug": "spacex",
   "name": "SpaceX",
   "tier": "elite",
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-04T06:27:05.825Z",
-  "totalPostings": 14,
+  "totalPostings": 15,
   "avgPostingDurationDays": 27.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 10
+      "count": 11
     },
     {
       "hub": "San Francisco",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 12
+      "count": 13
     },
     {
       "id": "ai",
@@ -40,9 +40,16 @@
     0,
     1,
     8,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "e281080746f243e78f862567e67301489c018946",
+      "title": "New Grad 2027: Software Engineer New Grad - Software",
+      "url": "https://go.vansh.nyc/1YB",
+      "location": "Hawthorne, CA",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
     {
       "id": "5627c1e814be3b958a24e4e09f2e15139217806c",
       "title": "AI Software Engineer (Starship Launch Engineering)",
@@ -105,13 +112,6 @@
       "url": "https://go.vansh.nyc/1gU",
       "location": "Hawthorne, CA",
       "firstSeenAt": "2026-11-05T12:11:49.862Z"
-    },
-    {
-      "id": "dc4e18688f91002b51b18466327f165c196ebbe1",
-      "title": "Software Engineer, Starlink Enterprise",
-      "url": "https://go.vansh.nyc/1dT",
-      "location": "Palo Alto, CA",
-      "firstSeenAt": "2026-11-04T11:53:30.631Z"
     }
   ]
 }

@@ -2,21 +2,21 @@
   "slug": "philadelphia-gas-works",
   "name": "Philadelphia Gas Works",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-11T16:23:27.197Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 10.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "aa560dc6bc42c10e86bc501954890cb1a016c9a7",
+      "title": "Data Science Intern, Engineering Services",
+      "url": "https://go.vansh.nyc/1YI",
+      "location": "Philadelphia, PA",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
     {
       "id": "a654a2425368126362189c530884bd7e62ccb77a",
       "title": "Data and Analytics Intern",

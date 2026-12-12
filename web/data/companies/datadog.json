@@ -2,14 +2,14 @@
   "slug": "datadog",
   "name": "Datadog",
   "tier": "notable",
-  "currentOpenings": 5,
+  "currentOpenings": 6,
   "firstTrackedAt": "2026-08-19T04:37:06.222Z",
-  "totalPostings": 14,
+  "totalPostings": 15,
   "avgPostingDurationDays": 38.6,
   "topLocations": [
     {
       "hub": "Paris",
-      "count": 7
+      "count": 8
     },
     {
       "hub": "New York",
@@ -24,7 +24,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 12
+      "count": 13
     },
     {
       "id": "product",
@@ -44,9 +44,16 @@
     9,
     0,
     2,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "02ec16503cadd726ac438999679d1877d258d9e8",
+      "title": "Software Engineering Intern",
+      "url": "",
+      "location": "Paris, France",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
     {
       "id": "8295ef69915c9704da0172889802f4341442f93b",
       "title": "Research Science Intern (PhD)",
@@ -108,13 +115,6 @@
       "title": "Software Engineering Intern",
       "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
       "location": "Madrid, Spain",
-      "firstSeenAt": "2026-09-09T08:39:56.533Z"
-    },
-    {
-      "id": "76231848d27e745033612b1cad3bed9b056bdaf9",
-      "title": "Product Management Intern",
-      "url": "https://careers.datadoghq.com/detail/8143729/?gh_jid=8143729",
-      "location": "Paris, France",
       "firstSeenAt": "2026-09-09T08:39:56.533Z"
     }
   ]

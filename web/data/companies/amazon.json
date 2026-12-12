@@ -2,9 +2,9 @@
   "slug": "amazon",
   "name": "Amazon",
   "tier": "elite",
-  "currentOpenings": 13,
+  "currentOpenings": 14,
   "firstTrackedAt": "2026-09-18T08:48:05.182Z",
-  "totalPostings": 75,
+  "totalPostings": 76,
   "avgPostingDurationDays": 10.7,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Seattle",
-      "count": 14
+      "count": 15
     },
     {
       "hub": "San Francisco",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 53
+      "count": 54
     },
     {
       "id": "hw",
@@ -62,9 +62,16 @@
     1,
     41,
     20,
-    13
+    14
   ],
   "recentPostings": [
+    {
+      "id": "05bc3270f8b0e25b3793cb1dc48b4c0fca247719",
+      "title": "New Grad 2027: Systems Development Engineer",
+      "url": "https://go.vansh.nyc/1Ys",
+      "location": "Seattle, WA",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
     {
       "id": "5d0f0760e19951f141dc23dc3c7a6aa6ee116ec2",
       "title": "2027 Software Dev Engineer Intern - Edinburgh",
@@ -125,13 +132,6 @@
       "id": "ba6945a67688c54d210e9565d3485b7b3c430e6b",
       "title": "Software Engineer Intern",
       "url": "https://go.vansh.nyc/1T7",
-      "location": "San Francisco, CA",
-      "firstSeenAt": "2026-12-06T12:58:45.089Z"
-    },
-    {
-      "id": "5f582be18e92c83d468efdc9cea9c84a9c3464fa",
-      "title": "Software Engineer Intern",
-      "url": "https://go.vansh.nyc/1T3",
       "location": "San Francisco, CA",
       "firstSeenAt": "2026-12-06T12:58:45.089Z"
     }

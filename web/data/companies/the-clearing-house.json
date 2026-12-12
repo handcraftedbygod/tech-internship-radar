@@ -2,14 +2,14 @@
   "slug": "the-clearing-house",
   "name": "The Clearing House",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 6,
   "firstTrackedAt": "2026-12-11T20:28:28.836Z",
-  "totalPostings": 4,
+  "totalPostings": 6,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "New York",
-      "count": 3
+      "count": 5
     },
     {
       "hub": "Other",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 5
     },
     {
       "id": "ai",
@@ -40,9 +40,23 @@
     0,
     0,
     0,
-    4
+    6
   ],
   "recentPostings": [
+    {
+      "id": "11104f3e19eabc0dceb13f58acaed54565712330",
+      "title": "Real-Time Payments Intern",
+      "url": "https://go.vansh.nyc/1YE",
+      "location": "Winston-Salem, NC, New York, NY",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
+    {
+      "id": "830bc254d6cca85d3025f7398f8b9d605bf3e6ce",
+      "title": "Chips Tech Intern",
+      "url": "https://go.vansh.nyc/1YD",
+      "location": "Winston-Salem, NC, New York, NY",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
     {
       "id": "2cf966826d04104362f227dde27f446cc5999e2a",
       "title": "Infrastructure Intern, Windows & Unix Security Vulnerability Management",

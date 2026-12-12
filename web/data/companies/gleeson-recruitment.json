@@ -2,21 +2,21 @@
   "slug": "gleeson-recruitment",
   "name": "Gleeson Recruitment Group",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-10-24T08:40:19.613Z",
-  "totalPostings": 4,
+  "totalPostings": 6,
   "avgPostingDurationDays": 8.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 6
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 6
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,23 @@
     0,
     2,
     1,
-    1
+    3
   ],
   "recentPostings": [
+    {
+      "id": "1f68fbf7f118b8adb1483b3cff389aa4656aade1",
+      "title": "Junior Software Engineer",
+      "url": "",
+      "location": "Wolverhampton",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
+    {
+      "id": "3288127a22bb19c8eb8e32a54f66e22c79ab0549",
+      "title": "Junior Software Engineer",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5999891080?se=mFx6vPT18RGWpbOVDGNJAQ&utm_medium=api&utm_source=aa2b179f&v=B008CB4061418D09F89F46A4CD7A7BE62C64023A",
+      "location": "Wolverhampton, West Midlands",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
     {
       "id": "8b03b499db2bb07001ed9b582f02feba98d96982",
       "title": "Junior Software Engineer",

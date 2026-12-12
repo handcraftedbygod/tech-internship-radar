@@ -2,21 +2,21 @@
   "slug": "johns-hopkins-applied-physics-laboratory",
   "name": "Johns Hopkins Applied Physics Laboratory",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-10-23T09:07:55.300Z",
-  "totalPostings": 15,
+  "totalPostings": 17,
   "avgPostingDurationDays": 10.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 15
+      "count": 17
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 13
+      "count": 15
     },
     {
       "id": "ai",
@@ -36,9 +36,23 @@
     0,
     3,
     8,
-    4
+    6
   ],
   "recentPostings": [
+    {
+      "id": "b9b6d2581186f06afdb8634653e078cf3e0fc533",
+      "title": "Electrical & Computer Engineer Intern, Miniature Device Technologies",
+      "url": "https://go.vansh.nyc/1YK",
+      "location": "United States",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
+    {
+      "id": "5156858fd1f36aa900b2f5c45d3aaaf96a34fcfc",
+      "title": "Software Development Intern, Multi-Mission Planning Development",
+      "url": "https://go.vansh.nyc/1Yr",
+      "location": "Laurel, MD",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
     {
       "id": "22445b105ab82722aa192be0d6e427a88788f82e",
       "title": "Security Analyst Intern",
@@ -94,20 +108,6 @@
       "url": "https://go.vansh.nyc/1ID",
       "location": "Laurel, MD",
       "firstSeenAt": "2026-11-25T13:55:54.997Z"
-    },
-    {
-      "id": "f2ec19fa433a84151740f24c02ff12668f1056ee",
-      "title": "New Grad: Mission Modeling, Simulation & Software Engineer",
-      "url": "https://go.vansh.nyc/1wC",
-      "location": "Laurel, MD",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "b8ce7a6cbcfa7aad99af0bfd3845749c1b5099cc",
-      "title": "Reverse Engineer Intern, Offensive Cyber Capabilities",
-      "url": "https://go.vansh.nyc/1xi",
-      "location": "United States",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
     }
   ]
 }

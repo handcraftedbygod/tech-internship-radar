@@ -2,14 +2,14 @@
   "slug": "atoms",
   "name": "Atoms",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-22T04:33:07.684Z",
-  "totalPostings": 6,
+  "totalPostings": 7,
   "avgPostingDurationDays": 12.4,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 3
+      "count": 4
     },
     {
       "hub": "New York",
@@ -26,13 +26,13 @@
   ],
   "topDisciplines": [
     {
-      "id": "swe",
-      "label": "Software",
-      "count": 3
-    },
-    {
       "id": "ai",
       "label": "Data / AI",
+      "count": 4
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 3
     }
   ],
@@ -48,9 +48,16 @@
     0,
     2,
     3,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "ccf902c60c631112358e16e3543e159d5cef1342",
+      "title": "New Grad: AI Researcher",
+      "url": "https://go.vansh.nyc/1Yu",
+      "location": "San Francisco, CA",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
     {
       "id": "12f27d048385dd4803ae32b78428d7f7ddbc22e5",
       "title": "Software Engineering Intern",

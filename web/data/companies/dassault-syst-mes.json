@@ -2,9 +2,9 @@
   "slug": "dassault-syst-mes",
   "name": "Dassault Systèmes",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-11T05:08:26.876Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 11.8,
   "topLocations": [
     {
@@ -14,13 +14,17 @@
     {
       "hub": "Other",
       "count": 1
+    },
+    {
+      "hub": "Karlsruhe",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     },
     {
       "id": "ai",
@@ -40,9 +44,16 @@
     2,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "d744e8b4efea22cc70d2d537dc116128a7e946ea",
+      "title": "Werkstudent (m/w/d) - Digital Software Training SIMULIA",
+      "url": "",
+      "location": "Karlsruhe, Baden-Wurttemberg, Germany",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
     {
       "id": "b8592d1a4c0f44289c56226ef9c3304d9e996b9d",
       "title": "Data Scientist Junior – IA Générative & Ingénierie 3D (F/H)",

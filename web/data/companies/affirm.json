@@ -2,18 +2,18 @@
   "slug": "affirm",
   "name": "Affirm",
   "tier": null,
-  "currentOpenings": 11,
+  "currentOpenings": 12,
   "firstTrackedAt": "2026-10-03T09:43:01.413Z",
-  "totalPostings": 14,
+  "totalPostings": 15,
   "avgPostingDurationDays": 15.4,
   "topLocations": [
     {
-      "hub": "New York",
+      "hub": "San Francisco",
       "count": 5
     },
     {
-      "hub": "San Francisco",
-      "count": 4
+      "hub": "New York",
+      "count": 5
     },
     {
       "hub": "London",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 12
+      "count": 13
     },
     {
       "id": "ai",
@@ -53,9 +53,16 @@
     0,
     8,
     4,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "e9f596ed78a196b1ac6424616567929e41ea6179",
+      "title": "Social Media Specialist - Community, Early Career (SF)",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8228810003",
+      "location": "San Francisco, California, United States",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
     {
       "id": "5eff08522ca7e6ca9e5cb0da113cd91e8604e72f",
       "title": "Compensation Analyst I, Early Career",
@@ -118,13 +125,6 @@
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8039471003",
       "location": "New York, New York, United States; San Francisco, California, United States",
       "firstSeenAt": "2026-10-22T09:11:21.738Z"
-    },
-    {
-      "id": "f903e15d6283dd7243b684653b17da89e68b0682",
-      "title": "IT Engineer Intern (Summer 2027), Early Career",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8011375003",
-      "location": "San Francisco, California, United States",
-      "firstSeenAt": "2026-10-12T11:42:11.675Z"
     }
   ]
 }

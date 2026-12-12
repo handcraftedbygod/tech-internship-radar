@@ -2,14 +2,14 @@
   "slug": "step-recruitment",
   "name": "Step Recruitment Ltd",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-26T09:09:02.243Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "swe",
       "label": "Software",
       "count": 3
+    },
+    {
+      "id": "biz",
+      "label": "Business",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     1,
     2,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "80b35c2de05be21070f09ef7dff07d11a63e4a22",
+      "title": "Business Software Implementation Intern",
+      "url": "https://www.adzuna.co.uk/jobs/details/6000166243?utm_medium=api&utm_source=aa2b179f",
+      "location": "Staveley, Chesterfield",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
     {
       "id": "0f77b6619d108c8d725b1e7a261e4488e872ec81",
       "title": "Software Developer Internship",

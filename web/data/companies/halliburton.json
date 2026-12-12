@@ -1,22 +1,22 @@
 {
   "slug": "halliburton",
-  "name": "HALLIBURTON",
+  "name": "Halliburton",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-11T20:28:28.836Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "f88ae9842de4a79cc8784186c1745c7440feb48b",
+      "title": "Geoscience Internship (AI, Machine Learning )",
+      "url": "https://www.adzuna.co.uk/jobs/details/6000782534?utm_medium=api&utm_source=aa2b179f",
+      "location": "Abingdon, Oxfordshire",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
     {
       "id": "0653ba3ba1ac2c748582780f469d1f868abf8a9a",
       "title": "Geoscience Internship (AI, Machine Learning )",

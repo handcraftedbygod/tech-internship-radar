@@ -2,14 +2,14 @@
   "slug": "la-international",
   "name": "LA International",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-22T09:03:32.137Z",
-  "totalPostings": 8,
+  "totalPostings": 9,
   "avgPostingDurationDays": 11.2,
   "topLocations": [
     {
       "hub": "London",
-      "count": 6
+      "count": 7
     },
     {
       "hub": "Other",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 8
+      "count": 9
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,16 @@
     4,
     0,
     4,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "b40dce57a5707f83316dc10dd541d04c713773c0",
+      "title": "Junior Backend Web Developer",
+      "url": "",
+      "location": "London Area, United Kingdom",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
     {
       "id": "28894f8c54e1a7ae15be4f903167c3330b223782",
       "title": "Junior Mobile Developer",

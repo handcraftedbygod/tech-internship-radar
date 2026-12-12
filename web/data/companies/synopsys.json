@@ -2,14 +2,14 @@
   "slug": "synopsys",
   "name": "Synopsys",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-10-30T10:44:41.092Z",
-  "totalPostings": 6,
+  "totalPostings": 7,
   "avgPostingDurationDays": 13.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 6
+      "count": 7
     }
   ],
   "topDisciplines": [
@@ -27,6 +27,11 @@
       "id": "hw",
       "label": "Hardware",
       "count": 1
+    },
+    {
+      "id": "design",
+      "label": "Design",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -41,9 +46,16 @@
     0,
     1,
     1,
-    4
+    5
   ],
   "recentPostings": [
+    {
+      "id": "36923791563f7f274c025d6f1ab9919594727d12",
+      "title": "GPU-Accelerated Design Analysis & Verification Intern",
+      "url": "https://go.vansh.nyc/1YF",
+      "location": "Sunnyvale, CA",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
     {
       "id": "d2399637b8d05761e9227565b85fffbca8b6b269",
       "title": "Hardware-Assisted Verification & Agentic AI Intern",
