@@ -2,14 +2,14 @@
   "slug": "intel",
   "name": "Intel",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-10-09T11:10:10.640Z",
-  "totalPostings": 38,
+  "totalPostings": 39,
   "avgPostingDurationDays": 10.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 30
+      "count": 31
     },
     {
       "hub": "Munich",
@@ -33,7 +33,7 @@
     {
       "id": "design",
       "label": "Design",
-      "count": 10
+      "count": 11
     },
     {
       "id": "ai",
@@ -53,9 +53,16 @@
     0,
     24,
     11,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "8c8d7847de3002c8c6029c7b18e53d6d6979d740",
+      "title": "Physical Design Engineer (Master's)",
+      "url": "https://go.vansh.nyc/1Yw",
+      "location": "Santa Clara, CA",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
     {
       "id": "d7816480db8000eab7e6d6ea43fe0f4647cc9e0b",
       "title": "Software Application Development Engineer",
@@ -117,13 +124,6 @@
       "title": "SoC Logic Design Engineer",
       "url": "https://go.vansh.nyc/1q9",
       "location": "Santa Clara, CA, Hillsboro, OR, Folsom, CA",
-      "firstSeenAt": "2026-11-10T14:17:00.003Z"
-    },
-    {
-      "id": "f06a4a15292d9d3f935d0a4ed81c2d70f1980472",
-      "title": "SoC Design Verification Engineer",
-      "url": "https://go.vansh.nyc/1q8",
-      "location": "Santa Clara, CA",
       "firstSeenAt": "2026-11-10T14:17:00.003Z"
     }
   ]

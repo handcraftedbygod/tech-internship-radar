@@ -2,18 +2,18 @@
   "slug": "ericsson",
   "name": "Ericsson",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 49,
+  "totalPostings": 51,
   "avgPostingDurationDays": 9.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 24
+      "count": 25
     },
     {
       "hub": "Stockholm",
-      "count": 12
+      "count": 13
     },
     {
       "hub": "Lodz",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 43
+      "count": 45
     },
     {
       "id": "ai",
@@ -57,9 +57,23 @@
     5,
     7,
     27,
-    5
+    7
   ],
   "recentPostings": [
+    {
+      "id": "f2cadfb609311097de13af88638b9c0873130e1f",
+      "title": "Junior Developer -  Packet Core",
+      "url": "",
+      "location": "Göteborg,Västra Götaland,Sweden",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
+    {
+      "id": "4063bc286e2f89e63c6655396df3ad34f9e1f70a",
+      "title": "Junior Cloud RAN Layer 1 SW Developer",
+      "url": "",
+      "location": "Stockholm,Stockholm,Sweden",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
     {
       "id": "80581d3cde556e64b3c89eca94e602d8b95110b0",
       "title": "Integration Engineer Intern",
@@ -115,20 +129,6 @@
       "url": "",
       "location": "Göteborg,Västra Götaland,Sweden",
       "firstSeenAt": "2026-11-26T13:34:44.534Z"
-    },
-    {
-      "id": "70316b75e78bbb0283900c8546a2e6a9fc4e89f5",
-      "title": "Junior DevOps Engineer: CI/CD, Docker & Kubernetes",
-      "url": "https://pl.whatjobs.com/pub_api__cpl__37961992__7143?utm_campaign=publisher&utm_medium=api&geoID=1182&utm_source=freehire.me",
-      "location": "Kraków, Poland",
-      "firstSeenAt": "2026-11-25T13:55:54.997Z"
-    },
-    {
-      "id": "be6415781f483ef4c739008d3c20021a178e0cd1",
-      "title": "Junior DevOps Engineer - CI/CD for 6G UE Simulator (Hybrid)",
-      "url": "https://pl.whatjobs.com/pub_api__cpl__37960040__7143?utm_campaign=publisher&utm_medium=api&geoID=1182&utm_source=freehire.me",
-      "location": "Kraków, Poland",
-      "firstSeenAt": "2026-11-25T13:55:54.997Z"
     }
   ]
 }

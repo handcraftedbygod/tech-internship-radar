@@ -2,14 +2,14 @@
   "slug": "excelia",
   "name": "Excelia",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-15T04:30:16.064Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 10.7,
   "topLocations": [
     {
       "hub": "Madrid",
-      "count": 3
+      "count": 4
     },
     {
       "hub": "Other",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 5
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,16 @@
     0,
     1,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "c0463653991210a2a039c9f1d784af7fcef1f345",
+      "title": "Consultor/a Junior de Ciberseguridad – Cybersecurity PMO",
+      "url": "",
+      "location": "Pozuelo de Alarcón, Madrid, España",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
     {
       "id": "1e39e8d004c4f16683d4ed9a4e79a33eaea33e4f",
       "title": "Junior Backend Developer",

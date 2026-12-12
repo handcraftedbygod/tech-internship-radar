@@ -2,9 +2,9 @@
   "slug": "robinhood",
   "name": "Robinhood",
   "tier": "notable",
-  "currentOpenings": 20,
+  "currentOpenings": 21,
   "firstTrackedAt": "2026-08-23T04:36:48.924Z",
-  "totalPostings": 57,
+  "totalPostings": 58,
   "avgPostingDurationDays": 31.7,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Other",
-      "count": 20
+      "count": 21
     },
     {
       "hub": "Toronto",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 39
+      "count": 40
     },
     {
       "id": "biz",
@@ -63,9 +63,16 @@
     34,
     1,
     1,
-    19
+    20
   ],
   "recentPostings": [
+    {
+      "id": "96fc052046ebf7a0a42a4d4417dad9d08800452a",
+      "title": "Financial Reporting Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675",
+      "location": "Menlo Park, CA",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
     {
       "id": "e578581bf8d5ce28bbf670e8c7f62353ff63f1d2",
       "title": "Software Engineering Intern, iOS",
@@ -127,13 +134,6 @@
       "title": "Financial Analyst Intern (Summer 2027)",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220",
       "location": "New York, NY",
-      "firstSeenAt": "2026-12-01T22:17:19.392Z"
-    },
-    {
-      "id": "24b214ad3667ef6f78e1d243ca87dad5648d3876",
-      "title": "Finance and Strategy Intern (Summer 2027)",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830",
-      "location": "Menlo Park, CA; New York, NY",
       "firstSeenAt": "2026-12-01T22:17:19.392Z"
     }
   ]

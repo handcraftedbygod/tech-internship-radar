@@ -2,9 +2,9 @@
   "slug": "rocken",
   "name": "Rocken®",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-30T10:44:41.092Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 7.2,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Zurich",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
@@ -21,6 +21,11 @@
       "id": "swe",
       "label": "Software",
       "count": 5
+    },
+    {
+      "id": "biz",
+      "label": "Business",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -35,9 +40,16 @@
     0,
     2,
     1,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "536b0daa826c6594c41e93bb73df14fc31a6a10a",
+      "title": "Finance & Data Analyst Junior - 100% (m/w/d)",
+      "url": "",
+      "location": "Zürich",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
     {
       "id": "7d7de12f67ab6fba7444b7c4f89da04a3c586a61",
       "title": "Platformentwickler Efz / Junior Devops Engineer (M/W/D) - Fr.75'000 - Fr.95'000 Pro Jahr",

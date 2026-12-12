@@ -2,21 +2,21 @@
   "slug": "leidos",
   "name": "Leidos",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-23T04:36:48.924Z",
-  "totalPostings": 34,
+  "totalPostings": 35,
   "avgPostingDurationDays": 10.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 34
+      "count": 35
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 23
+      "count": 24
     },
     {
       "id": "ai",
@@ -41,9 +41,16 @@
     1,
     10,
     11,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "2a8361c8737ab059f80734554f465691061876bc",
+      "title": "Software Engineering Intern",
+      "url": "https://go.vansh.nyc/1YO",
+      "location": "Huntsville, AL",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
     {
       "id": "fd3c77af6a56c6537c7b7ef546285456d64bd2b6",
       "title": "Software Engineer Intern",
@@ -106,13 +113,6 @@
       "url": "https://www.themuse.com/jobs/leidos/software-engineering-ai-intern-dbaa20",
       "location": "Flexible / Remote",
       "firstSeenAt": "2026-11-06T11:51:47.337Z"
-    },
-    {
-      "id": "754978d523b07189ca04497198a29c463e1657d2",
-      "title": "Systems, Integration and Software Engineer Intern",
-      "url": "https://www.themuse.com/jobs/leidos/systems-integration-and-software-engineer-intern-b3f22f",
-      "location": "Atlantic City, NJ",
-      "firstSeenAt": "2026-11-04T11:53:30.631Z"
     }
   ]
 }

@@ -2,14 +2,14 @@
   "slug": "saic",
   "name": "SAIC",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-23T09:07:55.300Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 10.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 5
+      "count": 6
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "swe",
       "label": "Software",
       "count": 5
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     0,
     3,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "50eef1c54d430956c9927b945f42a447ba662ee8",
+      "title": "SOC AI Cybersecurity Intern",
+      "url": "https://go.vansh.nyc/1Yt",
+      "location": "United States",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
     {
       "id": "12f9fc809d509a1ca5fb22b0de3098550d429097",
       "title": "Computer Programmer Level 1",
