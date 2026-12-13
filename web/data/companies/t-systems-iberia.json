@@ -2,14 +2,14 @@
   "slug": "t-systems-iberia",
   "name": "T-Systems Iberia",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-13T05:41:36.924Z",
-  "totalPostings": 10,
+  "totalPostings": 11,
   "avgPostingDurationDays": 10.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 9
+      "count": 10
     },
     {
       "hub": "Madrid",
@@ -18,13 +18,13 @@
   ],
   "topDisciplines": [
     {
-      "id": "swe",
-      "label": "Software",
-      "count": 4
-    },
-    {
       "id": "ai",
       "label": "Data / AI",
+      "count": 5
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 4
     },
     {
@@ -45,9 +45,16 @@
     1,
     4,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "9adc20c3df4a0dc30c451f035422220a3869e5c6",
+      "title": "Junior GCP Data Engineer | Cloud & AI Solutions",
+      "url": "",
+      "location": "Granada, Spain",
+      "firstSeenAt": "2026-12-13T18:56:00.192Z"
+    },
     {
       "id": "0b0af61ff2f460191515a7ddd1b5cc198c81971c",
       "title": "Junior Data Engineer — GCP, PySpark & AI (Hybrid)",
@@ -109,13 +116,6 @@
       "title": "Junior Android Software Engineer",
       "url": "https://jobs.smartrecruiters.com/t-systemsiberia/744000143063829?utm_source=freehire.me",
       "location": "A Coruña, ES; Bilbao, ES; Gijón, ES; Granada, ES; Madrid, ES; Reus, ES; Sevilla, ES; Valencia, ES",
-      "firstSeenAt": "2026-08-13T05:41:36.924Z"
-    },
-    {
-      "id": "3f5cc3b87b96334dbf2fcb354e659971f2a08501",
-      "title": "Junior Full-stack Developer",
-      "url": "https://jobs.smartrecruiters.com/t-systemsiberia/744000142851009?utm_source=freehire.me",
-      "location": "Granada, AN",
       "firstSeenAt": "2026-08-13T05:41:36.924Z"
     }
   ]

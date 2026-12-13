@@ -2,20 +2,25 @@
   "slug": "menasha",
   "name": "Menasha Corporation",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-11T20:28:28.836Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "94223a629372252cc5fadd3272f70b37bb17a267",
+      "title": "Data Analyst Intern",
+      "url": "https://go.vansh.nyc/1Zd",
+      "location": "Neenah, WI",
+      "firstSeenAt": "2026-12-13T18:56:00.192Z"
+    },
     {
       "id": "6249601f91d6646d1be3906b1930f382620b47e7",
       "title": "Data Analytics Intern",

@@ -2,25 +2,25 @@
   "slug": "koch-industries",
   "name": "Koch Industries",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-20T12:32:34.034Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 13.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
-      "id": "ai",
-      "label": "Data / AI",
-      "count": 1
-    },
-    {
       "id": "swe",
       "label": "Software",
+      "count": 2
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -36,9 +36,16 @@
     0,
     0,
     1,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "6be2b2eca43d1b327a97e2a122d805a65cb25d29",
+      "title": "Software Engineer Co-op",
+      "url": "https://go.vansh.nyc/1Zb",
+      "location": "Wichita, KS",
+      "firstSeenAt": "2026-12-13T18:56:00.192Z"
+    },
     {
       "id": "041bb3da06827b67ee23916de22857ef2d9b012c",
       "title": "Molex Digital Intern",

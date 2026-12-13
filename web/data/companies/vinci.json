@@ -2,25 +2,25 @@
   "slug": "vinci",
   "name": "vinci",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-06T11:51:47.337Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 7.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
-      "id": "ai",
-      "label": "Data / AI",
-      "count": 1
-    },
-    {
       "id": "swe",
       "label": "Software",
+      "count": 2
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -36,9 +36,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "c1b87e6422fc8ab475c9b498e94ecff640092855",
+      "title": "Werkstudent:in IT-Kundenservice & Software Support (w/m/d)",
+      "url": "",
+      "location": "Ulm, Baden-Württemberg, DE; Neu-Ulm, Bayern, DE",
+      "firstSeenAt": "2026-12-13T18:56:00.192Z"
+    },
     {
       "id": "3187ee0b6dfd1476b61c2f3e9519d7d8beb46d00",
       "title": "Werkstudent:in IT-Kundenservice & Software Support (w/m/d)",

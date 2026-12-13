@@ -2,21 +2,21 @@
   "slug": "netcompany-poland",
   "name": "Netcompany Poland",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-10T08:41:45.967Z",
-  "totalPostings": 7,
+  "totalPostings": 8,
   "avgPostingDurationDays": 10.6,
   "topLocations": [
     {
       "hub": "Warsaw",
-      "count": 7
+      "count": 8
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 7
+      "count": 8
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     2,
     3,
     1,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "ee743f959e2765b42b36a7b2973f47279b355b06",
+      "title": "Junior Java Developer @ Netcompany Poland",
+      "url": "",
+      "location": "Warszawa, Poland",
+      "firstSeenAt": "2026-12-13T18:56:00.192Z"
+    },
     {
       "id": "ea909f69a82ae5f3cbe161293ab170a08322bc37",
       "title": "Junior Java Developer",

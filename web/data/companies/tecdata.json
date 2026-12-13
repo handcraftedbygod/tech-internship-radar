@@ -2,21 +2,21 @@
   "slug": "tecdata",
   "name": "Tecdata",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-05T12:11:49.862Z",
-  "totalPostings": 4,
+  "totalPostings": 6,
   "avgPostingDurationDays": 8.3,
   "topLocations": [
     {
       "hub": "Madrid",
-      "count": 4
+      "count": 6
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 4
+      "count": 6
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,23 @@
     0,
     0,
     4,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "68abd2c11f4d2d735bdf6787a7c32074c3ba3734",
+      "title": "Junior Data Engineer: ETL Pipelines & Data Modeling",
+      "url": "",
+      "location": "Madrid, Spain",
+      "firstSeenAt": "2026-12-13T18:56:00.192Z"
+    },
+    {
+      "id": "a33fad5cab6c4da8d7374b57ece66d4aa72d3cc3",
+      "title": "Data Engineer Junior",
+      "url": "",
+      "location": "Madrid, Spain",
+      "firstSeenAt": "2026-12-13T18:56:00.192Z"
+    },
     {
       "id": "914943f06bfc368818289d00e05216a8709cc7b5",
       "title": "Data Engineer Junior",

@@ -2,21 +2,25 @@
   "slug": "anacision",
   "name": "anacision",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-14T11:15:38.078Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 8,
   "topLocations": [
     {
       "hub": "Karlsruhe",
       "count": 2
+    },
+    {
+      "hub": "Other",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "dce5eafd6832451f6e23e481641a394677e97b63",
+      "title": "Werkstudent:in Software Engineering & Künstliche Intelligenz (KI) (m/w/d)",
+      "url": "https://www.adzuna.de/land/ad/6002277686?se=yuvcHvD28RGcAfCyj9Z6Fg&utm_medium=api&utm_source=aa2b179f&v=2CE864431E3946DC5637199AFC685223E503DC67",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-13T18:56:00.192Z"
+    },
     {
       "id": "a629bc68213e60aab134bf594ca247384f58927b",
       "title": "Werkstudent:in Software Engineering & Künstliche Intelligenz (KI) (m/w/d)",
