@@ -1,5 +1,249 @@
 [
   {
+    "weekOf": "2026-12-06",
+    "newCount": 815,
+    "prevWeekCount": 913,
+    "pctChange": -10.7,
+    "totalTracked": 15609,
+    "topHubs": [
+      {
+        "hub": "Other",
+        "count": 527
+      },
+      {
+        "hub": "London",
+        "count": 51
+      },
+      {
+        "hub": "San Francisco",
+        "count": 42
+      },
+      {
+        "hub": "New York",
+        "count": 26
+      },
+      {
+        "hub": "Warsaw",
+        "count": 21
+      }
+    ],
+    "topCompanies": [
+      {
+        "slug": "amazon",
+        "name": "Amazon",
+        "count": 8
+      },
+      {
+        "slug": "mercedes-benz",
+        "name": "Mercedes-Benz AG",
+        "count": 7
+      },
+      {
+        "slug": "smartsheet-job-ads",
+        "name": "Smartsheet Job Ads",
+        "count": 7
+      },
+      {
+        "slug": "innowise",
+        "name": "Innowise",
+        "count": 7
+      },
+      {
+        "slug": "visa",
+        "name": "Visa",
+        "count": 6
+      }
+    ],
+    "newCompanies": {
+      "totalCount": 258,
+      "sample": [
+        {
+          "slug": "2148-sanofi-aventis-de-colombia-sa",
+          "name": "(2148) Sanofi-Aventis de Colombia S.A"
+        },
+        {
+          "slug": "10kbi",
+          "name": "10kbi"
+        },
+        {
+          "slug": "24-mag",
+          "name": "24 Mag"
+        },
+        {
+          "slug": "a2g-consulting-bv-a2g-technologies",
+          "name": "A2G Consulting BV (A2G Technologies)"
+        },
+        {
+          "slug": "absci",
+          "name": "Absci"
+        }
+      ]
+    },
+    "fastestGrowingDiscipline": {
+      "id": "hw",
+      "label": "Hardware",
+      "pctChange": 35.3
+    },
+    "notableHiring": [
+      {
+        "slug": "amazon",
+        "name": "Amazon",
+        "badge": "FAANG",
+        "count": 8
+      },
+      {
+        "slug": "visa",
+        "name": "Visa",
+        "badge": "NOTABLE",
+        "count": 6
+      },
+      {
+        "slug": "pinterest",
+        "name": "Pinterest",
+        "badge": "NOTABLE",
+        "count": 4
+      },
+      {
+        "slug": "palantir",
+        "name": "Palantir",
+        "badge": "FAANG",
+        "count": 4
+      },
+      {
+        "slug": "apple",
+        "name": "Apple",
+        "badge": "FAANG",
+        "count": 3
+      },
+      {
+        "slug": "duolingo",
+        "name": "Duolingo",
+        "badge": "NOTABLE",
+        "count": 3
+      },
+      {
+        "slug": "salesforce",
+        "name": "Salesforce",
+        "badge": "NOTABLE",
+        "count": 3
+      },
+      {
+        "slug": "spacex",
+        "name": "SpaceX",
+        "badge": "FAANG",
+        "count": 3
+      },
+      {
+        "slug": "hudson-river-trading",
+        "name": "Hudson River Trading",
+        "badge": "NOTABLE",
+        "count": 3
+      },
+      {
+        "slug": "celonis",
+        "name": "Celonis",
+        "badge": "NOTABLE",
+        "count": 3
+      },
+      {
+        "slug": "optiver",
+        "name": "Optiver",
+        "badge": "NOTABLE",
+        "count": 2
+      },
+      {
+        "slug": "amazon-uk-services",
+        "name": "Amazon UK Services Ltd.",
+        "badge": "FAANG",
+        "count": 2
+      },
+      {
+        "slug": "squarepoint-capital",
+        "name": "Squarepoint Capital",
+        "badge": "NOTABLE",
+        "count": 1
+      },
+      {
+        "slug": "microsoft",
+        "name": "Microsoft",
+        "badge": "FAANG",
+        "count": 1
+      },
+      {
+        "slug": "roblox",
+        "name": "Roblox",
+        "badge": "NOTABLE",
+        "count": 1
+      },
+      {
+        "slug": "susquehanna-international",
+        "name": "Susquehanna International Group",
+        "badge": "NOTABLE",
+        "count": 1
+      },
+      {
+        "slug": "susquehanna-international-group-sig",
+        "name": "Susquehanna International Group (SIG)",
+        "badge": "NOTABLE",
+        "count": 1
+      },
+      {
+        "slug": "g-research",
+        "name": "G-Research",
+        "badge": "NOTABLE",
+        "count": 1
+      },
+      {
+        "slug": "robinhood",
+        "name": "Robinhood",
+        "badge": "NOTABLE",
+        "count": 1
+      },
+      {
+        "slug": "datadog",
+        "name": "datadog",
+        "badge": "NOTABLE",
+        "count": 1
+      },
+      {
+        "slug": "squarepoint",
+        "name": "Squarepoint",
+        "badge": "NOTABLE",
+        "count": 1
+      }
+    ],
+    "ycHiring": {
+      "europe": 30,
+      "northAmerica": 30
+    },
+    "topPay": {
+      "company": "Roblox",
+      "title": "[2027] Data Scientist - PhD Early Career - Economy",
+      "url": "https://careers.roblox.com/jobs/8379556?gh_jid=8379556",
+      "hub": "San Francisco",
+      "currency": "usd",
+      "low": 106,
+      "high": 132
+    },
+    "headline": {
+      "company": "Amazon",
+      "title": "New Grad 2027: Systems Development Engineer",
+      "url": "https://go.vansh.nyc/1Ys",
+      "hub": "Seattle",
+      "badge": "FAANG",
+      "currency": "usd",
+      "low": 81,
+      "high": 101
+    },
+    "earlyPick": {
+      "company": "Robinhood",
+      "title": "Financial Reporting Intern (Summer 2027)",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675",
+      "season": "Summer 2027",
+      "hub": "Other"
+    }
+  },
+  {
     "weekOf": "2026-11-29",
     "newCount": 913,
     "prevWeekCount": 952,
