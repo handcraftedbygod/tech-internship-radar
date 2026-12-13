@@ -2,21 +2,21 @@
   "slug": "bissantz-company",
   "name": "Bissantz & Company GmbH",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-11T20:28:28.836Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "a24fd58e0a5ee2ca8a70c77e1d478fa4829197ec",
+      "title": "(junior) Ki Data Engineer (m/w/d)",
+      "url": "https://www.adzuna.de/land/ad/6001543525?se=WoQ3yb328RGRkqseDWxfTA&utm_medium=api&utm_source=aa2b179f&v=0B109F18FA27B5E02520A62BBF4833D02A0566AB",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-13T18:56:00.192Z"
+    },
     {
       "id": "29a617d57578c9365a1ae2931a69dfec8d29f640",
       "title": "(Junior) KI Data Engineer (m/w/d)",

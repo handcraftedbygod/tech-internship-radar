@@ -2,14 +2,14 @@
   "slug": "cadenas",
   "name": "CADENAS GmbH",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-05T06:26:39.961Z",
-  "totalPostings": 6,
+  "totalPostings": 7,
   "avgPostingDurationDays": 10.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 6
+      "count": 7
     }
   ],
   "topDisciplines": [
@@ -21,7 +21,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,16 @@
     2,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "c9c5b10e37d80d31cf132afc00b466dfef854c28",
+      "title": "(Junior) Software-Entwickler/in C++ (m/w/d)",
+      "url": "https://www.adzuna.de/land/ad/6001608060?se=QHEQyL328RGED-sNUJZE3A&utm_medium=api&utm_source=aa2b179f&v=7741D7921B474C7AB1544D367DEAC5A6569D8148",
+      "location": "Augsburg, Augsburg (Kreis)",
+      "firstSeenAt": "2026-12-13T18:56:00.192Z"
+    },
     {
       "id": "a5788f0fb8016d4b78bb3f651e4c45677cde8fd4",
       "title": "(Junior) Business Applications Developer (m/w/d) – MS Business Central",

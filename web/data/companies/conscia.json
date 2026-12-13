@@ -2,21 +2,21 @@
   "slug": "conscia",
   "name": "Conscia",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-12T19:21:51.269Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "4c0c411659096599dc24a0e5cc30ebb07821dd5c",
+      "title": "Junior Network Engineer",
+      "url": "https://www.adzuna.co.uk/jobs/details/6002327557?utm_medium=api&utm_source=aa2b179f",
+      "location": "UK",
+      "firstSeenAt": "2026-12-13T18:56:00.192Z"
+    },
     {
       "id": "0ecc4445029b48b993e7b12562fbd09c98e385f3",
       "title": "Junior Network Engineer",

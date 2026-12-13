@@ -2,14 +2,14 @@
   "slug": "docusign",
   "name": "DocuSign",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-10-27T09:37:35.915Z",
-  "totalPostings": 7,
+  "totalPostings": 10,
   "avgPostingDurationDays": 10.8,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 5
+      "count": 7
     },
     {
       "hub": "Seattle",
@@ -18,23 +18,27 @@
     {
       "hub": "Paris",
       "count": 1
+    },
+    {
+      "hub": "Chicago",
+      "count": 1
     }
   ],
   "topDisciplines": [
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 4
+    },
     {
       "id": "ai",
       "label": "Data / AI",
       "count": 3
     },
     {
-      "id": "swe",
-      "label": "Software",
-      "count": 3
-    },
-    {
       "id": "product",
       "label": "Product",
-      "count": 1
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -49,9 +53,30 @@
     0,
     3,
     4,
-    0
+    3
   ],
   "recentPostings": [
+    {
+      "id": "e03030f935b60d953f7d52d37e13c8093a01eb0e",
+      "title": "Product Manager Intern, Innovation",
+      "url": "https://go.vansh.nyc/1YY",
+      "location": "San Francisco, CA",
+      "firstSeenAt": "2026-12-13T18:56:00.192Z"
+    },
+    {
+      "id": "dc7833230b1767fa48ed06d5ed29571f6a72f476",
+      "title": "Product Manager Intern, Abuse Protection",
+      "url": "https://go.vansh.nyc/1YX",
+      "location": "San Francisco, CA",
+      "firstSeenAt": "2026-12-13T18:56:00.192Z"
+    },
+    {
+      "id": "28bceaa338b8444a71d06c39f13e276bdfe886ea",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1YR",
+      "location": "Chicago, IL",
+      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+    },
     {
       "id": "0a5531c07a4c463ac4fbe438318ea52669a6002d",
       "title": "Product Manager Intern",

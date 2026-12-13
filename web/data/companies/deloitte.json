@@ -2,14 +2,14 @@
   "slug": "deloitte",
   "name": "Deloitte",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 11,
+  "totalPostings": 12,
   "avgPostingDurationDays": 12.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 6
+      "count": 7
     },
     {
       "hub": "Düsseldorf",
@@ -37,7 +37,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 3
+      "count": 4
     },
     {
       "id": "biz",
@@ -57,9 +57,16 @@
     4,
     0,
     4,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "63c2f73384d21da3b19b80ce83bfb480c63604bf",
+      "title": "New Grad 2027: AI & Data, Data Modernization & Migration (DMM)",
+      "url": "https://go.vansh.nyc/1Zm",
+      "location": "H3B, Canada",
+      "firstSeenAt": "2026-12-13T18:56:00.192Z"
+    },
     {
       "id": "578973a7eb8486a248d165765a2f5417190f0616",
       "title": "Analyst Intern, Software Engineering, Innovation CoE",
@@ -122,13 +129,6 @@
       "url": "https://deloitte.zohorecruit.eu/jobs/Careers/43151000027744762?utm_source=freehire.me",
       "location": "London, United Kingdom",
       "firstSeenAt": "2026-09-11T08:36:12.324Z"
-    },
-    {
-      "id": "d5a4c506b9766b309e8f1dac770ff0d524047c23",
-      "title": "Praktikant AI & Data Engineering (m/w/d)",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15794-471579_50440-1-S",
-      "location": "Berlin",
-      "firstSeenAt": "2026-09-01T09:11:49.631Z"
     }
   ]
 }

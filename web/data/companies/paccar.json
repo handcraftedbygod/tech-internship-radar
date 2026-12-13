@@ -2,21 +2,21 @@
   "slug": "paccar",
   "name": "Paccar",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-21T09:13:09.926Z",
-  "totalPostings": 19,
+  "totalPostings": 20,
   "avgPostingDurationDays": 11.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 19
+      "count": 20
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 12
+      "count": 13
     },
     {
       "id": "ai",
@@ -41,9 +41,16 @@
     0,
     9,
     9,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "5bbfdf7c8a307132ba45155a33a1c1b0e0252deb",
+      "title": "Vehicle Software and Diagnostics Engineer Intern",
+      "url": "https://go.vansh.nyc/1Z3",
+      "location": "Mount Vernon, WA",
+      "firstSeenAt": "2026-12-13T18:56:00.192Z"
+    },
     {
       "id": "bb5f6b97349d446f414f2d5a2aeb9ceabea400ee",
       "title": "Advanced Controls Intern, Automated Vehicle Diagnostics",
@@ -104,13 +111,6 @@
       "id": "5a90b64f731c28b0ea022738e9b93c5f81f28dda",
       "title": "Software Developer Intern",
       "url": "https://go.vansh.nyc/1dr",
-      "location": "Denton, TX",
-      "firstSeenAt": "2026-11-03T11:39:05.497Z"
-    },
-    {
-      "id": "e5ae07a09fd74f3254fb4988cafba02265f58e06",
-      "title": "AI-Driven Vehicle Definition Intern",
-      "url": "https://go.vansh.nyc/1bj",
       "location": "Denton, TX",
       "firstSeenAt": "2026-11-03T11:39:05.497Z"
     }

@@ -2,11 +2,15 @@
   "slug": "port-authority-ny-nj",
   "name": "Port Authority NY NJ",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-12-10T19:18:14.641Z",
-  "totalPostings": 1,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
+    {
+      "hub": "Other",
+      "count": 2
+    },
     {
       "hub": "New York",
       "count": 1
@@ -16,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,23 @@
     0,
     0,
     0,
-    1
+    3
   ],
   "recentPostings": [
+    {
+      "id": "c439d04916ea606cfcc31c17f9bfedd309228421",
+      "title": "Data Analysis & Performance Reporting Intern",
+      "url": "https://go.vansh.nyc/1Z2",
+      "location": "Jersey City, NJ",
+      "firstSeenAt": "2026-12-13T18:56:00.192Z"
+    },
+    {
+      "id": "fc8f6ba9bb1ed9d6cf0f6cf30d98f98d2b4a6f29",
+      "title": "Engineering Technology Solutions Intern",
+      "url": "https://go.vansh.nyc/1YZ",
+      "location": "Jersey City, NJ",
+      "firstSeenAt": "2026-12-13T18:56:00.192Z"
+    },
     {
       "id": "bbe4236d246c112347b785e1158ecefee55008e4",
       "title": "Regional Planning Intern",

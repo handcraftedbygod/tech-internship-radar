@@ -2,20 +2,25 @@
   "slug": "terranova",
   "name": "Terranova",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-05T12:11:49.862Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "f5c3b9d9ad6c23b604cf7c02ce74d4afb21ac778",
+      "title": "Embedded Systems Engineer Intern",
+      "url": "https://go.vansh.nyc/1YW",
+      "location": "Berkeley, CA",
+      "firstSeenAt": "2026-12-13T18:56:00.192Z"
+    },
     {
       "id": "b3ec6ed76cd45be89f535fb6724f79975728011f",
       "title": "AI Intern",
