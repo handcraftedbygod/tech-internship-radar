@@ -2,14 +2,14 @@
   "slug": "ciena",
   "name": "Ciena",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-21T09:13:09.926Z",
-  "totalPostings": 19,
+  "totalPostings": 20,
   "avgPostingDurationDays": 10.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 17
+      "count": 18
     },
     {
       "hub": "Montreal",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 10
+      "count": 11
     },
     {
       "id": "hw",
@@ -50,9 +50,16 @@
     0,
     11,
     8,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "3feeca4fac647fc5a3be4f576379a8250f6c50a8",
+      "title": "Software Engineering Internship (Summer 2027)",
+      "url": "",
+      "location": "UK- Edinburgh - 19A Canning St",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "3e7c78bbe683327fccf1379590e3a7b9429a343b",
       "title": "Automation Engineer Intern, Global Technical Support",
@@ -115,13 +122,6 @@
       "url": "https://go.vansh.nyc/10O",
       "location": "Ottawa, Canada",
       "firstSeenAt": "2026-10-31T10:12:38.255Z"
-    },
-    {
-      "id": "3e44983a56d365eb1873c4914c2fcff74162cc24",
-      "title": "Hardware Characterization Automation Co-op",
-      "url": "https://go.vansh.nyc/ZD",
-      "location": "Ottawa, Canada",
-      "firstSeenAt": "2026-10-30T10:44:41.092Z"
     }
   ]
 }

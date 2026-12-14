@@ -2,21 +2,21 @@
   "slug": "bpx",
   "name": "BPX",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-12-06T12:58:45.089Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7.2,
   "topLocations": [
     {
       "hub": "Warsaw",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "40e1adb14519790f63b62ca5c137f5f0f568c351",
+      "title": "Remote Junior Data Engineer – SQL, ETL & Snowflake Training",
+      "url": "",
+      "location": "Warszawa, Poland",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "b4350cd078589ec4cf096d338e2eb670a9c55e26",
       "title": "Remote Junior Data Engineer | ETL to Snowflake",

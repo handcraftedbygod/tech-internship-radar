@@ -2,21 +2,21 @@
   "slug": "yard-corporate",
   "name": "Yard Corporate",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-11T20:28:28.836Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "ad0c373d213a980b4d30743aa4435613b08c0161",
+      "title": "Junior Python Software Engineer @ Yard Corporate",
+      "url": "",
+      "location": "Wrocław, Poland",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "03b89150fb2009025f00874d96cb66a4745b9053",
       "title": "Junior Python Software Engineer",

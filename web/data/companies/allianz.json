@@ -2,14 +2,14 @@
   "slug": "allianz",
   "name": "Allianz",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-08-08T04:55:09.600Z",
-  "totalPostings": 12,
+  "totalPostings": 13,
   "avgPostingDurationDays": 17.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 8
+      "count": 9
     },
     {
       "hub": "Munich",
@@ -33,7 +33,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 3
+      "count": 4
     },
     {
       "id": "quant",
@@ -53,9 +53,16 @@
     3,
     2,
     1,
-    4
+    5
   ],
   "recentPostings": [
+    {
+      "id": "b781be76e7f4d9b6835bce2cc1fc9acd995460a8",
+      "title": "Internship - European Sustainability and ESG Data Analytics (H/F) - Paris (February 2027)",
+      "url": "",
+      "location": "PUTEAUX, Hauts-de-Seine",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "354f434dd4767fc3617f164a1da9c74fc25a2d1c",
       "title": "New Grad 2027: TechSTART Associate",
@@ -118,13 +125,6 @@
       "url": "https://internal-careers.allianz.com/job/Unterf%C3%B6hring-%28bei-M%C3%BCnchen%29-Working-Student-Software-Developer-%28mfd%29-85774/1435742533/?utm_source=freehire.me",
       "location": "",
       "firstSeenAt": "2026-09-14T09:36:22.352Z"
-    },
-    {
-      "id": "5154bc94b0e8f263c1e31702338732b2510bea38",
-      "title": "ACDC Governance - Customer Frontend & Reporting Internship (m/f/d)",
-      "url": "https://careers.allianz.com/global/en/job/AISAIPGB96118EXTERNALENGLOBAL?utm_source=freehire.me",
-      "location": "BARCELONA, Barcelona",
-      "firstSeenAt": "2026-09-02T08:26:00.692Z"
     }
   ]
 }

@@ -2,9 +2,9 @@
   "slug": "ericsson",
   "name": "Ericsson",
   "tier": null,
-  "currentOpenings": 5,
+  "currentOpenings": 6,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 51,
+  "totalPostings": 52,
   "avgPostingDurationDays": 9.7,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Stockholm",
-      "count": 13
+      "count": 14
     },
     {
       "hub": "Lodz",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 45
+      "count": 46
     },
     {
       "id": "ai",
@@ -57,9 +57,16 @@
     5,
     7,
     27,
-    7
+    8
   ],
   "recentPostings": [
+    {
+      "id": "63e9a6eb0f948b8297621bac50fcb7b4637e9350",
+      "title": "Junior 5G/6G Cloud RAN Software Engineer",
+      "url": "",
+      "location": "Stockholm, Sweden",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "f2cadfb609311097de13af88638b9c0873130e1f",
       "title": "Junior Developer -  Packet Core",
@@ -122,13 +129,6 @@
       "url": "https://europa.eu/eures/portal/jv-se/jv-details/NjQxNTAzMyAxMjE?lang=en",
       "location": "Sweden",
       "firstSeenAt": "2026-11-28T12:46:08.980Z"
-    },
-    {
-      "id": "5656793737a80f4757a3e67f9c7f63c06ad03017",
-      "title": "Entry Level: Erlang Software Developer",
-      "url": "",
-      "location": "Göteborg,Västra Götaland,Sweden",
-      "firstSeenAt": "2026-11-26T13:34:44.534Z"
     }
   ]
 }

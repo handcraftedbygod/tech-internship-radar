@@ -2,21 +2,21 @@
   "slug": "bloomberg-industry",
   "name": "Bloomberg Industry Group",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-14T11:15:38.078Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 13.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "160470c50178c100a7ecd4e76702cb9116d1c69e",
+      "title": "Engineering Intern, News Automation",
+      "url": "https://go.vansh.nyc/1Zw",
+      "location": "Arlington, VA",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "b51059c7e7326db72e92296bbdf5f94f6d7bdc9d",
       "title": "Data Analyst Intern",

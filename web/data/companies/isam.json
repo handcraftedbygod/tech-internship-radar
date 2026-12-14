@@ -2,14 +2,14 @@
   "slug": "isam",
   "name": "iSAM",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-03T09:43:01.413Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 10.3,
   "topLocations": [
     {
       "hub": "London",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
@@ -21,7 +21,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,16 @@
     0,
     1,
     1,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "23ce656ebb7417fe32bf2fdb28b7d94a6eecbf47",
+      "title": "Junior Corporate Infrastructure Engineer",
+      "url": "https://www.adzuna.co.uk/jobs/details/6003838320?utm_medium=api&utm_source=aa2b179f",
+      "location": "London, UK",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "a596af8e552b2cbf6c3c6ce22d7dffaa28f2f8a4",
       "title": "Junior Corporate Infrastructure Engineer",

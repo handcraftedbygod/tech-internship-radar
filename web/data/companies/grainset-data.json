@@ -2,10 +2,10 @@
   "slug": "grainset-data",
   "name": "Grainset Data",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-10T14:17:00.003Z",
-  "totalPostings": 15,
-  "avgPostingDurationDays": 7.7,
+  "totalPostings": 16,
+  "avgPostingDurationDays": 7.8,
   "topLocations": [
     {
       "hub": "Munich",
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Berlin",
-      "count": 3
+      "count": 4
     },
     {
       "hub": "Düsseldorf",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 10
+      "count": 11
     },
     {
       "id": "ai",
@@ -48,9 +48,16 @@
     0,
     0,
     7,
-    8
+    9
   ],
   "recentPostings": [
+    {
+      "id": "b64f29aa848e6879afb4a705f799573557a7e476",
+      "title": "Junior Database Developer",
+      "url": "https://www.adzuna.de/details/6003220746?utm_medium=api&utm_source=aa2b179f",
+      "location": "Mitte, Berlin",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "0c51a2f1917fbb1019f936f495837fdc91756e7c",
       "title": "Junior Data Platform Engineer",
@@ -112,13 +119,6 @@
       "title": "Junior BI Developer",
       "url": "https://www.adzuna.de/details/5977866275?utm_medium=api&utm_source=aa2b179f",
       "location": "Mitte, Berlin",
-      "firstSeenAt": "2026-11-25T13:55:54.997Z"
-    },
-    {
-      "id": "4eb312350ac1d366d9881710a6fb4e9d31a5cd53",
-      "title": "Junior Data Engineer",
-      "url": "https://www.adzuna.de/details/5977866377?utm_medium=api&utm_source=aa2b179f",
-      "location": "Altstadt, Düsseldorf",
       "firstSeenAt": "2026-11-25T13:55:54.997Z"
     }
   ]

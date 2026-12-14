@@ -2,21 +2,21 @@
   "slug": "capital-one",
   "name": "Capital One",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-22T04:33:07.684Z",
-  "totalPostings": 7,
+  "totalPostings": 8,
   "avgPostingDurationDays": 11.1,
   "topLocations": [
     {
       "hub": "Toronto",
-      "count": 7
+      "count": 8
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 5
+      "count": 6
     },
     {
       "id": "ai",
@@ -36,9 +36,16 @@
     0,
     2,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "5790e5ab07b954acbdef5933cf892d67de9e6fb5",
+      "title": "Full Stack Software Engineer Intern, Team Sprout",
+      "url": "https://go.vansh.nyc/1ZY",
+      "location": "Toronto, Canada",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "92dd741399fdb343fab2566928e313fb9fa474e3",
       "title": "Data Analytics Engineering Intern",

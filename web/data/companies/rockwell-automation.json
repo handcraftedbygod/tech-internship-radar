@@ -2,14 +2,14 @@
   "slug": "rockwell-automation",
   "name": "Rockwell Automation",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-20T04:37:20.742Z",
-  "totalPostings": 14,
+  "totalPostings": 15,
   "avgPostingDurationDays": 11.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 13
+      "count": 14
     },
     {
       "hub": "Katowice",
@@ -25,7 +25,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 5
+      "count": 6
     },
     {
       "id": "ai",
@@ -45,9 +45,16 @@
     0,
     5,
     8,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "862082ffe5341bdac29c34d32fe475f3a06f7c09",
+      "title": "Robotics Research Co-op, Physical AI",
+      "url": "https://go.vansh.nyc/1Zx",
+      "location": "Waterloo, Canada",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "96acfc2a5ddc881be7596efa0870cb1c3767dfb9",
       "title": "Software Engineer Intern",
@@ -110,13 +117,6 @@
       "url": "https://go.vansh.nyc/Vd",
       "location": "Milwaukee, WI, Chelmsford, MA",
       "firstSeenAt": "2026-10-28T10:22:09.805Z"
-    },
-    {
-      "id": "e2a56152091b143ffd492c5a9650a2cc039df091",
-      "title": "Firmware Engineer Intern",
-      "url": "https://go.vansh.nyc/gA",
-      "location": "Mequon, WI, Eden Prairie, MN",
-      "firstSeenAt": "2026-10-25T08:58:32.015Z"
     }
   ]
 }

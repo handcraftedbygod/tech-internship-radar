@@ -2,10 +2,10 @@
   "slug": "mercedes-benz",
   "name": "Mercedes-Benz Group AG",
   "tier": null,
-  "currentOpenings": 9,
+  "currentOpenings": 10,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 74,
-  "avgPostingDurationDays": 12.2,
+  "totalPostings": 76,
+  "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
       "hub": "Other",
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Stuttgart",
-      "count": 9
+      "count": 11
     },
     {
       "hub": "Berlin",
@@ -37,7 +37,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 32
+      "count": 34
     },
     {
       "id": "design",
@@ -57,9 +57,23 @@
     10,
     14,
     22,
-    9
+    11
   ],
   "recentPostings": [
+    {
+      "id": "d5c93afec7ea9563b3288396d2934ffc2e7d3ac6",
+      "title": "Praktikant*in Data Analytics & AI Entwicklungsbereich (Pflicht-Praktikum)",
+      "url": "",
+      "location": "Stuttgart, BADEN_WUERTTEMBERG, DEUTSCHLAND",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
+    {
+      "id": "0d0d1193b1958df3bb2daeb035a8ce82edff8d2e",
+      "title": "Praktikant*in Data Analytics & AI Entwicklungsbereich (Pflicht-Praktikum)",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1663804-1-S",
+      "location": "Stuttgart",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "cec3a4c7bdb8b37b3c173a124a70379ba7c9d146",
       "title": "Praktikant*in Charging, Software-Updates und Testing an zukünftigen Elektrofahrzeugen",
@@ -115,20 +129,6 @@
       "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1661257-1-S",
       "location": "Sindelfingen",
       "firstSeenAt": "2026-12-06T12:58:45.089Z"
-    },
-    {
-      "id": "7720b8de27117201479aed091b2a03feb10aa68d",
-      "title": "Praktikant Software Engineering - AI Defect Analysis (m/w/d/x)",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1654989-2-S",
-      "location": "Stuttgart",
-      "firstSeenAt": "2026-12-03T03:29:49.062Z"
-    },
-    {
-      "id": "3632743546f4f76097a638ee097e3b9d6bcaf390",
-      "title": "Praktikant*in UI Navigation Data Scientist für Kundendaten",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1658081-1-S",
-      "location": "Sindelfingen",
-      "firstSeenAt": "2026-11-27T13:32:33.915Z"
     }
   ]
 }

@@ -2,14 +2,14 @@
   "slug": "medpace",
   "name": "Medpace",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-11-13T11:54:08.620Z",
-  "totalPostings": 9,
+  "totalPostings": 10,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 9
+      "count": 10
     }
   ],
   "topDisciplines": [
@@ -21,7 +21,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,16 @@
     0,
     0,
     7,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "5e2c369e3e53170d1d96777ac4b5c3d4ca5384d6",
+      "title": "Data Engineer Intern",
+      "url": "https://go.vansh.nyc/1ZI",
+      "location": "Cincinnati, OH",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "8729f12fbf2c95e343f348f9dd42f3de058ee222",
       "title": "Information Security Intern",

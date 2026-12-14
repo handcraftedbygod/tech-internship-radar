@@ -2,14 +2,14 @@
   "slug": "t-systems-iberia",
   "name": "T-Systems Iberia",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-13T05:41:36.924Z",
-  "totalPostings": 11,
+  "totalPostings": 12,
   "avgPostingDurationDays": 10.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 10
+      "count": 11
     },
     {
       "hub": "Madrid",
@@ -20,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 5
+      "count": 6
     },
     {
       "id": "swe",
@@ -45,9 +45,16 @@
     1,
     4,
     1,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "b4d26ad8080d9978cf8a0f51fe36468c801b51ef",
+      "title": "Junior Data Engineer — GCP, PySpark & AI (Hybrid)",
+      "url": "",
+      "location": "A Coruña, Spain",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "9adc20c3df4a0dc30c451f035422220a3869e5c6",
       "title": "Junior GCP Data Engineer | Cloud & AI Solutions",
@@ -110,13 +117,6 @@
       "url": "https://es.whatjobs.com/pub_api__cpl__343098068__7107?geoID=751&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
       "location": "Granada, Spain",
       "firstSeenAt": "2026-08-17T04:41:48.092Z"
-    },
-    {
-      "id": "1d5b0efe218dccb4eb8b11b4e3e75fa726e8c6bc",
-      "title": "Junior Android Software Engineer",
-      "url": "https://jobs.smartrecruiters.com/t-systemsiberia/744000143063829?utm_source=freehire.me",
-      "location": "A Coruña, ES; Bilbao, ES; Gijón, ES; Granada, ES; Madrid, ES; Reus, ES; Sevilla, ES; Valencia, ES",
-      "firstSeenAt": "2026-08-13T05:41:36.924Z"
     }
   ]
 }

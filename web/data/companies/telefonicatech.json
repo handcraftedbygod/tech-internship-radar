@@ -2,13 +2,17 @@
   "slug": "telefonicatech",
   "name": "TelefonicaTech",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-12T19:21:51.269Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "London",
+      "count": 1
+    },
+    {
+      "hub": "Other",
       "count": 1
     }
   ],
@@ -16,6 +20,11 @@
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +40,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "9463873488523ef430752ecb03e798ef14a69c96",
+      "title": "Junior Data Engineer – Managed Cloud & AI Platforms",
+      "url": "",
+      "location": "Spain",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "34b9ec9a28f8a79c79911f34b039a3b1c0405fd5",
       "title": "Junior DevOps Engineer",

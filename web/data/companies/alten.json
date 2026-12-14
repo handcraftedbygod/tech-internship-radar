@@ -2,9 +2,9 @@
   "slug": "alten",
   "name": "ALTEN",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-13T05:41:36.924Z",
-  "totalPostings": 9,
+  "totalPostings": 10,
   "avgPostingDurationDays": 9.6,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Stuttgart",
-      "count": 2
+      "count": 3
     },
     {
       "hub": "Madrid",
@@ -24,7 +24,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 8
+      "count": 9
     },
     {
       "id": "ai",
@@ -44,9 +44,16 @@
     1,
     2,
     5,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "b161036d906fc6b3c37105df127eb2c12a7ea5aa",
+      "title": "Junior Software Entwickler C/C++ (all gender)",
+      "url": "",
+      "location": "Stuttgart, Baden-Württemberg, Germany",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "f088f9f02a0256fbc46c72e37774f6a9f4dd37cf",
       "title": "Junior Systems Engineer",

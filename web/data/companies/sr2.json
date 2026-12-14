@@ -2,14 +2,18 @@
   "slug": "sr2",
   "name": "SR2",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-25T09:25:18.654Z",
-  "totalPostings": 7,
+  "totalPostings": 8,
   "avgPostingDurationDays": 11.5,
   "topLocations": [
     {
       "hub": "London",
       "count": 7
+    },
+    {
+      "hub": "Other",
+      "count": 1
     }
   ],
   "topDisciplines": [
@@ -21,7 +25,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -36,9 +40,16 @@
     1,
     5,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "23e2841e22ebe7ad2f33d16df6654351f477ad60",
+      "title": "Graduate/Junior Data Analyst",
+      "url": "",
+      "location": "Greater Bristol Area, United Kingdom",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "44066ccf653608e64c01496ae64097e125fa6259",
       "title": "Junior AWS Data Engineer – SC Cleared, Kafka & Terraform",
