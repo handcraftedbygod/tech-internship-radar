@@ -4,18 +4,23 @@
   "tier": null,
   "currentOpenings": 1,
   "firstTrackedAt": "2026-12-07T14:45:46.268Z",
-  "totalPostings": 1,
-  "avgPostingDurationDays": null,
+  "totalPostings": 2,
+  "avgPostingDurationDays": 7.2,
   "topLocations": [
     {
       "hub": "Madrid",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "975e414db37ab23a5dce34c39a2dcbdbbda4309c",
+      "title": "Talent Data Path - Perfiles Junior Data Engineering Y Cloud Computing",
+      "url": "",
+      "location": "Madrid, Spain",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "51e323b6777bff68b440735a18fe42a5cd670728",
       "title": "Junior Data & Cloud Engineer | Formación y Teletrabajo Flexible",

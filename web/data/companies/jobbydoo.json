@@ -2,20 +2,25 @@
   "slug": "jobbydoo",
   "name": "Jobbydoo",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-11T20:28:28.836Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Madrid",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "a10684d8808fd4b50a72370a06ac5d26313b3f37",
+      "title": "Talent Data Path - Perfiles Junior Data Engineering Y Cloud Computing",
+      "url": "",
+      "location": "Madrid, Spain",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "ae1571d67e481c4b094a30b6441863c7a4049149",
       "title": "Junior Data & Cloud Engineer | Formación y Contrato Indefinido",

@@ -2,14 +2,14 @@
   "slug": "c24-bank",
   "name": "C24 Bank GmbH",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-09-04T08:34:08.869Z",
-  "totalPostings": 17,
-  "avgPostingDurationDays": 10.2,
+  "totalPostings": 19,
+  "avgPostingDurationDays": 10.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 9
+      "count": 11
     },
     {
       "hub": "Frankfurt",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 17
+      "count": 19
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,23 @@
     6,
     3,
     5,
-    3
+    5
   ],
   "recentPostings": [
+    {
+      "id": "b75d988f2a574bea72b158945dae3dab86cfa574",
+      "title": "(Junior) Mobile App Developer (m/w/d) iOS",
+      "url": "https://www.adzuna.de/land/ad/6002277956?se=VLtqWiL38RGhWZrF8ccDTg&utm_medium=api&utm_source=aa2b179f&v=9369A6F39711F20456179A3E883588268841A603",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
+    {
+      "id": "b5e86b3d2dd546306d2f44421fcef356ed829e46",
+      "title": "(Junior) Mobile App Developer (m/w/d) iOS",
+      "url": "https://www.adzuna.de/land/ad/6003476824?se=cnsHnev38RGZ-NEqdcbBeg&utm_medium=api&utm_source=aa2b179f&v=18DEC3D20959FE85FA8EAACCF204856246346EB7",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "98604338f049c5847b7716e3faa83f95df418c83",
       "title": "(Junior) Mobile App Developer (m/w/d) iOS",
@@ -93,20 +107,6 @@
       "url": "https://www.adzuna.de/details/5962741944?utm_medium=api&utm_source=freehire.me",
       "location": "Deutschland",
       "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "6dc65e3c5c892c17655c73aa313286551c4dd747",
-      "title": "(junior) Php Backend Entwickler (m/w/d) C24 Bank",
-      "url": "https://www.adzuna.de/details/5915236050?utm_medium=api&utm_source=freehire.me",
-      "location": "Deutschland",
-      "firstSeenAt": "2026-10-07T10:53:29.125Z"
-    },
-    {
-      "id": "42ea24aa44aad1bd2fa96e23ef5b0522d026f25c",
-      "title": "(Junior) PHP Backend Entwickler (m/w/d) C24 Bank",
-      "url": "https://www.adzuna.de/land/ad/5910460183?se=7Nw6fe6_8RGdRLcUnFY4TA&utm_medium=api&utm_source=freehire.me&v=EC5752B894624A7DD6DF94346DA141836A38F205",
-      "location": "Frankfurt am Main, Hessen",
-      "firstSeenAt": "2026-10-06T11:19:20.947Z"
     }
   ]
 }

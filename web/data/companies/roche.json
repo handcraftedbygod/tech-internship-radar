@@ -2,14 +2,14 @@
   "slug": "roche",
   "name": "Roche",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 12,
+  "totalPostings": 13,
   "avgPostingDurationDays": 10.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 9
+      "count": 10
     },
     {
       "hub": "Barcelona",
@@ -22,13 +22,13 @@
   ],
   "topDisciplines": [
     {
-      "id": "swe",
-      "label": "Software",
-      "count": 6
-    },
-    {
       "id": "ai",
       "label": "Data / AI",
+      "count": 7
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 6
     }
   ],
@@ -44,9 +44,16 @@
     0,
     5,
     2,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "bea7ca845fbb9621f0998b6055b173df3f987c6b",
+      "title": "Workforce Optimization / Strategies (Data Science) Intern",
+      "url": "",
+      "location": "Basel, Basel-City",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "2b28378028bcd80d5547f0d3115345c788c460d8",
       "title": "Machine Learning & AI Intern – Drug Discovery (Basel, 6 months)",
@@ -109,13 +116,6 @@
       "url": "https://roche.wd3.myworkdayjobs.com/rog_conf/job/Kaiseraugst/Vulnerability-and-Exposure-Management-Cybersecurity-Internship----RDT-Security-Monitoring---Incident-Response_202608-121776?utm_source=freehire.me",
       "location": "Kaiseraugst",
       "firstSeenAt": "2026-08-27T15:01:46.813Z"
-    },
-    {
-      "id": "59288ceb2e1df5fedd32c339c21a23336cef1e62",
-      "title": "Manual Software Test Engineer intern",
-      "url": "https://careers.roche.com/global/en/job/ROCHGLOBAL202608120310EXTERNALENGLOBAL?utm_source=freehire.me",
-      "location": "Sant Cugat del Vallès, Barcelona",
-      "firstSeenAt": "2026-08-13T05:41:36.924Z"
     }
   ]
 }

@@ -2,9 +2,9 @@
   "slug": "motorola-solutions",
   "name": "Motorola Solutions",
   "tier": null,
-  "currentOpenings": 5,
+  "currentOpenings": 8,
   "firstTrackedAt": "2026-08-11T05:08:26.876Z",
-  "totalPostings": 32,
+  "totalPostings": 35,
   "avgPostingDurationDays": 10.1,
   "topLocations": [
     {
@@ -13,27 +13,27 @@
     },
     {
       "hub": "Other",
-      "count": 13
+      "count": 14
     },
     {
       "hub": "Chicago",
-      "count": 2
+      "count": 3
     },
     {
       "hub": "London",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 24
+      "count": 25
     },
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 3
+      "count": 5
     },
     {
       "id": "hw",
@@ -63,9 +63,30 @@
     0,
     10,
     13,
-    5
+    8
   ],
   "recentPostings": [
+    {
+      "id": "1af267a105c2f2f5839909a529e905fa8ca88290",
+      "title": "Cybersecurity & AI Analyst Intern - Intern Placement 12 Months - Summer 27",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6002329520?se=ZGQJL7n38RGSCe0hnxOY1A&utm_medium=api&utm_source=aa2b179f&v=201EB8AE85524CC25FFEEC3D2BC9520E46D1A91A",
+      "location": "London, UK",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
+    {
+      "id": "7ee9dcf265dc81ee3853acd18597e1feb1eac3d5",
+      "title": "Cyber Security Intern",
+      "url": "https://go.vansh.nyc/1ZA",
+      "location": "Chicago, IL",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
+    {
+      "id": "9b42beba792e7385ad18fdcf5ce3d9de231c228a",
+      "title": "Data Scientist Intern",
+      "url": "https://go.vansh.nyc/1Zz",
+      "location": "Schaumburg, IL",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "dcec2a66c2e5e4f74a1074a238ae0fb48e2620fa",
       "title": "Cybersecurity & AI Analyst Intern - Intern Placement 12 Months - Summer 27",
@@ -114,27 +135,6 @@
       "url": "https://go.vansh.nyc/1Hn",
       "location": "Schaumburg, IL, Chicago, IL",
       "firstSeenAt": "2026-11-24T14:35:41.877Z"
-    },
-    {
-      "id": "93d3e8473140572f1cd0d303f0886c02775c5c1b",
-      "title": "RFIC Design Engineer Intern",
-      "url": "https://go.vansh.nyc/1Cl",
-      "location": "Plantation, FL, Schaumburg, IL",
-      "firstSeenAt": "2026-11-19T12:32:20.459Z"
-    },
-    {
-      "id": "558fe788c67f09d341c23d7436f5d4e94eba7066",
-      "title": "Software Engineer Co-op",
-      "url": "https://go.vansh.nyc/1Cj",
-      "location": "Remote, United States",
-      "firstSeenAt": "2026-11-19T12:32:20.459Z"
-    },
-    {
-      "id": "d604295557d4385fb1a52b0cf1bd8ad2e4ab5428",
-      "title": "Embedded SW Engineering Intern",
-      "url": "https://go.vansh.nyc/1vC",
-      "location": "Schaumburg, IL",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
     }
   ]
 }

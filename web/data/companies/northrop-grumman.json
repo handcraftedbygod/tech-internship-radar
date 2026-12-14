@@ -2,21 +2,21 @@
   "slug": "northrop-grumman",
   "name": "Northrop Grumman",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 51,
+  "totalPostings": 52,
   "avgPostingDurationDays": 9.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 51
+      "count": 52
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 41
+      "count": 42
     },
     {
       "id": "ai",
@@ -41,9 +41,16 @@
     0,
     23,
     25,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "2e4c8966a92a79571877688dbb2049c080903c53",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1ZG",
+      "location": "Linthicum Heights, MD",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "ff21f4338ce177bab8593e8d3e9a3efb3871830d",
       "title": "AI and Data Analyst Intern",
@@ -105,13 +112,6 @@
       "title": "New Grad 2027: Associate Software Engineer, Pathways",
       "url": "https://go.vansh.nyc/1z3",
       "location": "Colorado Springs, CO",
-      "firstSeenAt": "2026-11-14T11:15:38.078Z"
-    },
-    {
-      "id": "52d28a4eae2350daf6f43aeae85af29344ae7d23",
-      "title": "New Grad 2027: Associate Software Engineer",
-      "url": "https://go.vansh.nyc/1yD",
-      "location": "Mcclellan, CA",
       "firstSeenAt": "2026-11-14T11:15:38.078Z"
     }
   ]

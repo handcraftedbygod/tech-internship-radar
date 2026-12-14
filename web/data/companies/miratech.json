@@ -2,14 +2,14 @@
   "slug": "miratech",
   "name": "Miratech",
   "tier": null,
-  "currentOpenings": 5,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-09-08T08:38:59.782Z",
-  "totalPostings": 13,
-  "avgPostingDurationDays": 9.3,
+  "totalPostings": 14,
+  "avgPostingDurationDays": 8.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 7
+      "count": 8
     },
     {
       "hub": "Warsaw",
@@ -28,7 +28,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 13
+      "count": 14
     }
   ],
   "hiringMonths": [
@@ -43,9 +43,16 @@
     1,
     0,
     5,
-    7
+    8
   ],
   "recentPostings": [
+    {
+      "id": "8ad1aa700a600f5f6020efceb7615e57123887bd",
+      "title": "Junior Data Engineer (Azure Databricks)",
+      "url": "",
+      "location": "Poland",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "7e1e4e86aeb4293490e9af5b942dd5e3e39cf7c4",
       "title": "Junior Data Engineer (Azure Databricks)",
@@ -107,13 +114,6 @@
       "title": "Data Engineer Trainee: Azure Databricks & Lakehouse",
       "url": "",
       "location": "Valencia, Spain",
-      "firstSeenAt": "2026-11-28T12:46:08.980Z"
-    },
-    {
-      "id": "631b5cd6c947e173a14976984de09492ad91b011",
-      "title": "Data Engineer Trainee: Azure Databricks & Cloud",
-      "url": "",
-      "location": "Madrid, Spain",
       "firstSeenAt": "2026-11-28T12:46:08.980Z"
     }
   ]

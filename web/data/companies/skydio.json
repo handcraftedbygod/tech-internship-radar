@@ -2,21 +2,21 @@
   "slug": "skydio",
   "name": "Skydio",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 20,
+  "totalPostings": 21,
   "avgPostingDurationDays": 11.6,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 20
+      "count": 21
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 12
+      "count": 13
     },
     {
       "id": "hw",
@@ -46,9 +46,16 @@
     0,
     18,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "d7740c0f2bf373a11ad07653da99c44a13046b61",
+      "title": "Wireless Software Engineer Intern",
+      "url": "https://go.vansh.nyc/1ZW",
+      "location": "San Mateo, CA",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "76f06ac92e03ac5cde6be7d7b731619862ef860c",
       "title": "Middleware Software Engineer Intern",
@@ -109,13 +116,6 @@
       "id": "89b1f10ed1da7339d616306ac968d85ce32421e2",
       "title": "Product Design Engineer Intern",
       "url": "https://go.vansh.nyc/BB",
-      "location": "San Mateo, CA",
-      "firstSeenAt": "2026-10-25T08:58:32.015Z"
-    },
-    {
-      "id": "9d2817aa7ec4090c6737f12596210ed342ec87eb",
-      "title": "Autonomy Engineer Intern, Computer Vision / Deep Learning",
-      "url": "https://go.vansh.nyc/BA",
       "location": "San Mateo, CA",
       "firstSeenAt": "2026-10-25T08:58:32.015Z"
     }

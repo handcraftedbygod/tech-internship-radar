@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 5,
   "firstTrackedAt": "2026-10-23T09:07:55.300Z",
-  "totalPostings": 17,
-  "avgPostingDurationDays": 10.7,
+  "totalPostings": 18,
+  "avgPostingDurationDays": 10.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 17
+      "count": 18
     }
   ],
   "topDisciplines": [
@@ -22,6 +22,11 @@
       "id": "ai",
       "label": "Data / AI",
       "count": 2
+    },
+    {
+      "id": "quant",
+      "label": "Quant",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -36,9 +41,16 @@
     0,
     3,
     8,
-    6
+    7
   ],
   "recentPostings": [
+    {
+      "id": "a15cb4450ec874d37c19b21d94cadc0e5475274e",
+      "title": "New Grad: Quantum Software Engineer",
+      "url": "https://go.vansh.nyc/1ZM",
+      "location": "Laurel, MD",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "b9b6d2581186f06afdb8634653e078cf3e0fc533",
       "title": "Electrical & Computer Engineer Intern, Miniature Device Technologies",
@@ -99,13 +111,6 @@
       "id": "4c682a5499e1e460fe932f063cad6d64028e1212",
       "title": "Artificial Intelligence and Complex Systems Intern",
       "url": "https://go.vansh.nyc/1IE",
-      "location": "Laurel, MD",
-      "firstSeenAt": "2026-11-25T13:55:54.997Z"
-    },
-    {
-      "id": "2c2aacefcb65b8020a8e503aa64acfe85f770b05",
-      "title": "Robotics Intern",
-      "url": "https://go.vansh.nyc/1ID",
       "location": "Laurel, MD",
       "firstSeenAt": "2026-11-25T13:55:54.997Z"
     }

@@ -2,21 +2,21 @@
   "slug": "arag",
   "name": "ARAG SE",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-09-25T09:25:18.654Z",
-  "totalPostings": 1,
+  "totalPostings": 3,
   "avgPostingDurationDays": 11.1,
   "topLocations": [
     {
       "hub": "Düsseldorf",
-      "count": 1
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,23 @@
     1,
     0,
     0,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "93a03e8fbbbd4bca2ce9dc07c07e45ad05db4bf6",
+      "title": "Werkstudent Data Analytics International (m/w/d)",
+      "url": "",
+      "location": "Düsseldorf, NORDRHEIN_WESTFALEN, DEUTSCHLAND",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
+    {
+      "id": "d1216a83af525885ca2b05139c1fa48906606da9",
+      "title": "Werkstudent Data Analytics International (m/w/d)",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14244-BB-440204-7878-2895-S",
+      "location": "Düsseldorf",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "024399ecee1d6ded5a74cc8edeb156526ce5212c",
       "title": "Werkstudent Data Science mit Python & Databricks (m/w/d)",

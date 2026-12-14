@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 3,
   "firstTrackedAt": "2026-08-28T15:57:00.356Z",
-  "totalPostings": 18,
-  "avgPostingDurationDays": 12.8,
+  "totalPostings": 19,
+  "avgPostingDurationDays": 13.9,
   "topLocations": [
     {
       "hub": "Paris",
-      "count": 13
+      "count": 14
     },
     {
       "hub": "Other",
@@ -25,7 +25,7 @@
     {
       "id": "biz",
       "label": "Business",
-      "count": 7
+      "count": 8
     }
   ],
   "hiringMonths": [
@@ -40,9 +40,16 @@
     4,
     6,
     5,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "14a99c8e64c3fefd3de55405bc19333363b49274",
+      "title": "Head of Sales Associate (Internship)",
+      "url": "https://jobs.ashbyhq.com/alan/c0425dd6-8f13-4c86-9814-61d75eb32ca0",
+      "location": "Paris, France",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "66b4eb5a016117c638cbe472deb91f1fa7b1619c",
       "title": "Security Engineer Junior - GRC",
@@ -105,13 +112,6 @@
       "url": "https://jobs.ashbyhq.com/alan/60c77cbe-9a21-4bb0-b182-99456e138b81",
       "location": "Paris, France; Bordeaux, France",
       "firstSeenAt": "2026-10-30T10:44:41.092Z"
-    },
-    {
-      "id": "8a74f26042222f2eb8e5e6d8319a2de39c89eb4f",
-      "title": "Enterprise Sales & Strategy Associate (Internship)",
-      "url": "https://jobs.ashbyhq.com/alan/4196504b-488f-4376-bc56-eba9889fd763",
-      "location": "Paris",
-      "firstSeenAt": "2026-10-27T09:37:35.915Z"
     }
   ]
 }

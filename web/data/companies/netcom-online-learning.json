@@ -2,10 +2,10 @@
   "slug": "netcom-online-learning",
   "name": "Netcom Online Learning",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 13,
   "firstTrackedAt": "2026-08-09T05:05:05.965Z",
-  "totalPostings": 70,
-  "avgPostingDurationDays": 9.7,
+  "totalPostings": 77,
+  "avgPostingDurationDays": 9.6,
   "topLocations": [
     {
       "hub": "Other",
@@ -13,19 +13,19 @@
     },
     {
       "hub": "London",
-      "count": 17
+      "count": 24
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 67
+      "count": 71
     },
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 3
+      "count": 6
     }
   ],
   "hiringMonths": [
@@ -40,9 +40,58 @@
     10,
     0,
     43,
-    4
+    11
   ],
   "recentPostings": [
+    {
+      "id": "6de0547b6bcce927b099dcf678fef448905f9609",
+      "title": "Cyber Security Engineer Trainee",
+      "url": "https://www.reed.co.uk/jobs/cyber-security-engineer-trainee/57681658",
+      "location": "London",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
+    {
+      "id": "ebf0f184ee156fed5a20659f261af0ef08b1cc5f",
+      "title": "Cyber Security Engineer - Trainee",
+      "url": "https://www.reed.co.uk/jobs/cyber-security-engineer-trainee/57681711",
+      "location": "London",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
+    {
+      "id": "187d7f3ea357bbd03e0c92c15b658c31eb990be4",
+      "title": "AI Developer Trainee",
+      "url": "https://www.reed.co.uk/jobs/ai-developer-trainee/57681695",
+      "location": "London",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
+    {
+      "id": "09e91178309bdc96e073436104784e4e7fe108e3",
+      "title": "Cyber Security Engineer: Trainee",
+      "url": "https://www.reed.co.uk/jobs/cyber-security-engineer-trainee/57681657",
+      "location": "London",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
+    {
+      "id": "75892d861cb0ac268b00f33e5d093473fdfae869",
+      "title": "AI & No-Code Developer Trainee",
+      "url": "https://www.reed.co.uk/jobs/ai-no-code-developer-trainee/57681688",
+      "location": "London",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
+    {
+      "id": "4d30c448ebe44e4882eb498e26593f9329beed68",
+      "title": "Cyber Security Engineer Trainee",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6003668020?se=GHKrmOv38RGdJKeYfWrzOQ&utm_medium=api&utm_source=aa2b179f&v=23CB4C42EC8AA297A1D921163546C3DA44A5B17E",
+      "location": "London, UK",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
+    {
+      "id": "4724a03b5b384160e7e33743337e863189569338",
+      "title": "AI Developer Trainee",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6003668078?se=GHKrmOv38RGdJKeYfWrzOQ&utm_medium=api&utm_source=aa2b179f&v=29A8FCA9B9498AFA95BFBC23374AF4565773E17D",
+      "location": "London, UK",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "073cc898308aa3ac31c0eced334cdb45d88c3dd6",
       "title": "AI Developer Trainee",
@@ -63,55 +112,6 @@
       "url": "",
       "location": "London",
       "firstSeenAt": "2026-12-09T17:42:45.563Z"
-    },
-    {
-      "id": "e0c647f0128ca164d7f5c410905547983fbaf0c9",
-      "title": "Cyber Security Engineer - Trainee",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5983373127?se=0hrpsh3t8RGzzqgrIGaAdw&utm_medium=api&utm_source=aa2b179f&v=A7C3DFA3A012D54CE70466230BD3F0C88B438426",
-      "location": "London, UK",
-      "firstSeenAt": "2026-12-01T22:17:19.392Z"
-    },
-    {
-      "id": "169130c81a675c3b89dfae099a02eaa5e3e9de62",
-      "title": "Cyber Security Engineer: Trainee",
-      "url": "https://www.reed.co.uk/jobs/cyber-security-engineer-trainee/57623388",
-      "location": "London",
-      "firstSeenAt": "2026-11-30T14:59:26.802Z"
-    },
-    {
-      "id": "fc308fda332557ead55eefa46fe43205b09a5b17",
-      "title": "Cyber Security Engineer Trainee",
-      "url": "https://www.reed.co.uk/jobs/cyber-security-engineer-trainee/57623386",
-      "location": "London",
-      "firstSeenAt": "2026-11-30T14:59:26.802Z"
-    },
-    {
-      "id": "c49f40e11fe4e649b187980f2d7d76b469b8338e",
-      "title": "Cyber Security Engineer - Trainee",
-      "url": "https://www.reed.co.uk/jobs/cyber-security-engineer-trainee/57623387",
-      "location": "London",
-      "firstSeenAt": "2026-11-30T14:59:26.802Z"
-    },
-    {
-      "id": "eaa2a9da133f318cc9da6ad4592eba30c18c8019",
-      "title": "Cyber Security Engineer Trainee",
-      "url": "",
-      "location": "London",
-      "firstSeenAt": "2026-11-28T12:46:08.980Z"
-    },
-    {
-      "id": "294ad1e35c60c93512f491b331056bbe1c2e5025",
-      "title": "Cyber Security Engineer - Trainee",
-      "url": "",
-      "location": "London",
-      "firstSeenAt": "2026-11-28T12:46:08.980Z"
-    },
-    {
-      "id": "e5f14044ec1bdd5de738160031b2d248cd8a1ded",
-      "title": "Cyber Security Engineer: Trainee",
-      "url": "",
-      "location": "London",
-      "firstSeenAt": "2026-11-28T12:46:08.980Z"
     }
   ]
 }

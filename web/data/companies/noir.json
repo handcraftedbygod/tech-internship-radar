@@ -2,30 +2,30 @@
   "slug": "noir",
   "name": "Noir",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 9,
   "firstTrackedAt": "2026-08-09T05:05:05.965Z",
-  "totalPostings": 65,
+  "totalPostings": 70,
   "avgPostingDurationDays": 13,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 36
+      "count": 40
     },
     {
       "hub": "London",
-      "count": 29
+      "count": 30
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 52
+      "count": 56
     },
     {
       "id": "design",
       "label": "Design",
-      "count": 13
+      "count": 14
     }
   ],
   "hiringMonths": [
@@ -40,9 +40,44 @@
     11,
     15,
     19,
-    5
+    10
   ],
   "recentPostings": [
+    {
+      "id": "1286cb02974edb1ce40ec6700061dfb00722694a",
+      "title": "Graduate / Junior Developer, Python, Linux, C#, Java - London",
+      "url": "https://www.reed.co.uk/jobs/graduate-junior-developer-python-linux-c-java-london/57681579",
+      "location": "EC3R8EE",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
+    {
+      "id": "4097c3babb20a357fc64ed22cf1e4021cb2eac31",
+      "title": "Graduate / Junior Developer, Python, JavaScript, PHP - London",
+      "url": "https://www.reed.co.uk/jobs/graduate-junior-developer-python-javascript-php-london/57681578",
+      "location": "EC3R8EE",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
+    {
+      "id": "d2f6e605eb42553922fff8e7ad969c0381134822",
+      "title": ".NET Developer, Graduate / Junior",
+      "url": "https://www.reed.co.uk/jobs/net-developer-graduate-junior/57681726",
+      "location": "M11AR",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
+    {
+      "id": "da8d0558239e193faf5f15e261baab052bc17a4d",
+      "title": ".NET Developer, Graduate / Junior",
+      "url": "https://www.reed.co.uk/jobs/net-developer-graduate-junior/57681577",
+      "location": "EC3R8EE",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
+    {
+      "id": "4fbdc14a98261b1f42c6aee2375ce6fb10c72702",
+      "title": "Junior .NET Developer",
+      "url": "https://www.adzuna.co.uk/jobs/details/6003810873?utm_medium=api&utm_source=aa2b179f",
+      "location": "Monument, Central London",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "d0d91c2a0677d3ca02429fabe742a38aaf0f023e",
       "title": "Graduate / Junior Developer, Python, Linux, C#, Java - London",
@@ -77,41 +112,6 @@
       "url": "https://www.adzuna.co.uk/jobs/details/5983569592?utm_medium=api&utm_source=aa2b179f",
       "location": "Monument, Central London",
       "firstSeenAt": "2026-12-01T22:17:19.392Z"
-    },
-    {
-      "id": "5ea553f91896682a0c0ef7dd2e1b62d91e8fea5a",
-      "title": "Graduate / Junior Developer, Python, Linux, C#, Java - London",
-      "url": "https://www.reed.co.uk/jobs/graduate-junior-developer-python-linux-c-java-london/57623258",
-      "location": "EC3R8EE",
-      "firstSeenAt": "2026-11-30T14:59:26.802Z"
-    },
-    {
-      "id": "e8aa8be8d861b8f6f58cc509c3aa57a32e75f1ed",
-      "title": "Graduate / Junior Developer, Python, JavaScript, PHP - London",
-      "url": "https://www.reed.co.uk/jobs/graduate-junior-developer-python-javascript-php-london/57623254",
-      "location": "EC3R8EE",
-      "firstSeenAt": "2026-11-30T14:59:26.802Z"
-    },
-    {
-      "id": "ae6d0e96d0f7eed3daa53f897a059b6450458baf",
-      "title": ".NET Developer, Graduate / Junior",
-      "url": "https://www.reed.co.uk/jobs/net-developer-graduate-junior/57623261",
-      "location": "EC3R8EE",
-      "firstSeenAt": "2026-11-30T14:59:26.802Z"
-    },
-    {
-      "id": "e8eac4676abc57f405d758509d7223096b38dbab",
-      "title": ".NET Developer, Graduate / Junior",
-      "url": "https://www.reed.co.uk/jobs/net-developer-graduate-junior/57623429",
-      "location": "M11AR",
-      "firstSeenAt": "2026-11-30T14:59:26.802Z"
-    },
-    {
-      "id": "414f0775f5838801b26741c6200c6bb17242e86f",
-      "title": "Junior .NET Developer",
-      "url": "https://www.adzuna.co.uk/jobs/details/5976149730?utm_medium=api&utm_source=aa2b179f",
-      "location": "Monument, Central London",
-      "firstSeenAt": "2026-11-26T13:34:44.534Z"
     }
   ]
 }

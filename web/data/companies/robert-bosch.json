@@ -4,7 +4,7 @@
   "tier": null,
   "currentOpenings": 3,
   "firstTrackedAt": "2026-09-29T10:26:55.144Z",
-  "totalPostings": 7,
+  "totalPostings": 8,
   "avgPostingDurationDays": 12.8,
   "topLocations": [
     {
@@ -12,11 +12,11 @@
       "count": 4
     },
     {
-      "hub": "Warsaw",
-      "count": 1
+      "hub": "Stuttgart",
+      "count": 2
     },
     {
-      "hub": "Stuttgart",
+      "hub": "Warsaw",
       "count": 1
     },
     {
@@ -33,7 +33,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     },
     {
       "id": "design",
@@ -53,9 +53,16 @@
     1,
     0,
     3,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "4e209bab959b364f02f9c01bb3f32f803e5a7f46",
+      "title": "Praktikum Full Stack Entwicklung für Laserprototyp mit C#, XAML & Python",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15986-REF303246Y-8ddf3d8-S",
+      "location": "Stuttgart",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "b2fc5c64b0e7c6fda930ca5faeff2a4fde3b0d82",
       "title": "Praktikum in Data Analytics und Automation",

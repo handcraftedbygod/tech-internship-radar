@@ -2,20 +2,25 @@
   "slug": "scotiabank",
   "name": "Scotiabank",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-11-19T12:32:20.459Z",
-  "totalPostings": 1,
+  "totalPostings": 4,
   "avgPostingDurationDays": 13.6,
   "topLocations": [
     {
       "hub": "Toronto",
-      "count": 1
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 3
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,30 @@
     0,
     0,
     1,
-    0
+    3
   ],
   "recentPostings": [
+    {
+      "id": "d71dffef43a3e4a428d30cdda65ac21a0ac89294",
+      "title": "Analyst Co-op, GWO",
+      "url": "https://go.vansh.nyc/1ZR",
+      "location": "Toronto, Canada",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
+    {
+      "id": "cfb26c66648375994105497fab736c3c5073112c",
+      "title": "Global Banking and Markets Co-op, Global Analytic Financial Engineering (GAFE)",
+      "url": "https://go.vansh.nyc/1ZQ",
+      "location": "Toronto, Canada",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
+    {
+      "id": "c53114c82758d298fc2742383ba751b296eb0b3f",
+      "title": "Data Analytics Co-op, Wealth Management",
+      "url": "https://go.vansh.nyc/1ZC",
+      "location": "Toronto, Canada",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "f2da9070a340d14f1f048a7e950a6430018672f5",
       "title": "Global Analytic Financial Engineering (GAFE) Co-op, Global Banking and Markets",

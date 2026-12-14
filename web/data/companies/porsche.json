@@ -2,25 +2,25 @@
   "slug": "porsche",
   "name": "Porsche",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-07T10:55:40.226Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 7.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
-      "id": "ai",
-      "label": "Data / AI",
-      "count": 1
-    },
-    {
       "id": "swe",
       "label": "Software",
+      "count": 2
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -36,9 +36,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "62f9f8bc50d32f8f2691aaa3ebc89afaf3fa410e",
+      "title": "Praktikum Performance-Software Entwicklung Formel E",
+      "url": "",
+      "location": "Weissach, Germany",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "2830de429ba0d8a30a881313be9fe99f5214e5e3",
       "title": "Werkstudent (m/w/d) Werkpilothalle Zuffenhausen - Planung & Integration E/E & Software",

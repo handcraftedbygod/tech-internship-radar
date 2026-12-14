@@ -2,14 +2,18 @@
   "slug": "mistral-ai",
   "name": "Mistral AI",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-12T05:32:37.326Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 69.7,
   "topLocations": [
     {
       "hub": "Paris",
       "count": 3
+    },
+    {
+      "hub": "New York",
+      "count": 1
     }
   ],
   "topDisciplines": [
@@ -17,6 +21,11 @@
       "id": "ai",
       "label": "Data / AI",
       "count": 3
+    },
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +40,16 @@
     1,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "ab3d325b3772ae44cccba10cf87949d3531aec37",
+      "title": "Applied Scientist Intern",
+      "url": "https://go.vansh.nyc/1ZT",
+      "location": "San Francisco, CA, Palo Alto, CA, New York, NY",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "e014e21e2825701c24b8645f81e9435557b3813c",
       "title": "Applied AI, Forward Deployed Machine Learning Engineer - (Internship)",

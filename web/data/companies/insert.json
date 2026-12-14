@@ -2,21 +2,21 @@
   "slug": "insert",
   "name": "InsERT",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-12T11:42:11.675Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 10.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     2,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "76965a9c1a184c07a38abeba7837f80602107720",
+      "title": "Junior Java Developer – Web Apps & Flexible Hours",
+      "url": "",
+      "location": "Wrocław, Poland",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "45a9e55975b4a32915ebb56fcad940c2922bbc1c",
       "title": "Junior Java Developer – Hybrydowa Praca, Rozwój Aplikacji",

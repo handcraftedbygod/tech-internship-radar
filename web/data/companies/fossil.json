@@ -1,22 +1,22 @@
 {
   "slug": "fossil",
-  "name": "Fossil",
+  "name": "Fossil Group",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-21T09:13:09.926Z",
-  "totalPostings": 5,
+  "totalPostings": 7,
   "avgPostingDurationDays": 8.3,
   "topLocations": [
     {
       "hub": "Barcelona",
-      "count": 5
+      "count": 7
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 5
+      "count": 7
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,23 @@
     0,
     3,
     2,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "d7e4143d5ef607b3fc237ee5c0a4d492e964dbc8",
+      "title": "Data Engineer Intern (Gen AI & Analytics) – Temporary 12 Months (f/m/x)",
+      "url": "",
+      "location": "Barcelona, Spain",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
+    {
+      "id": "2376c2f231877044ba35f1843db9a48718195db5",
+      "title": "Gen AI & Vector Data Engineering Intern",
+      "url": "",
+      "location": "Barcelona, Spain",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "55462b5b8a6688c563ecaae4a30f6734f3325783",
       "title": "Gen AI Data Engineer Intern — Hybrid in Barcelona",

@@ -2,13 +2,17 @@
   "slug": "careersjusteattakeawaycom",
   "name": "Careers.justeattakeaway.com",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-07T10:53:29.125Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
       "hub": "Amsterdam",
+      "count": 1
+    },
+    {
+      "hub": "Other",
       "count": 1
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "3d802e33b7ae10e802619864691cf3d30b37009a",
+      "title": "Junior Software Engineer",
+      "url": "",
+      "location": "Enschede",
+      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+    },
     {
       "id": "c7da7d4be3fb8b7f38eeb5172a1269b6e9f7beab",
       "title": "Junior Master Data Analyst",
