@@ -2,13 +2,17 @@
   "slug": "harmattan-ai",
   "name": "Harmattan AI",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-12-04T05:03:26.558Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7.6,
   "topLocations": [
     {
       "hub": "Paris",
+      "count": 1
+    },
+    {
+      "hub": "Other",
       "count": 1
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "047c76a89f233a2c660ac2c1d7975d4724a95fd3",
+      "title": "Machine Learning Engineer Intern - Computer Vision",
+      "url": "",
+      "location": "Lausanne",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "ace85d94124db2e310097791d221790c2e92b220",
       "title": "Machine Learning Engineer Intern - Agentic Drones",

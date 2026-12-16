@@ -2,21 +2,21 @@
   "slug": "peraton",
   "name": "Peraton",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-23T09:07:55.300Z",
-  "totalPostings": 9,
+  "totalPostings": 10,
   "avgPostingDurationDays": 11.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 9
+      "count": 10
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 7
+      "count": 8
     },
     {
       "id": "ai",
@@ -36,9 +36,16 @@
     0,
     4,
     4,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "10a875d71662007ebb71557c280bfbbfa54f3ab2",
+      "title": "Physical Scientist/Software Developer",
+      "url": "https://go.vansh.nyc/21l",
+      "location": "John C. Stennis Space Center, MS",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "e4b693c73903ddf85cad0501467b7e43c5096520",
       "title": "New Grad 2027: Software Engineer Associate",

@@ -2,18 +2,18 @@
   "slug": "mercedes-benz",
   "name": "Mercedes-Benz Group AG",
   "tier": null,
-  "currentOpenings": 10,
+  "currentOpenings": 11,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 76,
+  "totalPostings": 78,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 61
+      "count": 62
     },
     {
       "hub": "Stuttgart",
-      "count": 11
+      "count": 12
     },
     {
       "hub": "Berlin",
@@ -32,12 +32,12 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 41
+      "count": 42
     },
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 34
+      "count": 35
     },
     {
       "id": "design",
@@ -57,9 +57,23 @@
     10,
     14,
     22,
-    11
+    13
   ],
   "recentPostings": [
+    {
+      "id": "c5e4cc04ff716995d33f6381098efcda4b1ba9d4",
+      "title": "Praktikant*in Data Analytics & Engineering Fahrzeugdaten",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1664600-1-S",
+      "location": "Sindelfingen",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
+    {
+      "id": "72acc4b05883f7db93dc17b257af882591603076",
+      "title": "Praktikant*in Produktmanagement Software-Updates (Pflicht-Praktikum)",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1664598-1-S",
+      "location": "Stuttgart",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "d5c93afec7ea9563b3288396d2934ffc2e7d3ac6",
       "title": "Praktikant*in Data Analytics & AI Entwicklungsbereich (Pflicht-Praktikum)",
@@ -115,20 +129,6 @@
       "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1661768-1-S",
       "location": "Sindelfingen",
       "firstSeenAt": "2026-12-09T17:42:45.563Z"
-    },
-    {
-      "id": "8ed4bf3faaf994b138916488bf5aba357ff0fedc",
-      "title": "Praktikant*in Software-Projektmanagement, Datenanalyse & Automatisierung im elektrifizierten Antriebsstrang",
-      "url": "",
-      "location": "Sindelfingen, Germany",
-      "firstSeenAt": "2026-12-07T14:45:46.268Z"
-    },
-    {
-      "id": "18716789c05c1cb1908d20b73771fee1ac3e241b",
-      "title": "Praktikant*in Charging, Software-Updates und Testing an zukünftigen Elektrofahrzeugen",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1661257-1-S",
-      "location": "Sindelfingen",
-      "firstSeenAt": "2026-12-06T12:58:45.089Z"
     }
   ]
 }

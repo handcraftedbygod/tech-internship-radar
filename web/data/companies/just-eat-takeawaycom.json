@@ -2,14 +2,14 @@
   "slug": "just-eat-takeawaycom",
   "name": "Just Eat Takeaway.com",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-02T08:26:00.692Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 11.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "ai",
       "label": "Data / AI",
       "count": 4
+    },
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     3,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "164e1450dac62edc6c36fbf7d127ab338b402b5a",
+      "title": "Junior Software Engineer",
+      "url": "",
+      "location": "Enschede",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "34389b6ba4a18b68c3bcc7d5baa5d5db7e6cf58e",
       "title": "Junior Data Engineer",

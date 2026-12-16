@@ -2,14 +2,14 @@
   "slug": "check24",
   "name": "Check24",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-02T06:33:18.541Z",
-  "totalPostings": 26,
+  "totalPostings": 28,
   "avgPostingDurationDays": 10.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 13
+      "count": 15
     },
     {
       "hub": "Munich",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 24
+      "count": 26
     },
     {
       "id": "ai",
@@ -52,9 +52,23 @@
     8,
     0,
     2,
-    5
+    7
   ],
   "recentPostings": [
+    {
+      "id": "6f4ca47780db6ed279d461692434d39699c82872",
+      "title": "(Junior) PHP Fullstack Entwickler (m/w/d) Mietwagen International",
+      "url": "https://www.adzuna.de/land/ad/6004827177?se=7M1UWoL48RGiT7Uo1M2kCg&utm_medium=api&utm_source=aa2b179f&v=24D797805701B186710218BF3C4BC34A72E76EFF",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
+    {
+      "id": "32b9bd66704e57afa6cb4184b7d11df939113b1b",
+      "title": "(Junior) PHP Fullstack Entwickler (m/w/d) Mietwagen International",
+      "url": "https://www.adzuna.de/land/ad/6004830726?se=QE-4WIL48RGEWtqeeHklMg&utm_medium=api&utm_source=aa2b179f&v=A62E726C503840B27656471051AFEC15BE900104",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "94d02e349e0ea9293285fab689ae0847a6a8a91d",
       "title": "(Junior) Software Developer (m/w/d) Go / Golang – Mietwagen International",
@@ -110,20 +124,6 @@
       "url": "https://www.adzuna.de/land/ad/5899339971?se=bHZNpQm68RGPgdwTe4mvDA&utm_medium=api&utm_source=freehire.me&v=DDF43AEA70DE7F4BB5064291C4261BB0A834A1A7",
       "location": "München, München (Kreis)",
       "firstSeenAt": "2026-09-27T09:51:48.688Z"
-    },
-    {
-      "id": "e06da0bb21dad684cfd48d6950cbbb6551926f5e",
-      "title": "(Junior) PHP Fullstack Entwickler (m/w/d) Mietwagen International",
-      "url": "https://www.adzuna.de/land/ad/5899339971?se=eIvg7HK58RGCw6kuTDrJlg&utm_medium=api&utm_source=freehire.me&v=DDF43AEA70DE7F4BB5064291C4261BB0A834A1A7",
-      "location": "München, München (Kreis)",
-      "firstSeenAt": "2026-09-26T09:09:02.243Z"
-    },
-    {
-      "id": "a28e5509da33dd4ce5df58a4e3c9376771fe57df",
-      "title": "Junior Fullstack Developer (m/w/d) KI-Fokus, InsurTech",
-      "url": "https://www.adzuna.de/land/ad/5889688539?se=0ED2csCz8RGW4u_fCws9RQ&utm_medium=api&utm_source=freehire.me&v=552149F1F22ED768950AAD1CDB0D5097797F155C",
-      "location": "Frankfurt am Main, Hessen",
-      "firstSeenAt": "2026-09-20T09:06:52.490Z"
     }
   ]
 }

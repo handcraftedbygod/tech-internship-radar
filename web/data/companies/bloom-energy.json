@@ -2,14 +2,14 @@
   "slug": "bloom-energy",
   "name": "Bloom Energy",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-13T11:54:08.620Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "ai",
       "label": "Data / AI",
       "count": 3
+    },
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     0,
     0,
     3,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "c30490e3d1a46d2b70203f950218c4cbb688248f",
+      "title": "Procurement Data Analyst Intern",
+      "url": "https://go.vansh.nyc/20T",
+      "location": "San Jose, CA",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "3521eee9ddba7b4870be18887422307866de96e7",
       "title": "AI Solutions Engineer Intern",

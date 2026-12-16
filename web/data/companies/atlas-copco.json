@@ -2,14 +2,14 @@
   "slug": "atlas-copco",
   "name": "Atlas Copco Group",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-12-11T20:28:28.836Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
@@ -21,6 +21,11 @@
     {
       "id": "biz",
       "label": "Business",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -36,9 +41,16 @@
     0,
     0,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "07d1437f1e5c2d183219aad5eb740ba047642875",
+      "title": "Data Analytics Intern",
+      "url": "https://go.vansh.nyc/20t",
+      "location": "Rock Hill, SC",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "568d5f5f76d2cf8222813c4048f23b23bddd1507",
       "title": "Business Intelligence Intern",

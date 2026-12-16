@@ -2,9 +2,9 @@
   "slug": "google",
   "name": "Google",
   "tier": "elite",
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-19T04:37:06.222Z",
-  "totalPostings": 8,
+  "totalPostings": 9,
   "avgPostingDurationDays": 10.4,
   "topLocations": [
     {
@@ -16,27 +16,27 @@
       "count": 2
     },
     {
+      "hub": "Other",
+      "count": 2
+    },
+    {
       "hub": "Warsaw",
       "count": 1
     },
     {
       "hub": "Munich",
       "count": 1
-    },
-    {
-      "hub": "Other",
-      "count": 1
     }
   ],
   "topDisciplines": [
     {
-      "id": "ai",
-      "label": "Data / AI",
-      "count": 4
-    },
-    {
       "id": "swe",
       "label": "Software",
+      "count": 5
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 4
     }
   ],
@@ -52,9 +52,16 @@
     2,
     2,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "5217834ea7d172b020c31dc01f179c7068831afc",
+      "title": "Research Engineer, Polaris",
+      "url": "https://go.vansh.nyc/20B",
+      "location": "Mountain View, CA",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "a4a830dac8aa6ff3d56bea6f930a2e0dc8cc6d34",
       "title": "Forward Deployed Engineering Intern",

@@ -2,21 +2,21 @@
   "slug": "trengo",
   "name": "Trengo",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-17T04:41:48.092Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 11.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "b431d449e2fc91f91a16e7fae586a9794c664411",
+      "title": "Junior Data Analyst",
+      "url": "",
+      "location": "Netherlands",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "df8e2f12b2c785792b8173921c3ff589d3f72b5f",
       "title": "AI-Driven Frontend Internship",

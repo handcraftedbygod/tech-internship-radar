@@ -2,9 +2,9 @@
   "slug": "woven-by-toyota",
   "name": "Woven by Toyota",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-12-08T15:15:13.557Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "San Francisco",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
@@ -25,7 +25,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -40,9 +40,16 @@
     0,
     0,
     0,
-    4
+    5
   ],
   "recentPostings": [
+    {
+      "id": "39dde2a516ae879a666177b741944384f9b4606c",
+      "title": "Machine Learning Platform Engineer Intern",
+      "url": "https://go.vansh.nyc/21t",
+      "location": "Palo Alto, CA",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "cdb96746772455a90cd6f5d3633148033cce197e",
       "title": "Software Engineer, Data Search (Internship)",

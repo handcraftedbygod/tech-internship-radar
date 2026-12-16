@@ -2,9 +2,9 @@
   "slug": "capgemini",
   "name": "Capgemini",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 42,
+  "totalPostings": 43,
   "avgPostingDurationDays": 18.7,
   "topLocations": [
     {
@@ -24,15 +24,15 @@
       "count": 3
     },
     {
-      "hub": "Lisbon",
-      "count": 2
+      "hub": "New York",
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 26
+      "count": 27
     },
     {
       "id": "ai",
@@ -57,9 +57,16 @@
     10,
     9,
     9,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "33f05a3a82e95f4e2c54e52568361462b2d21db7",
+      "title": "Junior AI-Native Software Engineer",
+      "url": "https://go.vansh.nyc/20H",
+      "location": "New York, NY, Atlanta, GA",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "e069271420d963f478e99257682e980b59e8da7a",
       "title": "Associate Application Consultant",
@@ -122,13 +129,6 @@
       "url": "https://go.vansh.nyc/1lT",
       "location": "Philadelphia, PA",
       "firstSeenAt": "2026-11-07T10:55:40.226Z"
-    },
-    {
-      "id": "f9fb912c7a42e4e5cfc42a3fd97c36a5606a7c5b",
-      "title": "Associate Application Consultant",
-      "url": "https://go.vansh.nyc/1dG",
-      "location": "Mississauga, Canada",
-      "firstSeenAt": "2026-11-04T11:53:30.631Z"
     }
   ]
 }

@@ -2,10 +2,10 @@
   "slug": "salesforce",
   "name": "Salesforce",
   "tier": "notable",
-  "currentOpenings": 5,
+  "currentOpenings": 6,
   "firstTrackedAt": "2026-07-31T06:42:23.386Z",
-  "totalPostings": 48,
-  "avgPostingDurationDays": 16.7,
+  "totalPostings": 50,
+  "avgPostingDurationDays": 18,
   "topLocations": [
     {
       "hub": "San Francisco",
@@ -17,7 +17,7 @@
     },
     {
       "hub": "New York",
-      "count": 9
+      "count": 11
     },
     {
       "hub": "Other",
@@ -42,7 +42,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 5
+      "count": 7
     }
   ],
   "hiringMonths": [
@@ -57,9 +57,23 @@
     6,
     25,
     8,
-    4
+    6
   ],
   "recentPostings": [
+    {
+      "id": "97224cc95883b0e4043d527a4d7fcd38bef4cd35",
+      "title": "AI Builder Intern",
+      "url": "https://go.vansh.nyc/209",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
+    {
+      "id": "9c7f1b35fc0cbd4667dedd33115607a7809c1457",
+      "title": "Summer 2027 Intern - AI Builder",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1",
+      "location": "New York - New York",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "441a07786a7b32bf4908749aa9c1f803d85b8734",
       "title": "DevOps Engineer Intern, Security & Government",
@@ -114,20 +128,6 @@
       "title": "Summer 2027 Intern - Applied AI Strategy & Research",
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Applied-AI-Strategy---Research_JR367516-1",
       "location": "California - San Francisco",
-      "firstSeenAt": "2026-11-11T16:23:27.197Z"
-    },
-    {
-      "id": "3e447a5e37ae7340f5cbd0fb221c80cdc6793181",
-      "title": "Engineering Intern",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Engineering-Intern_JR367683",
-      "location": "United Kingdom - London",
-      "firstSeenAt": "2026-11-11T16:23:27.197Z"
-    },
-    {
-      "id": "727ab04db9b4ea719810b2082bca3148e99e4fc1",
-      "title": "Fin Engineering Intern",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Fin-Engineering-Intern_JR367686",
-      "location": "Ireland - Dublin",
       "firstSeenAt": "2026-11-11T16:23:27.197Z"
     }
   ]

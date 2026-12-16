@@ -2,21 +2,21 @@
   "slug": "general-dynamics-mission-systems",
   "name": "General Dynamics Mission Systems",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 30,
+  "totalPostings": 31,
   "avgPostingDurationDays": 11.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 30
+      "count": 31
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 25
+      "count": 26
     },
     {
       "id": "hw",
@@ -46,9 +46,16 @@
     0,
     9,
     17,
-    4
+    5
   ],
   "recentPostings": [
+    {
+      "id": "f99b8cb59a5edce8a86bc8a5b2e0e8e47aef2130",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/21r",
+      "location": "Dedham, MA",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "d0f32d3caa30df41e6a010d0ab6970b80052a771",
       "title": "Software Test Engineering Intern",
@@ -111,13 +118,6 @@
       "url": "https://go.vansh.nyc/1qr",
       "location": "San Antonio, TX",
       "firstSeenAt": "2026-11-11T16:23:27.197Z"
-    },
-    {
-      "id": "3d087466c07bd684c7ae13e0bc942484bf6dcd02",
-      "title": "Ontology and Semantic Engineering Intern",
-      "url": "https://go.vansh.nyc/1pS",
-      "location": "Chantilly, VA, Pittsfield, MA, Scottsdale, AZ",
-      "firstSeenAt": "2026-11-10T14:17:00.003Z"
     }
   ]
 }

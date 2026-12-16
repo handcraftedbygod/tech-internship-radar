@@ -2,14 +2,14 @@
   "slug": "kla",
   "name": "KLA",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 30,
+  "totalPostings": 31,
   "avgPostingDurationDays": 10.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 29
+      "count": 30
     },
     {
       "hub": "Austin",
@@ -25,7 +25,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 4
+      "count": 5
     },
     {
       "id": "design",
@@ -55,9 +55,16 @@
     0,
     15,
     11,
-    4
+    5
   ],
   "recentPostings": [
+    {
+      "id": "804bd338cafdaf515573905b0cb1584a0b94cae5",
+      "title": "Software Engineer Intern, Tooling Analytics & Automation",
+      "url": "https://go.vansh.nyc/20Q",
+      "location": "Ann Arbor, MI, Phoenix, AZ",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "7300948a24190658446219b73def84c0ac9921bd",
       "title": "Software Engineer Intern",
@@ -120,13 +127,6 @@
       "url": "https://go.vansh.nyc/1mB",
       "location": "Milpitas, CA",
       "firstSeenAt": "2026-11-08T11:04:42.595Z"
-    },
-    {
-      "id": "5619277c5933fe936ae3fcd366584ded5078d82d",
-      "title": "Software Engineer (Master's)",
-      "url": "https://go.vansh.nyc/1dU",
-      "location": "Milpitas, CA",
-      "firstSeenAt": "2026-11-04T11:53:30.631Z"
     }
   ]
 }

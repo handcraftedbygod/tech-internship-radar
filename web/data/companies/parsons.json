@@ -2,25 +2,25 @@
   "slug": "parsons",
   "name": "Parsons",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-10-22T09:11:21.738Z",
-  "totalPostings": 7,
+  "totalPostings": 8,
   "avgPostingDurationDays": 10.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 7
+      "count": 8
     }
   ],
   "topDisciplines": [
     {
-      "id": "ai",
-      "label": "Data / AI",
-      "count": 3
-    },
-    {
       "id": "swe",
       "label": "Software",
+      "count": 4
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 3
     },
     {
@@ -41,9 +41,16 @@
     0,
     1,
     4,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "ca410da571d6d90c4eb614371eb5d4537f362470",
+      "title": "Computer Engineer Intern",
+      "url": "https://go.vansh.nyc/20I",
+      "location": "Huntsville, AL",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "4c06b3852cb83db071d6a63a3bc5ca0f3ce3089f",
       "title": "Computer Engineering Intern",

@@ -2,21 +2,21 @@
   "slug": "lognext",
   "name": "Lognext",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-27T13:32:33.915Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "452ed686204204e88e3437c7c6be82fbed6bfbf5",
+      "title": "Junior Java Developer To Technical Product Owner - Hybrid",
+      "url": "",
+      "location": "A Coruña, Spain",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "16ea115a83fa15f756556fd4eb17a12877108a5e",
       "title": "Junior Java Developer to Technical Product Owner - Hybrid",

@@ -2,14 +2,14 @@
   "slug": "friday-v-st",
   "name": "Friday Väst AB",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 9,
+  "totalPostings": 11,
   "avgPostingDurationDays": 11.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 7
+      "count": 9
     },
     {
       "hub": "Stockholm",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 6
     },
     {
       "id": "ai",
@@ -45,9 +45,23 @@
     0,
     0,
     5,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "527bc283a5db28e35ef713a102c3250fd07a811e",
+      "title": "Junior Product Data Analyst/Engineer",
+      "url": "",
+      "location": "Malmö, Sweden",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
+    {
+      "id": "330290b0fb97ae00bc8d5d080d054e9915bdd48d",
+      "title": "Junior Product Data Analyst/Engineer",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/NjQ0MzA3NiAxMjE?lang=en",
+      "location": "Sweden",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "cc9fed4a4d1afafb56bde767a0c16cfad1fd0534",
       "title": "Junior Cloud Backend Engineer inom IoT",
@@ -103,13 +117,6 @@
       "url": "https://europa.eu/eures/portal/jv-se/jv-details/NjIzNzA5MCAxMjE?lang=en",
       "location": "Sweden",
       "firstSeenAt": "2026-08-15T04:30:16.064Z"
-    },
-    {
-      "id": "4dc688d046987c65b577f0fbd43b7ee5c0402be3",
-      "title": "Junior Fullstack Developer",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/NjIyNDIzNyAxMjE?lang=en",
-      "location": "Sweden",
-      "firstSeenAt": "2026-08-07T05:39:42.829Z"
     }
   ]
 }

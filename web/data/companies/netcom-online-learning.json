@@ -2,9 +2,9 @@
   "slug": "netcom-online-learning",
   "name": "Netcom Online Learning",
   "tier": null,
-  "currentOpenings": 13,
+  "currentOpenings": 14,
   "firstTrackedAt": "2026-08-09T05:05:05.965Z",
-  "totalPostings": 77,
+  "totalPostings": 78,
   "avgPostingDurationDays": 9.6,
   "topLocations": [
     {
@@ -13,14 +13,14 @@
     },
     {
       "hub": "London",
-      "count": 24
+      "count": 25
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 71
+      "count": 72
     },
     {
       "id": "ai",
@@ -40,9 +40,16 @@
     10,
     0,
     43,
-    11
+    12
   ],
   "recentPostings": [
+    {
+      "id": "5766f492f2f121bd8c9c8a6afcaa43c79e690204",
+      "title": "Cyber Security Engineer Trainee",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6003668020?se=-p7xUR748RGtWOOu0vVXhQ&utm_medium=api&utm_source=aa2b179f&v=23CB4C42EC8AA297A1D921163546C3DA44A5B17E",
+      "location": "London, UK",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "6de0547b6bcce927b099dcf678fef448905f9609",
       "title": "Cyber Security Engineer Trainee",
@@ -102,13 +109,6 @@
     {
       "id": "b2b977c8efc10b21dcea34c4e17fd7f89848fc72",
       "title": "AI &amp; No-Code Developer Trainee",
-      "url": "",
-      "location": "London",
-      "firstSeenAt": "2026-12-09T17:42:45.563Z"
-    },
-    {
-      "id": "0cd87645f8aeb8d1d8c8797b8c0d027543ad3418",
-      "title": "AI Developer Trainee",
       "url": "",
       "location": "London",
       "firstSeenAt": "2026-12-09T17:42:45.563Z"

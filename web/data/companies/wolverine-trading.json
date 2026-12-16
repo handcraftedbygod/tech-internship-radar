@@ -2,21 +2,21 @@
   "slug": "wolverine-trading",
   "name": "Wolverine Trading",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-10T14:17:00.003Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 13,
   "topLocations": [
     {
       "hub": "Chicago",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "e11e0fddcf97ac835c95ffd0c8c765974698598c",
+      "title": "C++ Software Engineer",
+      "url": "https://go.vansh.nyc/206",
+      "location": "Chicago, IL",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "49f09f16cc0296d499d6128a9abd33df1cb6d93d",
       "title": "New Grad: C++ Software Engineer",

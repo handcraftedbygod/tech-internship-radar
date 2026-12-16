@@ -4,24 +4,24 @@
   "tier": null,
   "currentOpenings": 3,
   "firstTrackedAt": "2026-10-22T09:11:21.738Z",
-  "totalPostings": 5,
-  "avgPostingDurationDays": 12.1,
+  "totalPostings": 6,
+  "avgPostingDurationDays": 10.5,
   "topLocations": [
     {
       "hub": "Munich",
-      "count": 5
+      "count": 6
     }
   ],
   "topDisciplines": [
     {
-      "id": "swe",
-      "label": "Software",
+      "id": "ai",
+      "label": "Data / AI",
       "count": 3
     },
     {
-      "id": "ai",
-      "label": "Data / AI",
-      "count": 2
+      "id": "swe",
+      "label": "Software",
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,16 @@
     0,
     2,
     0,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "0996d7288569e266a1adb1f290ebdcd58b4c52b2",
+      "title": "Data Science Intern (f/m/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/data-science-intern-munich-350261",
+      "location": "Munich HQ",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "4b15fee036955caaf5aec71d32c1077f3c3a119a",
       "title": "Data Science Intern (f/m/d)",

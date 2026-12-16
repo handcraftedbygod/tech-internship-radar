@@ -2,20 +2,25 @@
   "slug": "baxter-international",
   "name": "Baxter International",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-12-14T20:29:52.402Z",
-  "totalPostings": 1,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 2
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,23 @@
     0,
     0,
     0,
-    1
+    3
   ],
   "recentPostings": [
+    {
+      "id": "5e34a6ace132ed1359acd12e2f293a422ad53470",
+      "title": "Software Systems Engineer Intern",
+      "url": "https://go.vansh.nyc/20S",
+      "location": "Raleigh, NC",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
+    {
+      "id": "cb75118df8fe040aa6d61cd83e85b66d3d9357b5",
+      "title": "Commercial Analytics Intern",
+      "url": "https://go.vansh.nyc/20R",
+      "location": "Deerfield, IL",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "c8b7e072d3381ead29fbc4d90426a2eade4fa1ef",
       "title": "R&D Software Intern",

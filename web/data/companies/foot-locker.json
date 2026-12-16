@@ -1,0 +1,64 @@
+{
+  "slug": "foot-locker",
+  "name": "Foot Locker",
+  "tier": null,
+  "currentOpenings": 3,
+  "firstTrackedAt": "2026-12-16T00:05:43.855Z",
+  "totalPostings": 3,
+  "avgPostingDurationDays": null,
+  "topLocations": [
+    {
+      "hub": "New York",
+      "count": 3
+    }
+  ],
+  "topDisciplines": [
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 2
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 1
+    }
+  ],
+  "hiringMonths": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3
+  ],
+  "recentPostings": [
+    {
+      "id": "0d5e7554363ab994c07ee5bc3810301e8f9733c0",
+      "title": "Technology Intern, iOS Mobile Engineering",
+      "url": "https://go.vansh.nyc/20p",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
+    {
+      "id": "5d1a14cb9339e902cce1014e69f2c473c99b5018",
+      "title": "Technology Intern, Merchandising",
+      "url": "https://go.vansh.nyc/20o",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
+    {
+      "id": "7e5d6db73bac3c7296ad2b00922ea85c93724c51",
+      "title": "GenAI & Automation Intern",
+      "url": "https://go.vansh.nyc/20n",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    }
+  ]
+}

@@ -4,8 +4,8 @@
   "tier": null,
   "currentOpenings": 6,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 52,
-  "avgPostingDurationDays": 9.7,
+  "totalPostings": 53,
+  "avgPostingDurationDays": 9.8,
   "topLocations": [
     {
       "hub": "Other",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 46
+      "count": 47
     },
     {
       "id": "ai",
@@ -57,9 +57,16 @@
     5,
     7,
     27,
-    8
+    9
   ],
   "recentPostings": [
+    {
+      "id": "7a5a096c5189012df6613def5802b08717231eac",
+      "title": "Verification Intern",
+      "url": "https://go.vansh.nyc/21e",
+      "location": "Austin, TX",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "63e9a6eb0f948b8297621bac50fcb7b4637e9350",
       "title": "Junior 5G/6G Cloud RAN Software Engineer",
@@ -121,13 +128,6 @@
       "title": "Junior Cloud RAN Layer 1 SW Developer",
       "url": "",
       "location": "Stockholm, Stockholms län, Sverige",
-      "firstSeenAt": "2026-11-28T12:46:08.980Z"
-    },
-    {
-      "id": "ececcfa7705d7c61aec49f3d855297fe16c3bea0",
-      "title": "Junior Cloud RAN Layer 1 SW Developer",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/NjQxNTAzMyAxMjE?lang=en",
-      "location": "Sweden",
       "firstSeenAt": "2026-11-28T12:46:08.980Z"
     }
   ]
