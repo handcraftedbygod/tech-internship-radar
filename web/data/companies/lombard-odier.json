@@ -2,26 +2,26 @@
   "slug": "lombard-odier",
   "name": "Lombard Odier",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-11-17T12:49:11.259Z",
-  "totalPostings": 23,
-  "avgPostingDurationDays": 8.2,
+  "totalPostings": 28,
+  "avgPostingDurationDays": 7.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 23
+      "count": 28
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 18
+      "count": 22
     },
     {
       "id": "swe",
       "label": "Software",
-      "count": 5
+      "count": 6
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,44 @@
     0,
     0,
     21,
-    2
+    7
   ],
   "recentPostings": [
+    {
+      "id": "6b747f835d4f718cddefab0d54a36dc8ceeebf13",
+      "title": "Platform Engineer Intern – Secure Cloud-Native Platforms",
+      "url": "",
+      "location": "Geneva",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
+    {
+      "id": "4dca5b00bed875b31789d85ea413207e57febf9b",
+      "title": "AI Engineer Internship – AI-Powered Software Migration Factory",
+      "url": "",
+      "location": "Geneva",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
+    {
+      "id": "5e46f51a92c38773c961f1d979ee43a42f664f58",
+      "title": "AI Software Engineer Intern – Private Banking - Geneva",
+      "url": "",
+      "location": "Geneva",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
+    {
+      "id": "86a4f4aa0ece4382bdbed042b89abbff1394e962",
+      "title": "Internship – AI Software Engineer – AI-Powered Non-Regression Tests",
+      "url": "",
+      "location": "Geneva",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
+    {
+      "id": "2d69738401ab342a3a53692225d0c93993a7adac",
+      "title": "Machine Learning Engineer Internship – Action Dashboard Ranking Engine",
+      "url": "",
+      "location": "Geneva",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "6250236af16ee08ee9be084cb18da1baed4dc0b5",
       "title": "Internship - Data Engineer - Optimization of Data Delivery",
@@ -73,41 +108,6 @@
       "url": "",
       "location": "Switzerland",
       "firstSeenAt": "2026-11-25T13:55:54.997Z"
-    },
-    {
-      "id": "92fce26bcd771dd19aa9b14dd69d1e95e8193f39",
-      "title": "AI Software Engineer Intern – Private Banking",
-      "url": "https://swissdevjobs.ch/jobs/Lombard-Odier-AI-Software-Engineer-Intern--Private-Banking?utm_source=freehire.me",
-      "location": "Geneva",
-      "firstSeenAt": "2026-11-23T14:03:22.430Z"
-    },
-    {
-      "id": "45d150eec1e1d7cdedf879612e102c852ab70ae5",
-      "title": "Software Engineer Intern - Cash Management Tool Redevelopment",
-      "url": "https://swissdevjobs.ch/jobs/Lombard-Odier-Software-Engineer-Intern---Cash-Management-Tool-Redevelopment?utm_source=freehire.me",
-      "location": "Geneva",
-      "firstSeenAt": "2026-11-23T14:03:22.430Z"
-    },
-    {
-      "id": "d08a230bdc0f4d9eb45c1021a0f4294cd2f9fb18",
-      "title": "AI Engineer Intern – Software Migration Factory",
-      "url": "https://swissdevjobs.ch/jobs/Lombard-Odier-AI-Engineer-Intern--Software-Migration-Factory?utm_source=freehire.me",
-      "location": "Geneva",
-      "firstSeenAt": "2026-11-21T12:08:56.322Z"
-    },
-    {
-      "id": "ef71157ad0b5ad196212c2a7cabad2661ae07d60",
-      "title": "Software Engineer Intern – Cash Management Tool Redevelopment",
-      "url": "https://swissdevjobs.ch/jobs/Lombard-Odier-Software-Engineer-Intern--Cash-Management-Tool-Redevelopment?utm_source=freehire.me",
-      "location": "Geneva",
-      "firstSeenAt": "2026-11-21T12:08:56.322Z"
-    },
-    {
-      "id": "2f25bfa0b12fb95de6ae67a36f081d517c3c756a",
-      "title": "AI Software Engineer Intern - Non-Regression Tests",
-      "url": "https://swissdevjobs.ch/jobs/Lombard-Odier-AI-Software-Engineer-Intern---Non-Regression-Tests?utm_source=freehire.me",
-      "location": "Geneva",
-      "firstSeenAt": "2026-11-21T12:08:56.322Z"
     }
   ]
 }

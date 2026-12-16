@@ -2,14 +2,14 @@
   "slug": "mcs",
   "name": "MCS Group",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-15T04:30:16.064Z",
-  "totalPostings": 9,
+  "totalPostings": 10,
   "avgPostingDurationDays": 11.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 9
+      "count": 10
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "swe",
       "label": "Software",
       "count": 9
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     0,
     2,
     6,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "7daa56e75bc8388ac9c79b67bdc1e42c2aed0485",
+      "title": "Consultant Junior Data Scientist",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6004076799?se=QjBhWYL48RGEWtqeeHklMg&utm_medium=api&utm_source=aa2b179f&v=19A4DDBC6EEBEE42CC95333971A50DE0BBB9C5FA",
+      "location": "Belfast, Northern Ireland",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "e4fef369718da034dc79279d4627ad4f5075ae01",
       "title": "Junior .Net Developer",

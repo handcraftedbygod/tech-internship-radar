@@ -2,14 +2,14 @@
   "slug": "digitec-galaxus",
   "name": "Digitec Galaxus AG",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-07T10:53:29.125Z",
-  "totalPostings": 8,
+  "totalPostings": 9,
   "avgPostingDurationDays": 11.5,
   "topLocations": [
     {
       "hub": "Zurich",
-      "count": 5
+      "count": 6
     },
     {
       "hub": "Other",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 8
+      "count": 9
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,16 @@
     0,
     7,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "aa793f8aec3dea4607b7d3965950a81e1b750583",
+      "title": "Junior Software Engineer (w/m/d)",
+      "url": "",
+      "location": "Zürich",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "d625769d0324a1cbaed06a7ee095bac7233be43f",
       "title": "(Junior) Software Engineer - Logistik (w/m/d)",

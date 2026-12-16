@@ -1,18 +1,18 @@
 {
   "slug": "friday",
-  "name": "Friday",
+  "name": "Friday AB",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 10.5,
   "topLocations": [
     {
-      "hub": "Stockholm",
-      "count": 1
+      "hub": "Other",
+      "count": 2
     },
     {
-      "hub": "Other",
+      "hub": "Stockholm",
       "count": 1
     }
   ],
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "294e2181453902ceb2e883ad5fa6aaecf078127d",
+      "title": "Junior Product Data Analyst/Engineer",
+      "url": "",
+      "location": "Malmö, Skåne län, Sverige",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "3a284fa7d4f128e49f41c412dd5a1d0106cae970",
       "title": "Junior Cloud Backend Engineer inom IoT",

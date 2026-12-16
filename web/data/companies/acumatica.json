@@ -2,21 +2,21 @@
   "slug": "acumatica",
   "name": "Acumatica",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-06T11:51:47.337Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 13,
   "topLocations": [
     {
       "hub": "Montreal",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "44e117f7d6b496f1057eb2b75815de2873088c04",
+      "title": "Developer Intern",
+      "url": "https://go.vansh.nyc/21m",
+      "location": "Montreal, Canada",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "875ef9f1a9b28e633cbd1b11ee20ea4e030e8a44",
       "title": "Developer Intern",

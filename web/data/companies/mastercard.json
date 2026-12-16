@@ -2,9 +2,9 @@
   "slug": "mastercard",
   "name": "Mastercard",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-15T09:14:39.865Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 10.5,
   "topLocations": [
     {
@@ -14,13 +14,17 @@
     {
       "hub": "Dublin",
       "count": 2
+    },
+    {
+      "hub": "Vancouver",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 5
     },
     {
       "id": "ai",
@@ -40,9 +44,16 @@
     3,
     2,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "031c3e17eacef56bd1f8ef64ca8a228132aa329b",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/20d",
+      "location": "Vancouver, Canada",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "760197ae0f4fc1f9b8f5ec70ee7eaae208ea2d05",
       "title": "Software Engineer I",

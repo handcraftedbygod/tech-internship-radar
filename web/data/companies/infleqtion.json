@@ -2,20 +2,34 @@
   "slug": "infleqtion",
   "name": "Infleqtion",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-10-29T10:44:48.298Z",
-  "totalPostings": 1,
+  "totalPostings": 4,
   "avgPostingDurationDays": 13.2,
   "topLocations": [
     {
       "hub": "Chicago",
-      "count": 1
+      "count": 2
+    },
+    {
+      "hub": "Other",
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
+      "id": "swe",
+      "label": "Software",
+      "count": 2
+    },
+    {
       "id": "quant",
       "label": "Quant",
+      "count": 1
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
       "count": 1
     }
   ],
@@ -31,9 +45,30 @@
     0,
     1,
     0,
-    0
+    3
   ],
   "recentPostings": [
+    {
+      "id": "f5100b46c32538003959c5dd6161f1abd694085a",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/218",
+      "location": "Madison, WI",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
+    {
+      "id": "e77f5f9c2fb2f5608cd5101432025710906cf879",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/217",
+      "location": "Boulder, CO",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
+    {
+      "id": "bfbdcd4e0ff3a18e5293782ad663539204d3eeab",
+      "title": "Embedded Systems Intern, Time-Sensitive Networks",
+      "url": "https://go.vansh.nyc/214",
+      "location": "Madison, WI, Chicago, IL, Louisville, CO",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "b3bfc125a155245913d2a2fe4e2ba54c31937c66",
       "title": "Quantum Software Intern",

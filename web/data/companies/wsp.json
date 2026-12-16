@@ -2,9 +2,9 @@
   "slug": "wsp",
   "name": "WSP",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-04T05:03:26.558Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 7.6,
   "topLocations": [
     {
@@ -14,17 +14,21 @@
     {
       "hub": "San Francisco",
       "count": 1
+    },
+    {
+      "hub": "Other",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
-      "id": "swe",
-      "label": "Software",
-      "count": 1
-    },
-    {
       "id": "ai",
       "label": "Data / AI",
+      "count": 2
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -40,9 +44,16 @@
     0,
     0,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "b09f7cf1f5e6dc499db3e1bc098170f1797f5ea7",
+      "title": "Data Science Intern",
+      "url": "https://go.vansh.nyc/213",
+      "location": "Exton, PA",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "6722a46ab108954d47b6b8f1ebd0a58e0a909f38",
       "title": "Data Science",

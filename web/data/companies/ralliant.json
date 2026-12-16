@@ -2,14 +2,14 @@
   "slug": "ralliant",
   "name": "Ralliant",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-20T12:32:34.034Z",
-  "totalPostings": 6,
+  "totalPostings": 8,
   "avgPostingDurationDays": 13.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 6
+      "count": 8
     }
   ],
   "topDisciplines": [
@@ -21,11 +21,16 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     },
     {
       "id": "design",
       "label": "Design",
+      "count": 1
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
       "count": 1
     }
   ],
@@ -41,9 +46,23 @@
     0,
     0,
     4,
-    2
+    4
   ],
   "recentPostings": [
+    {
+      "id": "2af8629fed87d2bf1696375237cd5253b2041b0d",
+      "title": "AI Product Quality & Innovation Intern",
+      "url": "https://go.vansh.nyc/21E",
+      "location": "Beaverton, OR",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
+    {
+      "id": "160ebd10ff4e5fd30aa909f25f195de4e8bfaad0",
+      "title": "Firmware Engineering Co-op",
+      "url": "https://go.vansh.nyc/200",
+      "location": "Solon, OH",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "5cb8ff2abcd7b72bb410331a42655b066c6e3d2b",
       "title": "Software Architecture Intern",

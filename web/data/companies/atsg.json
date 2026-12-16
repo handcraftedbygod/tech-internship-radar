@@ -2,14 +2,14 @@
   "slug": "atsg",
   "name": "ATSG",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-12-06T12:58:45.089Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "swe",
       "label": "Software",
       "count": 3
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     0,
     0,
     0,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "1ea1b49b8b68b514447807dac1d0df5012016e71",
+      "title": "Enterprise Data Analytics Intern, ATG",
+      "url": "https://go.vansh.nyc/21s",
+      "location": "Wilmington, OH",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "248ab6cdffa41b889c823db2710860372337bb8d",
       "title": "Digital Banking Intern",

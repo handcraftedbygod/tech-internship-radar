@@ -2,21 +2,21 @@
   "slug": "equativ",
   "name": "Equativ",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-14T09:19:46.299Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 12,
   "topLocations": [
     {
       "hub": "Paris",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     2,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "b357e62f4cdbe6715f846c232078441c634c717a",
+      "title": "Data Analyst Intern (6 months - Internship only)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/equativ/data-analyst-intern-6-months-internship-only-paris-282949",
+      "location": "Paris",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "487ffb5301303cffef88e99a79a95a0c750d7336",
       "title": "Backend Engineer Intern (6 months starting February 2027)",

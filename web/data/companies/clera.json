@@ -2,14 +2,14 @@
   "slug": "clera",
   "name": "Clera",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-19T13:17:09.570Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 11.7,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 1
+      "count": 2
     },
     {
       "hub": "New York",
@@ -22,13 +22,13 @@
   ],
   "topDisciplines": [
     {
-      "id": "ai",
-      "label": "Data / AI",
-      "count": 1
-    },
-    {
       "id": "swe",
       "label": "Software",
+      "count": 2
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     },
     {
@@ -49,9 +49,16 @@
     0,
     1,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "40fb4733dff1d0eac0a28c3039bf58fefb67dac4",
+      "title": "Automation Engineer, Dealership Integrations",
+      "url": "https://go.vansh.nyc/21h",
+      "location": "San Francisco, CA",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "ad26a17852981622058fde217b378362a5412722",
       "title": "Product Engineer Intern, Mobile",

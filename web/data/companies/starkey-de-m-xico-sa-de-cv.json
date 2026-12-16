@@ -2,21 +2,21 @@
   "slug": "starkey-de-m-xico-sa-de-cv",
   "name": "STARKEY DE MÉXICO S.A. DE C.V.",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-06T11:51:47.337Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 12,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "dc0040bcd82b6c20bb7d665d578659d1d0a979b9",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/20u",
+      "location": "Eden Prairie, MN",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "5bf9a7f92247ddb8cf8b59127a1e85e8e167b120",
       "title": "Systems Engineering Intern",

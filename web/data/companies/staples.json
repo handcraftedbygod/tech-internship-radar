@@ -2,21 +2,21 @@
   "slug": "staples",
   "name": "Staples",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-04T11:53:30.631Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 13,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "a48518fa9091407563cc2b5e4e3b38e2b02729ad",
+      "title": "MarTech Software Engineer Intern",
+      "url": "https://go.vansh.nyc/20s",
+      "location": "Framingham, MA",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "5857dc09826b343a2252293da9fc038d956daf4d",
       "title": "Software Engineer Intern, Enterprise Product & Pricing Platforms",

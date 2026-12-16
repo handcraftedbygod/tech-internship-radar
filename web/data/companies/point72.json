@@ -2,26 +2,30 @@
   "slug": "point72",
   "name": "Point72",
   "tier": "trading",
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-22T04:33:07.684Z",
-  "totalPostings": 8,
+  "totalPostings": 10,
   "avgPostingDurationDays": 9.9,
   "topLocations": [
     {
       "hub": "New York",
       "count": 8
+    },
+    {
+      "hub": "London",
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
+      "id": "swe",
+      "label": "Software",
+      "count": 5
+    },
+    {
       "id": "quant",
       "label": "Quant",
       "count": 4
-    },
-    {
-      "id": "swe",
-      "label": "Software",
-      "count": 3
     },
     {
       "id": "ai",
@@ -41,9 +45,23 @@
     1,
     6,
     0,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "e4303503dab1d65c4a11389a7488b12efa92a749",
+      "title": "Macro Data Analyst Internship",
+      "url": "",
+      "location": "London",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
+    {
+      "id": "a81ba88717f5b495e907a0f0122cf6c2cd48efe5",
+      "title": "Macro Data Analyst Internship",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/point72/macro-data-analyst-internship-london-191002",
+      "location": "London",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "82f8fd2860665a5f99835c50b53028ffe548df87",
       "title": "Quantitative Developer Intern",

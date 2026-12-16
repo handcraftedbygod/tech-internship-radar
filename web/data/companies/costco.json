@@ -2,21 +2,21 @@
   "slug": "costco",
   "name": "Costco",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-03T11:39:05.497Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 14,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 5
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     4,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "7d5d57db4450d2449b0f7ae206f750b6b2bf0340",
+      "title": "Digital Services Intern, Payment Services",
+      "url": "https://go.vansh.nyc/20l",
+      "location": "Issaquah, WA",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "650db2312b9b0f486c7b2beef6b80b94217d5a56",
       "title": "Innovation Intern",

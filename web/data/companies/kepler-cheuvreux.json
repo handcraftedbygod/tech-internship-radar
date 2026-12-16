@@ -2,20 +2,25 @@
   "slug": "kepler-cheuvreux",
   "name": "Kepler Cheuvreux",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-17T12:49:11.259Z",
-  "totalPostings": 1,
+  "totalPostings": 3,
   "avgPostingDurationDays": 7.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 2
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,23 @@
     0,
     0,
     1,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "3b48550143effcfe489e59df67cd85186b70e67b",
+      "title": "INTERNSHIP - FULL-STACK DEVELOPER - FRONT OFFICE - NYON",
+      "url": "",
+      "location": "Nyon, Switzerland",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
+    {
+      "id": "3609c35b1148fd6af5884c594cf6e6c2f5a41ceb",
+      "title": "Full-Stack Developer Intern — AI & Financial Markets",
+      "url": "",
+      "location": "Nyon, Switzerland",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "55937120e015a2915acc5e2c20a568d7edb97e01",
       "title": "INTERNSHIP - FULL-STACK DEVELOPER - FRONT OFFICE - NYON",

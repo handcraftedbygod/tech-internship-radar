@@ -4,15 +4,15 @@
   "tier": null,
   "currentOpenings": 1,
   "firstTrackedAt": "2026-08-12T05:32:37.326Z",
-  "totalPostings": 3,
-  "avgPostingDurationDays": 9.5,
+  "totalPostings": 4,
+  "avgPostingDurationDays": 8.8,
   "topLocations": [
     {
-      "hub": "Katowice",
-      "count": 1
+      "hub": "Madrid",
+      "count": 2
     },
     {
-      "hub": "Madrid",
+      "hub": "Katowice",
       "count": 1
     },
     {
@@ -29,7 +29,7 @@
     {
       "id": "biz",
       "label": "Business",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -44,9 +44,16 @@
     0,
     0,
     1,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "495a961c1a47bc9b5d07ec57e0dbad3db6f04cfb",
+      "title": "Junior Java Developer: Training, Growth & Global Projects",
+      "url": "",
+      "location": "Madrid, Spain",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "3b6bbba580cfc7caaf5ba06e5b46646712072dbb",
       "title": "Junior Full-Stack Developer | Hybrid Automotive Projects",

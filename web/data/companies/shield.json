@@ -2,9 +2,9 @@
   "slug": "shield",
   "name": "Shield",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-03T11:39:05.497Z",
-  "totalPostings": 11,
+  "totalPostings": 12,
   "avgPostingDurationDays": 13.8,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Seattle",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
@@ -25,7 +25,7 @@
     {
       "id": "hw",
       "label": "Hardware",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -40,9 +40,16 @@
     0,
     0,
     11,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "721a82110d06ea9389a5bec7f7adbc6ebadf8f67",
+      "title": "Software Engineer Co-op, Hardware Test",
+      "url": "https://go.vansh.nyc/21D",
+      "location": "Seattle, WA",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "e056ecc97084567515d12490879e77b0a5765a75",
       "title": "New Grad 2027: Engineer I, Software Test and Automation",
@@ -104,13 +111,6 @@
       "title": "New Grad: Software Engineer I",
       "url": "https://go.vansh.nyc/1bP",
       "location": "Seattle, WA",
-      "firstSeenAt": "2026-11-03T11:39:05.497Z"
-    },
-    {
-      "id": "b10eaa4130c540c04f8acb92cb5acbe4fc37e14d",
-      "title": "Software Engineer Intern",
-      "url": "https://go.vansh.nyc/1bN",
-      "location": "San Diego, CA",
       "firstSeenAt": "2026-11-03T11:39:05.497Z"
     }
   ]

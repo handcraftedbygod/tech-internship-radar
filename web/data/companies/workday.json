@@ -2,21 +2,21 @@
   "slug": "workday",
   "name": "Workday",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-29T10:44:48.298Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "c0825e495f3d92716692372046db0d215b66931b",
+      "title": "Data Scientist Intern",
+      "url": "https://go.vansh.nyc/20K",
+      "location": "Pleasanton, CA",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "a2409b1216cc88925779f4d584735a90b2147693",
       "title": "Analytics Engineer Intern",

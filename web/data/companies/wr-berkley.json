@@ -4,19 +4,19 @@
   "tier": null,
   "currentOpenings": 1,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 3,
-  "avgPostingDurationDays": 12.1,
+  "totalPostings": 4,
+  "avgPostingDurationDays": 12.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     },
     {
       "id": "ai",
@@ -36,9 +36,16 @@
     0,
     1,
     1,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "cdc4df44b9bc398bfde607fd823b917fc0b6f630",
+      "title": "Software Developer Intern, Java",
+      "url": "https://go.vansh.nyc/21I",
+      "location": "Urbandale, IA",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "78363d12dede611e2f462f679f84491e4544fb4e",
       "title": "Data Science Intern",

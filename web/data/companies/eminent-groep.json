@@ -2,21 +2,21 @@
   "slug": "eminent-groep",
   "name": "Eminent Groep",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-09T17:42:45.563Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "5b65de2bb9e63ffad26271a0fbd53172cd09937d",
+      "title": "Junior Software Engineer",
+      "url": "",
+      "location": "2411 Bodegraven",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "469335c98c64fcab5a1b381115187e9e360de9b4",
       "title": "Junior Software Engineer Industriële Automatisering",

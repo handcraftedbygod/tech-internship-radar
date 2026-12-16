@@ -2,14 +2,14 @@
   "slug": "roche",
   "name": "Roche",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 13,
-  "avgPostingDurationDays": 10.7,
+  "totalPostings": 15,
+  "avgPostingDurationDays": 10.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 10
+      "count": 12
     },
     {
       "hub": "Barcelona",
@@ -24,12 +24,12 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 7
+      "count": 8
     },
     {
       "id": "swe",
       "label": "Software",
-      "count": 6
+      "count": 7
     }
   ],
   "hiringMonths": [
@@ -44,9 +44,23 @@
     0,
     5,
     2,
-    2
+    4
   ],
   "recentPostings": [
+    {
+      "id": "9a6a505a5ee7586d85289a2f4c5f4ef05195432a",
+      "title": "Software Engineering Intern | 12 Months",
+      "url": "",
+      "location": "Basel, Basel-City",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
+    {
+      "id": "9918fdbb8da6ace2c6cd7c5891b8746ba3e92c0c",
+      "title": "Internship - Software and Data Engineer (for 12 months in Rotkreuz)",
+      "url": "",
+      "location": "Rotkreuz, Switzerland",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "bea7ca845fbb9621f0998b6055b173df3f987c6b",
       "title": "Workforce Optimization / Strategies (Data Science) Intern",
@@ -102,20 +116,6 @@
       "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Workforce-Optimization---Strategies--Data-Science--Intern_202609-124186?utm_source=freehire.me",
       "location": "Basel",
       "firstSeenAt": "2026-10-06T11:19:20.947Z"
-    },
-    {
-      "id": "2158da922cfbb04221ed6f1d5f588bf8d2e1ced9",
-      "title": "Data Science Intern / Master Thesis Student (Basel, 6 Monate)",
-      "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Data-Science-Intern---Master-Thesis-Student--Basel--6-Monate-_202609-124516?utm_source=freehire.me",
-      "location": "Basel",
-      "firstSeenAt": "2026-10-03T09:43:01.413Z"
-    },
-    {
-      "id": "d628d89c217d2a868f406a50c1c1e7105911e8ba",
-      "title": "Vulnerability and Exposure Management Cybersecurity Internship  - RDT Security Monitoring & Incident Response",
-      "url": "https://roche.wd3.myworkdayjobs.com/rog_conf/job/Kaiseraugst/Vulnerability-and-Exposure-Management-Cybersecurity-Internship----RDT-Security-Monitoring---Incident-Response_202608-121776?utm_source=freehire.me",
-      "location": "Kaiseraugst",
-      "firstSeenAt": "2026-08-27T15:01:46.813Z"
     }
   ]
 }
