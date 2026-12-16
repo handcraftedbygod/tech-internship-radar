@@ -2,21 +2,21 @@
   "slug": "szko-a-w-chmurze",
   "name": "Szkoła w Chmurze",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-12-14T20:29:52.402Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Warsaw",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "d47b9ec5135533a25d794a8315abd65b23440477",
+      "title": "Junior Frontend Developer @ Szkoła w Chmurze",
+      "url": "",
+      "location": "Warszawa, Poland",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "3ef1a3cc9642d0342d4c9b336b3143f9d4918cfb",
       "title": "Junior Frontend Developer",

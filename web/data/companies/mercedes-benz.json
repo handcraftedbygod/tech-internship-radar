@@ -2,14 +2,14 @@
   "slug": "mercedes-benz",
   "name": "Mercedes-Benz Group AG",
   "tier": null,
-  "currentOpenings": 11,
+  "currentOpenings": 13,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 78,
+  "totalPostings": 80,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 62
+      "count": 64
     },
     {
       "hub": "Stuttgart",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 42
+      "count": 44
     },
     {
       "id": "ai",
@@ -57,9 +57,23 @@
     10,
     14,
     22,
-    13
+    15
   ],
   "recentPostings": [
+    {
+      "id": "03f7cd04585ac30b31bce2a5a2253bbcb9a794ec",
+      "title": "Praktikant*in Software Base Layer & Digital Content",
+      "url": "https://www.adzuna.de/land/ad/6005366483?se=ujlHtBn58RG5bK-i6wAoLA&utm_medium=api&utm_source=aa2b179f&v=DDCA59A453814559EEAB8E796707C57F11F9812A",
+      "location": "Sindelfingen, Böblingen (Kreis)",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
+    {
+      "id": "da9383d97a6400c833ae47e290391a5481c4624f",
+      "title": "Praktikant*in Software Engineering und Development",
+      "url": "",
+      "location": "Sindelfingen, Germany",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "c5e4cc04ff716995d33f6381098efcda4b1ba9d4",
       "title": "Praktikant*in Data Analytics & Engineering Fahrzeugdaten",
@@ -115,20 +129,6 @@
       "url": "https://www.adzuna.de/land/ad/5997212990?se=nguIiJT08RGcb_VXqF0NdQ&utm_medium=api&utm_source=aa2b179f&v=026BAB675015EEFBF6061D9E63EEBFAA84B3912A",
       "location": "Deutschland",
       "firstSeenAt": "2026-12-10T19:18:14.641Z"
-    },
-    {
-      "id": "c32199fb50965987cad46ae0f41d438a939c1bbb",
-      "title": "Werkstudent*in Software Entstehung & Toolkette in der Antriebsentwicklung",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1662817-1-S",
-      "location": "Sindelfingen",
-      "firstSeenAt": "2026-12-10T19:18:14.641Z"
-    },
-    {
-      "id": "adde948d5bb3a7af04ea7a283c9e62e6c91b3f32",
-      "title": "Praktikant*in Software-Projektmanagement, Datenanalyse & Automatisierung im elektrifizierten...",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1661768-1-S",
-      "location": "Sindelfingen",
-      "firstSeenAt": "2026-12-09T17:42:45.563Z"
     }
   ]
 }

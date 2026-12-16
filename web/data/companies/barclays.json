@@ -2,9 +2,9 @@
   "slug": "barclays",
   "name": "Barclays",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-10-31T10:12:38.255Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 11.1,
   "topLocations": [
     {
@@ -14,13 +14,17 @@
     {
       "hub": "Other",
       "count": 2
+    },
+    {
+      "hub": "London",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     },
     {
       "id": "swe",
@@ -45,9 +49,16 @@
     0,
     1,
     1,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "c11d2667dc0555dcd2320d27b790ff0bb1fd9669",
+      "title": "2027 Customer and Digital - Data Science Summer Internship Programme London",
+      "url": "",
+      "location": "London, United Kingdom",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "9cc61a22ca7b0fd6e9c19501ce81eae1404f6cfb",
       "title": "2027 Customer and Digital - Data Science Summer Internship Programme Glasgow",

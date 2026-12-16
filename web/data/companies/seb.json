@@ -2,26 +2,26 @@
   "slug": "seb",
   "name": "SEB",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-18T12:41:19.497Z",
-  "totalPostings": 17,
+  "totalPostings": 19,
   "avgPostingDurationDays": 7.1,
   "topLocations": [
     {
       "hub": "Stockholm",
-      "count": 17
+      "count": 19
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 9
+      "count": 10
     },
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 8
+      "count": 9
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,23 @@
     0,
     0,
     17,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "74ef71efe054176291aa96707bbb26e354def154",
+      "title": "Cloud Data Engineer Trainee | Build GCP & AI Solutions",
+      "url": "",
+      "location": "Stockholm, Sweden",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
+    {
+      "id": "119ecfb72d04dae7bbad7a4f851bd41773e51078",
+      "title": "Backend Software Engineer Trainee — Build Banking APIs",
+      "url": "",
+      "location": "Stockholm, Sweden",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "f9bdfe1f8de978ecddf1a39f29a187d250e20ed8",
       "title": "SRE: Data & AI Platform Engineer Trainee",
@@ -92,20 +106,6 @@
       "id": "006c3744dd0106e9bad66431556a5750fe77e25a",
       "title": "SEB Tech Trainee Programme 2027-28: Developer - Investment | SEB, Stockholm",
       "url": "https://www.linkedin.com/jobs/view/4491504236/?utm_source=freehire.me",
-      "location": "Stockholm, Stockholm County, Sweden",
-      "firstSeenAt": "2026-11-18T12:41:19.497Z"
-    },
-    {
-      "id": "7c121da0767d25c5030f99c1b058df13b2907962",
-      "title": "SEB Tech Trainee Programme 2027-28: Full stack developer | SEB, Stockholm",
-      "url": "https://www.linkedin.com/jobs/view/4491296624/?utm_source=freehire.me",
-      "location": "Stockholm, Stockholm County, Sweden",
-      "firstSeenAt": "2026-11-18T12:41:19.497Z"
-    },
-    {
-      "id": "12140c22bb2bf7d89a75fc2c7fbd6ecfcd4359de",
-      "title": "SEB Tech Trainee Programme 2027-28: Solution Developer - IT Asset Management | SEB, Stockholm",
-      "url": "https://www.linkedin.com/jobs/view/4491506181/?utm_source=freehire.me",
       "location": "Stockholm, Stockholm County, Sweden",
       "firstSeenAt": "2026-11-18T12:41:19.497Z"
     }

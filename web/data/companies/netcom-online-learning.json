@@ -2,9 +2,9 @@
   "slug": "netcom-online-learning",
   "name": "Netcom Online Learning",
   "tier": null,
-  "currentOpenings": 14,
+  "currentOpenings": 20,
   "firstTrackedAt": "2026-08-09T05:05:05.965Z",
-  "totalPostings": 78,
+  "totalPostings": 84,
   "avgPostingDurationDays": 9.6,
   "topLocations": [
     {
@@ -13,19 +13,19 @@
     },
     {
       "hub": "London",
-      "count": 25
+      "count": 31
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 72
+      "count": 75
     },
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 6
+      "count": 9
     }
   ],
   "hiringMonths": [
@@ -40,9 +40,51 @@
     10,
     0,
     43,
-    12
+    18
   ],
   "recentPostings": [
+    {
+      "id": "613111e30022eb91e82e44a18b50ea112483f04a",
+      "title": "AI Developer Trainee",
+      "url": "https://www.reed.co.uk/jobs/ai-developer-trainee/57690493",
+      "location": "London",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
+    {
+      "id": "41bcc2d0e09df61cc6c2199747500b06a024c079",
+      "title": "AI & No-Code Developer Trainee",
+      "url": "https://www.reed.co.uk/jobs/ai-no-code-developer-trainee/57690494",
+      "location": "London",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
+    {
+      "id": "ae48792edaa79fa1572a3a593d22b20b1ae157e6",
+      "title": "Cyber Security Engineer Trainee",
+      "url": "https://www.reed.co.uk/jobs/cyber-security-engineer-trainee/57690495",
+      "location": "London",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
+    {
+      "id": "1c5268f245b42761000f6136212542932c7a464b",
+      "title": "Cyber Security Engineer - Trainee",
+      "url": "https://www.reed.co.uk/jobs/cyber-security-engineer-trainee/57690486",
+      "location": "London",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
+    {
+      "id": "08f07b2cb66aefd1563e953ed0702219544cf961",
+      "title": "Cyber Security Engineer: Trainee",
+      "url": "https://www.reed.co.uk/jobs/cyber-security-engineer-trainee/57690497",
+      "location": "London",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
+    {
+      "id": "7dac774e9a8559f767d013c3babd56f4e18891a5",
+      "title": "AI Developer Trainee",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5999891265?se=mFx6vPT18RGWpbOVDGNJAQ&utm_medium=api&utm_source=aa2b179f&v=7AACEB9EAA883D5C3DF2187A9F90ECCE7A45BF15",
+      "location": "London, UK",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "5766f492f2f121bd8c9c8a6afcaa43c79e690204",
       "title": "Cyber Security Engineer Trainee",
@@ -70,48 +112,6 @@
       "url": "https://www.reed.co.uk/jobs/ai-developer-trainee/57681695",
       "location": "London",
       "firstSeenAt": "2026-12-14T20:29:52.402Z"
-    },
-    {
-      "id": "09e91178309bdc96e073436104784e4e7fe108e3",
-      "title": "Cyber Security Engineer: Trainee",
-      "url": "https://www.reed.co.uk/jobs/cyber-security-engineer-trainee/57681657",
-      "location": "London",
-      "firstSeenAt": "2026-12-14T20:29:52.402Z"
-    },
-    {
-      "id": "75892d861cb0ac268b00f33e5d093473fdfae869",
-      "title": "AI & No-Code Developer Trainee",
-      "url": "https://www.reed.co.uk/jobs/ai-no-code-developer-trainee/57681688",
-      "location": "London",
-      "firstSeenAt": "2026-12-14T20:29:52.402Z"
-    },
-    {
-      "id": "4d30c448ebe44e4882eb498e26593f9329beed68",
-      "title": "Cyber Security Engineer Trainee",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6003668020?se=GHKrmOv38RGdJKeYfWrzOQ&utm_medium=api&utm_source=aa2b179f&v=23CB4C42EC8AA297A1D921163546C3DA44A5B17E",
-      "location": "London, UK",
-      "firstSeenAt": "2026-12-14T20:29:52.402Z"
-    },
-    {
-      "id": "4724a03b5b384160e7e33743337e863189569338",
-      "title": "AI Developer Trainee",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6003668078?se=GHKrmOv38RGdJKeYfWrzOQ&utm_medium=api&utm_source=aa2b179f&v=29A8FCA9B9498AFA95BFBC23374AF4565773E17D",
-      "location": "London, UK",
-      "firstSeenAt": "2026-12-14T20:29:52.402Z"
-    },
-    {
-      "id": "073cc898308aa3ac31c0eced334cdb45d88c3dd6",
-      "title": "AI Developer Trainee",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5996231631?se=zgETBTD08RGXc5THD7eJCw&utm_medium=api&utm_source=aa2b179f&v=152B7B7C59EC727E7FF47F06B894D7E915A431BE",
-      "location": "London, UK",
-      "firstSeenAt": "2026-12-10T19:18:14.641Z"
-    },
-    {
-      "id": "b2b977c8efc10b21dcea34c4e17fd7f89848fc72",
-      "title": "AI &amp; No-Code Developer Trainee",
-      "url": "",
-      "location": "London",
-      "firstSeenAt": "2026-12-09T17:42:45.563Z"
     }
   ]
 }

@@ -2,21 +2,21 @@
   "slug": "pennsylvania-state-university",
   "name": "Pennsylvania State University",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-29T10:44:48.298Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "005c536a5cc643bd53ca893f2a495ebc64839e71",
+      "title": "Undergraduate Research Assistant Intern",
+      "url": "https://go.vansh.nyc/220",
+      "location": "State College, PA",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "d365ce123bc52dac9f99e2f8759ca224aa038fa2",
       "title": "Research and Development Engineer Intern",

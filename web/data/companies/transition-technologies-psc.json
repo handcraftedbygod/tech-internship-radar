@@ -2,13 +2,17 @@
   "slug": "transition-technologies-psc",
   "name": "Transition Technologies PSC",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-26T13:34:44.534Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7.6,
   "topLocations": [
     {
       "hub": "Other",
+      "count": 1
+    },
+    {
+      "hub": "Lodz",
       "count": 1
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "b6512e35110a79cd33baa97e769dcb6cb31ebbfa",
+      "title": "Junior/Regular DevOps Engineer @ Transition Technologies PSC",
+      "url": "",
+      "location": "Łódź, Poland",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "bf6ae2ff325d406266236b4f6a26ac7f66a89775",
       "title": "Junior/Regular DevOps Engineer @ Transition Technologies PSC",

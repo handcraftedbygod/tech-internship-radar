@@ -2,21 +2,21 @@
   "slug": "caci",
   "name": "CACI",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-10-13T11:27:20.761Z",
-  "totalPostings": 13,
+  "totalPostings": 15,
   "avgPostingDurationDays": 11.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 13
+      "count": 15
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 12
+      "count": 14
     },
     {
       "id": "hw",
@@ -36,9 +36,23 @@
     0,
     4,
     7,
-    2
+    4
   ],
   "recentPostings": [
+    {
+      "id": "4927b869f26ba57de7cc9dcd77b9624f2f145b52",
+      "title": "Application Developer Intern",
+      "url": "https://go.vansh.nyc/21Z",
+      "location": "King George, VA",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
+    {
+      "id": "244e1640dd54e9523382d2417687ecfb4be70f8b",
+      "title": "Software Development Engineer Intern",
+      "url": "https://go.vansh.nyc/21W",
+      "location": "Remote, United States",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "ee565b17f32ab6a72d1cae9ff434de4bdd5f9467",
       "title": "Junior Software Architect",
@@ -94,20 +108,6 @@
       "url": "https://go.vansh.nyc/1oq",
       "location": "Sterling, VA",
       "firstSeenAt": "2026-11-10T14:17:00.003Z"
-    },
-    {
-      "id": "15c5d06f62b5acdec5e97866cd45bf5b4c1d4272",
-      "title": "Junior Software Developer",
-      "url": "https://go.vansh.nyc/1iG",
-      "location": "Remote",
-      "firstSeenAt": "2026-11-06T11:51:47.337Z"
-    },
-    {
-      "id": "9784f403446bea230da9dbfdca426d1028088158",
-      "title": "Software Engineering Co-op",
-      "url": "https://go.vansh.nyc/YV",
-      "location": "Rochester, NY",
-      "firstSeenAt": "2026-10-30T10:44:41.092Z"
     }
   ]
 }

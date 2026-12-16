@@ -1,18 +1,18 @@
 {
   "slug": "ipsos",
-  "name": "Ipsos",
+  "name": "Ipsos AB",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-27T15:01:46.813Z",
-  "totalPostings": 4,
+  "totalPostings": 6,
   "avgPostingDurationDays": 9.7,
   "topLocations": [
     {
-      "hub": "Other",
-      "count": 2
+      "hub": "Stockholm",
+      "count": 4
     },
     {
-      "hub": "Stockholm",
+      "hub": "Other",
       "count": 2
     }
   ],
@@ -20,7 +20,12 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 5
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -35,9 +40,23 @@
     0,
     0,
     2,
-    1
+    3
   ],
   "recentPostings": [
+    {
+      "id": "390468ae7ec56a29ac12327f4cc1fb24e02e3c07",
+      "title": "Junior Data Platform Engineer – Build Analytics at Scale",
+      "url": "",
+      "location": "Stockholm, Sweden",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
+    {
+      "id": "644e4d150217177a6bab66e78a8040588c53eb55",
+      "title": "Junior Data Platform Engineer till Ipsos i Sverige",
+      "url": "",
+      "location": "Stockholm, Sweden",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "33edb412c59269b83e867381f65add3a160b1935",
       "title": "Junior Data Platform Engineer till Ipsos i Sverige",

@@ -2,21 +2,21 @@
   "slug": "playtech",
   "name": "Playtech",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-18T12:41:19.497Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 7.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "0a3d18554dd65506029b92026dbb4e7792b99e77",
+      "title": "Junior Front End Developer",
+      "url": "",
+      "location": "Ukraine",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "85963558d5344a09e334b41d530c1eb844118bd3",
       "title": "Junior Front End Developer",

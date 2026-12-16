@@ -2,26 +2,26 @@
   "slug": "epic-brands",
   "name": "Epic Brands GmbH",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-10-20T09:09:33.484Z",
-  "totalPostings": 3,
+  "totalPostings": 5,
   "avgPostingDurationDays": 13,
   "topLocations": [
     {
       "hub": "Berlin",
-      "count": 3
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     },
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,23 @@
     0,
     1,
     1,
-    1
+    3
   ],
   "recentPostings": [
+    {
+      "id": "e2649864bcab8387bf51f0771c6fb34e43cdcaa4",
+      "title": "(Junior) Software Developer (m/w/d)",
+      "url": "",
+      "location": "Berlin, Berlin, Germany",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
+    {
+      "id": "947d573cec462adc6ac4cc3279511dbd8c7d6778",
+      "title": "Praktikum AI Software Engineer im eCommerce (m/w/d)",
+      "url": "https://www.adzuna.de/land/ad/6005447255?se=gLmvsBn58RG5bK-i6wAoLA&utm_medium=api&utm_source=aa2b179f&v=568FACAEB040F989C9A36E20DD15937672F9AA69",
+      "location": "Berlin, Deutschland",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "896c595bcbf7d71b9bf4f7a4419dac945ee3b3dd",
       "title": "(Junior) Software Developer (m/w/d)",

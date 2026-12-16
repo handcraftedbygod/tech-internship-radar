@@ -2,9 +2,9 @@
   "slug": "ericsson",
   "name": "Ericsson",
   "tier": null,
-  "currentOpenings": 6,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 53,
+  "totalPostings": 54,
   "avgPostingDurationDays": 9.8,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Stockholm",
-      "count": 14
+      "count": 15
     },
     {
       "hub": "Lodz",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 47
+      "count": 48
     },
     {
       "id": "ai",
@@ -57,9 +57,16 @@
     5,
     7,
     27,
-    9
+    10
   ],
   "recentPostings": [
+    {
+      "id": "68299290e08671d3dceebff22a3f93f5ebec2510",
+      "title": "Junior 5G/6G Cloud RAN Software Engineer",
+      "url": "",
+      "location": "Stockholm, Sweden",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "7a5a096c5189012df6613def5802b08717231eac",
       "title": "Verification Intern",
@@ -122,13 +129,6 @@
       "url": "",
       "location": "Stockholm, Sweden",
       "firstSeenAt": "2026-12-01T22:17:19.392Z"
-    },
-    {
-      "id": "64bd286501858abffaa4fc550afa36a1a2819156",
-      "title": "Junior Cloud RAN Layer 1 SW Developer",
-      "url": "",
-      "location": "Stockholm, Stockholms län, Sverige",
-      "firstSeenAt": "2026-11-28T12:46:08.980Z"
     }
   ]
 }

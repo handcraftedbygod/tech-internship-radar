@@ -2,14 +2,14 @@
   "slug": "globalfoundries",
   "name": "GlobalFoundries",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-21T09:13:09.926Z",
-  "totalPostings": 25,
+  "totalPostings": 26,
   "avgPostingDurationDays": 10.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 19
+      "count": 20
     },
     {
       "hub": "Austin",
@@ -22,13 +22,13 @@
   ],
   "topDisciplines": [
     {
-      "id": "swe",
-      "label": "Software",
-      "count": 7
-    },
-    {
       "id": "ai",
       "label": "Data / AI",
+      "count": 8
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 7
     },
     {
@@ -59,9 +59,16 @@
     0,
     13,
     11,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "7f41df2cf64604f4a6bd5747f20239cda9a6edc4",
+      "title": "Werkstudent*in im Bereich TCAD – Machine Learning & KI",
+      "url": "https://www.adzuna.de/details/6005318023?utm_medium=api&utm_source=aa2b179f",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "d24e6f2dcca9e1d8fb44ed4c5bc226a708235b68",
       "title": "Intern - AI Runtime Software",
@@ -124,13 +131,6 @@
       "url": "https://go.vansh.nyc/1uH",
       "location": "Richardson, TX",
       "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "7f1a76007e0a6e2bbfaf346c98275d47173b2060",
-      "title": "Design Verification Engineer Intern",
-      "url": "https://go.vansh.nyc/1qc",
-      "location": "Plano, TX",
-      "firstSeenAt": "2026-11-10T14:17:00.003Z"
     }
   ]
 }

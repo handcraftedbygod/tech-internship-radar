@@ -2,14 +2,14 @@
   "slug": "nvidia",
   "name": "NVIDIA",
   "tier": "elite",
-  "currentOpenings": 6,
+  "currentOpenings": 8,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 69,
+  "totalPostings": 71,
   "avgPostingDurationDays": 11.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 53
+      "count": 55
     },
     {
       "hub": "Munich",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 44
+      "count": 45
     },
     {
       "id": "ai",
@@ -67,9 +67,23 @@
     0,
     38,
     20,
-    9
+    11
   ],
   "recentPostings": [
+    {
+      "id": "3a68f54db6aa2578d9f737f3b7bcb34b6a2f002a",
+      "title": "Systems Software Engineer (Master's)",
+      "url": "https://go.vansh.nyc/22f",
+      "location": "Hillsboro, OR",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
+    {
+      "id": "8fa35fb995cf29d16406548920c27053a5965301",
+      "title": "Industrial Automation and Simulation Intern, Omniverse Product Management",
+      "url": "https://go.vansh.nyc/22b",
+      "location": "Canada, Santa Clara, CA, United States",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "42b08dae5202740703630647061407bf59757844",
       "title": "New Grad 2027: Developer Technology Engineer, Compute Compression and Data Processing (Master's)",
@@ -125,20 +139,6 @@
       "url": "https://go.vansh.nyc/1Pq",
       "location": "Toronto, Canada",
       "firstSeenAt": "2026-12-03T03:29:49.062Z"
-    },
-    {
-      "id": "2133c66294b08771cb2486832dd194dc24a37c0c",
-      "title": "Deep Learning Software Engineer Intern",
-      "url": "https://go.vansh.nyc/1Pe",
-      "location": "Toronto, Canada, Remote, Canada",
-      "firstSeenAt": "2026-12-03T03:29:49.062Z"
-    },
-    {
-      "id": "4eecbff0ff7417639bf24a760d3df823ef35de68",
-      "title": "Developer Technology Intern",
-      "url": "https://go.vansh.nyc/1LH",
-      "location": "Santa Clara, CA, Canada, United States",
-      "firstSeenAt": "2026-11-28T12:46:08.980Z"
     }
   ]
 }

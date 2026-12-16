@@ -2,18 +2,18 @@
   "slug": "motorola-solutions",
   "name": "Motorola Solutions",
   "tier": null,
-  "currentOpenings": 9,
+  "currentOpenings": 11,
   "firstTrackedAt": "2026-08-11T05:08:26.876Z",
-  "totalPostings": 36,
+  "totalPostings": 38,
   "avgPostingDurationDays": 10.1,
   "topLocations": [
     {
-      "hub": "Krakow",
-      "count": 16
+      "hub": "Other",
+      "count": 17
     },
     {
-      "hub": "Other",
-      "count": 15
+      "hub": "Krakow",
+      "count": 16
     },
     {
       "hub": "Chicago",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 26
+      "count": 28
     },
     {
       "id": "ai",
@@ -63,9 +63,23 @@
     0,
     10,
     13,
-    9
+    11
   ],
   "recentPostings": [
+    {
+      "id": "da93b124d2576ddb33fc1da3ff883f06f6c8f8bc",
+      "title": "Software Delivery & Test Engineer Intern - Intern Placement 12 Months - Summer 27",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6006161936?se=7vX4p0z58RGmyMYVprRChQ&utm_medium=api&utm_source=aa2b179f&v=187CA9E5972F14B736CB8F5C6B8AD988C0210215",
+      "location": "Glasgow, Scotland",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
+    {
+      "id": "3005c839485c298ff99afb776c22747a1df811e3",
+      "title": "Software Developer Intern",
+      "url": "https://go.vansh.nyc/21Y",
+      "location": "United States",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "ff85c6a0f4b1cc65a7a0ac0efe3255d867d51fb9",
       "title": "Software Delivery & Test Engineer Intern - Intern Placement 12 Months - Summer 27",
@@ -121,20 +135,6 @@
       "url": "https://go.vansh.nyc/1Wq",
       "location": "Gatineau, Canada",
       "firstSeenAt": "2026-12-10T19:18:14.641Z"
-    },
-    {
-      "id": "9e3141d22cbe1b95931610128978959884155d38",
-      "title": "Edge AI Engineer Intern",
-      "url": "https://go.vansh.nyc/1Wp",
-      "location": "Plantation, FL",
-      "firstSeenAt": "2026-12-10T19:18:14.641Z"
-    },
-    {
-      "id": "a1c2e595812f0538bc77889a2258d13b7f0e4e27",
-      "title": "Junior Full Stack Engineer",
-      "url": "",
-      "location": "Edinburgh, UK (ZUK129)",
-      "firstSeenAt": "2026-11-25T13:55:54.997Z"
     }
   ]
 }

@@ -2,14 +2,14 @@
   "slug": "bmw",
   "name": "BMW AG",
   "tier": null,
-  "currentOpenings": 7,
+  "currentOpenings": 8,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 32,
+  "totalPostings": 33,
   "avgPostingDurationDays": 11.7,
   "topLocations": [
     {
       "hub": "Munich",
-      "count": 28
+      "count": 29
     },
     {
       "hub": "Other",
@@ -20,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 26
+      "count": 27
     },
     {
       "id": "swe",
@@ -40,9 +40,16 @@
     10,
     0,
     9,
-    7
+    8
   ],
   "recentPostings": [
+    {
+      "id": "b35b7918b08517eb454e115269433519d25c05da",
+      "title": "Werkstudent Data Science und Data Analytics in der Fahrzeugentwicklung (w/m/x)",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1665034-1-S",
+      "location": "München",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "35b573c0c5cc5b589c78979a7dd8b53c15c7cf3b",
       "title": "Werkstudent Data Analytics & Data Engineering (w/m/x)",
@@ -104,13 +111,6 @@
       "title": "Praktikant Predictive Maintenance und Data Analytics (w/m/x)",
       "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1658442-1-S",
       "location": "Regensburg",
-      "firstSeenAt": "2026-11-27T13:32:33.915Z"
-    },
-    {
-      "id": "03e9d8d0165af4001978bada3325bed134298572",
-      "title": "Praktikant Data Analytics und Prozessoptimierung (w/m/x)",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1658425-1-S",
-      "location": "München",
       "firstSeenAt": "2026-11-27T13:32:33.915Z"
     }
   ]

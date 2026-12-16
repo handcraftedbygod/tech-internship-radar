@@ -2,14 +2,14 @@
   "slug": "ndp-it",
   "name": "NDP IT AB",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-12-09T17:42:45.563Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "swe",
       "label": "Software",
       "count": 2
+    },
+    {
+      "id": "design",
+      "label": "Design",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     0,
     0,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "67e67a30b18159374ae3c9c5d6876bdf92442905",
+      "title": "Junior DevOps Engineer – Linux & CI/CD Infrastructure",
+      "url": "",
+      "location": "Luleå, Sweden",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "03294b27908121d16a880bef7d93110647eba84f",
       "title": "Junior DevOps-ingenjör",

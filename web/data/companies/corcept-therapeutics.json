@@ -2,20 +2,25 @@
   "slug": "corcept-therapeutics",
   "name": "Corcept Therapeutics",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-16T00:05:43.855Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "a745539025a5e9a68d4d4c50e4bab03b4b7eeaca",
+      "title": "Biostatistics Intern",
+      "url": "https://go.vansh.nyc/22v",
+      "location": "Redwood City, CA",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "2acd5d7d9fc93e9e6cb501e1e71bf8a41cfd6ad4",
       "title": "Data Science & Engineering Intern, Market Planning & Operations",

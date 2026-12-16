@@ -2,14 +2,14 @@
   "slug": "m-t-bank",
   "name": "M&T Bank",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-24T08:40:19.613Z",
-  "totalPostings": 11,
+  "totalPostings": 12,
   "avgPostingDurationDays": 11.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 11
+      "count": 12
     }
   ],
   "topDisciplines": [
@@ -21,7 +21,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,16 @@
     0,
     2,
     8,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "02bab38bfa8a548f3202b78e705f94726e8d9233",
+      "title": "Mortgage Servicing Analytics Intern",
+      "url": "https://go.vansh.nyc/21V",
+      "location": "Amherst, NY",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "04e223e7f9cb799005335b284e087515908b3e42",
       "title": "Technology Intern",
@@ -101,13 +108,6 @@
       "url": "https://go.vansh.nyc/1hd",
       "location": "Buffalo, NY",
       "firstSeenAt": "2026-11-05T12:11:49.862Z"
-    },
-    {
-      "id": "d87ea533c07393e152b9c4a3a2874c680d08d604",
-      "title": "Technology Intern, Software Engineering, Enterprise API Services Development Team",
-      "url": "https://go.vansh.nyc/eR",
-      "location": "Buffalo, NY",
-      "firstSeenAt": "2026-10-25T08:58:32.015Z"
     }
   ]
 }
