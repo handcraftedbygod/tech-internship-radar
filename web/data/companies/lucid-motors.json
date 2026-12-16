@@ -2,14 +2,14 @@
   "slug": "lucid-motors",
   "name": "Lucid Motors",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-08-13T05:41:36.924Z",
-  "totalPostings": 15,
+  "totalPostings": 16,
   "avgPostingDurationDays": 14.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 14
+      "count": 15
     },
     {
       "hub": "Amsterdam",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 9
+      "count": 10
     },
     {
       "id": "ai",
@@ -50,9 +50,16 @@
     0,
     0,
     10,
-    4
+    5
   ],
   "recentPostings": [
+    {
+      "id": "99b861c8bfad39e3329849249a196d000f9c7997",
+      "title": "IT Applications Engineering Intern",
+      "url": "https://go.vansh.nyc/22a",
+      "location": "Newark, CA",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "3258a15a38f5ecc7d56c05750d7e05f7aed1e555",
       "title": "ADAS Product Benchmarking & Analytics Intern",
@@ -113,13 +120,6 @@
       "id": "f840750a36a620fe3569e48cec28321ec83a1cd4",
       "title": "Embedded Software Intern, BSP/Platform, ADAS/Autonomous Driving",
       "url": "https://go.vansh.nyc/1DT",
-      "location": "Newark, CA",
-      "firstSeenAt": "2026-11-20T12:32:34.034Z"
-    },
-    {
-      "id": "c4194817ce5fc4c2bbc5729378ebb0a233d6dc27",
-      "title": "Software QA Engineer Intern, Infotainment",
-      "url": "https://go.vansh.nyc/1DK",
       "location": "Newark, CA",
       "firstSeenAt": "2026-11-20T12:32:34.034Z"
     }

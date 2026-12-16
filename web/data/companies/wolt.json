@@ -2,9 +2,9 @@
   "slug": "wolt",
   "name": "Wolt",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-07-28T06:25:31.354Z",
-  "totalPostings": 13,
+  "totalPostings": 14,
   "avgPostingDurationDays": 12.4,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Helsinki",
-      "count": 3
+      "count": 4
     },
     {
       "hub": "Munich",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 10
+      "count": 11
     },
     {
       "id": "biz",
@@ -48,9 +48,16 @@
     0,
     0,
     5,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "c1e14b88b72ec2921e02af05a54bfd4bf87cb873",
+      "title": "Software Engineering Summer Internship 2027 (Helsinki)",
+      "url": "https://job-boards.greenhouse.io/wolt/jobs/8414461",
+      "location": "Helsinki, Finland",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "56b53fbb9b50fb2911a5d1cdbed02da725dce70d",
       "title": "Junior Account Manager",
@@ -113,13 +120,6 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8143628",
       "location": "Berlin, Germany",
       "firstSeenAt": "2026-08-21T04:38:19.902Z"
-    },
-    {
-      "id": "7fa7dffc787bdd54b835f8c9bef988e9fbdfe351",
-      "title": "(Senior) Corporate Legal Trainee",
-      "url": "https://job-boards.greenhouse.io/wolt/jobs/8113851",
-      "location": "Helsinki, Finland",
-      "firstSeenAt": "2026-08-15T04:30:16.064Z"
     }
   ]
 }

@@ -2,21 +2,21 @@
   "slug": "skandinaviska-enskilda-banken",
   "name": "Skandinaviska Enskilda Banken AB",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-19T12:32:20.459Z",
-  "totalPostings": 7,
+  "totalPostings": 8,
   "avgPostingDurationDays": 7.3,
   "topLocations": [
     {
       "hub": "Stockholm",
-      "count": 7
+      "count": 8
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 5
+      "count": 6
     },
     {
       "id": "swe",
@@ -36,9 +36,16 @@
     0,
     0,
     7,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "f2ef666e825fed6fcafb486b24d0b345b88c2839",
+      "title": "Cloud Data Engineer Trainee | GCP, AI & Automation",
+      "url": "",
+      "location": "Stockholm, Sweden",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "38ccebc64e733b1363f11cf0ec7d96af352d05c0",
       "title": "GCP Data Engineer Trainee — Build Trading BI",

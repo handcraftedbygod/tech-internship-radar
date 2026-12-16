@@ -1,15 +1,15 @@
 {
   "slug": "client-server",
-  "name": "Client Server Limited",
+  "name": "Client Server",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-19T04:37:06.222Z",
-  "totalPostings": 11,
+  "totalPostings": 12,
   "avgPostingDurationDays": 10.8,
   "topLocations": [
     {
       "hub": "London",
-      "count": 10
+      "count": 11
     },
     {
       "hub": "Other",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 9
+      "count": 10
     },
     {
       "id": "biz",
@@ -40,9 +40,16 @@
     2,
     3,
     4,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "23f858c24f016b85636303978ceb0939e1166580",
+      "title": "Junior Network Engineer Cisco - Hedge Fund",
+      "url": "",
+      "location": "London, England, United Kingdom",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "7a13832507fa139059c014867b7e3e25e9e21ba3",
       "title": "Junior Java Developer - Trading",
@@ -105,13 +112,6 @@
       "url": "https://uk.whatjobs.com/pub_api__cpl__533385205__7082?geoID=33&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
       "location": "London, United Kingdom",
       "firstSeenAt": "2026-09-14T09:36:22.352Z"
-    },
-    {
-      "id": "d1a79c46f8e82c3a04775dbb7395e217bb8de2be",
-      "title": "Junior Software Engineer C++ MedTech",
-      "url": "https://www.adzuna.co.uk/jobs/details/5850919825?utm_medium=api&utm_source=freehire.me",
-      "location": "Oldbrook, Milton Keynes",
-      "firstSeenAt": "2026-08-25T04:39:11.466Z"
     }
   ]
 }

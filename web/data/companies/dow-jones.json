@@ -2,13 +2,17 @@
   "slug": "dow-jones",
   "name": "Dow Jones",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-31T10:12:38.255Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 13.1,
   "topLocations": [
     {
       "hub": "New York",
+      "count": 1
+    },
+    {
+      "hub": "Barcelona",
       "count": 1
     }
   ],
@@ -16,6 +20,11 @@
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +40,16 @@
     0,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "c01e937baf35549219fac883eada5d6a24add546",
+      "title": "Machine Learning Engineer Intern (Spring 2027 Internship Program)",
+      "url": "",
+      "location": "Barcelona, Spain",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "9b7efcd269c66cf64c17d622524324b8b02c4c31",
       "title": "Software Engineering Intern",

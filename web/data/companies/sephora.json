@@ -2,21 +2,30 @@
   "slug": "sephora",
   "name": "Sephora",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-31T10:12:38.255Z",
-  "totalPostings": 3,
+  "totalPostings": 5,
   "avgPostingDurationDays": 9.8,
   "topLocations": [
     {
       "hub": "Other",
       "count": 3
+    },
+    {
+      "hub": "San Francisco",
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 3
+      "count": 4
+    },
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +40,23 @@
     0,
     3,
     0,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "8d26765cbf73eb8ab0e417ea2a592ad25967ba09",
+      "title": "AI Analyst Intern, Merchandising",
+      "url": "https://go.vansh.nyc/22u",
+      "location": "San Francisco, CA",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
+    {
+      "id": "6036f98dd4769e25581fd2bcb5c7cc045113f163",
+      "title": "eCommerce Engineering Intern",
+      "url": "https://go.vansh.nyc/21k",
+      "location": "San Francisco, CA",
+      "firstSeenAt": "2026-12-16T00:05:43.855Z"
+    },
     {
       "id": "5a34adec07e0644fb0b2bed494a9891322d4e422",
       "title": "AI & Distribution Analytics Intern",

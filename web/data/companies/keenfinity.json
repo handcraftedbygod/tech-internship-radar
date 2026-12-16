@@ -1,15 +1,15 @@
 {
   "slug": "keenfinity",
-  "name": "keenfinity",
+  "name": "Keenfinity",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-01T11:04:08.160Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 9.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "swe",
       "label": "Software",
       "count": 3
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     0,
     0,
     3,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "1fed1359cab253f59fff69ae109efa9bf2b42399",
+      "title": "Associate Firmware Engineer",
+      "url": "https://go.vansh.nyc/22t",
+      "location": "Fairport, NY",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "0385fddf943b39fd8aca3d5f378ac85f75ca219f",
       "title": "Imaging Software Intern",

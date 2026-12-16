@@ -2,17 +2,17 @@
   "slug": "ds-stream",
   "name": "DS STREAM",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-25T13:55:54.997Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 8.3,
   "topLocations": [
     {
-      "hub": "Warsaw",
-      "count": 1
+      "hub": "Other",
+      "count": 2
     },
     {
-      "hub": "Other",
+      "hub": "Warsaw",
       "count": 1
     }
   ],
@@ -20,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "7149643b4afc8ec86ea3a1891e4e7568ea520e09",
+      "title": "Junior Data Engineer (GCP) - 0,5 FTE @ DS STREAM",
+      "url": "",
+      "location": "Poznań, Poland",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "e229e957d38367e51bec5f4e22a8b7ee554f1ee2",
       "title": "Junior Data Engineer (GCP) - 0,5 FTE @ DS STREAM",

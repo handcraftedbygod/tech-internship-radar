@@ -2,21 +2,21 @@
   "slug": "empire-state-realty-trust",
   "name": "Empire State Realty Trust",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-14T11:15:38.078Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 13.1,
   "topLocations": [
     {
       "hub": "New York",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "618b37407b1c079f6ef55f45feb5788bd92b65ed",
+      "title": "AI Intern",
+      "url": "https://go.vansh.nyc/224",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "f339ca9c4ed4827e6f837e0696a34f855d625554",
       "title": "Applied AI Engineer 1",

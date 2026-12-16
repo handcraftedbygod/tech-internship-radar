@@ -2,20 +2,25 @@
   "slug": "cobot",
   "name": "CoBot",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-12-16T00:05:43.855Z",
-  "totalPostings": 1,
+  "totalPostings": 5,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 4
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,37 @@
     0,
     0,
     0,
-    1
+    5
   ],
   "recentPostings": [
+    {
+      "id": "81029223284f1a64416a9e9af10b2bc409d7fb4b",
+      "title": "AI Research Engineer Intern",
+      "url": "https://go.vansh.nyc/229",
+      "location": "Santa Clara, CA",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
+    {
+      "id": "126df914620dde14dbc3b832530ee00a0329a124",
+      "title": "SWE Intern, Autonomy",
+      "url": "https://go.vansh.nyc/228",
+      "location": "Santa Clara, CA",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
+    {
+      "id": "b9be062c52eb70b57c3dd4ac8f203ca8efbde5c7",
+      "title": "SWE Intern, Autonomy - Rising Senior",
+      "url": "https://go.vansh.nyc/227",
+      "location": "Santa Clara, CA",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
+    {
+      "id": "77baa6f406e28a50d69033e7db668d198945ecfc",
+      "title": "SWE Intern, Agentic Robotics - Rising Senior Undergraduate",
+      "url": "https://go.vansh.nyc/226",
+      "location": "Santa Clara, CA",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "a1d3d6b7ab19a92b480bd3719ff1b8626f771655",
       "title": "SWE Intern, Platform",

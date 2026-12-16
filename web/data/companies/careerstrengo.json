@@ -2,21 +2,21 @@
   "slug": "careerstrengo",
   "name": "careerstrengo",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "be5447d0adb977bc3ca10f053bb5e8d168eb4e28",
+      "title": "Junior Data Analyst",
+      "url": "",
+      "location": "Utrecht",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "90fc44797e4651758b9e982566d596a5709803c7",
       "title": "AI-Driven Frontend Internship ",

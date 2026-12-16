@@ -2,14 +2,14 @@
   "slug": "grainset-data",
   "name": "Grainset Data",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-11-10T14:17:00.003Z",
-  "totalPostings": 16,
+  "totalPostings": 18,
   "avgPostingDurationDays": 7.8,
   "topLocations": [
     {
       "hub": "Munich",
-      "count": 6
+      "count": 7
     },
     {
       "hub": "Berlin",
@@ -17,7 +17,7 @@
     },
     {
       "hub": "Düsseldorf",
-      "count": 3
+      "count": 4
     },
     {
       "hub": "Other",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 11
+      "count": 13
     },
     {
       "id": "ai",
@@ -48,9 +48,23 @@
     0,
     0,
     7,
-    9
+    11
   ],
   "recentPostings": [
+    {
+      "id": "74bb2244cacf4af3124875c3cee0d26af77d5a01",
+      "title": "Junior Data Platform Engineer",
+      "url": "https://www.adzuna.de/details/6005860903?utm_medium=api&utm_source=aa2b179f",
+      "location": "Altstadt, Düsseldorf",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
+    {
+      "id": "4ecfebf271e7b0a4b80f34b389c17bb9fd67ccde",
+      "title": "Junior SQL Developer",
+      "url": "https://www.adzuna.de/details/6005860920?utm_medium=api&utm_source=aa2b179f",
+      "location": "Altstadt-Lehel, München",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "b64f29aa848e6879afb4a705f799573557a7e476",
       "title": "Junior Database Developer",
@@ -106,20 +120,6 @@
       "url": "https://www.adzuna.de/details/5983921248?utm_medium=api&utm_source=aa2b179f",
       "location": "Altstadt, Düsseldorf",
       "firstSeenAt": "2026-12-01T22:17:19.392Z"
-    },
-    {
-      "id": "05ce58d9e42835a70b71e5e0db4752468a36180d",
-      "title": "Junior Data Warehouse Developer",
-      "url": "https://www.adzuna.de/details/5983921293?utm_medium=api&utm_source=aa2b179f",
-      "location": "Altstadt-Lehel, München",
-      "firstSeenAt": "2026-12-01T22:17:19.392Z"
-    },
-    {
-      "id": "d0216838be4fdfbca8e1f5f57442390308640e1a",
-      "title": "Junior BI Developer",
-      "url": "https://www.adzuna.de/details/5977866275?utm_medium=api&utm_source=aa2b179f",
-      "location": "Mitte, Berlin",
-      "firstSeenAt": "2026-11-25T13:55:54.997Z"
     }
   ]
 }

@@ -2,20 +2,25 @@
   "slug": "mouser",
   "name": "Mouser",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-12-11T20:28:28.836Z",
-  "totalPostings": 1,
+  "totalPostings": 4,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 3
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,30 @@
     0,
     0,
     0,
-    1
+    4
   ],
   "recentPostings": [
+    {
+      "id": "30c172595bfd5ff51fe6064f333817edfd7c574e",
+      "title": "Artificial Intelligence Development Intern",
+      "url": "https://go.vansh.nyc/22e",
+      "location": "Mansfield, TX",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
+    {
+      "id": "c4e5dcf1474c30258c808ae996b2ba96f7872b03",
+      "title": "Systems Engineer Intern",
+      "url": "https://go.vansh.nyc/22d",
+      "location": "Mansfield, TX",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
+    {
+      "id": "b5609d3d97a7cf343e7e017eb607b10c10b7bb8d",
+      "title": "Software Development Engineer Intern",
+      "url": "https://go.vansh.nyc/22c",
+      "location": "Mansfield, TX",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "ba8f0f70ba1e5ff8ec861ff39490e9a6a67b3427",
       "title": "Software Engineer Intern",

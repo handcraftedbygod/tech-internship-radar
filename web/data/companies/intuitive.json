@@ -2,14 +2,14 @@
   "slug": "intuitive",
   "name": "Intuitive",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-03T11:39:05.497Z",
-  "totalPostings": 8,
+  "totalPostings": 9,
   "avgPostingDurationDays": 12.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 8
+      "count": 9
     }
   ],
   "topDisciplines": [
@@ -21,7 +21,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     },
     {
       "id": "hw",
@@ -41,9 +41,16 @@
     0,
     0,
     3,
-    5
+    6
   ],
   "recentPostings": [
+    {
+      "id": "ec052abf5fc1260adb2df6025e1b784466951576",
+      "title": "Manufacturing Software Engineering Intern",
+      "url": "https://go.vansh.nyc/22h",
+      "location": "Sunnyvale, CA",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "9d0cd6814bb2d1f24efe0ea089191fece385d87c",
       "title": "AI Solutions Engineering Intern, Global Operations",

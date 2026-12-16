@@ -2,14 +2,14 @@
   "slug": "check24",
   "name": "Check24",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-02T06:33:18.541Z",
-  "totalPostings": 28,
+  "totalPostings": 29,
   "avgPostingDurationDays": 10.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 15
+      "count": 16
     },
     {
       "hub": "Munich",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 26
+      "count": 27
     },
     {
       "id": "ai",
@@ -52,9 +52,16 @@
     8,
     0,
     2,
-    7
+    8
   ],
   "recentPostings": [
+    {
+      "id": "6c5534e309ae0bff149885a4b02c95c69b86497b",
+      "title": "(Junior) PHP Fullstack Entwickler (m/w/d) Mietwagen International",
+      "url": "https://www.adzuna.de/land/ad/6004830726?se=rD8B9Ob48RGhM-P18SplwA&utm_medium=api&utm_source=aa2b179f&v=A62E726C503840B27656471051AFEC15BE900104",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-16T15:08:50.316Z"
+    },
     {
       "id": "6f4ca47780db6ed279d461692434d39699c82872",
       "title": "(Junior) PHP Fullstack Entwickler (m/w/d) Mietwagen International",
@@ -117,13 +124,6 @@
       "url": "https://www.adzuna.de/land/ad/5969426418?se=TPXQAkvj8RG6ZPLp0AWy5Q&utm_medium=api&v=D67160A3911BC690EF6A7AE19453661BA624EDC8&utm_source=freehire.me",
       "location": "Hamburg, Deutschland",
       "firstSeenAt": "2026-11-18T12:41:19.497Z"
-    },
-    {
-      "id": "0638c4a2f56073c6cb36c1e50281d878e1956e77",
-      "title": "(Junior) PHP Fullstack Entwickler (m/w/d) Mietwagen International",
-      "url": "https://www.adzuna.de/land/ad/5899339971?se=bHZNpQm68RGPgdwTe4mvDA&utm_medium=api&utm_source=freehire.me&v=DDF43AEA70DE7F4BB5064291C4261BB0A834A1A7",
-      "location": "München, München (Kreis)",
-      "firstSeenAt": "2026-09-27T09:51:48.688Z"
     }
   ]
 }
