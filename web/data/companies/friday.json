@@ -2,14 +2,14 @@
   "slug": "friday",
   "name": "Friday AB",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 3,
+  "totalPostings": 5,
   "avgPostingDurationDays": 10.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 4
     },
     {
       "hub": "Stockholm",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 5
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,23 @@
     0,
     0,
     1,
-    1
+    3
   ],
   "recentPostings": [
+    {
+      "id": "7e28dc7f9a6daacf51baa0bef23681166e0d7889",
+      "title": "Junior Product Data Analyst/Engineer",
+      "url": "",
+      "location": "Malmö, Sweden",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
+    {
+      "id": "782d5a3ebcb28d22112afa165f6182a8069c419d",
+      "title": "Junior Data Analyst & Engineer – Shape Digital Products",
+      "url": "",
+      "location": "Malmö, Sweden",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "294e2181453902ceb2e883ad5fa6aaecf078127d",
       "title": "Junior Product Data Analyst/Engineer",

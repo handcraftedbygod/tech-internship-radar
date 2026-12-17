@@ -2,10 +2,10 @@
   "slug": "palantir",
   "name": "Palantir",
   "tier": "elite",
-  "currentOpenings": 6,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-08-31T10:33:12.712Z",
-  "totalPostings": 40,
-  "avgPostingDurationDays": 11.5,
+  "totalPostings": 41,
+  "avgPostingDurationDays": 11.6,
   "topLocations": [
     {
       "hub": "London",
@@ -21,14 +21,14 @@
     },
     {
       "hub": "Paris",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 34
+      "count": 35
     },
     {
       "id": "ai",
@@ -53,9 +53,16 @@
     1,
     22,
     10,
-    6
+    7
   ],
   "recentPostings": [
+    {
+      "id": "5081e60806955670ef169dc50311b4eaf6089a13",
+      "title": "Forward Deployed Software Engineer, Internship",
+      "url": "https://www.arbeitnow.fr/jobs/companies/palantir/forward-deployed-software-engineer-internship-paris-france-285976",
+      "location": "Paris, France",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "a52e50d1a46f542f67c90989f69a4a0787891205",
       "title": "Forward Deployed Infrastructure Engineer, New Grad - UK Government",
@@ -118,13 +125,6 @@
       "url": "https://uk.whatjobs.com/pub_api__cpl__622989771__7082?utm_campaign=publisher&utm_medium=api&geoID=33&utm_source=freehire.me",
       "location": "London, United Kingdom",
       "firstSeenAt": "2026-11-17T12:49:11.259Z"
-    },
-    {
-      "id": "dca91bbe777db623da20988b42f029894d76275d",
-      "title": "Software Engineer, Internship - Data Connectors",
-      "url": "https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a",
-      "location": "New York, NY",
-      "firstSeenAt": "2026-11-11T16:23:27.197Z"
     }
   ]
 }

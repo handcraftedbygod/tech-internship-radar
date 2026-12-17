@@ -2,10 +2,10 @@
   "slug": "noir",
   "name": "Noir",
   "tier": null,
-  "currentOpenings": 9,
+  "currentOpenings": 14,
   "firstTrackedAt": "2026-08-09T05:05:05.965Z",
-  "totalPostings": 70,
-  "avgPostingDurationDays": 13,
+  "totalPostings": 71,
+  "avgPostingDurationDays": 13.2,
   "topLocations": [
     {
       "hub": "Other",
@@ -13,14 +13,14 @@
     },
     {
       "hub": "London",
-      "count": 30
+      "count": 31
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 56
+      "count": 57
     },
     {
       "id": "design",
@@ -40,9 +40,16 @@
     11,
     15,
     19,
-    10
+    11
   ],
   "recentPostings": [
+    {
+      "id": "dc4f0e4b3675fa9081f1e4be7ff4328d7bcf077a",
+      "title": "Graduate / Junior Developer, Python, JavaScript, PHP - London",
+      "url": "",
+      "location": "London",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "1286cb02974edb1ce40ec6700061dfb00722694a",
       "title": "Graduate / Junior Developer, Python, Linux, C#, Java - London",
@@ -105,13 +112,6 @@
       "url": "",
       "location": "London",
       "firstSeenAt": "2026-12-03T03:29:49.062Z"
-    },
-    {
-      "id": "829379af70ad3f037ef434e5590f1226c8ef0ee9",
-      "title": "Junior .NET Developer",
-      "url": "https://www.adzuna.co.uk/jobs/details/5983569592?utm_medium=api&utm_source=aa2b179f",
-      "location": "Monument, Central London",
-      "firstSeenAt": "2026-12-01T22:17:19.392Z"
     }
   ]
 }

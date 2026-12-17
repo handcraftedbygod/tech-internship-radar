@@ -2,26 +2,26 @@
   "slug": "cadenas",
   "name": "CADENAS GmbH",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-08-05T06:26:39.961Z",
-  "totalPostings": 8,
+  "totalPostings": 11,
   "avgPostingDurationDays": 10.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 8
+      "count": 11
     }
   ],
   "topDisciplines": [
     {
+      "id": "swe",
+      "label": "Software",
+      "count": 6
+    },
+    {
       "id": "biz",
       "label": "Business",
       "count": 5
-    },
-    {
-      "id": "swe",
-      "label": "Software",
-      "count": 3
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,30 @@
     2,
     0,
     0,
-    2
+    5
   ],
   "recentPostings": [
+    {
+      "id": "b156e855346474d8bae62013dfafd02dbb9a5736",
+      "title": "(Junior) Software-Entwickler/in C++ (m/w/d)",
+      "url": "https://www.adzuna.de/land/ad/6006108280?se=gnaD0n358RGcboQPIsGvVw&utm_medium=api&utm_source=aa2b179f&v=0EEF0BC7021DBCB27F80C339D66404E171BBE97F",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
+    {
+      "id": "2066800713ce1d94575fb93cf92179374212c5b3",
+      "title": "(junior) Software-entwickler/in C++ (m/w/d)",
+      "url": "https://www.adzuna.de/land/ad/6007111087?se=iv0aGeP58RGC6t8zF8xkyQ&utm_medium=api&utm_source=aa2b179f&v=DB57A5E5DC231D6E406FB40BA6AEEE963C4FDC4B",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
+    {
+      "id": "f94366fb74e040649938fef39c26cbd0cf944273",
+      "title": "(Junior) Software-Entwickler/in C++ (m/w/d)",
+      "url": "https://www.adzuna.de/land/ad/6007188813?se=OGlxF-P58RGPctMhXdx7aA&utm_medium=api&utm_source=aa2b179f&v=C36B2C8A56DE49C432B858941F4A7DFF15B185B8",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "59222a714f9c3dd24dd37c227d51ce6b84d48590",
       "title": "(Junior) Software-Entwickler/in C++ (m/w/d)",
@@ -87,13 +108,6 @@
       "url": "https://www.adzuna.de/land/ad/5854942364?se=7pP3R_Wg8RGVbc9guSF54w&utm_medium=api&utm_source=freehire.me&v=3D137122D36EF5B9655608672D89C3A9E3415F5D",
       "location": "Deutschland",
       "firstSeenAt": "2026-08-26T04:39:57.262Z"
-    },
-    {
-      "id": "0fbc5b71182db6855d545e8ee56a3d9308c758b3",
-      "title": "(Junior) Data Analyst (m/w/d) (Softwareentwickler/in)",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTAwMDEtMTAwMzQ4NjAyOC1TIDE?lang=en",
-      "location": "Germany",
-      "firstSeenAt": "2026-08-05T06:26:39.961Z"
     }
   ]
 }

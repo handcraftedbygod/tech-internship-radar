@@ -2,14 +2,14 @@
   "slug": "lockheed-martin",
   "name": "Lockheed Martin",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 6,
   "firstTrackedAt": "2026-10-27T09:37:35.915Z",
-  "totalPostings": 14,
+  "totalPostings": 16,
   "avgPostingDurationDays": 12.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 14
+      "count": 16
     }
   ],
   "topDisciplines": [
@@ -19,14 +19,14 @@
       "count": 11
     },
     {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 3
+    },
+    {
       "id": "hw",
       "label": "Hardware",
       "count": 2
-    },
-    {
-      "id": "ai",
-      "label": "Data / AI",
-      "count": 1
     }
   ],
   "hiringMonths": [
@@ -41,9 +41,23 @@
     0,
     3,
     7,
-    4
+    6
   ],
   "recentPostings": [
+    {
+      "id": "80560adbcd0929359c480307de327eebb800ff16",
+      "title": "Data Engineer Intern",
+      "url": "https://go.vansh.nyc/22J",
+      "location": "Remote, United States",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
+    {
+      "id": "00bbecab51267e6a8eac09eb340d390e597d6a7e",
+      "title": "Data Engineer Intern",
+      "url": "https://go.vansh.nyc/22C",
+      "location": "Colorado Springs, CO",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "ee61568ae08f703fc20b3b45ceb7bcf410130c09",
       "title": "Classified Cyber Security Intern",
@@ -99,20 +113,6 @@
       "url": "https://go.vansh.nyc/1CH",
       "location": "Littleton, CO",
       "firstSeenAt": "2026-11-19T12:32:20.459Z"
-    },
-    {
-      "id": "0baeb069a7b2908f0a00d937a185be703ca901e6",
-      "title": "Software Engineer Intern",
-      "url": "https://go.vansh.nyc/1CG",
-      "location": "Owego, NY",
-      "firstSeenAt": "2026-11-19T12:32:20.459Z"
-    },
-    {
-      "id": "ea8df2be052562e8e19afba8da8bacf0e1836914",
-      "title": "Software Engineer Intern",
-      "url": "https://go.vansh.nyc/1q0",
-      "location": "Mt Laurel Township, NJ",
-      "firstSeenAt": "2026-11-10T14:17:00.003Z"
     }
   ]
 }

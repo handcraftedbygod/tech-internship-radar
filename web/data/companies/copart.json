@@ -2,14 +2,14 @@
   "slug": "copart",
   "name": "Copart",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-23T04:36:48.924Z",
-  "totalPostings": 7,
+  "totalPostings": 8,
   "avgPostingDurationDays": 10.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 7
+      "count": 8
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "swe",
       "label": "Software",
       "count": 7
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     0,
     5,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "8cb625bd720c4c2c65d7b21b5a1941b115c32c10",
+      "title": "AI Engineer Intern",
+      "url": "https://go.vansh.nyc/237",
+      "location": "Dallas, TX",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "af994968f95cfc4c37c2716272b441a7bb1ddfcd",
       "title": "Vulnerability Management Engineering Intern",

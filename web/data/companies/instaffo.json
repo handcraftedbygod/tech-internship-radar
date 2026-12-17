@@ -2,9 +2,9 @@
   "slug": "instaffo",
   "name": "Instaffo GmbH",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-12T05:32:37.326Z",
-  "totalPostings": 9,
+  "totalPostings": 10,
   "avgPostingDurationDays": 7.6,
   "topLocations": [
     {
@@ -13,14 +13,14 @@
     },
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 9
+      "count": 10
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,16 @@
     0,
     1,
     1,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "68a720760ea4cbcdafa0eb01fdcda97b7af5e359",
+      "title": "(Junior) Network Engineer (m/w/d)",
+      "url": "",
+      "location": "Grasbrunn",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "153dcce4e7f391bf562509bc6e089d813f24020f",
       "title": "Junior DevOps Engineer Infrastruktur Monitoring Automatisierung (m/w/d)",

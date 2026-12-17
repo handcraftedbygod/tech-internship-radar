@@ -2,21 +2,21 @@
   "slug": "jobgether",
   "name": "jobgether",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-11T05:08:26.876Z",
-  "totalPostings": 9,
+  "totalPostings": 10,
   "avgPostingDurationDays": 8.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 9
+      "count": 10
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 8
+      "count": 9
     },
     {
       "id": "design",
@@ -36,9 +36,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "7269af715215633d6270736e2baa240d8a640aab",
+      "title": "Junior Fullstack Engineer (Java and React)",
+      "url": "",
+      "location": "Poland",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "d0b895e85239c0c7926f61d3603839dbd5729a94",
       "title": "New Grad 2027: Software Engineer, Open Source and Linux",

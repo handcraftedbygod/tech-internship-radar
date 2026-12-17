@@ -2,21 +2,21 @@
   "slug": "riverside-research",
   "name": "Riverside Research",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-06T11:51:47.337Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 12,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "3634bb48d9cc92609d5ceb7207bdf00f18fbd727",
+      "title": "Cyber Scientist Intern",
+      "url": "https://go.vansh.nyc/22I",
+      "location": "Beavercreek, OH",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "99bb2bbd4a7bc8d730eb32f38399d73aad7cb93b",
       "title": "Formal Methods Research Intern",

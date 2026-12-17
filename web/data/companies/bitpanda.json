@@ -2,14 +2,14 @@
   "slug": "bitpanda",
   "name": "Bitpanda",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-06T11:19:20.947Z",
-  "totalPostings": 6,
+  "totalPostings": 7,
   "avgPostingDurationDays": 14.7,
   "topLocations": [
     {
       "hub": "Barcelona",
-      "count": 5
+      "count": 6
     },
     {
       "hub": "Other",
@@ -20,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 5
+      "count": 6
     },
     {
       "id": "swe",
@@ -40,9 +40,16 @@
     0,
     2,
     4,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "85a1acc260d64f4ca3a27ffd16e1232ae2dfb5a6",
+      "title": "Data Engineering Intern — Hybrid, Mentorship, Stock Options",
+      "url": "",
+      "location": "Barcelona, Spain",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "68e47f2932aa06e2d88aeb3a20acb0a4e38ef0bb",
       "title": "Data Engineering Intern — Hybrid, Mentorship, Stock Options",

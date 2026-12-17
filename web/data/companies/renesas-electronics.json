@@ -4,7 +4,7 @@
   "tier": null,
   "currentOpenings": 1,
   "firstTrackedAt": "2026-10-24T08:40:19.613Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 7.8,
   "topLocations": [
     {
@@ -12,12 +12,12 @@
       "count": 2
     },
     {
-      "hub": "Austin",
+      "hub": "Other",
       "count": 2
     },
     {
-      "hub": "Other",
-      "count": 1
+      "hub": "Austin",
+      "count": 2
     }
   ],
   "topDisciplines": [
@@ -27,13 +27,13 @@
       "count": 3
     },
     {
-      "id": "hw",
-      "label": "Hardware",
-      "count": 1
-    },
-    {
       "id": "design",
       "label": "Design",
+      "count": 2
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
       "count": 1
     }
   ],
@@ -49,9 +49,16 @@
     0,
     2,
     2,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "4ebeae01b2ad47e3881715c2e1cf1f125ebd6b65",
+      "title": "Design Verification Intern",
+      "url": "https://go.vansh.nyc/22T",
+      "location": "Duluth, GA",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "3dfb315dfa4f54f49becbe0df2dc06804dbb0f46",
       "title": "Digital Design Engineer",

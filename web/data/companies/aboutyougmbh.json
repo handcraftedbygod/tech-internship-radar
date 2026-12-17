@@ -2,14 +2,14 @@
   "slug": "aboutyougmbh",
   "name": "ABOUTYOUGmbH",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-04T10:27:41.134Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 9.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "swe",
       "label": "Software",
       "count": 4
+    },
+    {
+      "id": "biz",
+      "label": "Business",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     0,
     4,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "b36c2cc1df5f64570eee787c7fdc744ae34f6bce",
+      "title": "Junior Backend Engineer - Marketing Core Technology (all genders)",
+      "url": "",
+      "location": "Hamburg, HH, de",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "34000f34c795ee774767a37e5ba86f4bffe7a2d3",
       "title": "Junior Application Security Engineer (all genders)",

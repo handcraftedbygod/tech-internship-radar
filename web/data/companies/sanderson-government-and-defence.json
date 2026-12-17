@@ -2,13 +2,17 @@
   "slug": "sanderson-government-and-defence",
   "name": "Sanderson Government and Defence",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-09-29T10:26:55.144Z",
-  "totalPostings": 1,
+  "totalPostings": 3,
   "avgPostingDurationDays": 13.1,
   "topLocations": [
     {
       "hub": "London",
+      "count": 2
+    },
+    {
+      "hub": "Other",
       "count": 1
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,23 @@
     1,
     0,
     0,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "df52b7d0300b0591c12bcc7f214f98ac329b8332",
+      "title": "Junior Data Engineer (Databricks) - SC Cleared",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6006872311?se=Yn8kGuP58RGpyuivr-RRGw&utm_medium=api&utm_source=aa2b179f&v=F50E13DB2E3E1B2ACE5F255E0988A5F1DB4E8A1F",
+      "location": "Farringdon, Central London",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
+    {
+      "id": "96cbf6c784cc8fc5dccf71917851ee67ebd114d8",
+      "title": "Junior Data Engineer (Databricks) - SC Cleared",
+      "url": "",
+      "location": "United Kingdom",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "92ce12a4b832d9dc30dffd200093ab7f19c9c967",
       "title": "Junior Data Scientist (SC Cleared)",

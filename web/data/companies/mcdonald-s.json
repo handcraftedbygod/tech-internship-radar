@@ -2,21 +2,21 @@
   "slug": "mcdonald-s",
   "name": "McDonald's",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-11T16:23:27.197Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 7.8,
   "topLocations": [
     {
       "hub": "Chicago",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "977d4c4558cf38f5a5d2e4eac2fc1d1c8db4fbaf",
+      "title": "Software Engineer 1",
+      "url": "https://go.vansh.nyc/238",
+      "location": "Chicago, IL",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "0c62c99495eb7b8ebe5c3767a3f1b2fedf5fe495",
       "title": "Software Engineer Intern",

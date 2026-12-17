@@ -4,8 +4,8 @@
   "tier": "elite",
   "currentOpenings": 3,
   "firstTrackedAt": "2026-09-18T08:48:05.182Z",
-  "totalPostings": 40,
-  "avgPostingDurationDays": 12.1,
+  "totalPostings": 41,
+  "avgPostingDurationDays": 11.9,
   "topLocations": [
     {
       "hub": "Other",
@@ -20,11 +20,11 @@
       "count": 8
     },
     {
-      "hub": "Paris",
-      "count": 3
+      "hub": "Zurich",
+      "count": 4
     },
     {
-      "hub": "Zurich",
+      "hub": "Paris",
       "count": 3
     }
   ],
@@ -37,7 +37,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 14
+      "count": 15
     },
     {
       "id": "design",
@@ -57,9 +57,16 @@
     2,
     21,
     13,
-    4
+    5
   ],
   "recentPostings": [
+    {
+      "id": "0144ef902eb7dcf192c0477f7f1749824c3fdf23",
+      "title": "Machine Learning Engineer Intern - Speech Synthesis and Audio Understanding",
+      "url": "",
+      "location": "Zurich",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "581a03c4c6e414871a3b29967228e7f3d9f4ffb3",
       "title": "Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation, WTE",
@@ -122,13 +129,6 @@
       "url": "https://go.vansh.nyc/1Fm",
       "location": "Seattle, WA, New York, NY, Cupertino, CA",
       "firstSeenAt": "2026-11-21T12:08:56.322Z"
-    },
-    {
-      "id": "f9cf3ca4083fa778ed10fe615a19afe8cf196b7c",
-      "title": "Software Engineering Intern, File Previewing & Editing (Quick Look and Preview)",
-      "url": "https://jobs.apple.com/en-us/details/200695428/software-engineering-intern-file-previewing-editing-quick-look-and-preview?utm_source=freehire.me",
-      "location": "Paris",
-      "firstSeenAt": "2026-11-18T12:41:19.497Z"
     }
   ]
 }

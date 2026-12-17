@@ -2,14 +2,14 @@
   "slug": "synopsys",
   "name": "Synopsys",
   "tier": null,
-  "currentOpenings": 6,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-10-30T10:44:41.092Z",
-  "totalPostings": 8,
-  "avgPostingDurationDays": 13.5,
+  "totalPostings": 10,
+  "avgPostingDurationDays": 13.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 8
+      "count": 10
     }
   ],
   "topDisciplines": [
@@ -21,16 +21,16 @@
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 3
+    },
+    {
+      "id": "design",
+      "label": "Design",
       "count": 2
     },
     {
       "id": "hw",
       "label": "Hardware",
-      "count": 1
-    },
-    {
-      "id": "design",
-      "label": "Design",
       "count": 1
     }
   ],
@@ -46,9 +46,23 @@
     0,
     1,
     1,
-    6
+    8
   ],
   "recentPostings": [
+    {
+      "id": "0958555d3141d37ee7b91da1fcc87bcdbb5b5c04",
+      "title": "S&D Design Intern, Computational Geometry",
+      "url": "https://go.vansh.nyc/23n",
+      "location": "Boulder, CO",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
+    {
+      "id": "6e723fae79b412585fa35fbfc9508eea981bb6bf",
+      "title": "AI Engineering Intern",
+      "url": "https://go.vansh.nyc/22B",
+      "location": "Mississauga, Canada",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "6d735adab315823a7517e4ba208c26f741255201",
       "title": "AI Engineer Intern",

@@ -2,14 +2,18 @@
   "slug": "rsm",
   "name": "RSM",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-24T08:40:19.613Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 9.1,
   "topLocations": [
     {
       "hub": "Toronto",
       "count": 2
+    },
+    {
+      "hub": "Paris",
+      "count": 1
     }
   ],
   "topDisciplines": [
@@ -17,6 +21,11 @@
       "id": "biz",
       "label": "Business",
       "count": 2
+    },
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +40,16 @@
     0,
     2,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "397c9adbf6090934edb39a5fa9e41077526b60eb",
+      "title": "Stagiaire Data Analyst (H/F)",
+      "url": "",
+      "location": "Paris, France",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "5684c2994c53122a05b68eae00a6c5bb6c3c5571",
       "title": "Business Intelligence Consulting Intern",

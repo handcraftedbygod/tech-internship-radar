@@ -2,21 +2,21 @@
   "slug": "matchtech",
   "name": "Matchtech",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-01T10:45:16.393Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 11.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     1,
     1,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "8c3370dee632d62070ba2f0af2fda41f0542c1ff",
+      "title": "Trainee Systems Engineer - LEAP programme",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6006912060?se=PnrBGeP58RGnyNp6in2TQg&utm_medium=api&utm_source=aa2b179f&v=524F3A28A6C10F7F6807838E0305A6E9A4E4CAF8",
+      "location": "Edinburgh, Scotland",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "f3fd6a5815f96ba6f96e1e6bb139444a4a082173",
       "title": "Junior DevOps Engineer",

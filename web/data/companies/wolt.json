@@ -2,9 +2,9 @@
   "slug": "wolt",
   "name": "Wolt",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-07-28T06:25:31.354Z",
-  "totalPostings": 14,
+  "totalPostings": 15,
   "avgPostingDurationDays": 12.4,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Helsinki",
-      "count": 4
+      "count": 5
     },
     {
       "hub": "Munich",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 11
+      "count": 12
     },
     {
       "id": "biz",
@@ -48,9 +48,16 @@
     0,
     0,
     5,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "78560742a1c0feb748f5b7c6ce55f78f1ef44abc",
+      "title": "Software Engineering Summer Internship 2027 (Helsinki)",
+      "url": "",
+      "location": "Helsinki, Finland",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "c1e14b88b72ec2921e02af05a54bfd4bf87cb873",
       "title": "Software Engineering Summer Internship 2027 (Helsinki)",
@@ -113,13 +120,6 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8147122",
       "location": "Helsinki, Finland",
       "firstSeenAt": "2026-08-24T21:11:48.426Z"
-    },
-    {
-      "id": "5a1520fd1868e25b6cd65ac56b7455ced1f516e2",
-      "title": "Ads & Promotions Intern",
-      "url": "https://job-boards.greenhouse.io/wolt/jobs/8143628",
-      "location": "Berlin, Germany",
-      "firstSeenAt": "2026-08-21T04:38:19.902Z"
     }
   ]
 }

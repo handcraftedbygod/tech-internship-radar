@@ -2,21 +2,21 @@
   "slug": "nightwing",
   "name": "Nightwing",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-07T10:55:40.226Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 12.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     2,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "c2db634c53048aef1eeaa4239952c0b52e81ee42",
+      "title": "Software Developer Co-op",
+      "url": "https://go.vansh.nyc/22H",
+      "location": "Huntsville, AL",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "1819118d9689dd4889da91367d604b698322556b",
       "title": "Cyber Engineering Intern",

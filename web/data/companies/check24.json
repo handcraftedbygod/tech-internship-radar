@@ -2,14 +2,14 @@
   "slug": "check24",
   "name": "Check24",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-08-02T06:33:18.541Z",
-  "totalPostings": 29,
+  "totalPostings": 30,
   "avgPostingDurationDays": 10.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 16
+      "count": 17
     },
     {
       "hub": "Munich",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 27
+      "count": 28
     },
     {
       "id": "ai",
@@ -52,9 +52,16 @@
     8,
     0,
     2,
-    8
+    9
   ],
   "recentPostings": [
+    {
+      "id": "13512120f986b8346e032f3090ea3af42ba66d7c",
+      "title": "(Junior) QA Engineer/Software-Tester (m/w/d) – Produktqualität & Testautomatisierung Steuer",
+      "url": "",
+      "location": "Dortmund",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "6c5534e309ae0bff149885a4b02c95c69b86497b",
       "title": "(Junior) PHP Fullstack Entwickler (m/w/d) Mietwagen International",
@@ -117,13 +124,6 @@
       "url": "https://www.adzuna.de/land/ad/5973265243?se=hPGiSXTl8RG_r5kIALxO2Q&utm_medium=api&v=6104DAE44CADC72A4CE2A807601C31E3F4A51AB9&utm_source=freehire.me",
       "location": "Frankfurt am Main, Hessen",
       "firstSeenAt": "2026-11-21T12:08:56.322Z"
-    },
-    {
-      "id": "134a3b76321eab14c0e7ad5b72406b426c17fbe3",
-      "title": "Junior Software Engineer (m/w/d) Fullstack, InsurTech",
-      "url": "https://www.adzuna.de/land/ad/5969426418?se=TPXQAkvj8RG6ZPLp0AWy5Q&utm_medium=api&v=D67160A3911BC690EF6A7AE19453661BA624EDC8&utm_source=freehire.me",
-      "location": "Hamburg, Deutschland",
-      "firstSeenAt": "2026-11-18T12:41:19.497Z"
     }
   ]
 }

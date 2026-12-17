@@ -2,21 +2,21 @@
   "slug": "paulaner",
   "name": "paulaner",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-16T12:28:17.000Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7.1,
   "topLocations": [
     {
       "hub": "Munich",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "dcd5f20d498e786abc26f4f16e43deb7eb6e2942",
+      "title": "Praktikum Data Engineering & Analytics (m/w/d)",
+      "url": "",
+      "location": "München, Bayern, Deutschland",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "441e3ed1dc21f1b0f716da7dd7247cd4b49f26b9",
       "title": "Praktikum Data Engineering & Analytics (m/w/d)",

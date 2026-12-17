@@ -2,9 +2,9 @@
   "slug": "woven-by-toyota",
   "name": "Woven by Toyota",
   "tier": null,
-  "currentOpenings": 5,
+  "currentOpenings": 6,
   "firstTrackedAt": "2026-12-08T15:15:13.557Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "San Francisco",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
@@ -25,7 +25,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -40,9 +40,16 @@
     0,
     0,
     0,
-    5
+    6
   ],
   "recentPostings": [
+    {
+      "id": "6147240cbcb61e60448a8704a77330242f31d913",
+      "title": "Machine Learning Platform Engineer (Internship)",
+      "url": "https://jobs.lever.co/woven-by-toyota/bdfc9bba-b623-4c73-a45e-88341a15bc4c/apply",
+      "location": "Palo Alto, CA",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "39dde2a516ae879a666177b741944384f9b4606c",
       "title": "Machine Learning Platform Engineer Intern",
