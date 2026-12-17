@@ -2,21 +2,21 @@
   "slug": "bravura-sverige",
   "name": "Bravura Sverige AB",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-29T10:44:48.298Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 9.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     2,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "896a84a2f11a23d34e4c541cf047faa97c6f3459",
+      "title": "Junior Software Engineer till Tieto",
+      "url": "",
+      "location": "Karlstad, Sweden",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "56793680bada9442e067cb1ac17b171aae9c88fb",
       "title": "Junior Software Engineer till Tieto",

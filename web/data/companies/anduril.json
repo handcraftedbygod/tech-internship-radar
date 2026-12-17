@@ -2,14 +2,14 @@
   "slug": "anduril",
   "name": "Anduril",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-12T11:42:11.675Z",
-  "totalPostings": 9,
+  "totalPostings": 10,
   "avgPostingDurationDays": 11.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 8
+      "count": 9
     },
     {
       "hub": "London",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 6
+      "count": 7
     },
     {
       "id": "ai",
@@ -45,9 +45,16 @@
     0,
     5,
     3,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "07aa2d6502601771393e3fa04191eb5eafdb5b5a",
+      "title": "Software Engineer Intern, Connected Warfare",
+      "url": "https://go.vansh.nyc/22Z",
+      "location": "Washington, DC",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "b49027c9da6a8e7cce8c25586b3511bcecd20f61",
       "title": "Business Systems Engineer Intern, AES",

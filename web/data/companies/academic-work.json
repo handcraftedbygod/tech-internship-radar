@@ -2,14 +2,14 @@
   "slug": "academic-work",
   "name": "Academic Work",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-11T05:08:26.876Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     },
     {
       "hub": "Zurich",
@@ -21,6 +21,11 @@
       "id": "ai",
       "label": "Data / AI",
       "count": 3
+    },
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -35,9 +40,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "8d9ab56472f65a7ae6c238f12ee5a5117b34594a",
+      "title": "Junior Data Platform Engineer – Build Scalable AI-Ready Systems",
+      "url": "",
+      "location": "Lund, Sweden",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "93530b3575a2c8542e29d87a68646f4eff0216b2",
       "title": "Data Engineer Junior — Pipelines AWS & Trading Data",

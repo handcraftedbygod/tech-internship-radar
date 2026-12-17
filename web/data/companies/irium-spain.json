@@ -2,13 +2,17 @@
   "slug": "irium-spain",
   "name": "IRIUM - Spain",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-22T09:11:21.738Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 11.1,
   "topLocations": [
     {
       "hub": "Other",
+      "count": 1
+    },
+    {
+      "hub": "Madrid",
       "count": 1
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "351e67a28592e7f16d19b3227b7634b10e8e13fa",
+      "title": "Desarrollador/a Backend Java Junior",
+      "url": "",
+      "location": "MADRID, MADRID",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "db06fc888f3c5cfb792f9a1ab114bd68f11337b6",
       "title": "Devops Engineer Junior",

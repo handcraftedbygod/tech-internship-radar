@@ -2,21 +2,21 @@
   "slug": "winklevoss-capital",
   "name": "Winklevoss Capital",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-11T20:28:28.836Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "New York",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "42958ea774956f9490ec5d44708604e69c94f91f",
+      "title": "Software Engineering Intern",
+      "url": "https://go.vansh.nyc/22z",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "eb2c93cac77bf8eceb277651f0bf54581e874049",
       "title": "Software Engineering Intern",

@@ -2,21 +2,26 @@
   "slug": "sfr",
   "name": "SFR",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-04T11:53:30.631Z",
-  "totalPostings": 2,
+  "totalPostings": 4,
   "avgPostingDurationDays": 7.2,
   "topLocations": [
     {
       "hub": "Paris",
-      "count": 2
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,23 @@
     0,
     0,
     2,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "aa2a93790e8fa82492407984362fa0e37a209085",
+      "title": "Stagiaire - Data Scientist - IA Générative & Agentique H/F",
+      "url": "",
+      "location": "Paris, Île-de-France",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
+    {
+      "id": "a2d7944d4e439445524901070068b8c137ae7b59",
+      "title": "Stagiaire - Data Analyst H/F",
+      "url": "",
+      "location": "Paris, Île-de-France",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "05481da93b66502b34cf2606ee4d1157e19a95e0",
       "title": "Stagiaire (e) Data Analyst Service Client",

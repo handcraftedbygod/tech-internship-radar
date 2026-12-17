@@ -2,14 +2,14 @@
   "slug": "ptc",
   "name": "PTC",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-27T09:37:35.915Z",
-  "totalPostings": 10,
+  "totalPostings": 11,
   "avgPostingDurationDays": 12.3,
   "topLocations": [
     {
       "hub": "Boston",
-      "count": 8
+      "count": 9
     },
     {
       "hub": "San Francisco",
@@ -24,7 +24,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 10
+      "count": 11
     }
   ],
   "hiringMonths": [
@@ -39,9 +39,16 @@
     0,
     5,
     5,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "9fa2e93d0ecf742c5f9ac111ced2b5905aa660ff",
+      "title": "Onshape Security Engineering Intern",
+      "url": "https://go.vansh.nyc/23t",
+      "location": "Boston, MA",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "1e77008aa612cc42bd801514ff70576454f7e2ed",
       "title": "Full-Stack Engineering Intern, Cloud Data Management (CAD)",
@@ -104,13 +111,6 @@
       "url": "https://go.vansh.nyc/Vf",
       "location": "Boston, MA",
       "firstSeenAt": "2026-10-28T10:22:09.805Z"
-    },
-    {
-      "id": "9e0cd0436b8df71f463dffe03cdeabacb59522ae",
-      "title": "Software Engineer Intern",
-      "url": "https://go.vansh.nyc/CS",
-      "location": "Boston, MA",
-      "firstSeenAt": "2026-10-27T09:37:35.915Z"
     }
   ]
 }

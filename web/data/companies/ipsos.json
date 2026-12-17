@@ -2,14 +2,14 @@
   "slug": "ipsos",
   "name": "Ipsos AB",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-27T15:01:46.813Z",
-  "totalPostings": 6,
+  "totalPostings": 7,
   "avgPostingDurationDays": 9.7,
   "topLocations": [
     {
       "hub": "Stockholm",
-      "count": 4
+      "count": 5
     },
     {
       "hub": "Other",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 5
+      "count": 6
     },
     {
       "id": "ai",
@@ -40,9 +40,16 @@
     0,
     0,
     2,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "12d7d1194fd083f7d4c9efd9f497de81f8432e0e",
+      "title": "Junior Data Platform Engineer – Hybrid Data & Cloud",
+      "url": "",
+      "location": "Stockholm, Sweden",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "390468ae7ec56a29ac12327f4cc1fb24e02e3c07",
       "title": "Junior Data Platform Engineer – Build Analytics at Scale",

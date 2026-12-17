@@ -2,21 +2,21 @@
   "slug": "quinten-health",
   "name": "Quinten Health",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-22T09:11:21.738Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 10.1,
   "topLocations": [
     {
       "hub": "Paris",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "67506a7eaa7b323fd010aa3b179fb73119a5d309",
+      "title": "Data Scientist Junior",
+      "url": "",
+      "location": "Paris, France",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "8d408dc842149cbee8eddb4e0e05bbe858184937",
       "title": "Data Scientist Internship (6 months)",

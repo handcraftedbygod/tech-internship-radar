@@ -2,21 +2,21 @@
   "slug": "odaseva",
   "name": "Odaseva",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 11.4,
   "topLocations": [
     {
       "hub": "Paris",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     2,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "531e1197071aac229f7cd2f22a7b1b35eb611972",
+      "title": "Front-end Developer Junior",
+      "url": "https://www.arbeitnow.fr/jobs/companies/odaseva/front-end-developer-junior-paris-193006",
+      "location": "Paris",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "0ae45fd5c2d79ee5a7046ff574f8c8aa9413b33c",
       "title": "Front-end Developer Junior",

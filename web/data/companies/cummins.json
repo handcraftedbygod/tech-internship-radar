@@ -2,21 +2,21 @@
   "slug": "cummins",
   "name": "Cummins",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-10T14:17:00.003Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 12.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 5
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     4,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "623ceeae4f25be49aed43a275adc2a139c7f01f4",
+      "title": "Electronic Systems Engineer - Software",
+      "url": "https://go.vansh.nyc/22Q",
+      "location": "Columbus, IN",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "550d9f7aa9abcad545c2069265c51298febae686",
       "title": "New Grad 2027: Electronic Systems Engineer - Software",

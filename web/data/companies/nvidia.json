@@ -2,14 +2,14 @@
   "slug": "nvidia",
   "name": "NVIDIA",
   "tier": "elite",
-  "currentOpenings": 8,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 71,
+  "totalPostings": 72,
   "avgPostingDurationDays": 11.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 55
+      "count": 56
     },
     {
       "hub": "Munich",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 45
+      "count": 46
     },
     {
       "id": "ai",
@@ -67,9 +67,16 @@
     0,
     38,
     20,
-    11
+    12
   ],
   "recentPostings": [
+    {
+      "id": "13ef59df43126e25ab6b85b62641ab2b762bb6d7",
+      "title": "Developer Relations Intern, Physical AI",
+      "url": "https://go.vansh.nyc/23v",
+      "location": "Santa Clara, CA",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "3a68f54db6aa2578d9f737f3b7bcb34b6a2f002a",
       "title": "Systems Software Engineer (Master's)",
@@ -131,13 +138,6 @@
       "title": "Software Engineer Intern, AI Inference Systems",
       "url": "https://go.vansh.nyc/1PF",
       "location": "Remote, Canada",
-      "firstSeenAt": "2026-12-03T03:29:49.062Z"
-    },
-    {
-      "id": "3613107573873bbbd0827991b1889013f67a8b48",
-      "title": "Software Engineering Intern, AI Inference Systems",
-      "url": "https://go.vansh.nyc/1Pq",
-      "location": "Toronto, Canada",
       "firstSeenAt": "2026-12-03T03:29:49.062Z"
     }
   ]

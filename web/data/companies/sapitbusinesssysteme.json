@@ -2,21 +2,21 @@
   "slug": "sapitbusinesssysteme",
   "name": "SAPITBusinessSysteme",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-11-09T12:33:55.591Z",
-  "totalPostings": 10,
+  "totalPostings": 12,
   "avgPostingDurationDays": 8.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 10
+      "count": 12
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 8
+      "count": 10
     },
     {
       "id": "ai",
@@ -36,9 +36,23 @@
     0,
     0,
     7,
-    3
+    5
   ],
   "recentPostings": [
+    {
+      "id": "c011a0b64f9d55e9b11f69ceeca636d5365be98d",
+      "title": "Working Student (f/m/d) – Software Developer | Customer Industry Solutions (CIS)",
+      "url": "",
+      "location": "Walldorf, de",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
+    {
+      "id": "84c73b2af1a8459d040f1439d779e1442fc53327",
+      "title": "Werkstudent (f/m/d) – Software Developer | Customer Industry Solutions (CIS)",
+      "url": "",
+      "location": "Walldorf, de",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "c43c080637b7300c3284370bf874bc08e004cf95",
       "title": "Working Student (f/m/d) – Software Development in Sports Technology",
@@ -94,20 +108,6 @@
       "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000161750618-working-student-f-m-d-cloud-developer-for-sap-document-ai?utm_source=freehire.me",
       "location": "Walldorf, BW, de",
       "firstSeenAt": "2026-11-16T12:28:17.000Z"
-    },
-    {
-      "id": "f0ad622c066081c6d26d040f59b596220da44fae",
-      "title": "Werkstudent (w/m/d) - Cloud Developer for SAP Document AI",
-      "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000161761748-werkstudent-w-m-d-cloud-developer-for-sap-document-ai?utm_source=freehire.me",
-      "location": "Walldorf, BW, de",
-      "firstSeenAt": "2026-11-16T12:28:17.000Z"
-    },
-    {
-      "id": "c4fa9c4ba62f53ae3a001ac459bd23e7299c5068",
-      "title": "Working Student (f/m/d) - Standard Software Development - SAP Transportation Management & AI",
-      "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000160556369-working-student-f-m-d-standard-software-development-sap-transportation-management-ai?utm_source=freehire.me",
-      "location": "St.Ingbert, de",
-      "firstSeenAt": "2026-11-09T12:33:55.591Z"
     }
   ]
 }

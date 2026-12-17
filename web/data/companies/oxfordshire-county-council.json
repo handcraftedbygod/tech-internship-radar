@@ -1,22 +1,22 @@
 {
   "slug": "oxfordshire-county-council",
-  "name": "OXFORDSHIRE COUNTY COUNCIL",
+  "name": "Oxfordshire County Council",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-16T15:08:50.316Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "318b60d32a4a13f954e97ad004a3ef7896b2d1f9",
+      "title": "Junior Software Developer",
+      "url": "https://www.adzuna.co.uk/jobs/details/6006828869?utm_medium=api&utm_source=aa2b179f",
+      "location": "Oxford, Oxfordshire",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "d5c6607de14aab5970379f75f6ab0367c30318bd",
       "title": "Junior Software Developer",

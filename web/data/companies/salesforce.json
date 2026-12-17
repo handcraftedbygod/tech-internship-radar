@@ -2,14 +2,14 @@
   "slug": "salesforce",
   "name": "Salesforce",
   "tier": "notable",
-  "currentOpenings": 7,
+  "currentOpenings": 9,
   "firstTrackedAt": "2026-07-31T06:42:23.386Z",
-  "totalPostings": 51,
-  "avgPostingDurationDays": 18,
+  "totalPostings": 52,
+  "avgPostingDurationDays": 18.1,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 13
+      "count": 14
     },
     {
       "hub": "Dublin",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 23
+      "count": 24
     },
     {
       "id": "biz",
@@ -57,9 +57,16 @@
     6,
     25,
     8,
-    7
+    8
   ],
   "recentPostings": [
+    {
+      "id": "d51d7b683e8296026cb431c284e6dcc7247b0737",
+      "title": "Summer 2027 Intern - Slack Research, PhD",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622-1",
+      "location": "California - San Francisco",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "60bb4de17c48525f8246ddbec14a03861e3578e8",
       "title": "Data Analyst Interns",
@@ -122,13 +129,6 @@
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---Sales-Immersion--Financial-Services_JR368293-1",
       "location": "New York - New York",
       "firstSeenAt": "2026-11-14T11:15:38.078Z"
-    },
-    {
-      "id": "acaa7b6059073a20490f80daa892b67e5adb5c1c",
-      "title": "New Grad: Software Engineering AMTS",
-      "url": "https://go.vansh.nyc/1uI",
-      "location": "Palo Alto, CA, Seattle, WA, Indianapolis, IN, San Francisco, CA, Dallas, TX, New York, NY, Bellevue, WA",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
     }
   ]
 }

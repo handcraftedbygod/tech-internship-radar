@@ -2,9 +2,9 @@
   "slug": "netcom-online-learning",
   "name": "Netcom Online Learning",
   "tier": null,
-  "currentOpenings": 20,
+  "currentOpenings": 21,
   "firstTrackedAt": "2026-08-09T05:05:05.965Z",
-  "totalPostings": 84,
+  "totalPostings": 85,
   "avgPostingDurationDays": 9.6,
   "topLocations": [
     {
@@ -13,14 +13,14 @@
     },
     {
       "hub": "London",
-      "count": 31
+      "count": 32
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 75
+      "count": 76
     },
     {
       "id": "ai",
@@ -40,9 +40,16 @@
     10,
     0,
     43,
-    18
+    19
   ],
   "recentPostings": [
+    {
+      "id": "bc301d2e37123d94b387c28baf42fa5dddb8803f",
+      "title": "Cyber Security Engineer - Trainee",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6006925865?se=NEZVGeP58RGnyNp6in2TQg&utm_medium=api&utm_source=aa2b179f&v=A1BE63C9973D1671D592FA6DD050F8ACE612DC46",
+      "location": "London, UK",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "613111e30022eb91e82e44a18b50ea112483f04a",
       "title": "AI Developer Trainee",
@@ -103,13 +110,6 @@
       "id": "ebf0f184ee156fed5a20659f261af0ef08b1cc5f",
       "title": "Cyber Security Engineer - Trainee",
       "url": "https://www.reed.co.uk/jobs/cyber-security-engineer-trainee/57681711",
-      "location": "London",
-      "firstSeenAt": "2026-12-14T20:29:52.402Z"
-    },
-    {
-      "id": "187d7f3ea357bbd03e0c92c15b658c31eb990be4",
-      "title": "AI Developer Trainee",
-      "url": "https://www.reed.co.uk/jobs/ai-developer-trainee/57681695",
       "location": "London",
       "firstSeenAt": "2026-12-14T20:29:52.402Z"
     }

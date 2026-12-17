@@ -2,26 +2,26 @@
   "slug": "figure-ai",
   "name": "Figure AI",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 4,
+  "totalPostings": 8,
   "avgPostingDurationDays": 19.4,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 4
+      "count": 8
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 6
     },
     {
       "id": "hw",
       "label": "Hardware",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,37 @@
     0,
     3,
     1,
-    0
+    4
   ],
   "recentPostings": [
+    {
+      "id": "8d2372e0fc3322f48f1c3319b2eae0e6e1481db4",
+      "title": "Middleware Intern",
+      "url": "https://go.vansh.nyc/23g",
+      "location": "San Jose, CA",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
+    {
+      "id": "4a630407caaff429a84b47e3b67a2a9daa2694c8",
+      "title": "Test Automation Intern",
+      "url": "https://go.vansh.nyc/23f",
+      "location": "San Jose, CA",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
+    {
+      "id": "53dfeb36c61c58f21563d24a451c9a287aa00d46",
+      "title": "Embedded Software Engineering Intern",
+      "url": "https://go.vansh.nyc/23e",
+      "location": "San Jose, CA",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
+    {
+      "id": "20cd3a6b488170b7f877495821b45912d69bb380",
+      "title": "Developer Productivity Intern",
+      "url": "https://go.vansh.nyc/235",
+      "location": "San Jose, CA",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "f4424963f574f9009c6278ce9e49f2822b2cad0d",
       "title": "Embedded Software Engineering Intern [Winter 2027]",

@@ -2,21 +2,21 @@
   "slug": "mthree-recruiting-portal",
   "name": "mthree Recruiting Portal",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-11T20:28:28.836Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "336d14794733e02f599db9329f391906b5758989",
+      "title": "Junior Production Support/SRE Analyst",
+      "url": "https://www.adzuna.co.uk/jobs/details/6006717117?utm_medium=api&utm_source=aa2b179f",
+      "location": "UK",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "77a931e69d463f14654f7f602ce8acacc1cbf32f",
       "title": "Junior Full Stack Software Engineer (Java & React)",

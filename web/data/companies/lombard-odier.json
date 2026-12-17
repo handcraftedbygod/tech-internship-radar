@@ -2,21 +2,21 @@
   "slug": "lombard-odier",
   "name": "Lombard Odier",
   "tier": null,
-  "currentOpenings": 7,
+  "currentOpenings": 9,
   "firstTrackedAt": "2026-11-17T12:49:11.259Z",
-  "totalPostings": 28,
+  "totalPostings": 30,
   "avgPostingDurationDays": 7.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 28
+      "count": 30
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 22
+      "count": 24
     },
     {
       "id": "swe",
@@ -36,9 +36,23 @@
     0,
     0,
     21,
-    7
+    9
   ],
   "recentPostings": [
+    {
+      "id": "2719d67d2effbc646efe593dd1134881570fd372",
+      "title": "Internship - Data Engineer - Optimization Of Data Delivery - No Experience Required",
+      "url": "",
+      "location": "Genève, Switzerland",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
+    {
+      "id": "84e7259b9d91cf8ad47ec42ae20949660dc35aef",
+      "title": "Internship - Data Engineer - Accelerating Adoption Of Microsoft Fabric - No Experience Required",
+      "url": "",
+      "location": "Genève, Switzerland",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "6b747f835d4f718cddefab0d54a36dc8ceeebf13",
       "title": "Platform Engineer Intern – Secure Cloud-Native Platforms",
@@ -93,20 +107,6 @@
       "title": "Software Engineer Internship – Global Markets Services AI Project",
       "url": "",
       "location": "Geneva",
-      "firstSeenAt": "2026-11-25T13:55:54.997Z"
-    },
-    {
-      "id": "96e1e58a76c3cc6864c06a530b5504c266e8108a",
-      "title": "Internship - Data Engineer - Optimization of Data Delivery",
-      "url": "",
-      "location": "Switzerland",
-      "firstSeenAt": "2026-11-25T13:55:54.997Z"
-    },
-    {
-      "id": "7ae0bfa6d074a9931fdcbead69a7ce8a22fd0a08",
-      "title": "Internship - Data Engineer - Accelerating Adoption of Microsoft Fabric",
-      "url": "",
-      "location": "Switzerland",
       "firstSeenAt": "2026-11-25T13:55:54.997Z"
     }
   ]

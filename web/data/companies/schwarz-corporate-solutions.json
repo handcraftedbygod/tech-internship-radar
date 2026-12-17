@@ -2,20 +2,25 @@
   "slug": "schwarz-corporate-solutions",
   "name": "Schwarz Corporate Solutions",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-17T12:49:11.259Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "b2300db2fdfd6b1029771997b32855db5941021c",
+      "title": "(Junior) Machine Learning Engineer AI Forecasting (m/w/d)",
+      "url": "",
+      "location": "Bad Friedrichshall",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "c6f309559038ef18266c8a7081a18ccc2e3944b3",
       "title": "Junior Data Analyst Mobility - Fuhrpark (w/m/d)",

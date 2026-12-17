@@ -4,19 +4,19 @@
   "tier": null,
   "currentOpenings": 2,
   "firstTrackedAt": "2026-12-06T12:58:45.089Z",
-  "totalPostings": 2,
-  "avgPostingDurationDays": null,
+  "totalPostings": 3,
+  "avgPostingDurationDays": 10.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "biz",
       "label": "Business",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "85bb243e55ddefbc95044345301a8481ca003179",
+      "title": "Business Developer Junior H/F",
+      "url": "",
+      "location": "Île-de-France",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "0351980b45b087de871ddf7ef1a70a37d58ff2fc",
       "title": "Business Developer junior F/H",

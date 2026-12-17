@@ -2,14 +2,14 @@
   "slug": "bosch",
   "name": "Bosch Group",
   "tier": null,
-  "currentOpenings": 6,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 54,
+  "totalPostings": 55,
   "avgPostingDurationDays": 9.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 40
+      "count": 41
     },
     {
       "hub": "Stuttgart",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 28
+      "count": 29
     },
     {
       "id": "ai",
@@ -62,9 +62,16 @@
     5,
     13,
     8,
-    10
+    11
   ],
   "recentPostings": [
+    {
+      "id": "fcdf8a896e6dece9eaa1d6fd490778897f7e51bf",
+      "title": "AI-Native Software Engineering Intern",
+      "url": "",
+      "location": "Tranås, Jönköpings län, se",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "fb79fbd0c6d6a49d482387dd00ee2f1815fd6ba9",
       "title": "Internship IoT, Software & GenAI",
@@ -126,13 +133,6 @@
       "title": "Praktikum Data Analysis & Software-Engineering UX",
       "url": "",
       "location": "Stuttgart, BW, de",
-      "firstSeenAt": "2026-12-01T22:17:19.392Z"
-    },
-    {
-      "id": "610c6f15bd407ed71e7364fb1d56ba488d7e813e",
-      "title": "Praktikum im Bereich Software Engineering",
-      "url": "",
-      "location": "Immenstadt im Allgäu, BY, de",
       "firstSeenAt": "2026-12-01T22:17:19.392Z"
     }
   ]

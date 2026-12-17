@@ -2,14 +2,14 @@
   "slug": "microsoft",
   "name": "Microsoft",
   "tier": "elite",
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-05T06:26:39.961Z",
-  "totalPostings": 27,
+  "totalPostings": 28,
   "avgPostingDurationDays": 11.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 25
+      "count": 26
     },
     {
       "hub": "Dublin",
@@ -24,7 +24,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 18
+      "count": 19
     },
     {
       "id": "ai",
@@ -59,9 +59,16 @@
     0,
     10,
     13,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "7d356e59854e5021fccc744d904e28a70947f650",
+      "title": "Security Research Intern, SPEAR Team",
+      "url": "https://go.vansh.nyc/232",
+      "location": "Redmond, WA",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "41682e072b840b97b4d6c3fc3ddc1da21160f61e",
       "title": "New Grad 2027: Software Engineering, CoreAI",
@@ -124,13 +131,6 @@
       "url": "https://go.vansh.nyc/1A4",
       "location": "Remote",
       "firstSeenAt": "2026-11-16T12:28:17.000Z"
-    },
-    {
-      "id": "5940efda3f788b815ab09b90cd6ccf38dff757e6",
-      "title": "Data Scientist Intern, CoreAI",
-      "url": "https://go.vansh.nyc/1wj",
-      "location": "Redmond, WA",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
     }
   ]
 }

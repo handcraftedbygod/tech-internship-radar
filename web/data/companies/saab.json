@@ -2,14 +2,14 @@
   "slug": "saab",
   "name": "Saab",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-05T12:11:49.862Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 12.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 5
+      "count": 6
     }
   ],
   "topDisciplines": [
@@ -21,7 +21,7 @@
     {
       "id": "hw",
       "label": "Hardware",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,16 @@
     0,
     0,
     3,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "937d4a23d957309de66de1ce4248bc7a0380c3be",
+      "title": "Junior Embedded Software Engineer – Next-Gen Simulation",
+      "url": "",
+      "location": "Jönköping, Sweden",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "4d201fb24403b0a3fe9c12bc59fdd6921abebd53",
       "title": "Systems Engineering Co-op",

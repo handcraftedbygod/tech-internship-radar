@@ -2,20 +2,25 @@
   "slug": "rli",
   "name": "RLI",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-13T11:54:08.620Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "66825337528be680c391a4298cf059c84d55fdaa",
+      "title": "Data Scientist Intern",
+      "url": "https://go.vansh.nyc/23j",
+      "location": "Peoria, IL",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "11b10cb8e1ade0448e1b17a89721cee867528012",
       "title": "Associate Software Engineer",

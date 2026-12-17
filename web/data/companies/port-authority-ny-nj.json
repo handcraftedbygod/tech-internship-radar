@@ -2,24 +2,29 @@
   "slug": "port-authority-ny-nj",
   "name": "Port Authority NY NJ",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-12-10T19:18:14.641Z",
-  "totalPostings": 3,
+  "totalPostings": 7,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
-      "hub": "Other",
-      "count": 2
+      "hub": "New York",
+      "count": 5
     },
     {
-      "hub": "New York",
-      "count": 1
+      "hub": "Other",
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 4
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 3
     }
   ],
@@ -35,9 +40,37 @@
     0,
     0,
     0,
-    3
+    7
   ],
   "recentPostings": [
+    {
+      "id": "7077e183bae34177a53911a3cd71d99cc24ef262",
+      "title": "Strategic Analysis & Forecasting Intern",
+      "url": "https://go.vansh.nyc/23m",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
+    {
+      "id": "f62f813010a426094b44547fc571e70265e3cae3",
+      "title": "Data Analytics & Business Intelligence Intern",
+      "url": "https://go.vansh.nyc/23l",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
+    {
+      "id": "4c0622c6266a6a4c2f7ded6114b4af5d813c8ad9",
+      "title": "Data Analytics and Business Intelligence Intern",
+      "url": "https://go.vansh.nyc/236",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
+    {
+      "id": "24c34a33dd4785c639799413fdcd0041b22b8e9e",
+      "title": "Data Analytics and Digital Products Intern",
+      "url": "https://go.vansh.nyc/22U",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "c439d04916ea606cfcc31c17f9bfedd309228421",
       "title": "Data Analysis & Performance Reporting Intern",

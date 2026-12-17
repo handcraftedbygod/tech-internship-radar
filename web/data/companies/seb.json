@@ -2,26 +2,26 @@
   "slug": "seb",
   "name": "SEB",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-11-18T12:41:19.497Z",
-  "totalPostings": 19,
+  "totalPostings": 20,
   "avgPostingDurationDays": 7.1,
   "topLocations": [
     {
       "hub": "Stockholm",
-      "count": 19
+      "count": 20
     }
   ],
   "topDisciplines": [
     {
-      "id": "swe",
-      "label": "Software",
+      "id": "ai",
+      "label": "Data / AI",
       "count": 10
     },
     {
-      "id": "ai",
-      "label": "Data / AI",
-      "count": 9
+      "id": "swe",
+      "label": "Software",
+      "count": 10
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,16 @@
     0,
     0,
     17,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "f395bba627b4b3e01da059801820549bb7993721",
+      "title": "Full Stack Developer Trainee — Build GenAI Tools to Fight Financial Crime",
+      "url": "",
+      "location": "Stockholm, Sweden",
+      "firstSeenAt": "2026-12-17T10:50:58.828Z"
+    },
     {
       "id": "74ef71efe054176291aa96707bbb26e354def154",
       "title": "Cloud Data Engineer Trainee | Build GCP & AI Solutions",
@@ -99,13 +106,6 @@
       "id": "b7ab0cd3908def4f238ad08689e55c9ad5204801",
       "title": "SEB Tech Trainee Programme 2027-28: Full Stack Developer – Financial Crime Prevention | SEB, Stockholm",
       "url": "https://www.linkedin.com/jobs/view/4491292779/?utm_source=freehire.me",
-      "location": "Stockholm, Stockholm County, Sweden",
-      "firstSeenAt": "2026-11-18T12:41:19.497Z"
-    },
-    {
-      "id": "006c3744dd0106e9bad66431556a5750fe77e25a",
-      "title": "SEB Tech Trainee Programme 2027-28: Developer - Investment | SEB, Stockholm",
-      "url": "https://www.linkedin.com/jobs/view/4491504236/?utm_source=freehire.me",
       "location": "Stockholm, Stockholm County, Sweden",
       "firstSeenAt": "2026-11-18T12:41:19.497Z"
     }
