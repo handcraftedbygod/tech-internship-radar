@@ -2,21 +2,21 @@
   "slug": "dominion-energy",
   "name": "Dominion Energy",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-21T09:13:09.926Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 9.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     2,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "47e269887619116622146fecadc1548574f14e97",
+      "title": "Data Platform Engineer Intern",
+      "url": "https://go.vansh.nyc/245",
+      "location": "Richmond, VA",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "80fbd3c5a4d32566546a24003676f9bfcfb1ba08",
       "title": "Electric Transmission Asset Analyst Intern - Digital Solutions Team",

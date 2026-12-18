@@ -2,14 +2,14 @@
   "slug": "symbotic",
   "name": "Symbotic",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 8,
+  "totalPostings": 9,
   "avgPostingDurationDays": 10.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 7
+      "count": 8
     },
     {
       "hub": "Austin",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 6
+      "count": 7
     },
     {
       "id": "ai",
@@ -40,9 +40,16 @@
     0,
     6,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "9bb1129c290c6aa5eaa083f2bf31e1e1d277f279",
+      "title": "New Grad: Software Engineer, Integrated Testing",
+      "url": "https://go.vansh.nyc/23D",
+      "location": "Wilmington, MA",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "5c4d8e549615922e4422c8bb6df251e5023288b5",
       "title": "Software Engineer Intern, Front-End",

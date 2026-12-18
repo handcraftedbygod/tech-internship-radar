@@ -2,25 +2,25 @@
   "slug": "siemens-healthineers",
   "name": "Siemens Healthineers",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-29T10:44:48.298Z",
-  "totalPostings": 4,
+  "totalPostings": 6,
   "avgPostingDurationDays": 11,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 6
     }
   ],
   "topDisciplines": [
     {
-      "id": "ai",
-      "label": "Data / AI",
-      "count": 2
-    },
-    {
       "id": "swe",
       "label": "Software",
+      "count": 4
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 2
     }
   ],
@@ -36,9 +36,23 @@
     0,
     1,
     2,
-    1
+    3
   ],
   "recentPostings": [
+    {
+      "id": "08749afb1124b22508e4a22007a0be8bae4fa7c8",
+      "title": "Digitalisation & Data Analyst Intern - 12 month placement",
+      "url": "",
+      "location": "Llanberis, Wales",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
+    {
+      "id": "de45cd51a16b106d6ebe9fcfa85dac996f9dd764",
+      "title": "Digitalisation & Data Analyst Summer Intern",
+      "url": "",
+      "location": "Llanberis, Wales",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "5da47a6b67a112f539b2e0dd15f858f56fccb045",
       "title": "Junior Manufacturing Systems Engineer",

@@ -2,21 +2,21 @@
   "slug": "ambiq",
   "name": "Ambiq",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-06T12:58:45.089Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 8.3,
   "topLocations": [
     {
       "hub": "Austin",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     },
     {
       "id": "design",
@@ -36,9 +36,16 @@
     0,
     0,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "289b720a14c17b43f79fe19414a05ed47bc20d0d",
+      "title": "Digital Verification Engineer",
+      "url": "https://go.vansh.nyc/23V",
+      "location": "Austin, TX",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "ad440e29d6b7d572b0ad9eccb431e934f3424532",
       "title": "Physical Design Intern",

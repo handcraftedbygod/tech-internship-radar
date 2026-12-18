@@ -2,21 +2,21 @@
   "slug": "g-research",
   "name": "G-Research",
   "tier": "trading",
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-09-22T09:03:32.137Z",
-  "totalPostings": 7,
+  "totalPostings": 8,
   "avgPostingDurationDays": 11,
   "topLocations": [
     {
       "hub": "London",
-      "count": 7
+      "count": 8
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 6
+      "count": 7
     },
     {
       "id": "ai",
@@ -36,9 +36,16 @@
     1,
     1,
     4,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "13ae66296025c553700c55724eaef0e8f248e599",
+      "title": "Architecture and Innovation Software Engineering Internship",
+      "url": "",
+      "location": "London, England, GBR",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "2a7699eb644cc43009cb440da5677d6fd9e8c4f5",
       "title": "Infrastructure Software Engineering Internship",

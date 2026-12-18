@@ -2,21 +2,21 @@
   "slug": "hays-specialist-recruitment",
   "name": "Hays Specialist Recruitment Limited",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-12-10T19:18:14.641Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "London",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "a512b40ba81d1c39693eb356bb8e58162c20fce3",
+      "title": "Junior Python Software Engineer",
+      "url": "",
+      "location": "London",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "70bd7ca5df3f1bec3b681430ee801bdbf4351664",
       "title": "Junior Back End Web Developer",

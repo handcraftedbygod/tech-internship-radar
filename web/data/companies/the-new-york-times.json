@@ -2,21 +2,21 @@
   "slug": "the-new-york-times",
   "name": "The New York Times",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-31T10:12:38.255Z",
-  "totalPostings": 9,
+  "totalPostings": 10,
   "avgPostingDurationDays": 12.6,
   "topLocations": [
     {
       "hub": "New York",
-      "count": 9
+      "count": 10
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 9
+      "count": 10
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     1,
     8,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "126c85ee6a69edd98f433b6f74e33823dd044089",
+      "title": "Cybersecurity Intern",
+      "url": "https://go.vansh.nyc/23y",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "6a773cbac977266bccafb488cd892f8313e9a69f",
       "title": "ML Scientist Intern",

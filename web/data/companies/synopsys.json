@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 7,
   "firstTrackedAt": "2026-10-30T10:44:41.092Z",
-  "totalPostings": 10,
-  "avgPostingDurationDays": 13.8,
+  "totalPostings": 11,
+  "avgPostingDurationDays": 13.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 10
+      "count": 11
     }
   ],
   "topDisciplines": [
@@ -26,7 +26,7 @@
     {
       "id": "design",
       "label": "Design",
-      "count": 2
+      "count": 3
     },
     {
       "id": "hw",
@@ -46,9 +46,16 @@
     0,
     1,
     1,
-    8
+    9
   ],
   "recentPostings": [
+    {
+      "id": "b9dfb37af9e1c8f9cd67e391554a4dc4530533d1",
+      "title": "Simulation and Analysis Design Intern",
+      "url": "https://go.vansh.nyc/23P",
+      "location": "Canonsburg, PA",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "0958555d3141d37ee7b91da1fcc87bcdbb5b5c04",
       "title": "S&D Design Intern, Computational Geometry",
@@ -111,13 +118,6 @@
       "url": "https://go.vansh.nyc/1uz",
       "location": "Nepean, Canada",
       "firstSeenAt": "2026-11-11T16:23:27.197Z"
-    },
-    {
-      "id": "f1b0788dfaa1b6b33742ec9c013a0755c78b0932",
-      "title": "Technical Engineer Intern",
-      "url": "https://go.vansh.nyc/10b",
-      "location": "Ottawa, Canada",
-      "firstSeenAt": "2026-10-30T10:44:41.092Z"
     }
   ]
 }

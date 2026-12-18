@@ -2,21 +2,21 @@
   "slug": "planet",
   "name": "Planet",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-12-11T20:28:28.836Z",
-  "totalPostings": 1,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 1
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,23 @@
     0,
     0,
     0,
-    1
+    3
   ],
   "recentPostings": [
+    {
+      "id": "fa39394c937ced5c14ae168098443ec619831252",
+      "title": "Geometric Software Engineer Intern",
+      "url": "https://go.vansh.nyc/23O",
+      "location": "San Francisco, CA",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
+    {
+      "id": "7bbd6c6d470a0f260c2f5d0451b1cc3f3533b697",
+      "title": "Radiometry Software Engineering Intern, Calibration & Validation",
+      "url": "https://go.vansh.nyc/23M",
+      "location": "San Francisco, CA",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "33f7bab6e0d28704569d8aec89e0dd28503151b7",
       "title": "Software Engineer Intern, Enterprise AI",

@@ -2,17 +2,17 @@
   "slug": "monolithic-power-systems",
   "name": "Monolithic Power Systems",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-20T04:37:20.742Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 10.4,
   "topLocations": [
     {
-      "hub": "Barcelona",
-      "count": 2
+      "hub": "San Francisco",
+      "count": 3
     },
     {
-      "hub": "San Francisco",
+      "hub": "Barcelona",
       "count": 2
     }
   ],
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 5
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,16 @@
     0,
     1,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "8dd5f476ec386e2b1d5ff120863a1f245f324980",
+      "title": "iOS / iPadOS Engineering Intern",
+      "url": "https://go.vansh.nyc/23N",
+      "location": "San Jose, CA",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "c18cf1a44b7cc6d5e6b6cf4b6189cbc1d4c7f7de",
       "title": "Frontend & Full-Stack Software Engineer Intern - Barcelona",

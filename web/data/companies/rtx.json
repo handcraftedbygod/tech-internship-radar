@@ -2,14 +2,14 @@
   "slug": "rtx",
   "name": "RTX",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-05T06:26:39.961Z",
-  "totalPostings": 77,
+  "totalPostings": 78,
   "avgPostingDurationDays": 10.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 76
+      "count": 77
     },
     {
       "hub": "San Francisco",
@@ -28,13 +28,13 @@
       "count": 9
     },
     {
-      "id": "biz",
-      "label": "Business",
-      "count": 1
-    },
-    {
       "id": "ai",
       "label": "Data / AI",
+      "count": 2
+    },
+    {
+      "id": "biz",
+      "label": "Business",
       "count": 1
     }
   ],
@@ -50,9 +50,16 @@
     0,
     30,
     41,
-    5
+    6
   ],
   "recentPostings": [
+    {
+      "id": "f0d52314c6478387d9700d309865ea981c4748b6",
+      "title": "Networking and Machine Learning Research Intern",
+      "url": "https://go.vansh.nyc/24e",
+      "location": "Cambridge, MA",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "bdb60022e12aafd4f2951b52d83d813db3e93c8f",
       "title": "Networking Research Engineer Intern",
@@ -115,13 +122,6 @@
       "url": "https://go.vansh.nyc/1Iq",
       "location": "Binghamton, NY",
       "firstSeenAt": "2026-11-25T13:55:54.997Z"
-    },
-    {
-      "id": "e0db63a134a85dfefc494e0a074a922bea83d7a0",
-      "title": "Software Engineering Intern",
-      "url": "https://go.vansh.nyc/1HO",
-      "location": "Indianapolis, IN",
-      "firstSeenAt": "2026-11-24T14:35:41.877Z"
     }
   ]
 }

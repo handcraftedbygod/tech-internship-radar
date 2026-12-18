@@ -2,21 +2,21 @@
   "slug": "paccar",
   "name": "Paccar",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-10-21T09:13:09.926Z",
-  "totalPostings": 20,
+  "totalPostings": 22,
   "avgPostingDurationDays": 11.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 20
+      "count": 22
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 13
+      "count": 15
     },
     {
       "id": "ai",
@@ -41,9 +41,23 @@
     0,
     9,
     9,
-    2
+    4
   ],
   "recentPostings": [
+    {
+      "id": "c1bcd61f26f4fe28011bd017a2cf2bc2b77f93dd",
+      "title": "Software Development Intern",
+      "url": "https://go.vansh.nyc/23U",
+      "location": "McKinney, TX",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
+    {
+      "id": "a80cfbd47d386b09d054dee45d89d3d3ed746c42",
+      "title": "Data Analyst Intern",
+      "url": "https://go.vansh.nyc/23E",
+      "location": "McKinney, TX",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "5bbfdf7c8a307132ba45155a33a1c1b0e0252deb",
       "title": "Vehicle Software and Diagnostics Engineer Intern",
@@ -99,20 +113,6 @@
       "url": "https://go.vansh.nyc/1oo",
       "location": "Chillicothe, OH",
       "firstSeenAt": "2026-11-10T14:17:00.003Z"
-    },
-    {
-      "id": "74ec72086e1dd7e4aea40ed43812c6c0e837b594",
-      "title": "Data Engineer Intern",
-      "url": "https://go.vansh.nyc/1gB",
-      "location": "Denton, TX",
-      "firstSeenAt": "2026-11-05T12:11:49.862Z"
-    },
-    {
-      "id": "5a90b64f731c28b0ea022738e9b93c5f81f28dda",
-      "title": "Software Developer Intern",
-      "url": "https://go.vansh.nyc/1dr",
-      "location": "Denton, TX",
-      "firstSeenAt": "2026-11-03T11:39:05.497Z"
     }
   ]
 }

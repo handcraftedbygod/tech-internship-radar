@@ -4,12 +4,12 @@
   "tier": "elite",
   "currentOpenings": 17,
   "firstTrackedAt": "2026-09-18T08:48:05.182Z",
-  "totalPostings": 79,
+  "totalPostings": 80,
   "avgPostingDurationDays": 10.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 28
+      "count": 29
     },
     {
       "hub": "Seattle",
@@ -42,7 +42,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 8
+      "count": 9
     },
     {
       "id": "biz",
@@ -62,9 +62,16 @@
     1,
     41,
     20,
-    17
+    18
   ],
   "recentPostings": [
+    {
+      "id": "5d51c6ba98c8e89f18eac1e31d0e2ad86fdcd673",
+      "title": "Software Dev Engineer Intern - AI (Summer 2027), Amazon Devices & Services",
+      "url": "",
+      "location": "Taipei City, TWN",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "b4dee8b1b18896491d16986445fbd187a194f84d",
       "title": "NLP Engineer Intern, Artificial General Intelligence",
@@ -126,13 +133,6 @@
       "title": "New Grad 2027: Forward Deployed Engineer, AWS SDE",
       "url": "https://go.vansh.nyc/1W8",
       "location": "Arlington, VA",
-      "firstSeenAt": "2026-12-10T19:18:14.641Z"
-    },
-    {
-      "id": "6486d85170d603654c0437821fc58d08bb674f11",
-      "title": "Robotics Software Development Engineer Intern",
-      "url": "https://go.vansh.nyc/1Ws",
-      "location": "Toronto, Canada",
       "firstSeenAt": "2026-12-10T19:18:14.641Z"
     }
   ]

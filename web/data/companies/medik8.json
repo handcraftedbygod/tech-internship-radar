@@ -2,21 +2,21 @@
   "slug": "medik8",
   "name": "Medik8",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-14T20:29:52.402Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "London",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "99e4d4ae25e9ae22a7fe640a92c99a1d8dfacf0f",
+      "title": "Junior Data Analytics Engineer",
+      "url": "https://www.adzuna.co.uk/jobs/details/6004464869?utm_medium=api&utm_source=aa2b179f",
+      "location": "London, UK",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "e83da977daba1feeea544e08dbd7fe5c13908640",
       "title": "Junior Data Analytics Engineer",

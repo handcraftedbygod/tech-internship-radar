@@ -2,13 +2,17 @@
   "slug": "marmon-holdings",
   "name": "Marmon Holdings",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-11-08T11:04:42.595Z",
-  "totalPostings": 3,
+  "totalPostings": 6,
   "avgPostingDurationDays": 10.1,
   "topLocations": [
     {
       "hub": "Chicago",
+      "count": 3
+    },
+    {
+      "hub": "Other",
       "count": 3
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 5
     },
     {
       "id": "swe",
@@ -36,9 +40,30 @@
     0,
     0,
     1,
-    2
+    5
   ],
   "recentPostings": [
+    {
+      "id": "462193d53df7f563fe5fc04fb10c619fd739c28d",
+      "title": "Data Scientist Intern",
+      "url": "https://go.vansh.nyc/24i",
+      "location": "Hartselle, AL",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
+    {
+      "id": "005bc680eb187565d5964c5d3bce447f59374837",
+      "title": "Data Engineering Co-op",
+      "url": "https://go.vansh.nyc/24h",
+      "location": "Milwaukee, WI",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
+    {
+      "id": "2ce288bc2c3daddd8dea671e6be5f594ff434e32",
+      "title": "Data Science and Business Analytics Intern",
+      "url": "https://go.vansh.nyc/24g",
+      "location": "Manchester, NH",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "d1a8e7b0a7c2cf39c2c949ecccfa009ed753a1ca",
       "title": "AI Development Intern, Data Services",

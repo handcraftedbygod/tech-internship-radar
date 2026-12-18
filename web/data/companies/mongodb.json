@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 6,
   "firstTrackedAt": "2026-10-09T11:10:10.640Z",
-  "totalPostings": 13,
-  "avgPostingDurationDays": 23.4,
+  "totalPostings": 14,
+  "avgPostingDurationDays": 29.2,
   "topLocations": [
     {
       "hub": "Dublin",
-      "count": 6
+      "count": 7
     },
     {
       "hub": "New York",
@@ -29,7 +29,7 @@
     {
       "id": "biz",
       "label": "Business",
-      "count": 4
+      "count": 5
     },
     {
       "id": "ai",
@@ -49,9 +49,16 @@
     0,
     5,
     3,
-    5
+    6
   ],
   "recentPostings": [
+    {
+      "id": "903835c169bf8f9ab2ac0fe6e6348391924525a0",
+      "title": "2027 - Legal Intern, Dublin",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8313416",
+      "location": "Dublin",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "e6067afac2eed6ecd31d4253116b508cb8ec9bef",
       "title": "2027 - Tax Intern, New York City",
@@ -112,13 +119,6 @@
       "id": "3edf982f724baa69c6176f309e100a75859c01af",
       "title": "2027 - Summer Software Engineer Intern, Dublin",
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8267099&utm_source=freehire.me",
-      "location": "Dublin",
-      "firstSeenAt": "2026-10-24T08:40:19.613Z"
-    },
-    {
-      "id": "2af6cff4d31b7eb4c7dedbfeab33ae058f0a51f2",
-      "title": "2027 - Summer Software Engineer Intern, Dublin",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8267099",
       "location": "Dublin",
       "firstSeenAt": "2026-10-24T08:40:19.613Z"
     }
