@@ -2,13 +2,17 @@
   "slug": "exalt",
   "name": "eXalt",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-25T13:55:54.997Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7.6,
   "topLocations": [
     {
       "hub": "Paris",
+      "count": 1
+    },
+    {
+      "hub": "Lisbon",
       "count": 1
     }
   ],
@@ -16,6 +20,11 @@
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -31,9 +40,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "149098f13df5c6c9f06a04116ab18bacf479b35b",
+      "title": "🏛️ Junior Avaloq Developer – Core Banking (Java / Python / PL/SQL)",
+      "url": "",
+      "location": "Lisbon Metropolitan Area",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "301e6333f3e115295a901dbb00f7c5cf302496f5",
       "title": "Data Scientist Junior GCP — Python, SQL & BigQuery",

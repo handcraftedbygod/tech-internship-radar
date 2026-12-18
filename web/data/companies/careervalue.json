@@ -2,21 +2,21 @@
   "slug": "careervalue",
   "name": "CareerValue",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-29T10:26:55.144Z",
-  "totalPostings": 6,
+  "totalPostings": 7,
   "avgPostingDurationDays": 11.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 6
+      "count": 7
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 3
+      "count": 4
     },
     {
       "id": "swe",
@@ -36,9 +36,16 @@
     2,
     3,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "35470f94a0ca700ab7fc12171b7c1fc6d238354f",
+      "title": "Data Engineer - Energiesector - Intern - Leaseauto",
+      "url": "",
+      "location": "Zeist",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "f1011f2f05a7edc545607819f1e35ad912503499",
       "title": "Data Engineer - Energiesector - Intern - Leaseauto",

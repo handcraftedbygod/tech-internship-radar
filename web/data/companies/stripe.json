@@ -2,17 +2,17 @@
   "slug": "stripe",
   "name": "Stripe",
   "tier": "elite",
-  "currentOpenings": 22,
+  "currentOpenings": 23,
   "firstTrackedAt": "2026-07-24T18:21:15.798Z",
-  "totalPostings": 34,
+  "totalPostings": 35,
   "avgPostingDurationDays": 51.1,
   "topLocations": [
     {
-      "hub": "Toronto",
-      "count": 9
+      "hub": "New York",
+      "count": 10
     },
     {
-      "hub": "New York",
+      "hub": "Toronto",
       "count": 9
     },
     {
@@ -48,6 +48,11 @@
       "id": "product",
       "label": "Product",
       "count": 1
+    },
+    {
+      "id": "biz",
+      "label": "Business",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -62,9 +67,16 @@
     13,
     12,
     5,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "abdf8508f42620a3d3086f6fa2e1dd3217ae3b7a",
+      "title": "Finance & Strategy Intern",
+      "url": "https://stripe.com/jobs/search?gh_jid=8496305",
+      "location": "San Francisco, New York",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "6413a62ff540e2995e67b38fecde5df3f806a4cc",
       "title": "Software Engineer, New Grad",
@@ -126,13 +138,6 @@
       "title": "Master's Machine Learning Engineer, Intern",
       "url": "https://stripe.com/jobs/search?gh_jid=8333122",
       "location": "Toronto",
-      "firstSeenAt": "2026-10-31T10:12:38.255Z"
-    },
-    {
-      "id": "7c2d1c6811f9045ad781930c5d9a17cc18f4111c",
-      "title": "Master's Machine Learning Engineer, Intern",
-      "url": "https://stripe.com/jobs/search?gh_jid=8333074",
-      "location": "San Francisco, New York City, Seattle",
       "firstSeenAt": "2026-10-31T10:12:38.255Z"
     }
   ]

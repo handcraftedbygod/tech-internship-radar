@@ -2,21 +2,21 @@
   "slug": "rocket-companies",
   "name": "Rocket Companies",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 11.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "biz",
       "label": "Business",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "14cb3d578de18093ebcecba3aadc00767ceb252c",
+      "title": "Marketing Application Developer Intern",
+      "url": "https://go.vansh.nyc/243",
+      "location": "Detroit, MI",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "5649c98eb3a8594be8e8a39fe14b618d1258090a",
       "title": "Marketing, Accounting, or IT Intern",

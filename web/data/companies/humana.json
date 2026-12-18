@@ -2,20 +2,25 @@
   "slug": "humana",
   "name": "Humana",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-23T04:36:48.924Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "biz",
+      "label": "Business",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "cc82c48a025e92ba21ae019007ea81dcfba958ed",
+      "title": "Supply Chain & Business Intelligence Intern",
+      "url": "https://go.vansh.nyc/24c",
+      "location": "United States",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "3e47b1ed4f3bde5bd053036f4c63e3e8a0e04c66",
       "title": "Software Engineer Intern, CenterWell and Humana Military",

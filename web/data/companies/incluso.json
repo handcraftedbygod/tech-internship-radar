@@ -2,26 +2,26 @@
   "slug": "incluso",
   "name": "Incluso AB",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-08-21T04:38:19.902Z",
-  "totalPostings": 9,
+  "totalPostings": 13,
   "avgPostingDurationDays": 11.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 9
+      "count": 13
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 6
+      "count": 8
     },
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 4
     },
     {
       "id": "design",
@@ -41,9 +41,37 @@
     5,
     0,
     0,
-    1
+    5
   ],
   "recentPostings": [
+    {
+      "id": "5ef0475be5e6888257aa420e87796beea19c942d",
+      "title": "Junior Data Engineer - Data Management AI & Analytics",
+      "url": "",
+      "location": "Lund, Sweden",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
+    {
+      "id": "6936a93f0473bb28c80ff30bfc89631959b23f8d",
+      "title": "Junior Azure Data Engineer – AI & Analytics",
+      "url": "",
+      "location": "Lund, Sweden",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
+    {
+      "id": "8b1f36ad0bbc1d0f87058ea71a27bb5ca7bb5976",
+      "title": "Junior System Developer",
+      "url": "",
+      "location": "Lund, Sweden",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
+    {
+      "id": "41fc6804a97262caa62182fb98c9538990ef2e5f",
+      "title": "Junior System Developer",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/NjQ1MDQyOSAxMjE?lang=en",
+      "location": "Sweden",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "3c8d1ce972373f02fa482c6407ebbbddd65100b5",
       "title": "Junior Platform Engineer | Linux Migration & DevOps",
@@ -85,27 +113,6 @@
       "url": "https://europa.eu/eures/portal/jv-se/jv-details/NjI3OTAyOSAxMjE?lang=en",
       "location": "Sweden",
       "firstSeenAt": "2026-09-09T08:39:56.533Z"
-    },
-    {
-      "id": "52d20982ad177c6cced973d5ced16c72f02afd6d",
-      "title": "Junior Test Developer",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/NjI1NTAyOCAxMjE?lang=en",
-      "location": "Sweden",
-      "firstSeenAt": "2026-08-27T15:01:46.813Z"
-    },
-    {
-      "id": "65fd274a508945ffc63950c28eea75ec41f8b40b",
-      "title": "Junior Data Engineer - Data Management AI &amp; Analytics",
-      "url": "https://openings.incluso.se/jobs/8247658-junior-data-engineer-data-management-ai-analytics?utm_source=freehire.me",
-      "location": "Lund, SE",
-      "firstSeenAt": "2026-08-21T04:38:19.902Z"
-    },
-    {
-      "id": "e65f9219e30d53b9863bd2937df829447d30ce53",
-      "title": "Junior Data Engineer - Data Management AI & Analytics",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/NjI0NjQ1MyAxMjE?lang=en",
-      "location": "Sweden",
-      "firstSeenAt": "2026-08-21T04:38:19.902Z"
     }
   ]
 }

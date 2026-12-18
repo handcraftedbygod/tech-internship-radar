@@ -2,21 +2,21 @@
   "slug": "gorbel",
   "name": "Gorbel",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-21T12:08:56.322Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 15,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "50c3d6e1c1d26be1b357ff8f056bfedb7ea7f038",
+      "title": "Software Engineer",
+      "url": "https://go.vansh.nyc/24j",
+      "location": "Victor, NY",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "04b2a19187f531cd4d8a527834a1fd4e60dcaaf0",
       "title": "Front-End Web Developer Co-op",

@@ -2,13 +2,17 @@
   "slug": "sfr-altice-france",
   "name": "SFR - Altice France",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-17T12:49:11.259Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7.1,
   "topLocations": [
     {
       "hub": "Paris",
+      "count": 1
+    },
+    {
+      "hub": "Other",
       "count": 1
     }
   ],
@@ -16,6 +20,11 @@
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +40,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "653bed9af086ac6c8b6c7ad32b463aba1d617d99",
+      "title": "[SFR] Stagiaire (h/f) - Data Scientist",
+      "url": "",
+      "location": "Bron, France",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "54d7717535c82083b9e2d63d1d8301d36615e81d",
       "title": "[SFR] Stagiaire Data analyst - Développeur(h/f)",

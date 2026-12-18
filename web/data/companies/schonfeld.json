@@ -2,14 +2,18 @@
   "slug": "schonfeld",
   "name": "Schonfeld",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-09-23T09:07:11.548Z",
-  "totalPostings": 5,
+  "totalPostings": 7,
   "avgPostingDurationDays": 14.9,
   "topLocations": [
     {
       "hub": "New York",
       "count": 4
+    },
+    {
+      "hub": "Other",
+      "count": 2
     },
     {
       "hub": "London",
@@ -20,12 +24,12 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     },
     {
       "id": "quant",
       "label": "Quant",
-      "count": 1
+      "count": 2
     },
     {
       "id": "ai",
@@ -50,9 +54,23 @@
     1,
     2,
     2,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "2cafb4718c73cab98a555f04c5c4f5cc53800fd2",
+      "title": "Quantitative Research Intern",
+      "url": "https://go.vansh.nyc/23X",
+      "location": "Greenwich, CT",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
+    {
+      "id": "bc4916a9fa9afdece7bdf3bc72f94f1e83a8493a",
+      "title": "Software Engineering Intern",
+      "url": "https://go.vansh.nyc/23W",
+      "location": "Greenwich, CT",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "626185790d7a84ee75c83a3b20666a7b90d1a77d",
       "title": "Platform Engineering Intern",

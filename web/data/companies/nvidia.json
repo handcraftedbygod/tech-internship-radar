@@ -2,21 +2,21 @@
   "slug": "nvidia",
   "name": "NVIDIA",
   "tier": "elite",
-  "currentOpenings": 7,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 72,
-  "avgPostingDurationDays": 11.8,
+  "totalPostings": 74,
+  "avgPostingDurationDays": 11.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 56
-    },
-    {
-      "hub": "Munich",
-      "count": 5
+      "count": 57
     },
     {
       "hub": "Austin",
+      "count": 6
+    },
+    {
+      "hub": "Munich",
       "count": 5
     },
     {
@@ -32,12 +32,12 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 46
+      "count": 47
     },
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 12
+      "count": 13
     },
     {
       "id": "design",
@@ -67,9 +67,23 @@
     0,
     38,
     20,
-    12
+    14
   ],
   "recentPostings": [
+    {
+      "id": "16249f165895ad1a5f1a9a53eef1c830b51841cf",
+      "title": "Developer Technology Engineer, AI (Master's)",
+      "url": "https://go.vansh.nyc/24k",
+      "location": "Santa Clara, CA, Austin, TX, Durham, NC, Boulder, CO, Redmond, WA, Salt Lake City, UT",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
+    {
+      "id": "a4bac7526549d5c9949a16c9d1aa2c208884db5d",
+      "title": "New Grad 2027: Software Verification Engineer",
+      "url": "https://go.vansh.nyc/23Y",
+      "location": "Westford, MA",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "13ef59df43126e25ab6b85b62641ab2b762bb6d7",
       "title": "Developer Relations Intern, Physical AI",
@@ -125,20 +139,6 @@
       "url": "https://go.vansh.nyc/1S6",
       "location": "Santa Clara, CA",
       "firstSeenAt": "2026-12-04T05:03:26.558Z"
-    },
-    {
-      "id": "abf43f18a02716b1368b2c0479639f2a3f1d6037",
-      "title": "Backend Compiler Engineer",
-      "url": "https://go.vansh.nyc/1Ps",
-      "location": "Santa Clara, CA",
-      "firstSeenAt": "2026-12-03T03:29:49.062Z"
-    },
-    {
-      "id": "961d8bc55e9235fbd684471def8c66e02c46b8bb",
-      "title": "Software Engineer Intern, AI Inference Systems",
-      "url": "https://go.vansh.nyc/1PF",
-      "location": "Remote, Canada",
-      "firstSeenAt": "2026-12-03T03:29:49.062Z"
     }
   ]
 }

@@ -2,14 +2,14 @@
   "slug": "ciena",
   "name": "Ciena",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-21T09:13:09.926Z",
-  "totalPostings": 20,
+  "totalPostings": 21,
   "avgPostingDurationDays": 10.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 18
+      "count": 19
     },
     {
       "hub": "Montreal",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 11
+      "count": 12
     },
     {
       "id": "hw",
@@ -50,9 +50,16 @@
     0,
     11,
     8,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "4a61d45341706b80dbc7c988a06d8d32a0a459b8",
+      "title": "Software Engineer - New Grad (UK)",
+      "url": "",
+      "location": "Edinburgh",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "3feeca4fac647fc5a3be4f576379a8250f6c50a8",
       "title": "Software Engineering Internship (Summer 2027)",
@@ -115,13 +122,6 @@
       "url": "https://go.vansh.nyc/1fg",
       "location": "Quebec, Canada, Remote, Canada",
       "firstSeenAt": "2026-11-04T11:53:30.631Z"
-    },
-    {
-      "id": "3c80c635483181e6fa8f4263be2d9ef07f2f4a47",
-      "title": "New Grad: Photonic Card Software Developer",
-      "url": "https://go.vansh.nyc/10O",
-      "location": "Ottawa, Canada",
-      "firstSeenAt": "2026-10-31T10:12:38.255Z"
     }
   ]
 }

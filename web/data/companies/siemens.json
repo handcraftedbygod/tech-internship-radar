@@ -2,14 +2,14 @@
   "slug": "siemens",
   "name": "Siemens AG",
   "tier": null,
-  "currentOpenings": 5,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-08-08T04:55:09.600Z",
-  "totalPostings": 70,
+  "totalPostings": 72,
   "avgPostingDurationDays": 10.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 48
+      "count": 50
     },
     {
       "hub": "Munich",
@@ -33,7 +33,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 29
+      "count": 31
     },
     {
       "id": "hw",
@@ -58,9 +58,23 @@
     15,
     14,
     15,
-    9
+    11
   ],
   "recentPostings": [
+    {
+      "id": "2708554c3a37cb92e414759beb915d2733c76047",
+      "title": "Werkstudent (w/m/d) Data Engineering",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1643618-3-S",
+      "location": "Erlangen",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
+    {
+      "id": "7230a34299b988832b3ddde8348a87b1babb1807",
+      "title": "Working Student (f/m/d) Generative AI & Software Modernization",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1665736-1-S",
+      "location": "Garching an der Alz",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "1b10212e942c8e4f2d3d29bd7916b137814cb2ad",
       "title": "Software Engineer Intern - Strategic Student Program",
@@ -116,20 +130,6 @@
       "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1659918-1-S",
       "location": "Erlangen",
       "firstSeenAt": "2026-12-01T22:17:19.392Z"
-    },
-    {
-      "id": "fea976ff287c2707fbc22157ce15dccb698f0642",
-      "title": "Werkstudent (w/m/d) Human Resources Data Analytics & Process Excellence",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1659476-1-S",
-      "location": "München",
-      "firstSeenAt": "2026-12-01T22:17:19.392Z"
-    },
-    {
-      "id": "8d519c0c740fd37462a9cd73dce969360fdfcf5f",
-      "title": "Agentic Analytics & Data Intern",
-      "url": "https://go.vansh.nyc/1Ll",
-      "location": "United States",
-      "firstSeenAt": "2026-11-27T13:32:33.915Z"
     }
   ]
 }

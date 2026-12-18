@@ -2,9 +2,9 @@
   "slug": "capgemini",
   "name": "Capgemini",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 43,
+  "totalPostings": 44,
   "avgPostingDurationDays": 18.7,
   "topLocations": [
     {
@@ -37,7 +37,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 15
+      "count": 16
     },
     {
       "id": "design",
@@ -57,9 +57,16 @@
     10,
     9,
     9,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "834af0efc98bdc1729ca34b684b27c7646f13d9c",
+      "title": "Junior Cloud & Agentic AI Software Engineer — AWS/GCP",
+      "url": "",
+      "location": "Stockholm, Sweden",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "33f05a3a82e95f4e2c54e52568361462b2d21db7",
       "title": "Junior AI-Native Software Engineer",
@@ -122,13 +129,6 @@
       "url": "https://es.whatjobs.com/pub_api__cpl__370834238__7107?utm_campaign=publisher&utm_medium=api&geoID=3665&utm_source=freehire.me",
       "location": "Madrid, Spain",
       "firstSeenAt": "2026-11-17T12:49:11.259Z"
-    },
-    {
-      "id": "56f26b820d98b7becf4e8faa978b9b872b94616c",
-      "title": "Associate Application Consultant",
-      "url": "https://go.vansh.nyc/1lT",
-      "location": "Philadelphia, PA",
-      "firstSeenAt": "2026-11-07T10:55:40.226Z"
     }
   ]
 }

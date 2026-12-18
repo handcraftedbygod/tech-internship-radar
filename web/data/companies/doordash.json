@@ -2,14 +2,14 @@
   "slug": "doordash",
   "name": "DoorDash",
   "tier": "notable",
-  "currentOpenings": 9,
+  "currentOpenings": 10,
   "firstTrackedAt": "2026-09-15T09:14:39.865Z",
-  "totalPostings": 10,
+  "totalPostings": 11,
   "avgPostingDurationDays": 10,
   "topLocations": [
     {
       "hub": "New York",
-      "count": 4
+      "count": 5
     },
     {
       "hub": "Other",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     },
     {
       "id": "ai",
@@ -63,9 +63,16 @@
     4,
     5,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "f4ce0cd0bdea0f0cdd06f63fb29cbaddde41e6f5",
+      "title": "Applied Scientist, Experimentation — New Graduate PhD",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8294468",
+      "location": "California, CA; San Francisco, CA; Seattle, WA; New York,NY",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "c205135eae7e69d8dc72cfb17f6b8c621ca154fa",
       "title": "Software Engineer Intern",
@@ -127,13 +134,6 @@
       "title": "Software Engineer, Intern (Summer 2027) - US",
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8171041",
       "location": "New York, NY; San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seattle, WA",
-      "firstSeenAt": "2026-09-15T09:14:39.865Z"
-    },
-    {
-      "id": "12e682953c173678ccf8ab7336ecb0ff75bed12b",
-      "title": "Product Design, Intern (Summer 2027)",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8176863",
-      "location": "San Francisco, CA; New York, NY",
       "firstSeenAt": "2026-09-15T09:14:39.865Z"
     }
   ]

@@ -2,14 +2,14 @@
   "slug": "deutsche-bahn",
   "name": "Deutsche Bahn AG",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-13T11:54:08.620Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 9.6,
   "topLocations": [
     {
       "hub": "Frankfurt",
-      "count": 2
+      "count": 3
     },
     {
       "hub": "Other",
@@ -20,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     },
     {
       "id": "swe",
@@ -40,9 +40,16 @@
     0,
     0,
     2,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "0e7f0882ca211cc7f5265e2ac92e4a93a18d8536",
+      "title": "Praktikum Data Analytics und Business Intelligence (w/m/d)",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12456-1652942-2-S",
+      "location": "Frankfurt am Main",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "45684d2f095540e5ba4b219e1615ad7610f7deb6",
       "title": "Werkstudent:in DevOps Engineering Digitale S-Bahn Hamburg",

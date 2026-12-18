@@ -2,14 +2,14 @@
   "slug": "dis-ag-germany",
   "name": "DIS AG Germany",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-09-25T09:25:18.654Z",
-  "totalPostings": 16,
+  "totalPostings": 18,
   "avgPostingDurationDays": 10.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 13
+      "count": 15
     },
     {
       "hub": "Frankfurt",
@@ -24,7 +24,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 16
+      "count": 18
     }
   ],
   "hiringMonths": [
@@ -39,9 +39,23 @@
     2,
     6,
     5,
-    3
+    5
   ],
   "recentPostings": [
+    {
+      "id": "58ce5261516470ef225072676e7e40699f04176e",
+      "title": "Junior Java Developer (m/w/d) (Softwareentwickler/in)",
+      "url": "",
+      "location": "Dresden, Germany",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
+    {
+      "id": "91839e0350302ee8708b9cf4518945c159f47f42",
+      "title": "Junior Java Developer (m/w/d) (Softwareentwickler/in)",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyODgtNTAzMTU1MTI0NS1TIDE?lang=en",
+      "location": "Germany",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "84393d439308b3137c9e7072eafe9b651454561d",
       "title": "Junior Software Developer (m/w/d) (Softwareentwickler/in)",
@@ -97,20 +111,6 @@
       "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyODgtNDk5MjkwODIwNi1TIDE?lang=en",
       "location": "Germany",
       "firstSeenAt": "2026-11-10T14:17:00.003Z"
-    },
-    {
-      "id": "c0a4a67a92145ea9b48737d8a41cd62310445ba1",
-      "title": "Junior Java Developer (m/w/d) (Softwareentwickler/in)",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyODgtNDk2MzE4NTgyOC1TIDE?lang=en&utm_source=freehire.me",
-      "location": "Dresden, Germany",
-      "firstSeenAt": "2026-10-14T09:19:46.299Z"
-    },
-    {
-      "id": "7713f9216f609e093726de9defcff4f102602ad4",
-      "title": "Junior Software Developer (m/w/d) (Softwareentwickler/in)",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyODgtNDk2MzE4Njg3NS1TIDE?lang=en&utm_source=freehire.me",
-      "location": "Dresden, Germany",
-      "firstSeenAt": "2026-10-14T09:19:46.299Z"
     }
   ]
 }

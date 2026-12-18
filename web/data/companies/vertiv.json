@@ -2,14 +2,14 @@
   "slug": "vertiv",
   "name": "Vertiv",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-23T04:36:48.924Z",
-  "totalPostings": 6,
+  "totalPostings": 7,
   "avgPostingDurationDays": 11.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 5
+      "count": 6
     },
     {
       "hub": "Austin",
@@ -18,13 +18,13 @@
   ],
   "topDisciplines": [
     {
-      "id": "product",
-      "label": "Product",
-      "count": 2
-    },
-    {
       "id": "ai",
       "label": "Data / AI",
+      "count": 3
+    },
+    {
+      "id": "product",
+      "label": "Product",
       "count": 2
     },
     {
@@ -50,9 +50,16 @@
     0,
     2,
     1,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "5dbabb58d4388d44b025e6df145543bc6f40d30d",
+      "title": "AI Intern",
+      "url": "https://go.vansh.nyc/23z",
+      "location": "Huntsville, AL",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "58f5fed29282faf6dfd241ed0d273294d9b79d7c",
       "title": "Software Engineering Intern",

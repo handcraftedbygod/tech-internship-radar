@@ -2,21 +2,21 @@
   "slug": "ferchau-gmbh-niederlassung-heilbronn",
   "name": "FERCHAU GmbH Niederlassung Heilbronn",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-12T05:32:37.326Z",
-  "totalPostings": 19,
+  "totalPostings": 20,
   "avgPostingDurationDays": 11.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 19
+      "count": 20
     }
   ],
   "topDisciplines": [
     {
       "id": "hw",
       "label": "Hardware",
-      "count": 19
+      "count": 20
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     4,
     6,
     5,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "1f9405136484921d8fc2fae0e87c79e013eeae1d",
+      "title": "(Junior) Embedded Software-Entwickler C++ (m/w/d)",
+      "url": "",
+      "location": "Heilbronn, Neckar, BADEN_WUERTTEMBERG, DEUTSCHLAND",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "91fd1a10859e0af506ea7a11787c30e1a1191f93",
       "title": "(Junior) Embedded Software Entwickler (m/w/d) (Softwareentwickler/in)",
@@ -96,13 +103,6 @@
       "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyNjUtNDg3MDgxX0pCNTI2ODUxOS1TIDE?lang=en",
       "location": "Germany",
       "firstSeenAt": "2026-10-14T09:19:46.299Z"
-    },
-    {
-      "id": "a3bdce54117e952ea7a3c827701fc8201b81b39f",
-      "title": "(Junior) Embedded Software Entwickler (m/w/d)",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-487081_JB5268519-S?utm_source=freehire.me",
-      "location": "Heilbronn, Neckar, BADEN_WUERTTEMBERG, DEUTSCHLAND",
-      "firstSeenAt": "2026-10-09T11:10:10.640Z"
     }
   ]
 }

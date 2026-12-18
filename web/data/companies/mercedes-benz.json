@@ -2,14 +2,14 @@
   "slug": "mercedes-benz",
   "name": "Mercedes-Benz Group AG",
   "tier": null,
-  "currentOpenings": 19,
+  "currentOpenings": 16,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 86,
-  "avgPostingDurationDays": 12.1,
+  "totalPostings": 87,
+  "avgPostingDurationDays": 11.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 68
+      "count": 69
     },
     {
       "hub": "Stuttgart",
@@ -37,7 +37,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 36
+      "count": 37
     },
     {
       "id": "design",
@@ -57,9 +57,16 @@
     10,
     14,
     22,
-    21
+    22
   ],
   "recentPostings": [
+    {
+      "id": "53f21adb01f042883acca766d1ff1e9bbaf4ae67",
+      "title": "Praktikant in Digitalisierung Und Data Analytics Mit Power Bi, Process Mining Und Automation (pflicht-praktikum)",
+      "url": "https://www.adzuna.de/land/ad/6008742270?se=6JOR83n68RG4kJIC7UNv8Q&utm_medium=api&utm_source=aa2b179f&v=61B585B8506EBCCA12657227971CCCD2875850BC",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "a986fd115018f72bbce9d139f90f45c60228e413",
       "title": "Praktikant*in Produktmanagement Software-Updates",
@@ -121,13 +128,6 @@
       "title": "Praktikant*in Data Analytics & Engineering Fahrzeugdaten",
       "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1664600-1-S",
       "location": "Sindelfingen",
-      "firstSeenAt": "2026-12-16T00:05:43.855Z"
-    },
-    {
-      "id": "72acc4b05883f7db93dc17b257af882591603076",
-      "title": "Praktikant*in Produktmanagement Software-Updates (Pflicht-Praktikum)",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1664598-1-S",
-      "location": "Stuttgart",
       "firstSeenAt": "2026-12-16T00:05:43.855Z"
     }
   ]

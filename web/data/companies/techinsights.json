@@ -2,21 +2,21 @@
   "slug": "techinsights",
   "name": "TechInsights",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-05T12:11:49.862Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 14,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "423a3c5e9fc0c5c1195a44b57f7a95edbf58f46a",
+      "title": "Junior Data Analyst Co-op",
+      "url": "https://go.vansh.nyc/23T",
+      "location": "Ottawa, Canada",
+      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+    },
     {
       "id": "19b8126b55a5596bc7b5ccae9efb2dd8748d7651",
       "title": "QA Test Automation Co-op",
