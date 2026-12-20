@@ -2,21 +2,21 @@
   "slug": "corning",
   "name": "Corning",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-07T10:55:40.226Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 13.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "3daa896bf6f6c9b99902da8b77d5508e918f9de8",
+      "title": "Software Engineering Intern",
+      "url": "https://go.vansh.nyc/24Z",
+      "location": "Fairport, NY",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "92471fea17d8d900758b3bac597545bc70e1fb7d",
       "title": "HPC DevOps Engineer Intern, Science & Technology",

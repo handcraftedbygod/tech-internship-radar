@@ -2,21 +2,21 @@
   "slug": "trengo",
   "name": "Trengo",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-17T04:41:48.092Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 11.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "18e453868e13e9d055b7b56fca0e6cc3df7477a3",
+      "title": "Junior Data Analyst",
+      "url": "",
+      "location": "Utrecht",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "b431d449e2fc91f91a16e7fae586a9794c664411",
       "title": "Junior Data Analyst",

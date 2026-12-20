@@ -4,7 +4,7 @@
   "tier": null,
   "currentOpenings": 3,
   "firstTrackedAt": "2026-11-08T11:04:42.595Z",
-  "totalPostings": 18,
+  "totalPostings": 19,
   "avgPostingDurationDays": 7.8,
   "topLocations": [
     {
@@ -12,12 +12,12 @@
       "count": 6
     },
     {
-      "hub": "Frankfurt",
+      "hub": "Other",
       "count": 5
     },
     {
-      "hub": "Other",
-      "count": 4
+      "hub": "Frankfurt",
+      "count": 5
     },
     {
       "hub": "Berlin",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 18
+      "count": 19
     }
   ],
   "hiringMonths": [
@@ -43,9 +43,16 @@
     0,
     0,
     6,
-    12
+    13
   ],
   "recentPostings": [
+    {
+      "id": "dad1e82680e1dadfce3a1ef06d4373ee0b899d5e",
+      "title": "Junior Network Engineer",
+      "url": "https://www.adzuna.de/details/6011919756?utm_medium=api&utm_source=aa2b179f",
+      "location": "Hamburg-Altstadt, Hamburg",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "cd5c1e9d0cedd32d3655ca7d4f84fadd4ddc21db",
       "title": "Junior Systems Engineer",
@@ -108,13 +115,6 @@
       "url": "https://www.adzuna.de/details/5985727707?utm_medium=api&utm_source=aa2b179f",
       "location": "Wedding, Berlin",
       "firstSeenAt": "2026-12-03T03:29:49.062Z"
-    },
-    {
-      "id": "d9547f55c159299a39aedef7248c4846260f3a3c",
-      "title": "Junior Platform Engineer",
-      "url": "https://www.adzuna.de/details/5983920781?utm_medium=api&utm_source=aa2b179f",
-      "location": "Altstadt-Lehel, München",
-      "firstSeenAt": "2026-12-01T22:17:19.392Z"
     }
   ]
 }

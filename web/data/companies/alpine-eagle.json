@@ -2,17 +2,17 @@
   "slug": "alpine-eagle",
   "name": "Alpine Eagle",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-12-18T10:24:29.498Z",
-  "totalPostings": 2,
+  "totalPostings": 4,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
-      "hub": "Munich",
-      "count": 1
+      "hub": "Karlsruhe",
+      "count": 3
     },
     {
-      "hub": "Karlsruhe",
+      "hub": "Munich",
       "count": 1
     }
   ],
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,23 @@
     0,
     0,
     0,
-    2
+    4
   ],
   "recentPostings": [
+    {
+      "id": "f3bfe50fde30b00a147fd8270f63eb119d251b75",
+      "title": "(Junior) Radar Software Engineer for Drone Systems (m/w/d)",
+      "url": "https://www.adzuna.de/details/6011456780?utm_medium=api&utm_source=aa2b179f",
+      "location": "Karlsruhe (Kreis), Baden-Württemberg",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
+    {
+      "id": "27bdaa9af6c4b91e01a9722fa7d4c3f9ee64f8e0",
+      "title": "(Junior) DevOps Engineer – Software Infrastructure (m/w/d)",
+      "url": "https://www.adzuna.de/details/6011463616?utm_medium=api&utm_source=aa2b179f",
+      "location": "Karlsruhe (Kreis), Baden-Württemberg",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "19db2f92a02811829f6039e3a7c9f4d54cac0f0c",
       "title": "(Junior) Radar Software Engineer for Drone Systems (m/w/d)",

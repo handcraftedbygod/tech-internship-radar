@@ -2,9 +2,9 @@
   "slug": "palantir-technologies",
   "name": "Palantir Technologies",
   "tier": "elite",
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-20T09:09:33.484Z",
-  "totalPostings": 12,
+  "totalPostings": 13,
   "avgPostingDurationDays": 11.3,
   "topLocations": [
     {
@@ -18,13 +18,17 @@
     {
       "hub": "Other",
       "count": 1
+    },
+    {
+      "hub": "Warsaw",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 11
+      "count": 12
     },
     {
       "id": "ai",
@@ -44,9 +48,16 @@
     0,
     6,
     6,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "da892ddf093f9660af8b60a0ad1e92d942a82223",
+      "title": "Forward Deployed Software Engineer, New Grad - Commercial",
+      "url": "",
+      "location": "Warsaw, Poland",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "54afdf332cf261ee86e77e0ed6e0891dab84c989",
       "title": "Software Engineer, Internship",
@@ -109,13 +120,6 @@
       "url": "https://startup.jobs/software-engineer-internship-query-engines-palantir-10514125?utm_source=freehire.me",
       "location": "London, United Kingdom",
       "firstSeenAt": "2026-10-21T09:13:09.926Z"
-    },
-    {
-      "id": "f5d22231a790d22ae17376a88050dd84b595ea67",
-      "title": "Forward Deployed Software Engineer, New Grad - Commercial",
-      "url": "https://startup.jobs/forward-deployed-software-engineer-new-grad-commercial-palantir-7078665?utm_source=freehire.me",
-      "location": "London, United Kingdom",
-      "firstSeenAt": "2026-10-20T09:09:33.484Z"
     }
   ]
 }

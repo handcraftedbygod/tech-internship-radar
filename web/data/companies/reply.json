@@ -4,7 +4,7 @@
   "tier": null,
   "currentOpenings": 3,
   "firstTrackedAt": "2026-08-10T05:27:06.486Z",
-  "totalPostings": 13,
+  "totalPostings": 14,
   "avgPostingDurationDays": 8.7,
   "topLocations": [
     {
@@ -16,11 +16,11 @@
       "count": 3
     },
     {
-      "hub": "Katowice",
-      "count": 1
+      "hub": "Düsseldorf",
+      "count": 2
     },
     {
-      "hub": "Düsseldorf",
+      "hub": "Katowice",
       "count": 1
     },
     {
@@ -37,7 +37,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -52,9 +52,16 @@
     0,
     0,
     6,
-    4
+    5
   ],
   "recentPostings": [
+    {
+      "id": "8c161525e70550ca4808ae4e81cd1b1a28bfd7d0",
+      "title": "Junior Network Engineer Telecommunication (m/w/d)",
+      "url": "",
+      "location": "Düsseldorf",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "d05b09198e11c1eb8e4ed38229f6d0bbbc17e58f",
       "title": "JUNIOR DEVOPS ENGINEER (M/W/D)",
@@ -116,13 +123,6 @@
       "title": "(Junior) DevOps Software Engineer (m/w/d)",
       "url": "https://www.adzuna.de/land/ad/5969425391?se=fPNRA0vj8RGKJec3Seaoyw&utm_medium=api&v=1C23B372EEDE5560708F348112CDC4C8AF7AF09A&utm_source=freehire.me",
       "location": "München, München (Kreis)",
-      "firstSeenAt": "2026-11-18T12:41:19.497Z"
-    },
-    {
-      "id": "b99043a23f23d33c8502d0143715de1d6afdb49c",
-      "title": "Werkstudent für AI, Data Engineering und Tool-Entwicklung (m/w/d)",
-      "url": "https://de.whatjobs.com/pub_api__cpl__507249241__7078?utm_campaign=publisher&utm_medium=api&geoID=2850&utm_source=freehire.me",
-      "location": "Düsseldorf, Germany",
       "firstSeenAt": "2026-11-18T12:41:19.497Z"
     }
   ]

@@ -2,26 +2,26 @@
   "slug": "corsair",
   "name": "Corsair",
   "tier": null,
-  "currentOpenings": 10,
+  "currentOpenings": 12,
   "firstTrackedAt": "2026-12-18T10:24:29.498Z",
-  "totalPostings": 10,
+  "totalPostings": 12,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 10
+      "count": 12
     }
   ],
   "topDisciplines": [
     {
-      "id": "swe",
-      "label": "Software",
+      "id": "ai",
+      "label": "Data / AI",
       "count": 6
     },
     {
-      "id": "ai",
-      "label": "Data / AI",
-      "count": 4
+      "id": "swe",
+      "label": "Software",
+      "count": 6
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,23 @@
     0,
     0,
     0,
-    10
+    12
   ],
   "recentPostings": [
+    {
+      "id": "10674d5866325ca8772becee1d69582596bb6983",
+      "title": "HR Data Analytics Intern",
+      "url": "https://go.vansh.nyc/24y",
+      "location": "Milpitas, CA",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
+    {
+      "id": "88d17dbb5bdcaaebd59e6100b033816e3aac847b",
+      "title": "AI & Automation Intern",
+      "url": "https://go.vansh.nyc/24x",
+      "location": "Milpitas, CA",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "cd68cd9fe3137490c3ab12f0c17cdee8aa3c8e1e",
       "title": "Test Automation Engineer Intern",
@@ -92,20 +106,6 @@
       "id": "6d561c0246dfe69ac0f4dadcf934f109ae35efeb",
       "title": "Jr. Front-End Developer Intern",
       "url": "https://go.vansh.nyc/24p",
-      "location": "Milpitas, CA",
-      "firstSeenAt": "2026-12-18T10:24:29.498Z"
-    },
-    {
-      "id": "8d1c6b54375ee4ddc013c074d2693e19f89f9cb4",
-      "title": "E-commerce Data Analytics Intern",
-      "url": "https://go.vansh.nyc/24o",
-      "location": "Milpitas, CA",
-      "firstSeenAt": "2026-12-18T10:24:29.498Z"
-    },
-    {
-      "id": "a0b00f8bcf714437be1a68eb389f4e22cb88b44f",
-      "title": "Data Scientist Intern",
-      "url": "https://go.vansh.nyc/24a",
       "location": "Milpitas, CA",
       "firstSeenAt": "2026-12-18T10:24:29.498Z"
     }

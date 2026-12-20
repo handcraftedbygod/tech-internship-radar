@@ -2,21 +2,21 @@
   "slug": "decskill",
   "name": "Decskill",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-19T12:32:20.459Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7,
   "topLocations": [
     {
       "hub": "Lisbon",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "50c074c90b245016523c6ecf151c1de9eee92892",
+      "title": "Junior Data Analyst",
+      "url": "",
+      "location": "Lisbon, Portugal",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "14dbd9a26b535e816ffcfee0a8462c7dc840365f",
       "title": "Junior Data Analyst",

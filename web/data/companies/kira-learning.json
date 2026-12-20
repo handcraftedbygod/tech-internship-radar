@@ -2,13 +2,17 @@
   "slug": "kira-learning",
   "name": "Kira Learning",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-19T12:32:20.459Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12.4,
   "topLocations": [
     {
       "hub": "San Francisco",
+      "count": 1
+    },
+    {
+      "hub": "New York",
       "count": 1
     }
   ],
@@ -16,6 +20,11 @@
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +40,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "5f09052fc6c81577f50aaba386b53b15aa1c1d4c",
+      "title": "AI Research Engineer Intern",
+      "url": "https://go.vansh.nyc/256",
+      "location": "San Francisco, CA, New York, NY",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "3c44e7e40ef4299b2f845b39a4784cc0a72e989c",
       "title": "Software Engineer Intern",

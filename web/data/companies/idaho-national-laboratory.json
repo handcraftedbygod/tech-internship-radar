@@ -2,21 +2,21 @@
   "slug": "idaho-national-laboratory",
   "name": "Idaho National Laboratory",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-13T11:54:08.620Z",
-  "totalPostings": 12,
+  "totalPostings": 13,
   "avgPostingDurationDays": 12.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 12
+      "count": 13
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 11
+      "count": 12
     },
     {
       "id": "biz",
@@ -36,9 +36,16 @@
     0,
     0,
     9,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "ed77f154664c8f6b53fa6c5ee25873f0e9c2cc87",
+      "title": "Automated Spectrum Test System Development (ASPECT 2.0) Intern",
+      "url": "https://go.vansh.nyc/25j",
+      "location": "Idaho Falls, ID",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "51a4ef61a559d96d9ffdd047d48dbbd619d615b2",
       "title": "Large Language Models (LLM) Testing and Analysis Intern",
@@ -101,13 +108,6 @@
       "url": "https://go.vansh.nyc/1D6",
       "location": "Idaho Falls, ID",
       "firstSeenAt": "2026-11-20T12:32:34.034Z"
-    },
-    {
-      "id": "bcb0e34fb2276d5fb180e41cbc0ea501c9f6b20b",
-      "title": "Electric Vehicle Charging Data Analysis Intern",
-      "url": "https://go.vansh.nyc/1B6",
-      "location": "Idaho Falls, ID",
-      "firstSeenAt": "2026-11-17T12:49:11.259Z"
     }
   ]
 }

@@ -2,21 +2,21 @@
   "slug": "kpmg-espa-a",
   "name": "KPMG España",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-03T09:43:01.413Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 11.4,
   "topLocations": [
     {
       "hub": "Madrid",
-      "count": 5
+      "count": 6
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 5
+      "count": 6
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     3,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "1b92259233eeba5d0689ffef6f21fe0d8b998977",
+      "title": "Junior Data Engineer: ETL & Power BI en Azure",
+      "url": "",
+      "location": "Madrid, Spain",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "9cd1601c1735db57b171cde80c39980c5e6c2d23",
       "title": "Junior Data Engineer: ETL & Power BI en Azure",

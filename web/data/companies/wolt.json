@@ -2,14 +2,14 @@
   "slug": "wolt",
   "name": "Wolt",
   "tier": null,
-  "currentOpenings": 5,
+  "currentOpenings": 6,
   "firstTrackedAt": "2026-07-28T06:25:31.354Z",
-  "totalPostings": 15,
+  "totalPostings": 16,
   "avgPostingDurationDays": 12.4,
   "topLocations": [
     {
       "hub": "Berlin",
-      "count": 7
+      "count": 8
     },
     {
       "hub": "Helsinki",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 12
+      "count": 13
     },
     {
       "id": "biz",
@@ -48,9 +48,16 @@
     0,
     0,
     5,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "6ddec33602f5976910069622d7e8866f878a620c",
+      "title": "CRM Content Assistant – Working Student",
+      "url": "https://job-boards.greenhouse.io/wolt/jobs/8500719",
+      "location": "Berlin, Germany",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "78560742a1c0feb748f5b7c6ce55f78f1ef44abc",
       "title": "Software Engineering Summer Internship 2027 (Helsinki)",
@@ -111,13 +118,6 @@
       "id": "d05ddeab2ac9fd5db427639a579b9d330e43a2ce",
       "title": "Junior Backend Engineer",
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8147122?utm_source=freehire.me",
-      "location": "Helsinki, Finland",
-      "firstSeenAt": "2026-08-24T21:11:48.426Z"
-    },
-    {
-      "id": "93058327dae3f6587610113995e37132a3ef335f",
-      "title": "Junior Backend Engineer",
-      "url": "https://job-boards.greenhouse.io/wolt/jobs/8147122",
       "location": "Helsinki, Finland",
       "firstSeenAt": "2026-08-24T21:11:48.426Z"
     }

@@ -2,13 +2,17 @@
   "slug": "next-engineering",
   "name": "Next Engineering",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-17T12:49:11.259Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7.1,
   "topLocations": [
     {
       "hub": "Lisbon",
+      "count": 1
+    },
+    {
+      "hub": "Other",
       "count": 1
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "3fc7decfff0ee2b8fcc03f944d425009e6e0e3e0",
+      "title": "Junior Site Reliability Engineer",
+      "url": "",
+      "location": "Porto, Portugal",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "3c40a05fafb6d450a78b334adc17adc614c06615",
       "title": "Junior Fullstack Developer",

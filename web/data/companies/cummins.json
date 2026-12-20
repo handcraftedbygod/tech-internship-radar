@@ -2,14 +2,14 @@
   "slug": "cummins",
   "name": "Cummins",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-10T14:17:00.003Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 12.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 5
+      "count": 6
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "swe",
       "label": "Software",
       "count": 5
+    },
+    {
+      "id": "product",
+      "label": "Product",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     0,
     0,
     4,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "6896eb5560d4b76b45fce7d43e9bc903944310ad",
+      "title": "Junior Product Engineer",
+      "url": "",
+      "location": "Cwmbran, Gwent, United Kingdom",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "623ceeae4f25be49aed43a275adc2a139c7f01f4",
       "title": "Electronic Systems Engineer - Software",

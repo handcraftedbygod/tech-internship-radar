@@ -2,17 +2,26 @@
   "slug": "superhuman",
   "name": "Superhuman",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-12-17T10:50:58.828Z",
-  "totalPostings": 1,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
+    {
+      "hub": "Berlin",
+      "count": 2
+    },
     {
       "hub": "New York",
       "count": 1
     }
   ],
   "topDisciplines": [
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 2
+    },
     {
       "id": "ai",
       "label": "Data / AI",
@@ -31,9 +40,23 @@
     0,
     0,
     0,
-    1
+    3
   ],
   "recentPostings": [
+    {
+      "id": "10b134605dc1b239bb2b332f1acba46ec26b42d7",
+      "title": "Software Engineer, Intern, Summer 2027",
+      "url": "",
+      "location": "Hub - Berlin",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
+    {
+      "id": "0d692778d353eda1c837d3ce4948bd561765284a",
+      "title": "Software Engineer, Intern, Summer 2027",
+      "url": "https://www.arbeitnow.com/jobs/companies/superhuman/software-engineer-intern-summer-2027-berlin-147138",
+      "location": "Hub - Berlin",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "fc2a8657ae1a74e6a4e071fff99b728d5cd7a668",
       "title": "Machine Learning Research Intern",

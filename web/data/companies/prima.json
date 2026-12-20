@@ -2,14 +2,18 @@
   "slug": "prima",
   "name": "Prima",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-19T04:37:06.222Z",
-  "totalPostings": 9,
-  "avgPostingDurationDays": 11.3,
+  "totalPostings": 10,
+  "avgPostingDurationDays": 11.8,
   "topLocations": [
     {
       "hub": "London",
       "count": 9
+    },
+    {
+      "hub": "Madrid",
+      "count": 1
     }
   ],
   "topDisciplines": [
@@ -21,7 +25,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -36,9 +40,16 @@
     0,
     3,
     1,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "854bd4fe60293103aaa59ec4d657e26fbc1bc63f",
+      "title": "Junior Data & AI Software Engineer | Flexible Work",
+      "url": "",
+      "location": "Madrid, Spain",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "2f90cd2dbc6dd5143011349a0e50fc10c75316cd",
       "title": "Junior Software Engineer",

@@ -2,9 +2,9 @@
   "slug": "spacex",
   "name": "SpaceX",
   "tier": "elite",
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-08-04T06:27:05.825Z",
-  "totalPostings": 15,
+  "totalPostings": 16,
   "avgPostingDurationDays": 27.8,
   "topLocations": [
     {
@@ -13,14 +13,14 @@
     },
     {
       "hub": "San Francisco",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 13
+      "count": 14
     },
     {
       "id": "ai",
@@ -40,9 +40,16 @@
     0,
     1,
     8,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "e3f3d95e272b8df7b313bf93f82d50d3f85fb04c",
+      "title": "Software Engineer, Human Data",
+      "url": "https://go.vansh.nyc/24R",
+      "location": "Palo Alto, CA",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "e281080746f243e78f862567e67301489c018946",
       "title": "New Grad 2027: Software Engineer New Grad - Software",
@@ -105,13 +112,6 @@
       "url": "https://go.vansh.nyc/1wP",
       "location": "Hawthorne, CA",
       "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "89fa67f50551d71ec50d0640f2b74a2870ce7955",
-      "title": "Propulsion Software Engineer, Falcon Engineering",
-      "url": "https://go.vansh.nyc/1gU",
-      "location": "Hawthorne, CA",
-      "firstSeenAt": "2026-11-05T12:11:49.862Z"
     }
   ]
 }

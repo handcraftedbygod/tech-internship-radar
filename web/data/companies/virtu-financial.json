@@ -2,21 +2,21 @@
   "slug": "virtu-financial",
   "name": "Virtu Financial",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-04T06:27:05.825Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 10,
   "topLocations": [
     {
       "hub": "New York",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "789f1a7cd6d89dc565850635c4110d0bd493c20a",
+      "title": "Site Reliability Engineer Intern",
+      "url": "https://go.vansh.nyc/25r",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "31d12d539408595b4c1d25a38c6df7962c8a3577",
       "title": "Frontend & User Experience Intern",

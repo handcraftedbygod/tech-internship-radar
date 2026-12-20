@@ -2,21 +2,21 @@
   "slug": "apex-technology",
   "name": "Apex Technology, Inc.",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-06T11:51:47.337Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 13.1,
   "topLocations": [
     {
       "hub": "Los Angeles",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 5
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     4,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "aae5052024fe078c9f29d5bd2c49311b2b41207a",
+      "title": "Software Engineering Intern, FPGA",
+      "url": "https://go.vansh.nyc/25o",
+      "location": "Los Angeles, CA",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "f314c54039b7331b6d35ff054d53ae175f682688",
       "title": "Flight Software Engineering Intern",

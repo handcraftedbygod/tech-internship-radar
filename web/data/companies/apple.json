@@ -2,9 +2,9 @@
   "slug": "apple",
   "name": "Apple",
   "tier": "elite",
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-09-18T08:48:05.182Z",
-  "totalPostings": 41,
+  "totalPostings": 42,
   "avgPostingDurationDays": 11.8,
   "topLocations": [
     {
@@ -12,11 +12,11 @@
       "count": 13
     },
     {
-      "hub": "Munich",
-      "count": 8
+      "hub": "London",
+      "count": 9
     },
     {
-      "hub": "London",
+      "hub": "Munich",
       "count": 8
     },
     {
@@ -37,7 +37,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 15
+      "count": 16
     },
     {
       "id": "design",
@@ -57,9 +57,16 @@
     2,
     21,
     13,
-    5
+    6
   ],
   "recentPostings": [
+    {
+      "id": "3595d9620d426125b7472e0d5b1f95922090a1f2",
+      "title": "Software Engineer Intern – AI & Data Platforms (AiDP), London",
+      "url": "",
+      "location": "London",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "0144ef902eb7dcf192c0477f7f1749824c3fdf23",
       "title": "Machine Learning Engineer Intern - Speech Synthesis and Audio Understanding",
@@ -121,13 +128,6 @@
       "title": "Software Engineering Intern, App Intelligence Experience",
       "url": "https://jobs.apple.com/en-us/details/200696199/software-engineering-intern-app-intelligence-experience?utm_source=freehire.me",
       "location": "Cambridge",
-      "firstSeenAt": "2026-11-21T12:08:56.322Z"
-    },
-    {
-      "id": "4b3eec9db5b7f5b6bc089d0554bf8d3f71ca7705",
-      "title": "New Grad 2027: Engineer - Evolve - An Apple Services Rotation Program",
-      "url": "https://go.vansh.nyc/1Fm",
-      "location": "Seattle, WA, New York, NY, Cupertino, CA",
       "firstSeenAt": "2026-11-21T12:08:56.322Z"
     }
   ]

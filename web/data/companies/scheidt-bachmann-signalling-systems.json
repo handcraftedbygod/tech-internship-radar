@@ -2,21 +2,25 @@
   "slug": "scheidt-bachmann-signalling-systems",
   "name": "Scheidt & Bachmann Signalling Systems GmbH",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-09-04T08:34:08.869Z",
-  "totalPostings": 9,
+  "totalPostings": 12,
   "avgPostingDurationDays": 9.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 9
+      "count": 11
+    },
+    {
+      "hub": "Düsseldorf",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 8
+      "count": 11
     },
     {
       "id": "biz",
@@ -36,9 +40,30 @@
     1,
     0,
     5,
-    3
+    6
   ],
   "recentPostings": [
+    {
+      "id": "b13f93ff68a5cb09fbbb35af4e176d6256ac72d3",
+      "title": "Junior Software Developer (m/w/d) C++ - Düsseldorf",
+      "url": "",
+      "location": "Düsseldorf",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
+    {
+      "id": "4c6c9e31659d9894ab7d05fb6b6edb99419bd2a2",
+      "title": "Junior Software Developer (m/w/d) C++ - Duisburg",
+      "url": "",
+      "location": "Duisburg",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
+    {
+      "id": "bc5230b730846df71386b8c9fedfac281816ae4c",
+      "title": "Junior Software Developer (m/w/d) C++ - Ratingen",
+      "url": "",
+      "location": "Ratingen",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "9afe5783a9957eab461cae63a8814d77b1d546ce",
       "title": "Junior Software Developer (m/w/d) C++ - Neuss",
@@ -87,20 +112,6 @@
       "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyODgtNDk5NTI1MTQ0OC1TIDE?lang=en&utm_source=freehire.me",
       "location": "Mönchengladbach, Germany",
       "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "f12f0797ea657fe969986b361738cf18efaecd7e",
-      "title": "Junior Software Developer (m/w/d) C++ mit Projekterfahrung (Softwareentwickler/in)",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyODgtNDk5NTI1MTQ0OC1TIDE?lang=en",
-      "location": "Germany",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "f4278ed6a32400b9647e2e0c89101227f4ba83c1",
-      "title": "Junior (m/w/d) Salesforce Developer (Softwareentwickler/in)",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyODgtNDkyOTUyNjUxOC1TIDE?lang=en",
-      "location": "Germany",
-      "firstSeenAt": "2026-09-04T08:34:08.869Z"
     }
   ]
 }

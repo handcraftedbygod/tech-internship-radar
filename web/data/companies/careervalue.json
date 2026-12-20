@@ -2,14 +2,14 @@
   "slug": "careervalue",
   "name": "CareerValue",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-09-29T10:26:55.144Z",
-  "totalPostings": 7,
+  "totalPostings": 8,
   "avgPostingDurationDays": 11.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 7
+      "count": 8
     }
   ],
   "topDisciplines": [
@@ -21,7 +21,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,16 @@
     2,
     3,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "16035ac0da18331717aff4365c4c97083c8698b3",
+      "title": "Junior Software Test Engineer",
+      "url": "",
+      "location": "Varsseveld",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "35470f94a0ca700ab7fc12171b7c1fc6d238354f",
       "title": "Data Engineer - Energiesector - Intern - Leaseauto",

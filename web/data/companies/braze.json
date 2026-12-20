@@ -2,29 +2,29 @@
   "slug": "braze",
   "name": "Braze",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-05T06:26:39.961Z",
-  "totalPostings": 4,
+  "totalPostings": 6,
   "avgPostingDurationDays": 15.2,
   "topLocations": [
     {
-      "hub": "London",
-      "count": 2
+      "hub": "New York",
+      "count": 4
     },
     {
-      "hub": "New York",
+      "hub": "London",
       "count": 2
     }
   ],
   "topDisciplines": [
     {
-      "id": "biz",
-      "label": "Business",
-      "count": 2
-    },
-    {
       "id": "swe",
       "label": "Software",
+      "count": 4
+    },
+    {
+      "id": "biz",
+      "label": "Business",
       "count": 2
     }
   ],
@@ -40,9 +40,23 @@
     0,
     1,
     1,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "2e3d8782d5f65aecf4f16bc2f5a36a8ac5d557b5",
+      "title": "Application Security Intern",
+      "url": "https://go.vansh.nyc/25p",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
+    {
+      "id": "fa99de428e6c31753e133639f7eae689c14e0540",
+      "title": "Application Security Intern",
+      "url": "https://job-boards.greenhouse.io/braze/jobs/8494675",
+      "location": "New York City",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "a91c710503a49e00762bc1b6f73d6bc137823f7a",
       "title": "Software Engineering Intern",

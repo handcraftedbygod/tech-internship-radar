@@ -2,9 +2,9 @@
   "slug": "vortech-pci-group-sl",
   "name": "Vortech PCI Group S.L.",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-04T11:53:30.631Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 8.3,
   "topLocations": [
     {
@@ -14,13 +14,17 @@
     {
       "hub": "Barcelona",
       "count": 1
+    },
+    {
+      "hub": "Other",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -35,9 +39,16 @@
     0,
     0,
     1,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "31df1f70a3c164f437786fd14966ccf36cd35887",
+      "title": "Junior Backend Developer .NET – Azure & Kubernetes",
+      "url": "",
+      "location": "Valencia, Spain",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "61d106bb2d556c9de699d4fbca8a2efc40d74929",
       "title": "Junior Java Backend Developer",

@@ -2,25 +2,30 @@
   "slug": "eulerity",
   "name": "Eulerity",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-10-19T13:17:09.570Z",
-  "totalPostings": 2,
+  "totalPostings": 4,
   "avgPostingDurationDays": 10.9,
   "topLocations": [
     {
       "hub": "New York",
-      "count": 2
+      "count": 4
     }
   ],
   "topDisciplines": [
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 2
+    },
     {
       "id": "ai",
       "label": "Data / AI",
       "count": 1
     },
     {
-      "id": "swe",
-      "label": "Software",
+      "id": "product",
+      "label": "Product",
       "count": 1
     }
   ],
@@ -36,9 +41,23 @@
     0,
     1,
     0,
-    1
+    3
   ],
   "recentPostings": [
+    {
+      "id": "455978d9da47de0521a0842d1148032266ced42a",
+      "title": "Forward Deployed Engineer Intern",
+      "url": "https://go.vansh.nyc/25q",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
+    {
+      "id": "9552a3881a8da191fe036b760601391ad69bbe1b",
+      "title": "AI-First Product Manager Intern",
+      "url": "https://go.vansh.nyc/25m",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "969fab3f11aebf70ede62327695e1b0c2fbbe5fe",
       "title": "Web Development Engineer Intern",

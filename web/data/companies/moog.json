@@ -2,14 +2,14 @@
   "slug": "moog",
   "name": "Moog",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 9.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
@@ -21,6 +21,11 @@
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
       "count": 1
     }
   ],
@@ -36,9 +41,16 @@
     0,
     1,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "648acb3fa97e8cc972e1bfe90e634a728fb0cee6",
+      "title": "Design Engineer Intern, Embedded Systems",
+      "url": "https://go.vansh.nyc/25h",
+      "location": "Blacksburg, VA",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "c6b1e5457c33b0d99819918f828604531c7f5c45",
       "title": "Software Engineering Intern",
