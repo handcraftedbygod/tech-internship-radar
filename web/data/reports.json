@@ -1,5 +1,231 @@
 [
   {
+    "weekOf": "2026-12-13",
+    "newCount": 1009,
+    "prevWeekCount": 980,
+    "pctChange": 3,
+    "totalTracked": 16558,
+    "topHubs": [
+      {
+        "hub": "Other",
+        "count": 627
+      },
+      {
+        "hub": "London",
+        "count": 55
+      },
+      {
+        "hub": "San Francisco",
+        "count": 47
+      },
+      {
+        "hub": "New York",
+        "count": 31
+      },
+      {
+        "hub": "Munich",
+        "count": 25
+      }
+    ],
+    "topCompanies": [
+      {
+        "slug": "amazon",
+        "name": "Amazon",
+        "count": 17
+      },
+      {
+        "slug": "motorola-solutions",
+        "name": "Motorola Solutions",
+        "count": 15
+      },
+      {
+        "slug": "mercedes-benz",
+        "name": "Mercedes-Benz Group AG",
+        "count": 15
+      },
+      {
+        "slug": "netcom-online-learning",
+        "name": "Netcom Online Learning",
+        "count": 15
+      },
+      {
+        "slug": "corsair",
+        "name": "Corsair",
+        "count": 12
+      }
+    ],
+    "newCompanies": {
+      "totalCount": 332,
+      "sample": [
+        {
+          "slug": "466-intel-technology-poland-sp-zoo",
+          "name": "466 Intel Technology Poland Sp zoo"
+        },
+        {
+          "slug": "ace-it-careers",
+          "name": "Ace IT Careers"
+        },
+        {
+          "slug": "administration-sachbearbeitung-deeos-solutions",
+          "name": "administration-sachbearbeitung-deeos-solutions"
+        },
+        {
+          "slug": "advannorfactorialhrpt",
+          "name": "advannor.factorialhr.pt"
+        },
+        {
+          "slug": "aggreko",
+          "name": "Aggreko"
+        }
+      ]
+    },
+    "fastestGrowingDiscipline": {
+      "id": "product",
+      "label": "Product",
+      "pctChange": 333.3
+    },
+    "notableHiring": [
+      {
+        "slug": "amazon",
+        "name": "Amazon",
+        "badge": "FAANG",
+        "count": 17
+      },
+      {
+        "slug": "roblox",
+        "name": "Roblox",
+        "badge": "NOTABLE",
+        "count": 11
+      },
+      {
+        "slug": "nvidia",
+        "name": "NVIDIA",
+        "badge": "FAANG",
+        "count": 5
+      },
+      {
+        "slug": "salesforce",
+        "name": "Salesforce",
+        "badge": "NOTABLE",
+        "count": 4
+      },
+      {
+        "slug": "instacart",
+        "name": "Instacart",
+        "badge": "NOTABLE",
+        "count": 3
+      },
+      {
+        "slug": "palantir",
+        "name": "Palantir",
+        "badge": "FAANG",
+        "count": 3
+      },
+      {
+        "slug": "celonis",
+        "name": "Celonis",
+        "badge": "NOTABLE",
+        "count": 2
+      },
+      {
+        "slug": "point72",
+        "name": "Point72",
+        "badge": "NOTABLE",
+        "count": 2
+      },
+      {
+        "slug": "apple",
+        "name": "Apple",
+        "badge": "FAANG",
+        "count": 2
+      },
+      {
+        "slug": "g-research",
+        "name": "G-Research",
+        "badge": "NOTABLE",
+        "count": 2
+      },
+      {
+        "slug": "snowflake",
+        "name": "Snowflake",
+        "badge": "NOTABLE",
+        "count": 1
+      },
+      {
+        "slug": "google",
+        "name": "Google",
+        "badge": "FAANG",
+        "count": 1
+      },
+      {
+        "slug": "microsoft",
+        "name": "Microsoft",
+        "badge": "FAANG",
+        "count": 1
+      },
+      {
+        "slug": "point72-asset-management",
+        "name": "Point72 Asset Management",
+        "badge": "NOTABLE",
+        "count": 1
+      },
+      {
+        "slug": "stripe",
+        "name": "Stripe",
+        "badge": "FAANG",
+        "count": 1
+      },
+      {
+        "slug": "doordash",
+        "name": "DoorDash",
+        "badge": "NOTABLE",
+        "count": 1
+      },
+      {
+        "slug": "spacex",
+        "name": "SpaceX",
+        "badge": "FAANG",
+        "count": 1
+      },
+      {
+        "slug": "palantir-technologies",
+        "name": "Palantir Technologies",
+        "badge": "FAANG",
+        "count": 1
+      }
+    ],
+    "ycHiring": {
+      "europe": 30,
+      "northAmerica": 30
+    },
+    "topPay": {
+      "company": "NVIDIA",
+      "title": "Developer Technology Engineer, AI (Master's)",
+      "url": "https://go.vansh.nyc/24k",
+      "hub": "Austin",
+      "currency": "usd",
+      "low": 97,
+      "high": 121
+    },
+    "headline": {
+      "company": "Palantir",
+      "title": "Forward Deployed Software Engineer, New Grad - Commercial",
+      "url": "https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d",
+      "hub": "Warsaw",
+      "badge": "FAANG",
+      "currency": "eur",
+      "low": 19,
+      "high": 24
+    },
+    "earlyPick": {
+      "company": "Superhuman",
+      "title": "Software Engineer, Intern, Summer 2027",
+      "url": "https://www.arbeitnow.com/jobs/companies/superhuman/software-engineer-intern-summer-2027-berlin-147138",
+      "season": "Summer 2027",
+      "hub": "Berlin"
+    }
+  },
+  {
     "weekOf": "2026-12-06",
     "newCount": 815,
     "prevWeekCount": 913,
