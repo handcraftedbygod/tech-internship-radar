@@ -1,15 +1,15 @@
 {
   "slug": "check24",
-  "name": "Check24",
+  "name": "CHECK24",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-08-02T06:33:18.541Z",
-  "totalPostings": 30,
+  "totalPostings": 31,
   "avgPostingDurationDays": 10.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 17
+      "count": 18
     },
     {
       "hub": "Munich",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 28
+      "count": 29
     },
     {
       "id": "ai",
@@ -52,9 +52,16 @@
     8,
     0,
     2,
-    9
+    10
   ],
   "recentPostings": [
+    {
+      "id": "463dfaf408561069a7006ddedced6f5bfae8ec9d",
+      "title": "(Junior) PHP Fullstack Entwickler (m/w/d) Mietwagen International",
+      "url": "https://www.adzuna.de/details/6009443948?utm_medium=api&utm_source=aa2b179f",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "13512120f986b8346e032f3090ea3af42ba66d7c",
       "title": "(Junior) QA Engineer/Software-Tester (m/w/d) – Produktqualität & Testautomatisierung Steuer",
@@ -117,13 +124,6 @@
       "url": "https://www.adzuna.de/land/ad/5983621113?se=eKk2mk_t8RGlprGvHeWHMQ&utm_medium=api&utm_source=aa2b179f&v=6C6029212A3C11A05712AB54F3A94F9506F908C8",
       "location": "Düsseldorf, Nordrhein-Westfalen",
       "firstSeenAt": "2026-12-01T22:17:19.392Z"
-    },
-    {
-      "id": "8f3d5697c0fe6d843edd40c8d4be68486f2e332e",
-      "title": "Junior Fullstack Developer (m/w/d) KI-Fokus, InsurTech",
-      "url": "https://www.adzuna.de/land/ad/5973265243?se=hPGiSXTl8RG_r5kIALxO2Q&utm_medium=api&v=6104DAE44CADC72A4CE2A807601C31E3F4A51AB9&utm_source=freehire.me",
-      "location": "Frankfurt am Main, Hessen",
-      "firstSeenAt": "2026-11-21T12:08:56.322Z"
     }
   ]
 }

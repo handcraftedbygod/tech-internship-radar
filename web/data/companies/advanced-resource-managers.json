@@ -2,14 +2,14 @@
   "slug": "advanced-resource-managers",
   "name": "Advanced Resource Managers Limited",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-10-29T10:44:48.298Z",
-  "totalPostings": 10,
+  "totalPostings": 11,
   "avgPostingDurationDays": 10.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 9
+      "count": 10
     },
     {
       "hub": "Dublin",
@@ -18,13 +18,13 @@
   ],
   "topDisciplines": [
     {
-      "id": "swe",
-      "label": "Software",
-      "count": 5
-    },
-    {
       "id": "ai",
       "label": "Data / AI",
+      "count": 6
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 5
     }
   ],
@@ -40,9 +40,16 @@
     0,
     1,
     6,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "4853d6a76b8f7b72fdcc53f9d943ae12aafba0ca",
+      "title": "Junior Data Scientist",
+      "url": "",
+      "location": "Slough, England, United Kingdom",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "74bcb6fd539b29962654d1facc55b6134b778f44",
       "title": "Junior Data Scientist",
@@ -105,13 +112,6 @@
       "url": "https://www.adzuna.co.uk/jobs/details/5951035754?utm_medium=api&utm_source=freehire.me",
       "location": "Manchester, Greater Manchester",
       "firstSeenAt": "2026-11-04T11:53:30.631Z"
-    },
-    {
-      "id": "9f81577854c59867a1c628eb4f70575e16e632e5",
-      "title": "Junior Data Analyst",
-      "url": "https://www.reed.co.uk/jobs/junior-data-analyst/57501816?utm_source=freehire.me",
-      "location": "Dublin",
-      "firstSeenAt": "2026-10-29T10:44:48.298Z"
     }
   ]
 }

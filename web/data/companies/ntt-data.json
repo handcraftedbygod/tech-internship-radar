@@ -2,14 +2,18 @@
   "slug": "ntt-data",
   "name": "NTT DATA, Inc.",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-17T12:49:11.259Z",
-  "totalPostings": 6,
+  "totalPostings": 7,
   "avgPostingDurationDays": 7.7,
   "topLocations": [
     {
       "hub": "Other",
       "count": 6
+    },
+    {
+      "hub": "Madrid",
+      "count": 1
     }
   ],
   "topDisciplines": [
@@ -17,6 +21,11 @@
       "id": "swe",
       "label": "Software",
       "count": 6
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +40,16 @@
     0,
     0,
     4,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "f38090e8f6b87509494d54d20646fb4ce84df6c2",
+      "title": "Junior AI Developer | Bootcamp de IA Generativa, ORION y CRM 8 Febrero 2027",
+      "url": "",
+      "location": "Madrid, Community of Madrid, Spain",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "290b09387902f1891f39fdca1bc54e8724b4c6b8",
       "title": "Junior Network Engineer — Hybrid in Coruña",

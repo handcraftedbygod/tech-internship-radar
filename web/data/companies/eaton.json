@@ -2,21 +2,21 @@
   "slug": "eaton",
   "name": "Eaton",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-03T08:35:20.473Z",
-  "totalPostings": 13,
+  "totalPostings": 14,
   "avgPostingDurationDays": 57.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 13
+      "count": 14
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 13
+      "count": 14
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     10,
     1,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "61afd8f3c76a83b7b904362035622f30baefc910",
+      "title": "Software Engineering Intern, Research and Development Engineering",
+      "url": "https://go.vansh.nyc/257",
+      "location": "Burlington, Canada",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "1e01c5df1b2e6de4a7d72aa1d5e8c9043714f87a",
       "title": "Software Development Intern",
@@ -95,13 +102,6 @@
       "title": "Internship Program: Power Systems Engineer",
       "url": "https://www.themuse.com/jobs/eaton/internship-program-power-systems-engineer-190fed",
       "location": "Pleasanton, CA",
-      "firstSeenAt": "2026-09-03T08:35:20.473Z"
-    },
-    {
-      "id": "eafee7e1645d05f44c995af78afc866379190a69",
-      "title": "Internship Program: Power Systems Engineer",
-      "url": "https://www.themuse.com/jobs/eaton/internship-program-power-systems-engineer-382445",
-      "location": "Albuquerque, NM",
       "firstSeenAt": "2026-09-03T08:35:20.473Z"
     }
   ]

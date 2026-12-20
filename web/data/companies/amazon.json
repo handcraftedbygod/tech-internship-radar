@@ -2,18 +2,18 @@
   "slug": "amazon",
   "name": "Amazon",
   "tier": "elite",
-  "currentOpenings": 17,
+  "currentOpenings": 25,
   "firstTrackedAt": "2026-09-18T08:48:05.182Z",
-  "totalPostings": 80,
-  "avgPostingDurationDays": 10.7,
+  "totalPostings": 93,
+  "avgPostingDurationDays": 10.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 29
+      "count": 37
     },
     {
       "hub": "Seattle",
-      "count": 15
+      "count": 17
     },
     {
       "hub": "San Francisco",
@@ -25,14 +25,14 @@
     },
     {
       "hub": "Austin",
-      "count": 5
+      "count": 6
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 55
+      "count": 68
     },
     {
       "id": "hw",
@@ -62,78 +62,78 @@
     1,
     41,
     20,
-    18
+    31
   ],
   "recentPostings": [
     {
-      "id": "5d51c6ba98c8e89f18eac1e31d0e2ad86fdcd673",
-      "title": "Software Dev Engineer Intern - AI (Summer 2027), Amazon Devices & Services",
-      "url": "",
-      "location": "Taipei City, TWN",
-      "firstSeenAt": "2026-12-18T10:24:29.498Z"
-    },
-    {
-      "id": "b4dee8b1b18896491d16986445fbd187a194f84d",
-      "title": "NLP Engineer Intern, Artificial General Intelligence",
-      "url": "https://go.vansh.nyc/22V",
-      "location": "Boston, MA",
-      "firstSeenAt": "2026-12-17T10:50:58.828Z"
-    },
-    {
-      "id": "c8070f80cc3460366f5ed60e396c9e6c8b2a051d",
-      "title": "Business Developer Intern - 2027 - 6 months",
-      "url": "",
-      "location": "Munich, Bavaria, DEU",
-      "firstSeenAt": "2026-12-16T15:08:50.316Z"
-    },
-    {
-      "id": "de4007da97571a774ece51733f38d15e30bdc286",
-      "title": "Software Engineer Intern",
-      "url": "https://go.vansh.nyc/225",
-      "location": "San Francisco, CA",
-      "firstSeenAt": "2026-12-16T15:08:50.316Z"
-    },
-    {
-      "id": "05bc3270f8b0e25b3793cb1dc48b4c0fca247719",
-      "title": "New Grad 2027: Systems Development Engineer",
-      "url": "https://go.vansh.nyc/1Ys",
+      "id": "9676e7ef1a9dd4958e93d2ffbe9ed623f519c48c",
+      "title": "New Grad: Software Development Engineer, Product Knowledge Store",
+      "url": "https://go.vansh.nyc/25J",
       "location": "Seattle, WA",
-      "firstSeenAt": "2026-12-12T19:21:51.269Z"
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
     },
     {
-      "id": "5d0f0760e19951f141dc23dc3c7a6aa6ee116ec2",
-      "title": "2027 Software Dev Engineer Intern - Edinburgh",
-      "url": "",
-      "location": "Edinburgh, Scotland, GBR",
-      "firstSeenAt": "2026-12-11T20:28:28.836Z"
+      "id": "45f4d342b909caf9ee36b7e5209c2f49e2950eaf",
+      "title": "Junior Software Development Engineer Intern, Junior Developer Program",
+      "url": "https://go.vansh.nyc/25G",
+      "location": "Santa Cruz, CA",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
     },
     {
-      "id": "d597fdd98db134fe2bf3b45e618b820af15500d6",
-      "title": "Application-Specific Integrated Circuit (ASIC) Engineer Intern, Project Leo",
-      "url": "https://go.vansh.nyc/1XU",
-      "location": "Redmond, WA",
-      "firstSeenAt": "2026-12-11T20:28:28.836Z"
-    },
-    {
-      "id": "257d84fbc71b613a7c1aaadcabb07dff206884de",
-      "title": "New Grad 2027: Software Development Engineer, Robotics Manipulation and Automation",
-      "url": "https://go.vansh.nyc/1X2",
-      "location": "North Reading, MA",
-      "firstSeenAt": "2026-12-10T19:18:14.641Z"
-    },
-    {
-      "id": "a1ade7dba19fc953c27331891880849b8c7fb395",
-      "title": "New Grad 2027: Forward Deployed Engineer, AWS SDE",
-      "url": "https://go.vansh.nyc/1W9",
+      "id": "f0b0d14b91dc90108aa4c6738e3306d8116fe4e5",
+      "title": "Junior Software Development Engineer Intern, Junior Developer Program",
+      "url": "https://go.vansh.nyc/25F",
       "location": "New York, NY",
-      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
     },
     {
-      "id": "0c70831bb0d3b970fb793814a3bdd5bc0fec8ae8",
-      "title": "New Grad 2027: Forward Deployed Engineer, AWS SDE",
-      "url": "https://go.vansh.nyc/1W8",
-      "location": "Arlington, VA",
-      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+      "id": "4b1d26b442c73086f73afac6916f45cbfb7da82e",
+      "title": "Junior Software Development Engineer Intern",
+      "url": "https://go.vansh.nyc/25E",
+      "location": "San Luis Obispo, CA",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
+    {
+      "id": "094e2bc85c77aa687b94aa344a5c7d220e9eb302",
+      "title": "Junior Software Development Engineer Intern, Junior Developer Program",
+      "url": "https://go.vansh.nyc/25D",
+      "location": "Austin, TX",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
+    {
+      "id": "686b1b2fb11bab926a9f2fe2f6b0d39afaa3a943",
+      "title": "Junior Software Development Engineer Intern",
+      "url": "https://go.vansh.nyc/25C",
+      "location": "Tempe, AZ",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
+    {
+      "id": "15b9056eb6447b9032aed6509cb679ae8e47e67b",
+      "title": "Junior Software Development Engineer Intern, Junior Developer Program",
+      "url": "https://go.vansh.nyc/25B",
+      "location": "Seattle, WA, Bellevue, WA",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
+    {
+      "id": "6d21ed64da182f44c9cf25b1361032e9892b80d9",
+      "title": "Junior Software Development Engineer Intern, Junior Developer Program",
+      "url": "https://go.vansh.nyc/25A",
+      "location": "Sunnyvale, CA",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
+    {
+      "id": "8cc17bd7652ffcb05eb358ffc10d803e156b89dd",
+      "title": "Junior Software Development Engineer Intern, Junior Developer Program",
+      "url": "https://go.vansh.nyc/25z",
+      "location": "Arlington, VA, Herndon, VA",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
+    {
+      "id": "b877678087da774561ccbbb51700d4ebeeb635aa",
+      "title": "Junior Software Development Engineer Intern, Junior Developer Program",
+      "url": "https://go.vansh.nyc/25y",
+      "location": "Portland, OR",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
     }
   ]
 }

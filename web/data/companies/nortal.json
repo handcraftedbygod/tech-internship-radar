@@ -2,21 +2,25 @@
   "slug": "nortal",
   "name": "Nortal",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-27T09:37:35.915Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 7.9,
   "topLocations": [
     {
       "hub": "Other",
       "count": 3
+    },
+    {
+      "hub": "Krakow",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     1,
     1,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "c8e699ad7e4d1331c6e1a7d495aa0c2e1b2c0304",
+      "title": "Junior Application Security Engineer",
+      "url": "",
+      "location": "Kraków",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "e800e8aa7eb47f90920a3e2670165f99390b3a75",
       "title": "Junior Software Engineer",

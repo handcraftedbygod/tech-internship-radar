@@ -2,21 +2,21 @@
   "slug": "copart",
   "name": "Copart",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-23T04:36:48.924Z",
-  "totalPostings": 8,
+  "totalPostings": 9,
   "avgPostingDurationDays": 10.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 8
+      "count": 9
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 7
+      "count": 8
     },
     {
       "id": "ai",
@@ -36,9 +36,16 @@
     0,
     5,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "00f434f6b88e107671d08f59b4bb4acb33a4e2c9",
+      "title": "Software Engineer Intern, ERP",
+      "url": "https://go.vansh.nyc/24L",
+      "location": "Dallas, TX",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "8cb625bd720c4c2c65d7b21b5a1941b115c32c10",
       "title": "AI Engineer Intern",

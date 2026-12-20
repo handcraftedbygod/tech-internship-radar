@@ -2,13 +2,17 @@
   "slug": "city-of-new-york",
   "name": "City of New York",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-12T19:21:51.269Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "New York",
+      "count": 1
+    },
+    {
+      "hub": "Other",
       "count": 1
     }
   ],
@@ -16,6 +20,11 @@
     {
       "id": "biz",
       "label": "Business",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -31,9 +40,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "e7c231c9ce5d98cb1cc14229ca466722b6b03e62",
+      "title": "IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering",
+      "url": "https://go.vansh.nyc/24P",
+      "location": "Long Island City, NY",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "61828f16630eb24618844e38bab470b30d7e9275",
       "title": "Business Analyst Intern, QA College Aide",

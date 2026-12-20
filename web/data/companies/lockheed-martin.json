@@ -2,21 +2,25 @@
   "slug": "lockheed-martin",
   "name": "Lockheed Martin",
   "tier": null,
-  "currentOpenings": 6,
+  "currentOpenings": 8,
   "firstTrackedAt": "2026-10-27T09:37:35.915Z",
-  "totalPostings": 16,
+  "totalPostings": 18,
   "avgPostingDurationDays": 12.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 16
+      "count": 17
+    },
+    {
+      "hub": "Hannover",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 11
+      "count": 13
     },
     {
       "id": "ai",
@@ -41,9 +45,23 @@
     0,
     3,
     7,
-    6
+    8
   ],
   "recentPostings": [
+    {
+      "id": "79bc6ddd07cca807a7b421a1093682ac7194e4f0",
+      "title": "Technical College Student Intern",
+      "url": "https://go.vansh.nyc/25t",
+      "location": "Jupiter, FL",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
+    {
+      "id": "55bab27fd836898e2cfb1ced11ae552a7a9a6f67",
+      "title": "Software Engineer Intern, Cyber",
+      "url": "https://go.vansh.nyc/25k",
+      "location": "Hanover, MD",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "80560adbcd0929359c480307de327eebb800ff16",
       "title": "Data Engineer Intern",
@@ -99,20 +117,6 @@
       "url": "https://go.vansh.nyc/1Ke",
       "location": "Owego, NY",
       "firstSeenAt": "2026-11-26T13:34:44.534Z"
-    },
-    {
-      "id": "0c291e9b768a54fbc4ba84b83ed9229a369e4e27",
-      "title": "Embedded Software Engineer",
-      "url": "https://go.vansh.nyc/1CI",
-      "location": "Littleton, CO",
-      "firstSeenAt": "2026-11-19T12:32:20.459Z"
-    },
-    {
-      "id": "c6bc092f7715462e0f52a3d1da344bc7ee6c0dd5",
-      "title": "Embedded Software Engineer",
-      "url": "https://go.vansh.nyc/1CH",
-      "location": "Littleton, CO",
-      "firstSeenAt": "2026-11-19T12:32:20.459Z"
     }
   ]
 }

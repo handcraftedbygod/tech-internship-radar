@@ -2,21 +2,21 @@
   "slug": "sourcekitchen",
   "name": "source.kitchen GmbH",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-26T13:34:44.534Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "2c0045f2cab0888d839d14a89ba2cfde0bc14efe",
+      "title": "Junior Python & DevOps Entwickler (w/m/d)",
+      "url": "",
+      "location": "Leipzig",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "9d8adb7555f5044bdd034e6a1e08c525f0a27b75",
       "title": "(Junior) Python & DevOps Entwickler (w/m/d)",

@@ -2,14 +2,14 @@
   "slug": "disney",
   "name": "Disney",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 8,
+  "totalPostings": 10,
   "avgPostingDurationDays": 11.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 6
     },
     {
       "hub": "Vancouver",
@@ -28,12 +28,12 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 7
+      "count": 8
     },
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -48,9 +48,23 @@
     0,
     5,
     1,
-    2
+    4
   ],
   "recentPostings": [
+    {
+      "id": "c3f2a92b21c1842dcc188b192e648e77fc4a5778",
+      "title": "Site Reliability Engineering Intern",
+      "url": "https://go.vansh.nyc/25T",
+      "location": "Orlando, FL",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
+    {
+      "id": "dd987681462092bd675879ab612c48aeb54f5ce9",
+      "title": "AI Software Engineering Intern",
+      "url": "https://go.vansh.nyc/24Y",
+      "location": "Orlando, FL",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "eff1449e143438fea410dbda17a392897ba5d075",
       "title": "Software Engineering Intern",

@@ -2,14 +2,14 @@
   "slug": "fortinet",
   "name": "Fortinet",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-27T09:37:35.915Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 10.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     },
     {
       "hub": "London",
@@ -24,7 +24,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 5
+      "count": 6
     }
   ],
   "hiringMonths": [
@@ -39,9 +39,16 @@
     0,
     1,
     4,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "895327f6a17134635adc380e0b2d9c753d2939f8",
+      "title": "Software Engineer – Cloud Platform (FortiSIEM)",
+      "url": "https://go.vansh.nyc/25d",
+      "location": "Santa Clara, CA",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "dc8fba41b1bb988a2b80b130b3fa4c6695aaf6e4",
       "title": "Systems Engineer Intern - London, UK",

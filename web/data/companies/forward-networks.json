@@ -2,14 +2,14 @@
   "slug": "forward-networks",
   "name": "Forward Networks",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-12-10T19:18:14.641Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
@@ -21,6 +21,11 @@
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "design",
+      "label": "Design",
       "count": 1
     }
   ],
@@ -36,9 +41,16 @@
     0,
     0,
     0,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "4da1821d811da9051b38331024f8a930dbe5967d",
+      "title": "UI Engineer Intern",
+      "url": "https://go.vansh.nyc/25K",
+      "location": "Santa Clara, CA",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "3489ac3def15d32fa9f5b6d6d3d4605ec17856e7",
       "title": "Productivity Engineering Intern",

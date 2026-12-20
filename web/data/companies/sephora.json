@@ -2,9 +2,9 @@
   "slug": "sephora",
   "name": "Sephora",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-10-31T10:12:38.255Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 9.8,
   "topLocations": [
     {
@@ -13,14 +13,14 @@
     },
     {
       "hub": "San Francisco",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 4
+      "count": 5
     },
     {
       "id": "swe",
@@ -40,9 +40,16 @@
     0,
     3,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "82aa14783fa2617169aecd7f0f19af5d70862a0e",
+      "title": "Applied AI & Automation Intern",
+      "url": "https://go.vansh.nyc/250",
+      "location": "San Francisco, CA",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "8d26765cbf73eb8ab0e417ea2a592ad25967ba09",
       "title": "AI Analyst Intern, Merchandising",

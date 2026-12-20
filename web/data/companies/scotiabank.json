@@ -2,14 +2,18 @@
   "slug": "scotiabank",
   "name": "Scotiabank",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-11-19T12:32:20.459Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 13.6,
   "topLocations": [
     {
       "hub": "Toronto",
       "count": 5
+    },
+    {
+      "hub": "Other",
+      "count": 1
     }
   ],
   "topDisciplines": [
@@ -21,7 +25,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -36,9 +40,16 @@
     0,
     0,
     1,
-    4
+    5
   ],
   "recentPostings": [
+    {
+      "id": "db7969ba4026bd776f4488f355ca454aa1d80c3e",
+      "title": "Associate AI Engineer",
+      "url": "https://go.vansh.nyc/258",
+      "location": "Dallas, TX",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "09c9288f2e133ee464e5d126f461a24ebe3056e8",
       "title": "Full Stack Developer Co-op, GBM Trade Floor Technology Consultant",

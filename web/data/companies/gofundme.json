@@ -2,21 +2,21 @@
   "slug": "gofundme",
   "name": "GoFundMe",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-12-03T03:29:49.062Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 14.3,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "349023104e8e763e17db99c68af76466e79b779e",
+      "title": "Infrastructure Security Intern",
+      "url": "https://go.vansh.nyc/24W",
+      "location": "San Francisco, CA",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "bd67a765b46e2d9c3e5f2908c0077b1d04dc80ec",
       "title": "Software Engineer Intern",

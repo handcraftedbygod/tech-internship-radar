@@ -2,9 +2,9 @@
   "slug": "palantir",
   "name": "Palantir",
   "tier": "elite",
-  "currentOpenings": 5,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-08-31T10:33:12.712Z",
-  "totalPostings": 41,
+  "totalPostings": 43,
   "avgPostingDurationDays": 11.6,
   "topLocations": [
     {
@@ -22,13 +22,17 @@
     {
       "hub": "Paris",
       "count": 2
+    },
+    {
+      "hub": "Warsaw",
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 35
+      "count": 37
     },
     {
       "id": "ai",
@@ -53,9 +57,23 @@
     1,
     22,
     10,
-    7
+    9
   ],
   "recentPostings": [
+    {
+      "id": "0fd4e2906e5a09ce84b6c2691355b06998864ffe",
+      "title": "Forward Deployed Software Engineer, New Grad - Commercial",
+      "url": "",
+      "location": "Warsaw, Poland",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
+    {
+      "id": "8d44e8f3e3afb52012385041e509a990d5b4378a",
+      "title": "Forward Deployed Software Engineer, New Grad - Commercial",
+      "url": "https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d",
+      "location": "Warsaw, Poland",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "5081e60806955670ef169dc50311b4eaf6089a13",
       "title": "Forward Deployed Software Engineer, Internship",
@@ -111,20 +129,6 @@
       "url": "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312/apply",
       "location": "New York, NY",
       "firstSeenAt": "2026-11-25T13:55:54.997Z"
-    },
-    {
-      "id": "5b3980afc5a56c233eb888eb6b1aba649d0451fe",
-      "title": "Software Engineer, Internship - Sovereign AI Systems",
-      "url": "https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e/apply",
-      "location": "London, UK",
-      "firstSeenAt": "2026-11-25T13:55:54.997Z"
-    },
-    {
-      "id": "e4179a0eb4d53856a157a2e73cf69361e39536dd",
-      "title": "Software Engineer Intern — Build Data-Driven Platforms",
-      "url": "https://uk.whatjobs.com/pub_api__cpl__622989771__7082?utm_campaign=publisher&utm_medium=api&geoID=33&utm_source=freehire.me",
-      "location": "London, United Kingdom",
-      "firstSeenAt": "2026-11-17T12:49:11.259Z"
     }
   ]
 }

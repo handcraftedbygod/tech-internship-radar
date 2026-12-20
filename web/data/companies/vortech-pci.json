@@ -2,21 +2,25 @@
   "slug": "vortech-pci",
   "name": "Vortech PCI Group",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-09T08:39:56.533Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 13.4,
   "topLocations": [
     {
       "hub": "Barcelona",
       "count": 3
+    },
+    {
+      "hub": "Other",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     1,
     2,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "5f46697c1b41c6b9f53123d2ad00336d26bb83ce",
+      "title": "Junior Backend Developer .NET – Azure & Kubernetes",
+      "url": "",
+      "location": "Valencia, Spain",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "f0fbe9e83695c749872362b5d2538354ab4330fd",
       "title": "Remote Junior Full Stack Developer — Java + Angular",

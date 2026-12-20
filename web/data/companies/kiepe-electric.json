@@ -2,13 +2,17 @@
   "slug": "kiepe-electric",
   "name": "Kiepe Electric GmbH",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-12-03T03:29:49.062Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7.7,
   "topLocations": [
     {
       "hub": "Düsseldorf",
+      "count": 1
+    },
+    {
+      "hub": "Other",
       "count": 1
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "b37a9e98c4bf3a8d1ddfd076622a64c6d5b29d09",
+      "title": "Junior Cybersecurity Manager Fahrzeugsysteme (m/w/d)",
+      "url": "https://www.adzuna.de/details/6010922832?utm_medium=api&utm_source=aa2b179f",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "6f63957ebb821c8aa147ddb82dd84e54f9e8af70",
       "title": "Junior Cybersecurity Manager Fahrzeugsysteme (m/w/d)",

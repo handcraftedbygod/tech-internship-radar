@@ -2,17 +2,17 @@
   "slug": "marmon-holdings",
   "name": "Marmon Holdings",
   "tier": null,
-  "currentOpenings": 5,
+  "currentOpenings": 6,
   "firstTrackedAt": "2026-11-08T11:04:42.595Z",
-  "totalPostings": 6,
+  "totalPostings": 7,
   "avgPostingDurationDays": 10.1,
   "topLocations": [
     {
-      "hub": "Chicago",
-      "count": 3
+      "hub": "Other",
+      "count": 4
     },
     {
-      "hub": "Other",
+      "hub": "Chicago",
       "count": 3
     }
   ],
@@ -25,7 +25,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -40,9 +40,16 @@
     0,
     0,
     1,
-    5
+    6
   ],
   "recentPostings": [
+    {
+      "id": "339e3d1e3259d12d12dd0fb184603aa9d6f6457e",
+      "title": "Engineering Trainee",
+      "url": "https://go.vansh.nyc/24I",
+      "location": "Karnataka, IN",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "462193d53df7f563fe5fc04fb10c619fd739c28d",
       "title": "Data Scientist Intern",

@@ -2,9 +2,9 @@
   "slug": "mercedes-benz",
   "name": "Mercedes-Benz Group AG",
   "tier": null,
-  "currentOpenings": 16,
+  "currentOpenings": 17,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 87,
+  "totalPostings": 88,
   "avgPostingDurationDays": 11.9,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Stuttgart",
-      "count": 14
+      "count": 15
     },
     {
       "hub": "Berlin",
@@ -37,7 +37,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 37
+      "count": 38
     },
     {
       "id": "design",
@@ -57,9 +57,16 @@
     10,
     14,
     22,
-    22
+    23
   ],
   "recentPostings": [
+    {
+      "id": "df3a1b1b00f474ad851d01ff8ba63767c73512a7",
+      "title": "Praktikant*in Digitalisierung und Data Analytics mit Power BI, Process Mining und Automation...",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1665654-1-S",
+      "location": "Stuttgart",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "53f21adb01f042883acca766d1ff1e9bbaf4ae67",
       "title": "Praktikant in Digitalisierung Und Data Analytics Mit Power Bi, Process Mining Und Automation (pflicht-praktikum)",
@@ -122,13 +129,6 @@
       "url": "",
       "location": "Sindelfingen, Germany",
       "firstSeenAt": "2026-12-16T15:08:50.316Z"
-    },
-    {
-      "id": "c5e4cc04ff716995d33f6381098efcda4b1ba9d4",
-      "title": "Praktikant*in Data Analytics & Engineering Fahrzeugdaten",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13151-1664600-1-S",
-      "location": "Sindelfingen",
-      "firstSeenAt": "2026-12-16T00:05:43.855Z"
     }
   ]
 }

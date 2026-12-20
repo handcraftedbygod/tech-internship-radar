@@ -2,14 +2,14 @@
   "slug": "proofpoint",
   "name": "Proofpoint",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-12-03T03:29:49.062Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 12.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     },
     {
       "hub": "Toronto",
@@ -18,14 +18,14 @@
   ],
   "topDisciplines": [
     {
-      "id": "ai",
-      "label": "Data / AI",
+      "id": "swe",
+      "label": "Software",
       "count": 3
     },
     {
-      "id": "swe",
-      "label": "Software",
-      "count": 2
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -40,9 +40,16 @@
     0,
     0,
     0,
-    5
+    6
   ],
   "recentPostings": [
+    {
+      "id": "18b903849a154202656db9eff6a10d182c9e3dea",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/25N",
+      "location": "Sunnyvale, CA",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "51a164b3c6a1e9ca23791b6fa5e0936794ace120",
       "title": "AI Integration Intern",

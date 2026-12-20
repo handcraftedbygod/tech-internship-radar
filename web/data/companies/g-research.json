@@ -4,19 +4,19 @@
   "tier": "trading",
   "currentOpenings": 2,
   "firstTrackedAt": "2026-09-22T09:03:32.137Z",
-  "totalPostings": 8,
-  "avgPostingDurationDays": 11,
+  "totalPostings": 9,
+  "avgPostingDurationDays": 10.6,
   "topLocations": [
     {
       "hub": "London",
-      "count": 8
+      "count": 9
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 7
+      "count": 8
     },
     {
       "id": "ai",
@@ -36,9 +36,16 @@
     1,
     1,
     4,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "654ea23a2fb433af0fed5032d84f43082c1c9df7",
+      "title": "Architecture and Innovation Software Engineering Internship",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6011002615?se=oKon-wv88RGyXvd8pZbabg&utm_medium=api&utm_source=aa2b179f&v=64CF8A4C98D944B131CE4E4395C50220D96A968A",
+      "location": "London, UK",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "13ae66296025c553700c55724eaef0e8f248e599",
       "title": "Architecture and Innovation Software Engineering Internship",

@@ -2,14 +2,14 @@
   "slug": "brookhaven-lab",
   "name": "Brookhaven Lab",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-24T08:40:19.613Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 8.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "ai",
       "label": "Data / AI",
       "count": 2
+    },
+    {
+      "id": "design",
+      "label": "Design",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     0,
     2,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "cbf95f3b482829ea1ad415006f54011051275039",
+      "title": "Student Assistant Intern, High-Frequency ASIC Design",
+      "url": "https://go.vansh.nyc/251",
+      "location": "Upton, NY",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "fdd5991fbf1d3a3a6a9b975957fdb154e5a69b98",
       "title": "Data Engineering Student Assistant Intern",

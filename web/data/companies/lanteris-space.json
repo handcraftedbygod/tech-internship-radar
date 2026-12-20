@@ -2,14 +2,14 @@
   "slug": "lanteris-space",
   "name": "Lanteris Space",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-11-13T11:54:08.620Z",
-  "totalPostings": 4,
+  "totalPostings": 6,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 3
+      "count": 5
     },
     {
       "hub": "Other",
@@ -20,11 +20,16 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     },
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
       "count": 1
     }
   ],
@@ -40,9 +45,23 @@
     0,
     0,
     1,
-    3
+    5
   ],
   "recentPostings": [
+    {
+      "id": "92d1df25065d43a777997c6501af3ff1d34caa19",
+      "title": "Electrical Hardware Engineering Intern, Digital",
+      "url": "https://go.vansh.nyc/24T",
+      "location": "San Jose, CA",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
+    {
+      "id": "892260ab8349180ac41f21018583fb580775e7f0",
+      "title": "V&V Infrastructure Intern",
+      "url": "https://go.vansh.nyc/24G",
+      "location": "San Jose, CA",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "4da5f07fb3e1928284adec23b0938e721cd79782",
       "title": "Flight Software Engineering Intern",

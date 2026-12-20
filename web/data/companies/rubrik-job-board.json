@@ -1,0 +1,45 @@
+{
+  "slug": "rubrik-job-board",
+  "name": "Rubrik Job Board",
+  "tier": null,
+  "currentOpenings": 1,
+  "firstTrackedAt": "2026-12-20T10:00:02.220Z",
+  "totalPostings": 1,
+  "avgPostingDurationDays": null,
+  "topLocations": [
+    {
+      "hub": "San Francisco",
+      "count": 1
+    }
+  ],
+  "topDisciplines": [
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 1
+    }
+  ],
+  "hiringMonths": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+  ],
+  "recentPostings": [
+    {
+      "id": "076535307c3ac59fa33a8680501ad612e0321537",
+      "title": "Software Engineering Intern",
+      "url": "https://go.vansh.nyc/25c",
+      "location": "Palo Alto, CA",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    }
+  ]
+}

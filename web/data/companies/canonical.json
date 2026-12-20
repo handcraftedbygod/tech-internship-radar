@@ -2,17 +2,17 @@
   "slug": "canonical",
   "name": "Canonical",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-13T05:41:36.924Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 9.2,
   "topLocations": [
     {
-      "hub": "Barcelona",
-      "count": 2
+      "hub": "Other",
+      "count": 3
     },
     {
-      "hub": "Other",
+      "hub": "Barcelona",
       "count": 2
     },
     {
@@ -34,7 +34,7 @@
     {
       "id": "design",
       "label": "Design",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -49,9 +49,16 @@
     0,
     0,
     3,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "4f2295076e942c19e1fc868015afe1ee1e57ee61",
+      "title": "New Grad 2027: Graduate Software Engineer - Open Source and Linux",
+      "url": "https://go.vansh.nyc/24X",
+      "location": "Remote",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "ac64ca0c301c6ff4fa58aa5cc93425e2fbd49a27",
       "title": "Junior Software Engineer - Cross-platform C++ - Multipass",

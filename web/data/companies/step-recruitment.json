@@ -2,14 +2,14 @@
   "slug": "step-recruitment",
   "name": "Step Recruitment Ltd",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-09-26T09:09:02.243Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
@@ -21,6 +21,11 @@
     {
       "id": "biz",
       "label": "Business",
+      "count": 1
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
       "count": 1
     }
   ],
@@ -36,9 +41,16 @@
     1,
     2,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "7f34adb1e2522377ac7442057250bcbf08f1a969",
+      "title": "Software Development and Firmware Engineering Intern",
+      "url": "https://www.adzuna.co.uk/jobs/details/6010149160?utm_medium=api&utm_source=aa2b179f",
+      "location": "Gainsborough, Lincolnshire",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "80b35c2de05be21070f09ef7dff07d11a63e4a22",
       "title": "Business Software Implementation Intern",

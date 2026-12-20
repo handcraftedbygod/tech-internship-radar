@@ -2,18 +2,18 @@
   "slug": "ericsson",
   "name": "Ericsson",
   "tier": null,
-  "currentOpenings": 6,
+  "currentOpenings": 9,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 54,
+  "totalPostings": 57,
   "avgPostingDurationDays": 9.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 25
+      "count": 27
     },
     {
       "hub": "Stockholm",
-      "count": 15
+      "count": 16
     },
     {
       "hub": "Lodz",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 48
+      "count": 51
     },
     {
       "id": "ai",
@@ -57,9 +57,30 @@
     5,
     7,
     27,
-    10
+    13
   ],
   "recentPostings": [
+    {
+      "id": "b17eedde82fd97f85575d3f155a748bbb01828ca",
+      "title": "Junior Software Developer",
+      "url": "",
+      "location": "Stockholm, Sweden",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
+    {
+      "id": "b5ca35d4844d5e1ed4136deb12ac58fdeb60376d",
+      "title": "Junior Software Developer",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/NjQ1MTQ0MyAxMjE?lang=en",
+      "location": "Sweden",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
+    {
+      "id": "8aa79cf32f36bda5ec2696d0607bc04805b71229",
+      "title": "Junior Software Developer",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/NjQ1MTQyOCAxMjE?lang=en",
+      "location": "Sweden",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "68299290e08671d3dceebff22a3f93f5ebec2510",
       "title": "Junior 5G/6G Cloud RAN Software Engineer",
@@ -108,27 +129,6 @@
       "url": "https://go.vansh.nyc/1Rb",
       "location": "United States",
       "firstSeenAt": "2026-12-04T05:03:26.558Z"
-    },
-    {
-      "id": "f0c0be0ee141ed76e86bb54ca05c16353445d94d",
-      "title": "Cybersecurity Intern",
-      "url": "https://go.vansh.nyc/1Pp",
-      "location": "Plano, TX",
-      "firstSeenAt": "2026-12-03T03:29:49.062Z"
-    },
-    {
-      "id": "3518f203487d6517a07122d776cff04a50e3293c",
-      "title": "Junior Software Engineer, Cloud RAN & AI",
-      "url": "",
-      "location": "Stockholm, Sweden",
-      "firstSeenAt": "2026-12-01T22:17:19.392Z"
-    },
-    {
-      "id": "daf0cae62faa1d8be11615dfe69aa3aeed1f0d9f",
-      "title": "Junior Baseband Software Engineer – 5G/6G & AI",
-      "url": "",
-      "location": "Stockholm, Sweden",
-      "firstSeenAt": "2026-12-01T22:17:19.392Z"
     }
   ]
 }

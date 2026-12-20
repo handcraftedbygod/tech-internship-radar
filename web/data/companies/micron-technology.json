@@ -2,14 +2,14 @@
   "slug": "micron-technology",
   "name": "Micron Technology",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-20T04:37:20.742Z",
-  "totalPostings": 37,
+  "totalPostings": 38,
   "avgPostingDurationDays": 11.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 30
+      "count": 31
     },
     {
       "hub": "San Francisco",
@@ -24,7 +24,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 13
+      "count": 14
     },
     {
       "id": "swe",
@@ -54,9 +54,16 @@
     0,
     18,
     18,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "4b6ac3d963a66a24303724da3088f1ee45c54038",
+      "title": "AI Engineer",
+      "url": "https://go.vansh.nyc/25e",
+      "location": "Boise, ID",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "a5b782451bc2582d75c5871f42642667df9a0639",
       "title": "Product Development AI Intern",
@@ -119,13 +126,6 @@
       "url": "https://go.vansh.nyc/1xw",
       "location": "Boise, ID",
       "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "6af94aa15ab3ebb143f306fff6b3111b895617ff",
-      "title": "DRAM Design Engineer Intern",
-      "url": "https://go.vansh.nyc/1h3",
-      "location": "Boise, ID",
-      "firstSeenAt": "2026-11-05T12:11:49.862Z"
     }
   ]
 }

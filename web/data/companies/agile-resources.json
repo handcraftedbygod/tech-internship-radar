@@ -2,20 +2,25 @@
   "slug": "agile-resources",
   "name": "Agile Resources AB",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-21T04:38:19.902Z",
-  "totalPostings": 2,
+  "totalPostings": 4,
   "avgPostingDurationDays": 10,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 2
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 2
     }
   ],
@@ -31,9 +36,23 @@
     0,
     0,
     1,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "c555d7cbfae1ef65abf878ca64571eab1f00075b",
+      "title": "Junior System Developer",
+      "url": "",
+      "location": "Lund, Skåne län, Sverige",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
+    {
+      "id": "4fe0ee9a47964066b51175cf6832ee9244148129",
+      "title": "Junior System Developer",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/NjQ1MTk0NyAxMjE?lang=en",
+      "location": "Sweden",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "b3704b5a32396aa6e4d3f92d6c5629758cc9b523",
       "title": "Junior AI / Machine Learning Engineer",

@@ -2,14 +2,14 @@
   "slug": "milliman",
   "name": "Milliman",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-16T12:28:17.000Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 13.7,
   "topLocations": [
     {
       "hub": "Chicago",
-      "count": 2
+      "count": 3
     },
     {
       "hub": "Other",
@@ -21,6 +21,11 @@
       "id": "ai",
       "label": "Data / AI",
       "count": 4
+    },
+    {
+      "id": "quant",
+      "label": "Quant",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -35,9 +40,16 @@
     0,
     0,
     3,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "c8b40a73cd8beb996ca766e1408aac4740a87def",
+      "title": "Quantitative Analyst",
+      "url": "https://go.vansh.nyc/259",
+      "location": "Chicago, IL",
+      "firstSeenAt": "2026-12-20T10:00:02.220Z"
+    },
     {
       "id": "8c233baf17f3f2b06f8699b0529314be92f93ee5",
       "title": "AI Product Engineer Intern, CMH Health",
