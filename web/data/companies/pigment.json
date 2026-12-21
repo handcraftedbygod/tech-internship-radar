@@ -2,26 +2,26 @@
   "slug": "pigment",
   "name": "Pigment",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-26T09:43:59.686Z",
-  "totalPostings": 4,
+  "totalPostings": 6,
   "avgPostingDurationDays": 12.3,
   "topLocations": [
     {
       "hub": "Paris",
-      "count": 4
+      "count": 6
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     },
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,23 @@
     0,
     3,
     1,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "87bff871782c6c6ba38e391d57a6efa88be80a90",
+      "title": "Data Scientist Internship",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pigment/data-scientist-internship-paris-43380",
+      "location": "Paris",
+      "firstSeenAt": "2026-12-21T11:35:51.647Z"
+    },
+    {
+      "id": "5c945d389734fcbd9fce0eae84dd7e6500ba0ca8",
+      "title": "Internship - Software Engineer (Back, Fullstack)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pigment/internship-software-engineer-back-fullstack-paris-265598",
+      "location": "Paris",
+      "firstSeenAt": "2026-12-21T11:35:51.647Z"
+    },
     {
       "id": "d2522b5d639a69520ebb299daf664da4ac3a6529",
       "title": "Data Scientist Internship",

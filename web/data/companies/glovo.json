@@ -2,14 +2,14 @@
   "slug": "glovo",
   "name": "Glovo",
   "tier": null,
-  "currentOpenings": 21,
+  "currentOpenings": 19,
   "firstTrackedAt": "2026-08-24T21:11:48.426Z",
-  "totalPostings": 118,
-  "avgPostingDurationDays": 30.4,
+  "totalPostings": 119,
+  "avgPostingDurationDays": 30.3,
   "topLocations": [
     {
       "hub": "Barcelona",
-      "count": 73
+      "count": 74
     },
     {
       "hub": "Madrid",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 93
+      "count": 94
     },
     {
       "id": "biz",
@@ -58,9 +58,16 @@
     26,
     25,
     24,
-    10
+    11
   ],
   "recentPostings": [
+    {
+      "id": "31086f607e7ceb63c52d216977c90302c20a806c",
+      "title": "Impact and Sustainability Intern",
+      "url": "https://careers.glovoapp.com/job/impact-and-sustainability-intern-in-barcelona-spain-jid-744000168197254/",
+      "location": "Barcelona, Spain",
+      "firstSeenAt": "2026-12-21T11:35:51.647Z"
+    },
     {
       "id": "22f02b3435effc191050750a157c64f5cb25d1d3",
       "title": "Intern Account Manager SMB Spain",
@@ -123,13 +130,6 @@
       "url": "https://careers.glovoapp.com/job/junior-commertial-training-specialist-in-barcelona-spain-jid-744000164836377/",
       "location": "Barcelona, Spain",
       "firstSeenAt": "2026-12-03T03:29:49.062Z"
-    },
-    {
-      "id": "28528494539415b70920f8054615786bf3820c44",
-      "title": "Intern Catalog Content Global HQ",
-      "url": "https://careers.glovoapp.com/job/intern-catalog-content-global-hq-in-barcelona-spain-jid-744000164583750/",
-      "location": "Barcelona, Spain",
-      "firstSeenAt": "2026-12-01T22:17:19.392Z"
     }
   ]
 }

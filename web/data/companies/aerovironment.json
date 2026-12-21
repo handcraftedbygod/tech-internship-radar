@@ -2,21 +2,21 @@
   "slug": "aerovironment",
   "name": "AeroVironment",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 11,
-  "avgPostingDurationDays": 10,
+  "totalPostings": 12,
+  "avgPostingDurationDays": 10.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 11
+      "count": 12
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 7
+      "count": 8
     },
     {
       "id": "ai",
@@ -36,9 +36,16 @@
     0,
     7,
     2,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "c5b61a99ea20bf3639e5295d54e798d81ef6cb2a",
+      "title": "Junior Software Quality Engineer",
+      "url": "https://www.adzuna.co.uk/jobs/details/6012453925?utm_medium=api&utm_source=aa2b179f",
+      "location": "UK",
+      "firstSeenAt": "2026-12-21T11:35:51.647Z"
+    },
     {
       "id": "9ddecd22a447be078b304e8ecfa5aeed538a5950",
       "title": "Data Analytics and Generative AI Intern",
@@ -100,13 +107,6 @@
       "title": "Machine Learning Engineering Intern",
       "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Centreville-VA/Machine-Learning-Engineering-Intern_8941",
       "location": "Centreville, VA",
-      "firstSeenAt": "2026-10-21T09:13:09.926Z"
-    },
-    {
-      "id": "802210bda303b2af74e908ab780f18f2f3a43be2",
-      "title": "Software Engineering Intern",
-      "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Minneapolis-MN/Software-Engineering-Intern_8940",
-      "location": "Minneapolis, MN",
       "firstSeenAt": "2026-10-21T09:13:09.926Z"
     }
   ]

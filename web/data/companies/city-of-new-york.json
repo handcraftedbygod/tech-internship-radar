@@ -2,14 +2,14 @@
   "slug": "city-of-new-york",
   "name": "City of New York",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-12-12T19:21:51.269Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "New York",
-      "count": 1
+      "count": 2
     },
     {
       "hub": "Other",
@@ -26,6 +26,11 @@
       "id": "swe",
       "label": "Software",
       "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -40,9 +45,16 @@
     0,
     0,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "d9d6247c39d28a69a67245f572834a7fb4c88dd7",
+      "title": "Data Analyst, Data Analytics and Reporting",
+      "url": "https://go.vansh.nyc/26i",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-21T11:35:51.647Z"
+    },
     {
       "id": "e7c231c9ce5d98cb1cc14229ca466722b6b03e62",
       "title": "IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering",

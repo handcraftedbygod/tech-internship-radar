@@ -4,19 +4,23 @@
   "tier": null,
   "currentOpenings": 2,
   "firstTrackedAt": "2026-09-02T08:26:00.692Z",
-  "totalPostings": 7,
-  "avgPostingDurationDays": 11.8,
+  "totalPostings": 8,
+  "avgPostingDurationDays": 12,
   "topLocations": [
     {
       "hub": "Other",
       "count": 7
+    },
+    {
+      "hub": "Paris",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "biz",
       "label": "Business",
-      "count": 7
+      "count": 8
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     3,
     0,
     2,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "9293813302f6e0818c6fbd257a6ca1f6c69df07a",
+      "title": "(H/F) – BUSINESS DEVELOPER JUNIOR - CDI",
+      "url": "",
+      "location": "Paris, Île-de-France, France",
+      "firstSeenAt": "2026-12-21T11:35:51.647Z"
+    },
     {
       "id": "84e0d6dc83a9f1b86fa67953919be488c76bfd07",
       "title": "(H/F) - BUSINESS DEVELOPER JUNIOR - CDI",

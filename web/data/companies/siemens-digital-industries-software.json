@@ -2,14 +2,14 @@
   "slug": "siemens-digital-industries-software",
   "name": "Siemens Digital Industries Software",
   "tier": null,
-  "currentOpenings": 5,
+  "currentOpenings": 9,
   "firstTrackedAt": "2026-11-02T12:02:27.024Z",
-  "totalPostings": 8,
-  "avgPostingDurationDays": 11.3,
+  "totalPostings": 13,
+  "avgPostingDurationDays": 10.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 6
+      "count": 11
     },
     {
       "hub": "Chicago",
@@ -24,11 +24,16 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 7
+      "count": 11
     },
     {
       "id": "design",
       "label": "Design",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -44,9 +49,44 @@
     0,
     0,
     3,
-    5
+    10
   ],
   "recentPostings": [
+    {
+      "id": "cc25df0791f19d9ccbd1c65fc7c2e6b83f32d26f",
+      "title": "Strategic Student Program Software Development Intern",
+      "url": "https://go.vansh.nyc/26z",
+      "location": "Maryland Heights, MO",
+      "firstSeenAt": "2026-12-21T11:35:51.647Z"
+    },
+    {
+      "id": "5afc803c069071a85a25b310b56090ba97eead90",
+      "title": "Strategic Student Program Infrastructure Security Software Engineering Intern",
+      "url": "https://go.vansh.nyc/26y",
+      "location": "Huntsville, AL",
+      "firstSeenAt": "2026-12-21T11:35:51.647Z"
+    },
+    {
+      "id": "81faa8db9055aaafdab20b8a38c71dc9bd1f3c06",
+      "title": "Strategic Student Program AI Software Development Intern",
+      "url": "https://go.vansh.nyc/26x",
+      "location": "Mason, OH",
+      "firstSeenAt": "2026-12-21T11:35:51.647Z"
+    },
+    {
+      "id": "719de0afb79708ab33e536182810e0608ad42afe",
+      "title": "Strategic Student Program Software Engineering Intern",
+      "url": "https://go.vansh.nyc/26w",
+      "location": "Costa Mesa, CA",
+      "firstSeenAt": "2026-12-21T11:35:51.647Z"
+    },
+    {
+      "id": "f013c92b79c68e7ac8c84ecfe99d8a3556df63b1",
+      "title": "Strategic Student Program Software Development Intern",
+      "url": "https://go.vansh.nyc/26v",
+      "location": "Mason, OH",
+      "firstSeenAt": "2026-12-21T11:35:51.647Z"
+    },
     {
       "id": "2f228612678da047d09f8d739b66fb100ca9e820",
       "title": "Strategic Student Program Software Quality Assurance Intern, Ebs",
@@ -81,27 +121,6 @@
       "url": "https://go.vansh.nyc/1Zh",
       "location": "Burlington, MA",
       "firstSeenAt": "2026-12-13T18:56:00.192Z"
-    },
-    {
-      "id": "f5154f09f694f592f0a9ce8fd39eefb7d3ef8867",
-      "title": "Software Engineer Intern, UI Automation & QA",
-      "url": "https://es.whatjobs.com/pub_api__cpl__366696141__7107?utm_campaign=publisher&utm_medium=api&geoID=5046&utm_source=freehire.me",
-      "location": "Barcelona, Spain",
-      "firstSeenAt": "2026-11-07T10:55:40.226Z"
-    },
-    {
-      "id": "ea04227d467eeb6dd827a9e9048dd012df030f0d",
-      "title": "Strategic Student Program Digital Enterprise Software Applications Intern",
-      "url": "https://go.vansh.nyc/18V",
-      "location": "Chicago, IL",
-      "firstSeenAt": "2026-11-02T12:02:27.024Z"
-    },
-    {
-      "id": "5c1e049d1e101a5411380823a1e609d1fcfae4ba",
-      "title": "Strategic Student Program Digital Enterprise Software Applications Intern",
-      "url": "https://go.vansh.nyc/18U",
-      "location": "Charlotte, MI",
-      "firstSeenAt": "2026-11-02T12:02:27.024Z"
     }
   ]
 }

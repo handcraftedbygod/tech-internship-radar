@@ -2,14 +2,14 @@
   "slug": "abbvie",
   "name": "AbbVie",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
       "hub": "Chicago",
-      "count": 2
+      "count": 3
     },
     {
       "hub": "Other",
@@ -18,13 +18,13 @@
   ],
   "topDisciplines": [
     {
-      "id": "swe",
-      "label": "Software",
-      "count": 1
-    },
-    {
       "id": "biz",
       "label": "Business",
+      "count": 2
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     },
     {
@@ -45,9 +45,16 @@
     0,
     2,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "9263cb5925307abba3b816425c300c004958fd77",
+      "title": "Undergraduate Business Technology Solutions Intern, Data & Software Engineering",
+      "url": "https://go.vansh.nyc/26u",
+      "location": "North Chicago, IL",
+      "firstSeenAt": "2026-12-21T11:35:51.647Z"
+    },
     {
       "id": "6e0d90f97893a4b68b19b052e309dc161cbd6011",
       "title": "Global Patient Safety Advanced Capabilities & AI Acceleration Intern",
