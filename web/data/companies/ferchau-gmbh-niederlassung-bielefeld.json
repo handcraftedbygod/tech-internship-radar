@@ -2,21 +2,21 @@
   "slug": "ferchau-gmbh-niederlassung-bielefeld",
   "name": "FERCHAU GmbH Niederlassung Bielefeld",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-12T05:32:37.326Z",
-  "totalPostings": 10,
+  "totalPostings": 11,
   "avgPostingDurationDays": 11.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 10
+      "count": 11
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 10
+      "count": 11
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     2,
     4,
     2,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "fee6a44ec30f50a73e1015898a16478f89f8c398",
+      "title": "Junior Cloud Engineer (m/w/d) (Cloud-Architect)",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyNjUtMjM2MjM4X0pCNTMyNTgxNi1TIDE?lang=en",
+      "location": "Germany",
+      "firstSeenAt": "2026-12-21T11:35:51.647Z"
+    },
     {
       "id": "c5057c2bb09376f0140bacf2945a54703be4efd1",
       "title": "Junior Cloud Engineer (m/w/d)",
@@ -96,13 +103,6 @@
       "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12265-236238_JB5240666-S?utm_source=freehire.me",
       "location": "Gütersloh, NORDRHEIN_WESTFALEN, DEUTSCHLAND",
       "firstSeenAt": "2026-09-07T10:41:15.202Z"
-    },
-    {
-      "id": "ce0e8e24c42af21400258b1c49b582b02cb9e6b0",
-      "title": "Junior Cloud Engineer (m/w/d) (Cloud-Architect)",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyNjUtMjM2MjM4X0pCNTIxODgyNC1TIDE?lang=en",
-      "location": "Germany",
-      "firstSeenAt": "2026-08-12T05:32:37.326Z"
     }
   ]
 }

@@ -2,9 +2,9 @@
   "slug": "version-1",
   "name": "Version 1",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-15T09:14:39.865Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 8.9,
   "topLocations": [
     {
@@ -14,13 +14,17 @@
     {
       "hub": "London",
       "count": 1
+    },
+    {
+      "hub": "Dublin",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 5
     }
   ],
   "hiringMonths": [
@@ -35,9 +39,16 @@
     1,
     0,
     3,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "07638e14c0e762d7721dfa8f08d1090a785c3487",
+      "title": "Junior Java Developer",
+      "url": "",
+      "location": "Dublin, County Dublin, ie",
+      "firstSeenAt": "2026-12-21T11:35:51.647Z"
+    },
     {
       "id": "be0ceadb5f6c323905d0a7ec1f73dc6e754f2e7b",
       "title": "Junior Java Developer",

@@ -2,21 +2,21 @@
   "slug": "tempopharma",
   "name": "TEMPOPHARMA",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-21T09:13:09.926Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 12.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "biz",
       "label": "Business",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     1,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "de361d02f64d8b2267abb7b694dfe79890c6e72f",
+      "title": "Business Developer Junior - Vente Services B2B (H/F)",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MjE3VlhMTiA5?lang=en",
+      "location": "France",
+      "firstSeenAt": "2026-12-21T11:35:51.647Z"
+    },
     {
       "id": "e1e6099a7f830c4cbf733047c0b7fcbb8288455a",
       "title": "Business Developer Junior - Vente Services B2B (H/F)",

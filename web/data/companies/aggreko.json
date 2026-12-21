@@ -2,21 +2,21 @@
   "slug": "aggreko",
   "name": "Aggreko",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-20T10:00:02.220Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "e42a3365311450228644ff1c2b927bac8ace4a85",
+      "title": "Software Engineering Intern- Summer 2027",
+      "url": "https://www.adzuna.co.uk/jobs/details/6012195635?utm_medium=api&utm_source=aa2b179f",
+      "location": "UK",
+      "firstSeenAt": "2026-12-21T11:35:51.647Z"
+    },
     {
       "id": "1dbd3a86b4ebf0d42e4079cea835aaffb004c6d4",
       "title": "Software Engineering Intern- Summer 2027",

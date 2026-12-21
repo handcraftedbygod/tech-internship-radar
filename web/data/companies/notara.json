@@ -2,11 +2,15 @@
   "slug": "notara",
   "name": "notara GmbH",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-11-20T12:32:34.034Z",
-  "totalPostings": 1,
+  "totalPostings": 4,
   "avgPostingDurationDays": 7,
   "topLocations": [
+    {
+      "hub": "Berlin",
+      "count": 3
+    },
     {
       "hub": "Other",
       "count": 1
@@ -16,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,30 @@
     0,
     0,
     1,
-    0
+    3
   ],
   "recentPostings": [
+    {
+      "id": "b22f8cdf4e13139cdda275d90f5e0e684ccc49ad",
+      "title": "Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote",
+      "url": "",
+      "location": "Berlin",
+      "firstSeenAt": "2026-12-21T11:35:51.647Z"
+    },
+    {
+      "id": "64a58d3eb81855724a7e0766fd9b58942c565d42",
+      "title": "Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote",
+      "url": "https://www.adzuna.de/details/6014350087?utm_medium=api&utm_source=aa2b179f",
+      "location": "Wedding, Berlin",
+      "firstSeenAt": "2026-12-21T11:35:51.647Z"
+    },
+    {
+      "id": "a3bd4144724679561cc6b544d99ac4ac1894e6fd",
+      "title": "Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
+      "location": "Berlin",
+      "firstSeenAt": "2026-12-21T11:35:51.647Z"
+    },
     {
       "id": "ffe2306b76303702e008c6c6eb6087afb73f2f88",
       "title": "Junior Fullstack Engineer (m/w/d) TS, React, Next.js & AI  100% Remote",

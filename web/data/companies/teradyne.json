@@ -2,21 +2,21 @@
   "slug": "teradyne",
   "name": "Teradyne",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-12-06T12:58:45.089Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 10.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "e7d7de60609fd8707e8f5f244d0da8cd91b036e5",
+      "title": "Software Engineer, Compute Test",
+      "url": "https://go.vansh.nyc/26q",
+      "location": "Agoura Hills, CA",
+      "firstSeenAt": "2026-12-21T11:35:51.647Z"
+    },
     {
       "id": "d5afdfbdc081d35a3c22c110b27d30d381478093",
       "title": "Software Engineering Intern",
