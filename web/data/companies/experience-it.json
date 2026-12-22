@@ -2,25 +2,25 @@
   "slug": "experience-it",
   "name": "Experience IT",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-30T10:44:41.092Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 9,
   "topLocations": [
     {
       "hub": "Madrid",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
-      "id": "design",
-      "label": "Design",
-      "count": 1
-    },
-    {
       "id": "swe",
       "label": "Software",
+      "count": 2
+    },
+    {
+      "id": "design",
+      "label": "Design",
       "count": 1
     }
   ],
@@ -36,9 +36,16 @@
     0,
     2,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "ca3a4deb47612b933f2c5314fb9f92371107c5ea",
+      "title": "Ingeniero/a DevOps Junior. 100% Remoto. Inglés B2",
+      "url": "",
+      "location": "Madrid",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "1d4132a5c10ceaca7d82511892d34831e808aa9a",
       "title": "Devops Junior. Remoto",

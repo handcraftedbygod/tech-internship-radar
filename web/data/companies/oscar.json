@@ -2,20 +2,25 @@
   "slug": "oscar",
   "name": "Oscar",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-18T12:41:19.497Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 11,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "1ae86ead4b120136e920ea85757790c5283bb779",
+      "title": "Junior Data Engineer (m/w/d) – Schwerpunkt Data Warehouse und KI",
+      "url": "",
+      "location": "Cologne",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "c1724929e7dfdddcbff8ca2c7406683b9ba72d08",
       "title": "Junior Data Analyst",

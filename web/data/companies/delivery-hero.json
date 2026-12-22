@@ -2,9 +2,9 @@
   "slug": "delivery-hero",
   "name": "Delivery Hero",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-09-15T09:14:39.865Z",
-  "totalPostings": 12,
+  "totalPostings": 14,
   "avgPostingDurationDays": 8.7,
   "topLocations": [
     {
@@ -20,6 +20,10 @@
       "count": 2
     },
     {
+      "hub": "Madrid",
+      "count": 2
+    },
+    {
       "hub": "Lisbon",
       "count": 1
     }
@@ -28,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 6
+      "count": 8
     },
     {
       "id": "ai",
@@ -53,9 +57,23 @@
     3,
     2,
     7,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "8f01e317ff9cf5b5a5eac0c68bca13664bd134ee",
+      "title": "Brand Ads Data Analyst Intern Spain",
+      "url": "",
+      "location": "Madrid, es",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
+    {
+      "id": "a379da5d9455c1dc1d547ed3564f44eb69f5786f",
+      "title": "Brand Ads Data Analyst Intern Spain",
+      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000168270379",
+      "location": "Madrid, , Spain",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "23e82997227862b21eb6ed3c4c1c70e8ee374799",
       "title": "Junior Backend Engineer (They/She/He)",
@@ -111,20 +129,6 @@
       "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000154651959",
       "location": "Barcelona, , Spain",
       "firstSeenAt": "2026-10-12T11:42:11.675Z"
-    },
-    {
-      "id": "7a1a1fff8cbdaec770b240a31333737d4156cc91",
-      "title": "Intern Data Analyst I People Strategy Global HQ",
-      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000152474589",
-      "location": "Barcelona, , Spain",
-      "firstSeenAt": "2026-10-01T10:45:16.393Z"
-    },
-    {
-      "id": "bfa7ed4048ad38e448fd9df8c8f95c9031b408a5",
-      "title": "Internship - Data Analyst ",
-      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000152260659",
-      "location": "Barcelona, , Spain",
-      "firstSeenAt": "2026-09-29T10:26:55.144Z"
     }
   ]
 }

@@ -2,14 +2,14 @@
   "slug": "lombard-odier",
   "name": "Lombard Odier",
   "tier": null,
-  "currentOpenings": 9,
+  "currentOpenings": 10,
   "firstTrackedAt": "2026-11-17T12:49:11.259Z",
-  "totalPostings": 30,
+  "totalPostings": 31,
   "avgPostingDurationDays": 7.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 30
+      "count": 31
     }
   ],
   "topDisciplines": [
@@ -21,7 +21,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 6
+      "count": 7
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,16 @@
     0,
     0,
     21,
-    9
+    10
   ],
   "recentPostings": [
+    {
+      "id": "b87844d81e62bdc1b4c9a71fe22142ea92cfb591",
+      "title": "Internship - Software Engineer - Application Monitoring & Observability - No Experience Required",
+      "url": "",
+      "location": "Genève, Switzerland",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "2719d67d2effbc646efe593dd1134881570fd372",
       "title": "Internship - Data Engineer - Optimization Of Data Delivery - No Experience Required",
@@ -101,13 +108,6 @@
       "url": "",
       "location": "Geneva, Switzerland",
       "firstSeenAt": "2026-12-08T15:15:13.557Z"
-    },
-    {
-      "id": "75fcf32bf20ce5d71ade0151e9663d0f54aa9161",
-      "title": "Software Engineer Internship – Global Markets Services AI Project",
-      "url": "",
-      "location": "Geneva",
-      "firstSeenAt": "2026-11-25T13:55:54.997Z"
     }
   ]
 }

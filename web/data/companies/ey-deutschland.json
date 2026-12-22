@@ -2,21 +2,21 @@
   "slug": "ey-deutschland",
   "name": "EY Deutschland",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-07T14:45:46.268Z",
-  "totalPostings": 4,
+  "totalPostings": 6,
   "avgPostingDurationDays": 7.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 6
     }
   ],
   "topDisciplines": [
     {
       "id": "quant",
       "label": "Quant",
-      "count": 4
+      "count": 6
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,23 @@
     0,
     0,
     0,
-    4
+    6
   ],
   "recentPostings": [
+    {
+      "id": "0dd4a65d8e383799d86e73da0186452230293803",
+      "title": "Praktikant Data Science im Bereich prüfungsnahe Beratung / Quants (Financial Services) (w/m/d)",
+      "url": "https://www.adzuna.de/details/6016246751?utm_medium=api&utm_source=aa2b179f",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
+    {
+      "id": "3ed2081c33d95c2a4beaf9823b3434c49ab8bb26",
+      "title": "Praktikant Data Science im Bereich prüfungsnahe Beratung / Quants (Financial Services) (w/m/d)",
+      "url": "",
+      "location": "Eschborn, Germany",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "8b1e47bcf3a7ea130b36dc6b6261e7ce06019105",
       "title": "Praktikant Data Science im Bereich prüfungsnahe Beratung / Quants (Financial Services) (w/m/d)",

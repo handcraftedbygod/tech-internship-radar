@@ -2,13 +2,17 @@
   "slug": "innovative-sales-tm",
   "name": "Innovative Sales TM AB",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-03T06:58:28.460Z",
-  "totalPostings": 1,
+  "totalPostings": 3,
   "avgPostingDurationDays": 9.9,
   "topLocations": [
     {
       "hub": "Other",
+      "count": 2
+    },
+    {
+      "hub": "Stockholm",
       "count": 1
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,23 @@
     0,
     0,
     0,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "d2c9ee334647b5b7eb157ec3a1df5276b2d2786f",
+      "title": "Junior Fullstack Developer – med fokus på backend",
+      "url": "",
+      "location": "Stockholm, Sweden",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
+    {
+      "id": "e2ef88be427dee2e4d46ead5857223b845832024",
+      "title": "Junior Fullstack Developer – med fokus på backend",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/NjQ1NjY2NiAxMjE?lang=en",
+      "location": "Sweden",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "06e98b52a78aadf8c1fbb3f54305c00fced55caf",
       "title": "Junior Full-Stack Developer (Internship)",

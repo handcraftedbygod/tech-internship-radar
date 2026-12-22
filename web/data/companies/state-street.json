@@ -2,9 +2,9 @@
   "slug": "state-street",
   "name": "State Street",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-11T05:08:26.876Z",
-  "totalPostings": 13,
+  "totalPostings": 14,
   "avgPostingDurationDays": 11.2,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Boston",
-      "count": 5
+      "count": 6
     },
     {
       "hub": "Krakow",
@@ -29,7 +29,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     },
     {
       "id": "biz",
@@ -49,9 +49,16 @@
     0,
     1,
     9,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "e563074ecbbd5a4e57702acca7ff5133fbdbd9ab",
+      "title": "Software Engineer Intern, AI Engineering Technology",
+      "url": "https://go.vansh.nyc/272",
+      "location": "Boston, MA, Quincy, MA",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "08725fa73b1bd62f613fec8bc745b0f1f1f286f3",
       "title": "Enterprise Risk Management Intern, Centralized Modeling, Analytics and Operations",
@@ -114,13 +121,6 @@
       "url": "https://pl.whatjobs.com/pub_api__cpl__35748283__7143?utm_campaign=publisher&utm_medium=api&geoID=6&utm_source=freehire.me",
       "location": "Małopolskie, Poland",
       "firstSeenAt": "2026-11-17T12:49:11.259Z"
-    },
-    {
-      "id": "1c67bd64cae03c75e4d51caa2e5f69ae1c15fe7e",
-      "title": "Cyber Security Operations Center Analyst Intern",
-      "url": "https://go.vansh.nyc/1yy",
-      "location": "Quincy, MA",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
     }
   ]
 }

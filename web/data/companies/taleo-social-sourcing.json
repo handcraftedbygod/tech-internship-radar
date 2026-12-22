@@ -2,20 +2,25 @@
   "slug": "taleo-social-sourcing",
   "name": "Taleo Social Sourcing",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-18T10:24:29.498Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "design",
+      "label": "Design",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "c5ec0ca57d19e3dea8f0bfa4ed2f60ab12e50160",
+      "title": "Computational Design Intern",
+      "url": "https://go.vansh.nyc/26W",
+      "location": "Omaha, NE",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "62226135b655185767a896520d900eefd8299f27",
       "title": "Software Development Intern",

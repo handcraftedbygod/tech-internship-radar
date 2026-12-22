@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 4,
   "firstTrackedAt": "2026-10-22T09:11:21.738Z",
-  "totalPostings": 31,
+  "totalPostings": 32,
   "avgPostingDurationDays": 11.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 30
+      "count": 31
     },
     {
       "hub": "New York",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 18
+      "count": 19
     },
     {
       "id": "ai",
@@ -50,9 +50,16 @@
     0,
     6,
     19,
-    6
+    7
   ],
   "recentPostings": [
+    {
+      "id": "593501a620ebddf10fa512d712478f7b354a2592",
+      "title": "CSOC Intern",
+      "url": "https://go.vansh.nyc/27m",
+      "location": "Bellevue, WA, Overland Park, KS, Frisco, TX",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "09cb8ee999d4102d75d9078383c45a0f5dcb097b",
       "title": "AI Engineering Intern",
@@ -115,13 +122,6 @@
       "url": "https://go.vansh.nyc/1Bx",
       "location": "Atlanta, GA",
       "firstSeenAt": "2026-11-18T12:41:19.497Z"
-    },
-    {
-      "id": "c50e3f975f087b888e24da08462ba9e34337ce61",
-      "title": "Data Product Intern",
-      "url": "https://go.vansh.nyc/1wM",
-      "location": "Bellevue, WA",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
     }
   ]
 }

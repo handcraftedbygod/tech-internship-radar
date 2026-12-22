@@ -2,21 +2,25 @@
   "slug": "hays",
   "name": "Hays",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-18T12:41:19.497Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 9.4,
   "topLocations": [
     {
       "hub": "Other",
       "count": 2
+    },
+    {
+      "hub": "London",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     },
     {
       "id": "ai",
@@ -36,9 +40,16 @@
     0,
     0,
     1,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "71424159d82cda685b96ec0cdd3f15884fcf6e65",
+      "title": "Junior Python Software Engineer",
+      "url": "",
+      "location": "London, England, United Kingdom",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "9e1c4955e0753b42e0357725302bbea0e54fff9e",
       "title": "Data Science Intern",

@@ -2,21 +2,21 @@
   "slug": "ncr-voyix",
   "name": "NCR Voyix",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-03T09:43:01.413Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 12.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     1,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "de19dcd66eb24642f5b0c00d4d53c6f83e92f6a1",
+      "title": "Software Engineer Intern",
+      "url": "",
+      "location": "BATH, GBR",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "c0229e92b64def8652a5f5574d26dd8d0e7edbca",
       "title": "Software Engineer Intern",

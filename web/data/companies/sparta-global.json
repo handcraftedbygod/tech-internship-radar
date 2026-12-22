@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 1,
   "firstTrackedAt": "2026-08-09T05:05:05.965Z",
-  "totalPostings": 7,
-  "avgPostingDurationDays": 9.4,
+  "totalPostings": 8,
+  "avgPostingDurationDays": 9.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 6
+      "count": 7
     },
     {
       "hub": "London",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 7
+      "count": 8
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,16 @@
     0,
     0,
     3,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "4603362b665d6823bac8ec6698785f6f4c8bec79",
+      "title": "Junior Java Developer",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6016095822?se=hGbC9ND98RGnXsKDd3zf8A&utm_medium=api&utm_source=aa2b179f&v=616F0B7C435EAFF0FD19450AE3EB206B8762314B",
+      "location": "Milton Keynes, Buckinghamshire",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "1921506c38624bbd4b97aba1e1e4776d9316c39f",
       "title": "Junior Java Developer",

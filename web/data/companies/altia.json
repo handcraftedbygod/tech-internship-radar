@@ -2,14 +2,18 @@
   "slug": "altia",
   "name": "Altia",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-06T11:51:47.337Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 11,
   "topLocations": [
     {
       "hub": "Barcelona",
       "count": 2
+    },
+    {
+      "hub": "Other",
+      "count": 1
     }
   ],
   "topDisciplines": [
@@ -17,6 +21,11 @@
       "id": "ai",
       "label": "Data / AI",
       "count": 2
+    },
+    {
+      "id": "product",
+      "label": "Product",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +40,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "8699959a30785cd33bc2a2f69a22a9a61500c463",
+      "title": "Junior Product Engineer ",
+      "url": "",
+      "location": "Nottingham, Nottingham, United Kingdom",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "d6e0917cc202211677440066eb11e319ac1be72c",
       "title": "Junior Data Engineer — Hybrid in Barcelona, Training",

@@ -2,9 +2,9 @@
   "slug": "databricks",
   "name": "Databricks",
   "tier": "elite",
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-07-22T22:03:05.155Z",
-  "totalPostings": 34,
+  "totalPostings": 35,
   "avgPostingDurationDays": 52.5,
   "topLocations": [
     {
@@ -21,7 +21,7 @@
     },
     {
       "hub": "London",
-      "count": 5
+      "count": 6
     },
     {
       "hub": "Other",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 24
+      "count": 25
     },
     {
       "id": "product",
@@ -62,9 +62,16 @@
     0,
     19,
     9,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "39d849f8f30cd8974cdc0b5188bbbaab844dd74b",
+      "title": "Software Engineer - New Grad (2027 Start) - London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/databricks/software-engineer-new-grad-2027-start-london-494579",
+      "location": "London",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "f8b657da9418b4aeacaa1b6636ec5f7ec2fce7a3",
       "title": "Software Engineering Intern (2027 Start) - Amsterdam",
@@ -126,13 +133,6 @@
       "title": "Software Engineer - New Grad (2027 Start) - Berlin",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6886281002",
       "location": "Berlin, Germany",
-      "firstSeenAt": "2026-11-03T11:39:05.497Z"
-    },
-    {
-      "id": "b89fa0c567740a8309b4084730e453ef12477944",
-      "title": "Software Engineer - New Grad (2027 Start) - Amsterdam",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6866549002",
-      "location": "Amsterdam, Netherlands",
       "firstSeenAt": "2026-11-03T11:39:05.497Z"
     }
   ]

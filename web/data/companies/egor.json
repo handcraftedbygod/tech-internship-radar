@@ -2,17 +2,17 @@
   "slug": "egor",
   "name": "Egor",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-25T08:58:32.015Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 9.1,
   "topLocations": [
     {
-      "hub": "Lisbon",
-      "count": 1
+      "hub": "Other",
+      "count": 2
     },
     {
-      "hub": "Other",
+      "hub": "Lisbon",
       "count": 1
     }
   ],
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,16 @@
     0,
     2,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "8c88836fa26df24fa0f5cb7626d0e01f415d3ffe",
+      "title": "Junior QA Engineer",
+      "url": "",
+      "location": "Porto, Portugal",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "e2fc9d4ca3124ec5f8ef1e5ae96d9b61fa72c77a",
       "title": "Junior DevOps Engineer",

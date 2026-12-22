@@ -2,14 +2,14 @@
   "slug": "general-dynamics-information-technology",
   "name": "General Dynamics Information Technology",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-09-25T09:25:18.654Z",
-  "totalPostings": 20,
+  "totalPostings": 21,
   "avgPostingDurationDays": 10.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 17
+      "count": 18
     },
     {
       "hub": "Paris",
@@ -25,7 +25,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 8
+      "count": 9
     },
     {
       "id": "biz",
@@ -45,9 +45,16 @@
     5,
     3,
     7,
-    5
+    6
   ],
   "recentPostings": [
+    {
+      "id": "11a77dcff82573a38fe0e4ea4690009dd99479e7",
+      "title": "Data Analytics Associate Intern",
+      "url": "https://go.vansh.nyc/26K",
+      "location": "Falls Church, VA",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "20608be171466ab7ad1a82cb54062b7072368a58",
       "title": "Cloud Services Intern",
@@ -110,13 +117,6 @@
       "url": "https://go.vansh.nyc/1s6",
       "location": "Bossier City, LA",
       "firstSeenAt": "2026-11-11T16:23:27.197Z"
-    },
-    {
-      "id": "9d278a7e89fe4fa13367ead41f7f97c00af81ae4",
-      "title": "AI/ML Software Development and Engineering Intern",
-      "url": "https://go.vansh.nyc/1hT",
-      "location": "Bossier City, LA",
-      "firstSeenAt": "2026-11-05T12:11:49.862Z"
     }
   ]
 }

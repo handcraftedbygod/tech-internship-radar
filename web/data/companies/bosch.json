@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 7,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 55,
-  "avgPostingDurationDays": 9.8,
+  "totalPostings": 57,
+  "avgPostingDurationDays": 9.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 41
+      "count": 43
     },
     {
       "hub": "Stuttgart",
@@ -32,12 +32,12 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 29
+      "count": 30
     },
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 23
+      "count": 24
     },
     {
       "id": "hw",
@@ -62,9 +62,23 @@
     5,
     13,
     8,
-    11
+    13
   ],
   "recentPostings": [
+    {
+      "id": "c7730efcef3f21a3fed42fdbbb12fa77ebe39fc2",
+      "title": "Werkstudent im Bereich Agentic AI, AI Security und Developer Automation (w/m/div.)",
+      "url": "",
+      "location": "Lollar, HE, de",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
+    {
+      "id": "ed9801410983de35501fde0effb54fc8322253ba",
+      "title": "Foundation Models Intern, AI/ML",
+      "url": "https://go.vansh.nyc/27h",
+      "location": "Sunnyvale, CA",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "fcdf8a896e6dece9eaa1d6fd490778897f7e51bf",
       "title": "AI-Native Software Engineering Intern",
@@ -120,20 +134,6 @@
       "url": "",
       "location": "Wernau (Neckar), BW, de",
       "firstSeenAt": "2026-12-08T15:15:13.557Z"
-    },
-    {
-      "id": "89f9995bbaaa52dd04bd2e1450f29cd13a944384",
-      "title": "Extracurricular Internship: Data Engineering - Cloud Platform (f/m/div.)",
-      "url": "",
-      "location": "Portugal",
-      "firstSeenAt": "2026-12-03T03:29:49.062Z"
-    },
-    {
-      "id": "0bed02962d171d1323bf2607c3fdfef26b5af804",
-      "title": "Praktikum Data Analysis & Software-Engineering UX",
-      "url": "",
-      "location": "Stuttgart, BW, de",
-      "firstSeenAt": "2026-12-01T22:17:19.392Z"
     }
   ]
 }

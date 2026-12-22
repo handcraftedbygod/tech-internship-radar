@@ -2,20 +2,25 @@
   "slug": "insulet",
   "name": "Insulet Corporation",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-03T11:39:05.497Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 14,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "hw",
       "label": "Hardware",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "7b4ade061b2c47c419a5d795b206207f6d6bcf0a",
+      "title": "Product Analytics Intern",
+      "url": "https://go.vansh.nyc/26T",
+      "location": "United States",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "8b0cc802c870402387f5e6608a38ae18ca874ed1",
       "title": "Embedded Software Test Engineering Co-op",
