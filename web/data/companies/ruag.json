@@ -1,22 +1,22 @@
 {
   "slug": "ruag",
-  "name": "RUAG",
+  "name": "RUAG AG",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-12-17T10:50:58.828Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "04eef425048682aa76104b9ae8b598ed3a940ce5",
+      "title": "Junior Software Engineer C5I",
+      "url": "",
+      "location": "Prilly",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "720b1a93fe8a9a65edc2d459358272b58274c9ed",
       "title": "Junior Software Engineer C5I",

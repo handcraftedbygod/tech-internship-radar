@@ -2,9 +2,9 @@
   "slug": "nvidia",
   "name": "NVIDIA",
   "tier": "elite",
-  "currentOpenings": 5,
+  "currentOpenings": 6,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 74,
+  "totalPostings": 75,
   "avgPostingDurationDays": 11.9,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Austin",
-      "count": 6
+      "count": 7
     },
     {
       "hub": "Munich",
@@ -37,7 +37,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 13
+      "count": 14
     },
     {
       "id": "design",
@@ -67,9 +67,16 @@
     0,
     38,
     20,
-    14
+    15
   ],
   "recentPostings": [
+    {
+      "id": "f6fdbc2141c6a607c9a6bd7cb487d7406987c424",
+      "title": "New Grad: Developer Technology Engineer, AI (Master's)",
+      "url": "https://go.vansh.nyc/26Z",
+      "location": "Salt Lake City, UT, Austin, TX, Redmond, WA, Santa Clara, CA, Durham, NC, Boulder, CO",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "16249f165895ad1a5f1a9a53eef1c830b51841cf",
       "title": "Developer Technology Engineer, AI (Master's)",
@@ -130,13 +137,6 @@
       "id": "cb0f329453ca906f470277cb50f6e2688c3e2ef0",
       "title": "New Grad 2027: C++ Software Engineer, Chip Design Tools",
       "url": "https://go.vansh.nyc/1S7",
-      "location": "Santa Clara, CA",
-      "firstSeenAt": "2026-12-04T05:03:26.558Z"
-    },
-    {
-      "id": "c0471b7c348d5220ed71b14ba6c5742180f31155",
-      "title": "New Grad 2027: Applied AI Engineer, Hardware Infrastructure",
-      "url": "https://go.vansh.nyc/1S6",
       "location": "Santa Clara, CA",
       "firstSeenAt": "2026-12-04T05:03:26.558Z"
     }

@@ -2,13 +2,17 @@
   "slug": "nrj",
   "name": "NRJ GROUP",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-12-21T11:35:51.647Z",
-  "totalPostings": 1,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
+      "count": 2
+    },
+    {
+      "hub": "Paris",
       "count": 1
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,23 @@
     0,
     0,
     0,
-    1
+    3
   ],
   "recentPostings": [
+    {
+      "id": "7b72985b2c874efa6dee1b5ae4645ff90a1bc9a6",
+      "title": "EXPERT DEVELOPPEUR FULL STACK JUNIOR H/F/NB (H/F)",
+      "url": "",
+      "location": "France",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
+    {
+      "id": "2d52da44d0c1ff9646555481155d400c7c977d7d",
+      "title": "EXPERT DEVELOPPEUR FULL STACK JUNIOR H/F/NB F/H",
+      "url": "",
+      "location": "Paris, Ile-de-France",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "84406efc5f5387724816f74566c36294c8a1f494",
       "title": "EXPERT DEVELOPPEUR FULL STACK JUNIOR H/F/NB (H/F)",

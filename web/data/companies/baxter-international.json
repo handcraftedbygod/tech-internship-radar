@@ -2,20 +2,25 @@
   "slug": "baxter-international",
   "name": "Baxter International",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-12-14T20:29:52.402Z",
-  "totalPostings": 3,
+  "totalPostings": 5,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 2
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
       "count": 2
     },
     {
@@ -36,9 +41,23 @@
     0,
     0,
     0,
-    3
+    5
   ],
   "recentPostings": [
+    {
+      "id": "11e8924abbfa3d87ad54bf2a54cb518d81797f62",
+      "title": "Research and Development Intern, Embedded Software",
+      "url": "https://go.vansh.nyc/279",
+      "location": "Round Lake, IL",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
+    {
+      "id": "74101f244854f62ec8587d75d9df8acbcafdb495",
+      "title": "Embedded Software Intern, R&D",
+      "url": "https://go.vansh.nyc/278",
+      "location": "Raleigh, NC",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "5e34a6ace132ed1359acd12e2f293a422ad53470",
       "title": "Software Systems Engineer Intern",

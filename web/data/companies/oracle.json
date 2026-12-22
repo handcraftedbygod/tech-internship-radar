@@ -2,21 +2,25 @@
   "slug": "oracle",
   "name": "Oracle",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-14T11:15:38.078Z",
-  "totalPostings": 2,
+  "totalPostings": 4,
   "avgPostingDurationDays": 11,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
+    },
+    {
+      "hub": "London",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,23 @@
     0,
     0,
     1,
-    1
+    3
   ],
   "recentPostings": [
+    {
+      "id": "35037c911ac859eff2055f8f99c86228434ed984",
+      "title": "Account Cloud Engineer (ACE) Intern",
+      "url": "",
+      "location": "LONDON, United Kingdom",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
+    {
+      "id": "cfe8bf31223cbce1eb21844990c05687095a86d8",
+      "title": "Cloud Service Centre Site Reliability Developer Intern",
+      "url": "",
+      "location": "READING, United Kingdom",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "f1e28b486b9869fd61d2ad8362c5eddd935807e8",
       "title": "Site Reliability Engineer 1",

@@ -2,9 +2,9 @@
   "slug": "mollie",
   "name": "Mollie",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-23T04:36:48.924Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 12,
   "topLocations": [
     {
@@ -14,17 +14,21 @@
     {
       "hub": "Lisbon",
       "count": 1
+    },
+    {
+      "hub": "Munich",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
-      "id": "design",
-      "label": "Design",
-      "count": 2
-    },
-    {
       "id": "swe",
       "label": "Software",
+      "count": 3
+    },
+    {
+      "id": "design",
+      "label": "Design",
       "count": 2
     },
     {
@@ -45,9 +49,16 @@
     0,
     1,
     0,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "4813dcee115a52226bc041ebb6ef4418d344b6c0",
+      "title": "Junior Account Executive - In Person Payments (m/w/d)",
+      "url": "https://jobs.ashbyhq.com/mollie/7faa1fd4-ccfc-4205-9134-a7d49496ee28",
+      "location": "Munich",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "4ac041e3861602bda42196cceb572b8ca344e14e",
       "title": "Regional Marketing Intern - Benelux",

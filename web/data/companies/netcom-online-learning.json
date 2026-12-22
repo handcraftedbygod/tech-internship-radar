@@ -2,10 +2,10 @@
   "slug": "netcom-online-learning",
   "name": "Netcom Online Learning",
   "tier": null,
-  "currentOpenings": 25,
+  "currentOpenings": 24,
   "firstTrackedAt": "2026-08-09T05:05:05.965Z",
-  "totalPostings": 90,
-  "avgPostingDurationDays": 9.6,
+  "totalPostings": 91,
+  "avgPostingDurationDays": 9.5,
   "topLocations": [
     {
       "hub": "Other",
@@ -13,14 +13,14 @@
     },
     {
       "hub": "London",
-      "count": 37
+      "count": 38
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 79
+      "count": 80
     },
     {
       "id": "ai",
@@ -40,9 +40,16 @@
     10,
     0,
     43,
-    24
+    25
   ],
   "recentPostings": [
+    {
+      "id": "d418e7b62fa5b53941a77b8b597ffbccea40d934",
+      "title": "Cyber Security Engineer Trainee",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6015978763?se=qC8F6Wv98RGPwfTfxmZjtg&utm_medium=api&utm_source=aa2b179f&v=7F17D2817A541DBBB09F345DC6D23F517D3A42A6",
+      "location": "London, UK",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "eae30f2cad80d58e116fbee0e170e9c6eca1b621",
       "title": "Cyber Security Engineer: Trainee",
@@ -103,13 +110,6 @@
       "id": "ae48792edaa79fa1572a3a593d22b20b1ae157e6",
       "title": "Cyber Security Engineer Trainee",
       "url": "https://www.reed.co.uk/jobs/cyber-security-engineer-trainee/57690495",
-      "location": "London",
-      "firstSeenAt": "2026-12-16T15:08:50.316Z"
-    },
-    {
-      "id": "1c5268f245b42761000f6136212542932c7a464b",
-      "title": "Cyber Security Engineer - Trainee",
-      "url": "https://www.reed.co.uk/jobs/cyber-security-engineer-trainee/57690486",
       "location": "London",
       "firstSeenAt": "2026-12-16T15:08:50.316Z"
     }

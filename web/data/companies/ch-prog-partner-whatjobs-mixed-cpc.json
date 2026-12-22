@@ -2,26 +2,26 @@
   "slug": "ch-prog-partner-whatjobs-mixed-cpc",
   "name": "CH_Prog_Partner_Whatjobs_Mixed_CPC",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 8,
   "firstTrackedAt": "2026-10-21T09:13:09.926Z",
-  "totalPostings": 14,
+  "totalPostings": 22,
   "avgPostingDurationDays": 10.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 14
+      "count": 22
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 11
+      "count": 16
     },
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 6
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,65 @@
     0,
     12,
     2,
-    0
+    8
   ],
   "recentPostings": [
+    {
+      "id": "087bc7b6610a44dd4ecc38e23e5fbcc64158ccc7",
+      "title": "Internship – Software Engineer - Competency Graph Administration Platform Modernization",
+      "url": "",
+      "location": "Switzerland",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
+    {
+      "id": "d28186ea0941fc6ed384d43e50b7a09b1214fe11",
+      "title": "Internship – Ai Software Engineer - Ai-Powered Portfolio Intelligence",
+      "url": "",
+      "location": "Switzerland",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
+    {
+      "id": "6f9d41b860e45656eafa4a543a349491ac3d3593",
+      "title": "Internship - AI Software Engineer - AI-Powered Portfolio Intelligence (PMS)",
+      "url": "",
+      "location": "Switzerland",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
+    {
+      "id": "40f61a8dbded9d74e2f6cdc6291521a5d72fd3cd",
+      "title": "Internship - Software engineer - Cash Management Tool Redevelopment",
+      "url": "",
+      "location": "Switzerland",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
+    {
+      "id": "174df8eae9771fc085b327d2e446283f9e0b1aaf",
+      "title": "Internship - AI Software Engineer - AI-Driven Batch-to-Service Migration for Securities Settlement",
+      "url": "",
+      "location": "Switzerland",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
+    {
+      "id": "837aaec65d670a21d46970638b1452284313c9b8",
+      "title": "Internship - AI Software Engineer - AI-Powered Non-Regression Test Case Generation",
+      "url": "",
+      "location": "Switzerland",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
+    {
+      "id": "25e394e6c14aba20f0147eed42ec27ed6194693a",
+      "title": "Internship - Software Engineer - Application Monitoring & Observability",
+      "url": "",
+      "location": "Switzerland",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
+    {
+      "id": "d37b493527cee833a475af86a738b05c69861bd9",
+      "title": "Internship - Software Engineer - Global Markets Services AI Project",
+      "url": "",
+      "location": "Switzerland",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "a620334abea787fcd540f9e0d01ef2dfa9e2a724",
       "title": "Internship - Data Engineer - Optimization of Data Delivery",
@@ -52,62 +108,6 @@
       "url": "https://de-ch.whatjobs.com/pub_api__cpl__51115898__7095?utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
       "location": "Switzerland",
       "firstSeenAt": "2026-11-21T12:08:56.322Z"
-    },
-    {
-      "id": "ed74f091e6466d50518f59d6ba8733efa412119e",
-      "title": "Internship - Data Engineer - Optimization of Data Delivery",
-      "url": "https://de-ch.whatjobs.com/pub_api__cpl__46077964__7095?utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
-      "location": "Switzerland",
-      "firstSeenAt": "2026-10-22T09:11:21.738Z"
-    },
-    {
-      "id": "a5f400a42afb04bb8414ec50f14cb24c2a556c91",
-      "title": "Internship - Data Engineer - Accelerating Adoption of Microsoft Fabric",
-      "url": "https://de-ch.whatjobs.com/pub_api__cpl__45981519__7095?utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
-      "location": "Switzerland",
-      "firstSeenAt": "2026-10-22T09:11:21.738Z"
-    },
-    {
-      "id": "5a72e0c639df2a58d06349a9ee518dd0c9ef141a",
-      "title": "Internship – Software Engineer - Competency Graph Administration Platform Modernization",
-      "url": "https://de-ch.whatjobs.com/pub_api__cpl__45981386__7095?utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
-      "location": "Switzerland",
-      "firstSeenAt": "2026-10-21T09:13:09.926Z"
-    },
-    {
-      "id": "d57e5728ca7c4674fef369f8d532d367c041e47e",
-      "title": "Internship – Data Engineer - Accelerating Adoption of Microsoft Fabric",
-      "url": "https://de-ch.whatjobs.com/pub_api__cpl__45981285__7095?utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
-      "location": "Switzerland",
-      "firstSeenAt": "2026-10-21T09:13:09.926Z"
-    },
-    {
-      "id": "876d8ccafa668bb852cc1bf134cc613edfd639b2",
-      "title": "Internship – AI Software Engineer - AI-Driven Batch-to-Service Migration for Securities Settlement",
-      "url": "https://de-ch.whatjobs.com/pub_api__cpl__45981297__7095?utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
-      "location": "Switzerland",
-      "firstSeenAt": "2026-10-21T09:13:09.926Z"
-    },
-    {
-      "id": "d5202e1996b90c185399bb0c581f1f30dca6973a",
-      "title": "Internship – Data Engineer - Optimization of Data Delivery",
-      "url": "https://de-ch.whatjobs.com/pub_api__cpl__45981280__7095?utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
-      "location": "Switzerland",
-      "firstSeenAt": "2026-10-21T09:13:09.926Z"
-    },
-    {
-      "id": "af8e82a46e306c4ae510ce85a4a9799a85150ab2",
-      "title": "Internship – Software Engineer – Global Markets Services AI Project",
-      "url": "https://de-ch.whatjobs.com/pub_api__cpl__45981293__7095?utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
-      "location": "Switzerland",
-      "firstSeenAt": "2026-10-21T09:13:09.926Z"
-    },
-    {
-      "id": "c2964a3e17236fff37b45138221819d36cd3ed4c",
-      "title": "Internship – Software engineer - Cash Management Tool Redevelopment",
-      "url": "https://de-ch.whatjobs.com/pub_api__cpl__45981325__7095?utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
-      "location": "Switzerland",
-      "firstSeenAt": "2026-10-21T09:13:09.926Z"
     }
   ]
 }

@@ -2,22 +2,22 @@
   "slug": "airbnb",
   "name": "Airbnb",
   "tier": "notable",
-  "currentOpenings": 8,
+  "currentOpenings": 10,
   "firstTrackedAt": "2026-10-16T08:47:32.449Z",
-  "totalPostings": 14,
+  "totalPostings": 16,
   "avgPostingDurationDays": 15.5,
   "topLocations": [
+    {
+      "hub": "Other",
+      "count": 6
+    },
     {
       "hub": "Paris",
       "count": 6
     },
     {
-      "hub": "Other",
-      "count": 5
-    },
-    {
       "hub": "San Francisco",
-      "count": 2
+      "count": 3
     },
     {
       "hub": "Barcelona",
@@ -28,7 +28,7 @@
     {
       "id": "biz",
       "label": "Business",
-      "count": 7
+      "count": 8
     },
     {
       "id": "swe",
@@ -38,7 +38,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -53,9 +53,23 @@
     0,
     1,
     10,
-    3
+    5
   ],
   "recentPostings": [
+    {
+      "id": "4b0e18d697734a7ada9f084a64d31568931d98b5",
+      "title": "Legal Intern, Policy",
+      "url": "https://careers.airbnb.com/positions/8501658?gh_jid=8501658",
+      "location": "United States",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
+    {
+      "id": "e20a71eb9443d883a16089e5e4b248ce554ad129",
+      "title": "Data Science Intern, Guest & Host (PhD)",
+      "url": "https://careers.airbnb.com/positions/8506861?gh_jid=8506861",
+      "location": "San Francisco, CA",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "640b57eb6c14e73f0e5621e8b829206a07313e64",
       "title": "Legal Intern, Privacy",
@@ -110,20 +124,6 @@
       "title": "Sales Development Intern, Services, Spain",
       "url": "https://careers.airbnb.com/positions/8372424?gh_jid=8372424",
       "location": "Barcelona, Spain",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "f6f075fa3fea3c7dd4aadcd8c81bbf7f8ff2a575",
-      "title": "Sales Development Intern, Services, France",
-      "url": "https://careers.airbnb.com/positions/8372325?gh_jid=8372325",
-      "location": "Paris, France",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "93579486fce7cf271a0beac8432caf5b3f6fb52a",
-      "title": "Marketing & CRM Intern, Experiences",
-      "url": "https://careers.airbnb.com/positions/8376124?gh_jid=8376124",
-      "location": "Paris, France",
       "firstSeenAt": "2026-11-13T11:54:08.620Z"
     }
   ]

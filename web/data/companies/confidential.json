@@ -2,21 +2,21 @@
   "slug": "confidential",
   "name": "Confidential",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-17T12:49:11.259Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 13.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "052b31acf1ae5ba42c84e884026d1e4fb90220c6",
+      "title": "Data Engineering Intern",
+      "url": "",
+      "location": "United Kingdom",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "df4fa8e9e88916c04e417098895d11d5504d673a",
       "title": "Data Engineering Intern",

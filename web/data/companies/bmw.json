@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 3,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 33,
+  "totalPostings": 34,
   "avgPostingDurationDays": 11.6,
   "topLocations": [
     {
       "hub": "Munich",
-      "count": 29
+      "count": 30
     },
     {
       "hub": "Other",
@@ -20,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 27
+      "count": 28
     },
     {
       "id": "swe",
@@ -40,9 +40,16 @@
     10,
     0,
     9,
-    8
+    9
   ],
   "recentPostings": [
+    {
+      "id": "c72149062664de64fce3a38e89697ff19cc4d83e",
+      "title": "Werkstudent Data Science und KI in der Fahrzeugentwicklung (w/m/x)",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1666699-1-S",
+      "location": "München",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "b35b7918b08517eb454e115269433519d25c05da",
       "title": "Werkstudent Data Science und Data Analytics in der Fahrzeugentwicklung (w/m/x)",
@@ -105,13 +112,6 @@
       "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1659205-1-S",
       "location": "München",
       "firstSeenAt": "2026-11-30T14:59:26.802Z"
-    },
-    {
-      "id": "1ca5a01e9758d532438c5687ae480d87cda68d16",
-      "title": "Praktikant Predictive Maintenance und Data Analytics (w/m/x)",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12462-1658442-1-S",
-      "location": "Regensburg",
-      "firstSeenAt": "2026-11-27T13:32:33.915Z"
     }
   ]
 }

@@ -2,21 +2,21 @@
   "slug": "statistisches-bundesamt",
   "name": "Statistisches Bundesamt",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-14T09:36:22.352Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     1,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "a236beb9b812fd76d93694ded7eba3c6c7ec8543",
+      "title": "Werkstudent/-in BWL, VWL, Data Science im Datenmanagement (w/m/d) im Referat Konjunkturindizes, S... (Betriebswirt/in - allgemeine Betriebswirtschaft)",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTk4NTMtMDE1MjUzNDItUyAx?lang=en",
+      "location": "Germany",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "3772dd2a774bf2837047e1ec6fb4314a0057997d",
       "title": "Werkstudent/-in Data Science  (w/m/d)  im Referat „Mikrozensus – Auswertung und Analyse\" (F36)",

@@ -2,9 +2,9 @@
   "slug": "cisco",
   "name": "Cisco",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-22T04:33:07.684Z",
-  "totalPostings": 59,
+  "totalPostings": 60,
   "avgPostingDurationDays": 9.8,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Other",
-      "count": 10
+      "count": 11
     },
     {
       "hub": "Krakow",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 32
+      "count": 33
     },
     {
       "id": "ai",
@@ -67,9 +67,16 @@
     8,
     33,
     16,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "18c68aae66d8fc424ce112561d55accfdc51118e",
+      "title": "Site Reliability Engineer I Intern",
+      "url": "https://go.vansh.nyc/27g",
+      "location": "Research Triangle Park, NC",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "145e8da7d10584d8c4b4735fde45cf2e22b9c0da",
       "title": "Data Engineer I Intern",
@@ -131,13 +138,6 @@
       "title": "Software Engineer Intern, Embedded Systems I",
       "url": "https://go.vansh.nyc/1uy",
       "location": "San Jose, CA",
-      "firstSeenAt": "2026-11-11T16:23:27.197Z"
-    },
-    {
-      "id": "d22538da99c6c2b17ceac1408195a53687d6b0a4",
-      "title": "Software Developer Co-op - Full Stack / Backend",
-      "url": "https://go.vansh.nyc/1tS",
-      "location": "Kanata, Canada, Saint-Laurent, Canada, Calgary, Canada, Toronto, Canada, Montreal, Canada, Vancouver, Canada, Halifax, Canada, Ottawa, Canada",
       "firstSeenAt": "2026-11-11T16:23:27.197Z"
     }
   ]

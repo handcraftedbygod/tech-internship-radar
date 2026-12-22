@@ -2,10 +2,10 @@
   "slug": "woven-by-toyota",
   "name": "Woven by Toyota",
   "tier": null,
-  "currentOpenings": 5,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-12-08T15:15:13.557Z",
-  "totalPostings": 6,
-  "avgPostingDurationDays": 10.7,
+  "totalPostings": 7,
+  "avgPostingDurationDays": 12.8,
   "topLocations": [
     {
       "hub": "London",
@@ -14,13 +14,17 @@
     {
       "hub": "San Francisco",
       "count": 3
+    },
+    {
+      "hub": "Other",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     },
     {
       "id": "ai",
@@ -40,9 +44,16 @@
     0,
     0,
     0,
-    6
+    7
   ],
   "recentPostings": [
+    {
+      "id": "02865f25b04798e23a03bc866fce38404aef5022",
+      "title": "Software Engineer, Data Search (Internship)",
+      "url": "",
+      "location": "",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "6147240cbcb61e60448a8704a77330242f31d913",
       "title": "Machine Learning Platform Engineer (Internship)",

@@ -2,21 +2,21 @@
   "slug": "beumer",
   "name": "BEUMER Group",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-25T13:55:54.997Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 13.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "00259cfe57cec1e28ea7490d0ffc14e893c1aea1",
+      "title": "AI Development Intern",
+      "url": "https://go.vansh.nyc/27o",
+      "location": "Somerset, NJ",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "6381f72da4f0da91ef5998764429ef20b6468ed2",
       "title": "AI Development Intern",

@@ -2,21 +2,21 @@
   "slug": "corintis",
   "name": "Corintis",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-20T10:00:02.220Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "0b3b9accbd5b4a0650d6a2e2f406faff71f9ddf7",
+      "title": "Software Engineering Intern - Fr.2'500 A Month",
+      "url": "",
+      "location": "Lausanne, Switzerland",
+      "firstSeenAt": "2026-12-22T11:04:37.108Z"
+    },
     {
       "id": "cd3d793e1d41882c4049640e01eb1220a21f65ad",
       "title": "Python Software Engineer Intern — On-Site Lausanne - Fr.2'500 A Month - No Experience Required",
