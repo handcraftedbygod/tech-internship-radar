@@ -2,14 +2,14 @@
   "slug": "idaho-national-laboratory",
   "name": "Idaho National Laboratory",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-11-13T11:54:08.620Z",
-  "totalPostings": 13,
+  "totalPostings": 14,
   "avgPostingDurationDays": 12.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 13
+      "count": 14
     }
   ],
   "topDisciplines": [
@@ -21,6 +21,11 @@
     {
       "id": "biz",
       "label": "Business",
+      "count": 1
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
       "count": 1
     }
   ],
@@ -36,9 +41,16 @@
     0,
     0,
     9,
-    4
+    5
   ],
   "recentPostings": [
+    {
+      "id": "06ca00091cf80bdd33d93a9e687c43499108e469",
+      "title": "Embedded Software Engineering Intern",
+      "url": "https://go.vansh.nyc/27x",
+      "location": "Idaho Falls, ID",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "ed77f154664c8f6b53fa6c5ee25873f0e9c2cc87",
       "title": "Automated Spectrum Test System Development (ASPECT 2.0) Intern",
@@ -99,13 +111,6 @@
       "id": "ebdf467d7b4c51285071133e3ec41d4fe218038f",
       "title": "PSION Development Intern",
       "url": "https://go.vansh.nyc/1Dz",
-      "location": "Idaho Falls, ID",
-      "firstSeenAt": "2026-11-20T12:32:34.034Z"
-    },
-    {
-      "id": "9dec670e3fa57a42545d8232ed009e2d1879e5a7",
-      "title": "Software Engineering Intern, Java/API Development for Neutronics Code",
-      "url": "https://go.vansh.nyc/1D6",
       "location": "Idaho Falls, ID",
       "firstSeenAt": "2026-11-20T12:32:34.034Z"
     }

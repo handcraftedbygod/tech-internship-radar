@@ -2,14 +2,14 @@
   "slug": "fortinet",
   "name": "Fortinet",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-27T09:37:35.915Z",
-  "totalPostings": 6,
+  "totalPostings": 7,
   "avgPostingDurationDays": 10.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     },
     {
       "hub": "London",
@@ -24,7 +24,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 6
+      "count": 7
     }
   ],
   "hiringMonths": [
@@ -39,9 +39,16 @@
     0,
     1,
     4,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "5e7676e1b11bea6bb53b70aeee93e4b780b38282",
+      "title": "Software Engineer",
+      "url": "https://go.vansh.nyc/27z",
+      "location": "Sunnyvale, CA",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "895327f6a17134635adc380e0b2d9c753d2939f8",
       "title": "Software Engineer – Cloud Platform (FortiSIEM)",

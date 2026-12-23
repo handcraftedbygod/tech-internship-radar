@@ -2,10 +2,10 @@
   "slug": "mongodb",
   "name": "MongoDB",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-10-09T11:10:10.640Z",
-  "totalPostings": 14,
-  "avgPostingDurationDays": 35.2,
+  "totalPostings": 16,
+  "avgPostingDurationDays": 32.5,
   "topLocations": [
     {
       "hub": "Dublin",
@@ -13,11 +13,15 @@
     },
     {
       "hub": "New York",
-      "count": 5
+      "count": 6
     },
     {
       "hub": "San Francisco",
       "count": 2
+    },
+    {
+      "hub": "Toronto",
+      "count": 1
     }
   ],
   "topDisciplines": [
@@ -29,7 +33,7 @@
     {
       "id": "biz",
       "label": "Business",
-      "count": 5
+      "count": 7
     },
     {
       "id": "ai",
@@ -49,9 +53,23 @@
     0,
     5,
     3,
-    6
+    8
   ],
   "recentPostings": [
+    {
+      "id": "85f25919dbe829e5c12562331be233f7b283ba46",
+      "title": "Sales Intern",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8446170",
+      "location": "Toronto",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
+    {
+      "id": "54266ddf2065b079c55736d6b7dcc927e825f437",
+      "title": "2027 - Sales Intern, US",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8446166",
+      "location": "Austin; New York City",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "903835c169bf8f9ab2ac0fe6e6348391924525a0",
       "title": "2027 - Legal Intern, Dublin",
@@ -107,20 +125,6 @@
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8301842",
       "location": "New York City",
       "firstSeenAt": "2026-11-20T12:32:34.034Z"
-    },
-    {
-      "id": "a185a3c88534baf5a11cb54aca74e1e05b192398",
-      "title": "2027 - AI and People Transformation Intern, NYC",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8346138",
-      "location": "New York City",
-      "firstSeenAt": "2026-11-20T12:32:34.034Z"
-    },
-    {
-      "id": "3edf982f724baa69c6176f309e100a75859c01af",
-      "title": "2027 - Summer Software Engineer Intern, Dublin",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8267099&utm_source=freehire.me",
-      "location": "Dublin",
-      "firstSeenAt": "2026-10-24T08:40:19.613Z"
     }
   ]
 }

@@ -2,14 +2,14 @@
   "slug": "synopsys",
   "name": "Synopsys",
   "tier": null,
-  "currentOpenings": 6,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-10-30T10:44:41.092Z",
-  "totalPostings": 11,
+  "totalPostings": 12,
   "avgPostingDurationDays": 13.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 11
+      "count": 12
     }
   ],
   "topDisciplines": [
@@ -21,7 +21,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 3
+      "count": 4
     },
     {
       "id": "design",
@@ -46,9 +46,16 @@
     0,
     1,
     1,
-    9
+    10
   ],
   "recentPostings": [
+    {
+      "id": "5469977054c4f788c1cfbd706a1777062fb93245",
+      "title": "AI Intern",
+      "url": "https://go.vansh.nyc/27T",
+      "location": "Sunnyvale, CA",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "b9dfb37af9e1c8f9cd67e391554a4dc4530533d1",
       "title": "Simulation and Analysis Design Intern",
@@ -111,13 +118,6 @@
       "url": "https://go.vansh.nyc/1Pw",
       "location": "Sunnyvale, CA",
       "firstSeenAt": "2026-12-03T03:29:49.062Z"
-    },
-    {
-      "id": "9ada4f1eaf61fc3f7c7aeda92beb3b5a3aed165e",
-      "title": "Engineering Documentation and AI Automation Co-op",
-      "url": "https://go.vansh.nyc/1uz",
-      "location": "Nepean, Canada",
-      "firstSeenAt": "2026-11-11T16:23:27.197Z"
     }
   ]
 }

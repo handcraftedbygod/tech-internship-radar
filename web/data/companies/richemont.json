@@ -2,13 +2,17 @@
   "slug": "richemont",
   "name": "richemont",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-28T15:57:00.356Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12.7,
   "topLocations": [
     {
       "hub": "Paris",
+      "count": 1
+    },
+    {
+      "hub": "Other",
       "count": 1
     }
   ],
@@ -16,6 +20,11 @@
     {
       "id": "biz",
       "label": "Business",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +40,16 @@
     0,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "9c54a4dcc80beb4e72124bac99e6abf18ec73af7",
+      "title": "Junior Data Scientist - 2 years fixed term contract",
+      "url": "",
+      "location": "PLAN-LES-OUATES",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "9e0ff9d4c25094866d16a6779cb260542e3130a9",
       "title": "Intern - Marketing Data Analyst (H/F)",

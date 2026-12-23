@@ -2,14 +2,14 @@
   "slug": "neotalent-conclusion",
   "name": "Neotalent Conclusion",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-14T11:15:38.078Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 8.4,
   "topLocations": [
     {
       "hub": "Lisbon",
-      "count": 1
+      "count": 2
     },
     {
       "hub": "Barcelona",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,16 @@
     0,
     0,
     1,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "f5af296443be3017c51f66103b68c85cc04bae1a",
+      "title": "Junior .NET Developer",
+      "url": "",
+      "location": "Lisboa",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "5479435e2704b698de5068ade58f3820ab3c4a43",
       "title": "Junior QA Engineer",

@@ -2,21 +2,21 @@
   "slug": "itds-portugal",
   "name": "ITDS Portugal",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-12-14T20:29:52.402Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7.6,
   "topLocations": [
     {
       "hub": "Lisbon",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "380bfb4c925a3a6dc4685e2d106d2c7cd539c34f",
+      "title": "Junior Java & Angular Full-Stack Developer",
+      "url": "",
+      "location": "Lisboa",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "9e18be806f5309d27102c6df8d05b6e591f603ba",
       "title": "Junior Java/Angular Full Stack Developer",

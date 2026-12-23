@@ -1,22 +1,22 @@
 {
   "slug": "baumer",
-  "name": "Baumer Group",
+  "name": "Baumer",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-22T11:04:37.108Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "e30e5d458df84c8325b5e9f061ad2e2784969c89",
+      "title": "Junior IT Security Engineer (a)",
+      "url": "",
+      "location": "Frauenfeld",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "85e4375bfebcdd61ad15794e16ddfdc37e1921e1",
       "title": "Junior IT Security Engineer (a)",

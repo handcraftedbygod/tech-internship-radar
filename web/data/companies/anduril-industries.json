@@ -2,9 +2,9 @@
   "slug": "anduril-industries",
   "name": "Anduril Industries",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-10T08:41:45.967Z",
-  "totalPostings": 10,
+  "totalPostings": 11,
   "avgPostingDurationDays": 24.7,
   "topLocations": [
     {
@@ -14,13 +14,17 @@
     {
       "hub": "London",
       "count": 2
+    },
+    {
+      "hub": "Other",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 10
+      "count": 11
     }
   ],
   "hiringMonths": [
@@ -35,9 +39,16 @@
     4,
     4,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "76ede3e89376bee4507b70bd15e517c30bdbfa27",
+      "title": "Early Career Software Development in Test (2027)",
+      "url": "",
+      "location": "Ireland",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "69ccd47bf820cf874c4974b3606d5ede8ba7484b",
       "title": "2027 Early Career Software Engineer",
@@ -98,13 +109,6 @@
       "id": "0f3613d7b77a216a10c259dcc7755b39ebb48e75",
       "title": "2027 Software Engineer Intern",
       "url": "https://boards.greenhouse.io/andurilindustries/jobs/5231488007?gh_jid=5231488007&utm_source=freehire.me",
-      "location": "Dublin, Dublin, Ireland",
-      "firstSeenAt": "2026-09-10T08:41:45.967Z"
-    },
-    {
-      "id": "caa023ea4a58af76df4d203f49f3c6f4fc63c466",
-      "title": "2027 Software Quality Assurance Intern",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5232025007?gh_jid=5232025007&utm_source=freehire.me",
       "location": "Dublin, Dublin, Ireland",
       "firstSeenAt": "2026-09-10T08:41:45.967Z"
     }

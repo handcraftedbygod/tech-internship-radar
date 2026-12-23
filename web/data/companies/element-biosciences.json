@@ -2,14 +2,14 @@
   "slug": "element-biosciences",
   "name": "Element Biosciences",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-12-20T10:00:02.220Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "swe",
       "label": "Software",
       "count": 2
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     0,
     0,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "04929f818dfc8bcb2d7ae1d10d1207066cc575ae",
+      "title": "Embedded System Intern",
+      "url": "https://go.vansh.nyc/27N",
+      "location": "San Diego, CA",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "65af032ef97f26fa99a7e4d0cd90a64463470e27",
       "title": "Software Development Intern",

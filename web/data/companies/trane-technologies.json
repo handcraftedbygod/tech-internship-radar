@@ -2,13 +2,17 @@
   "slug": "trane-technologies",
   "name": "Trane Technologies",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-12-04T05:03:26.558Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 11.8,
   "topLocations": [
     {
       "hub": "Montreal",
+      "count": 1
+    },
+    {
+      "hub": "Other",
       "count": 1
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "34e4039244b4334b107ffd3f367be2d91008e3db",
+      "title": "New Grad 2027: Accelerated Development Program – AI & Analytics",
+      "url": "https://go.vansh.nyc/27P",
+      "location": "Davidson, NC, Minneapolis, MN",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "9c3d91a4ed6cb2896b49ad40ae95a5d6c22ccbfa",
       "title": "BrainBox AI Intern",

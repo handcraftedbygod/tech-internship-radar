@@ -2,9 +2,9 @@
   "slug": "delivery-hero",
   "name": "Delivery Hero",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-09-15T09:14:39.865Z",
-  "totalPostings": 14,
+  "totalPostings": 15,
   "avgPostingDurationDays": 8.7,
   "topLocations": [
     {
@@ -12,15 +12,15 @@
       "count": 7
     },
     {
+      "hub": "Madrid",
+      "count": 3
+    },
+    {
       "hub": "Berlin",
       "count": 2
     },
     {
       "hub": "Other",
-      "count": 2
-    },
-    {
-      "hub": "Madrid",
       "count": 2
     },
     {
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 8
+      "count": 9
     },
     {
       "id": "ai",
@@ -57,9 +57,16 @@
     3,
     2,
     7,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "12c2a118fc5bc6eaa6835147958869560e1b1647",
+      "title": "Brand Ads Data Analyst Intern Spain",
+      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000168499159",
+      "location": "Madrid, , Spain",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "8f01e317ff9cf5b5a5eac0c68bca13664bd134ee",
       "title": "Brand Ads Data Analyst Intern Spain",
@@ -122,13 +129,6 @@
       "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000159550349",
       "location": "Berlin, , Germany",
       "firstSeenAt": "2026-11-04T11:53:30.631Z"
-    },
-    {
-      "id": "0f3d20c07d9e138dd1662c8358ec76530258da01",
-      "title": "Data Analyst Intern",
-      "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000154651959",
-      "location": "Barcelona, , Spain",
-      "firstSeenAt": "2026-10-12T11:42:11.675Z"
     }
   ]
 }

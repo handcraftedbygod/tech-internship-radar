@@ -2,21 +2,21 @@
   "slug": "blablacar",
   "name": "BlaBlaCar",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-07-31T06:42:23.386Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 13.2,
   "topLocations": [
     {
       "hub": "Paris",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     },
     {
       "id": "design",
@@ -41,9 +41,16 @@
     2,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "6b14c38e7e4424cf8c7c1a1c120b6c6c7716d763",
+      "title": "Paid Acquisition Intern (Western Europe)",
+      "url": "https://jobs.lever.co/blablacar/9a538d4d-02d2-48a2-bd49-75e1f3078dd9",
+      "location": "Paris, France",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "bae50e8e1b3fb32c50da363a73f94fe988720741",
       "title": "Strategy & Business Analyst Intern",

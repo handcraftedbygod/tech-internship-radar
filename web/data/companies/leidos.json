@@ -2,21 +2,21 @@
   "slug": "leidos",
   "name": "Leidos",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-23T04:36:48.924Z",
-  "totalPostings": 35,
+  "totalPostings": 36,
   "avgPostingDurationDays": 10.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 35
+      "count": 36
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 24
+      "count": 25
     },
     {
       "id": "ai",
@@ -41,9 +41,16 @@
     1,
     10,
     11,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "6a9f287a3257ed86ddc2dc2369d9bb2a6673a4db",
+      "title": "AI/Automation Development Intern, Assessment & Authorization",
+      "url": "https://go.vansh.nyc/27Q",
+      "location": "Remote, United States",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "2a8361c8737ab059f80734554f465691061876bc",
       "title": "Software Engineering Intern",
@@ -105,13 +112,6 @@
       "title": "Software Engineering & AI Intern",
       "url": "https://www.themuse.com/jobs/leidos/software-engineering-ai-intern-3baaf3",
       "location": "Gambrills, MD",
-      "firstSeenAt": "2026-11-06T11:51:47.337Z"
-    },
-    {
-      "id": "ed6d14d831bb57e54288c655fd9aa90556c56990",
-      "title": "Software Engineering & AI Intern",
-      "url": "https://www.themuse.com/jobs/leidos/software-engineering-ai-intern-dbaa20",
-      "location": "Flexible / Remote",
       "firstSeenAt": "2026-11-06T11:51:47.337Z"
     }
   ]

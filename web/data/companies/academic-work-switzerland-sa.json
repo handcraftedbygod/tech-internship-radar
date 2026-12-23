@@ -2,14 +2,14 @@
   "slug": "academic-work-switzerland-sa",
   "name": "Academic Work Switzerland SA",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-08T04:55:09.600Z",
-  "totalPostings": 14,
+  "totalPostings": 15,
   "avgPostingDurationDays": 11.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 12
+      "count": 13
     },
     {
       "hub": "Zurich",
@@ -26,6 +26,11 @@
       "id": "swe",
       "label": "Software",
       "count": 1
+    },
+    {
+      "id": "biz",
+      "label": "Business",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -40,9 +45,16 @@
     1,
     6,
     5,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "47d77fcc43639af617acad8c9fd0499883529ea0",
+      "title": "Junior Data Analyst – Analyse de données & Business Insights (H/F)",
+      "url": "",
+      "location": "Genève",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "0f439f2e8e899a6da1f6031c09996c5ac2884463",
       "title": "Junior Data Engineer: Real-Time Energy Pipelines on AWS",
@@ -104,13 +116,6 @@
       "title": "Data Engineer Junior   100%",
       "url": "https://europa.eu/eures/portal/jv-se/jv-details/NzVmZjVmOTQtNzY2NC00Y2E3LTk4OGYtZTZlYjdhOTZkZWUwIDYx?lang=en&utm_source=freehire.me",
       "location": "Lausanne, Switzerland",
-      "firstSeenAt": "2026-10-03T09:43:01.413Z"
-    },
-    {
-      "id": "5190ba0bfa081f58ac9886d390166c8ef8f81982",
-      "title": "Data Engineer Junior   100%",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/NzVmZjVmOTQtNzY2NC00Y2E3LTk4OGYtZTZlYjdhOTZkZWUwIDYx?lang=en",
-      "location": "Switzerland",
       "firstSeenAt": "2026-10-03T09:43:01.413Z"
     }
   ]

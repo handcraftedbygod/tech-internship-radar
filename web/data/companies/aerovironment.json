@@ -2,21 +2,21 @@
   "slug": "aerovironment",
   "name": "AeroVironment",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 12,
+  "totalPostings": 13,
   "avgPostingDurationDays": 10.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 12
+      "count": 13
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 8
+      "count": 9
     },
     {
       "id": "ai",
@@ -36,9 +36,16 @@
     0,
     7,
     2,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "a8f1ae4a7b39c2ba062a852dee8e7e9b3f2c8883",
+      "title": "Software Engineering Intern, Underwater Robotics",
+      "url": "https://go.vansh.nyc/27D",
+      "location": "Pottstown, PA",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "c5b61a99ea20bf3639e5295d54e798d81ef6cb2a",
       "title": "Junior Software Quality Engineer",
@@ -101,13 +108,6 @@
       "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/San-Diego-CA/Software-Engineering-Intern_8828",
       "location": "San Diego, CA",
       "firstSeenAt": "2026-10-22T09:11:21.738Z"
-    },
-    {
-      "id": "9dbbf386aab79e3a19b1efd4b951ac4aba754a2b",
-      "title": "Machine Learning Engineering Intern",
-      "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Centreville-VA/Machine-Learning-Engineering-Intern_8941",
-      "location": "Centreville, VA",
-      "firstSeenAt": "2026-10-21T09:13:09.926Z"
     }
   ]
 }
