@@ -2,21 +2,21 @@
   "slug": "lloyds-banking",
   "name": "Lloyds Banking Group",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-17T12:49:11.259Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 10.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     },
     {
       "id": "ai",
@@ -36,9 +36,16 @@
     0,
     0,
     4,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "8dd50919fd6e954246b5637f529ef0a5411b0dd8",
+      "title": "Software Engineer Graduate Scheme Lloyds Banking Group Talent",
+      "url": "",
+      "location": "Leeds, United Kingdom",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "e28b8ebb5c8759c062e617dc6026956dc4d51b99",
       "title": "Software Engineer Graduate Scheme (Bristol)",

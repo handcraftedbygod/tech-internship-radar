@@ -2,14 +2,14 @@
   "slug": "takeda",
   "name": "Takeda",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-08T15:15:13.557Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 12.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "ai",
       "label": "Data / AI",
       "count": 3
+    },
+    {
+      "id": "biz",
+      "label": "Business",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     0,
     0,
     0,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "18a30dda34df76469530cd645a6ffd31fbfa482a",
+      "title": "Business Excellence Intern",
+      "url": "https://go.vansh.nyc/27u",
+      "location": "Round Lake, IL",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "0293f0d83f26d8e3fe1854a93ac2688c4991497a",
       "title": "Quality Systems & Data Analytics Intern",

@@ -2,14 +2,14 @@
   "slug": "bosch",
   "name": "Bosch Group",
   "tier": null,
-  "currentOpenings": 7,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 57,
-  "avgPostingDurationDays": 9.7,
+  "totalPostings": 58,
+  "avgPostingDurationDays": 9.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 43
+      "count": 44
     },
     {
       "hub": "Stuttgart",
@@ -37,7 +37,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 24
+      "count": 25
     },
     {
       "id": "hw",
@@ -62,9 +62,16 @@
     5,
     13,
     8,
-    13
+    14
   ],
   "recentPostings": [
+    {
+      "id": "8dc32f17679afe3ebea117dc02091254f449c29b",
+      "title": "Software Engineer Intern, Agentic AI Platform",
+      "url": "https://go.vansh.nyc/27t",
+      "location": "Sunnyvale, CA",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "c7730efcef3f21a3fed42fdbbb12fa77ebe39fc2",
       "title": "Werkstudent im Bereich Agentic AI, AI Security und Developer Automation (w/m/div.)",
@@ -127,13 +134,6 @@
       "url": "https://go.vansh.nyc/1X8",
       "location": "Albion, IN",
       "firstSeenAt": "2026-12-11T20:28:28.836Z"
-    },
-    {
-      "id": "4524a25e36b37fb13c71759ca91cdad3380a78a5",
-      "title": "Praktikum in Data Analytics und Automation",
-      "url": "",
-      "location": "Wernau (Neckar), BW, de",
-      "firstSeenAt": "2026-12-08T15:15:13.557Z"
     }
   ]
 }

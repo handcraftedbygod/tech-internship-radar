@@ -2,20 +2,25 @@
   "slug": "kodiak-robotics",
   "name": "Kodiak Robotics",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-26T04:39:57.262Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 14.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "dfb1eb3d2cd7f8f0e5fc979c4242a49b0c4d60a2",
+      "title": "Software Intern",
+      "url": "https://go.vansh.nyc/27p",
+      "location": "Mountain View, CA",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "ed42d93bdc073f4b07fc8b28745010aef8291f25",
       "title": "Winter 2027 Intern, Artificial Intelligence/Machine Learning",

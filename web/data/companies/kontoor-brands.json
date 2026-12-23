@@ -2,14 +2,14 @@
   "slug": "kontoor-brands",
   "name": "Kontoor Brands",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-12-20T10:00:02.220Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "ai",
       "label": "Data / AI",
       "count": 2
+    },
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     0,
     0,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "77b5fbbbc4588a7f12f1c8c0aff6ef066105183a",
+      "title": "Information Security Intern",
+      "url": "https://go.vansh.nyc/280",
+      "location": "Greensboro, NC",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "56ad492c8d43fd5b456fba6956fab5cd213fe802",
       "title": "Data & Analytics Intern, Analytics & Data Governance",

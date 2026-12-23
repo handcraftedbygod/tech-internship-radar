@@ -2,14 +2,14 @@
   "slug": "t-mobile",
   "name": "T-Mobile",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-10-22T09:11:21.738Z",
-  "totalPostings": 32,
+  "totalPostings": 33,
   "avgPostingDurationDays": 11.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 31
+      "count": 32
     },
     {
       "hub": "New York",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 19
+      "count": 20
     },
     {
       "id": "ai",
@@ -50,9 +50,16 @@
     0,
     6,
     19,
-    7
+    8
   ],
   "recentPostings": [
+    {
+      "id": "5a9f2c474b52c396fe0f0e83d1b5db47d40323ea",
+      "title": "CyberSecurity Engineer Intern",
+      "url": "https://go.vansh.nyc/27G",
+      "location": "Atlanta, GA",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "593501a620ebddf10fa512d712478f7b354a2592",
       "title": "CSOC Intern",
@@ -115,13 +122,6 @@
       "url": "https://go.vansh.nyc/1Ik",
       "location": "Atlanta, GA",
       "firstSeenAt": "2026-11-25T13:55:54.997Z"
-    },
-    {
-      "id": "558aef70860902ed591702bc4f2f841eb13cc351",
-      "title": "Software Engineering AI Intern",
-      "url": "https://go.vansh.nyc/1Bx",
-      "location": "Atlanta, GA",
-      "firstSeenAt": "2026-11-18T12:41:19.497Z"
     }
   ]
 }

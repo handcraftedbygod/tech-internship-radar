@@ -2,14 +2,14 @@
   "slug": "reply-deutschland",
   "name": "Reply Deutschland SE",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-27T15:01:46.813Z",
-  "totalPostings": 25,
+  "totalPostings": 28,
   "avgPostingDurationDays": 8.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 17
+      "count": 19
     },
     {
       "hub": "Berlin",
@@ -17,7 +17,7 @@
     },
     {
       "hub": "Munich",
-      "count": 2
+      "count": 3
     },
     {
       "hub": "Düsseldorf",
@@ -28,12 +28,12 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 21
+      "count": 23
     },
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 5
     }
   ],
   "hiringMonths": [
@@ -48,9 +48,30 @@
     0,
     11,
     12,
-    1
+    4
   ],
   "recentPostings": [
+    {
+      "id": "fc3abd0d4a91526c8f1d7226db54e76a2508d1bd",
+      "title": "Junior Cybersecurity Engineer (m/w/d) Network & Infrastructure",
+      "url": "",
+      "location": "Cologne",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
+    {
+      "id": "f64bb3fcb65429a20301acdb5f1c431d00522a0c",
+      "title": "Junior Machine Learning Engineer (m/w/d) - Munich",
+      "url": "",
+      "location": "Munich",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
+    {
+      "id": "0574d3db13d262f64bdb22352b40b0abf6758fa6",
+      "title": "Junior Data Scientist (m/w/d) - Hamburg",
+      "url": "",
+      "location": "Hamburg",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "24f4574ef9d0acaac1d71c7d7d626079ad17e07f",
       "title": "(Junior) Forward Deployed Engineer - AI & Software Engineering (m/w/d) - System Engineering / Admin,",
@@ -99,27 +120,6 @@
       "url": "https://de.whatjobs.com/pub_api__cpl__503852694__7078?utm_campaign=publisher&utm_medium=api&geoID=1122&utm_source=freehire.me",
       "location": "Berlin, Germany",
       "firstSeenAt": "2026-11-09T12:33:55.591Z"
-    },
-    {
-      "id": "699be3b1708e66e0a7336a16f863e99847223ebc",
-      "title": "Junior Data Engineer (m/w/d) - Datenbankentwicklung/BI, Ingenieur",
-      "url": "https://de.whatjobs.com/pub_api__cpl__504043103__7078?utm_campaign=publisher&utm_medium=api&geoID=7110&utm_source=freehire.me",
-      "location": "Köln, Germany",
-      "firstSeenAt": "2026-11-09T12:33:55.591Z"
-    },
-    {
-      "id": "3e7d3db943544bc78584d4fbffa3eebdd5bf96c2",
-      "title": "(Junior) Data Scientist / AI Engineer (m/w/d) - Datenbankentwicklung/BI, Ingenieur",
-      "url": "https://de.whatjobs.com/pub_api__cpl__504039259__7078?utm_campaign=publisher&utm_medium=api&geoID=6&utm_source=freehire.me",
-      "location": "Hamburg, Germany",
-      "firstSeenAt": "2026-11-09T12:33:55.591Z"
-    },
-    {
-      "id": "6fe79cf78ae63d395b6f4a35ccb009211d53c331",
-      "title": "(Junior) Data Scientist / AI Engineer (m/w/d) - Datenbankentwicklung/BI, Ingenieur",
-      "url": "https://de.whatjobs.com/pub_api__cpl__503216314__7078?utm_campaign=publisher&utm_medium=api&geoID=6&utm_source=freehire.me",
-      "location": "Hamburg, Germany",
-      "firstSeenAt": "2026-11-08T11:04:42.595Z"
     }
   ]
 }

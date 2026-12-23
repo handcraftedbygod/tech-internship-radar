@@ -2,9 +2,9 @@
   "slug": "glovo",
   "name": "Glovo",
   "tier": null,
-  "currentOpenings": 18,
+  "currentOpenings": 20,
   "firstTrackedAt": "2026-08-24T21:11:48.426Z",
-  "totalPostings": 119,
+  "totalPostings": 121,
   "avgPostingDurationDays": 30.4,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Madrid",
-      "count": 29
+      "count": 31
     },
     {
       "hub": "Lisbon",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 94
+      "count": 96
     },
     {
       "id": "biz",
@@ -58,9 +58,23 @@
     26,
     25,
     24,
-    11
+    13
   ],
   "recentPostings": [
+    {
+      "id": "0bddbdece145b238feb88bdf649d5584623038d3",
+      "title": "Brand Ads Data Analyst Intern Spain",
+      "url": "https://careers.glovoapp.com/job/brand-ads-data-analyst-intern-spain-in-madrid-spain-jid-744000168499159/",
+      "location": "Madrid, Spain",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
+    {
+      "id": "bd0911398582a60b8394b861e0705b5629a84dc5",
+      "title": "Intern Account Manager Regions Spain",
+      "url": "https://careers.glovoapp.com/job/intern-account-manager-regions-spain-in-madrid-spain-jid-744000168509994/",
+      "location": "Madrid, Spain",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "31086f607e7ceb63c52d216977c90302c20a806c",
       "title": "Impact and Sustainability Intern",
@@ -116,20 +130,6 @@
       "url": "https://careers.glovoapp.com/job/intern-sales-top-accounts-north-portugal-in-porto-portugal-jid-744000165086369/",
       "location": "Porto, Portugal",
       "firstSeenAt": "2026-12-04T05:03:26.558Z"
-    },
-    {
-      "id": "1d3656b679f16c3dedb27992465d954cc89b07e5",
-      "title": "Junior Learning Specialist Global",
-      "url": "https://careers.glovoapp.com/job/junior-learning-specialist-global-in-barcelona-spain-jid-744000164834510/",
-      "location": "Barcelona, Spain",
-      "firstSeenAt": "2026-12-03T03:29:49.062Z"
-    },
-    {
-      "id": "1c261fd47c98c08e60737f597816e61cd4ac285e",
-      "title": "Junior Commertial Training Specialist",
-      "url": "https://careers.glovoapp.com/job/junior-commertial-training-specialist-in-barcelona-spain-jid-744000164836377/",
-      "location": "Barcelona, Spain",
-      "firstSeenAt": "2026-12-03T03:29:49.062Z"
     }
   ]
 }

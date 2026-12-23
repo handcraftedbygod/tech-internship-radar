@@ -2,20 +2,25 @@
   "slug": "joincapgeminicom",
   "name": "join.capgemini.com",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-12-14T20:29:52.402Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "902d95db6d41429ade3413328ad3657be7db3a02",
+      "title": "Junior Software Platform Engineer",
+      "url": "",
+      "location": "Utrecht",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "ce098ac28c10b118363b172c63c3cd1f0bbbd33c",
       "title": "Junior Software Engineer Cloud AI - AWS/GCP (Stockholm, Göteborg & Malmö)",

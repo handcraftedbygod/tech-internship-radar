@@ -2,25 +2,25 @@
   "slug": "invosy-finland",
   "name": "Invosy Finland Oy",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-08-11T05:08:26.876Z",
-  "totalPostings": 4,
+  "totalPostings": 8,
   "avgPostingDurationDays": 12.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 4
     },
     {
       "hub": "Helsinki",
-      "count": 2
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 8
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,37 @@
     0,
     0,
     0,
-    0
+    4
   ],
   "recentPostings": [
+    {
+      "id": "6239468f7c3fc6a77fa32170ead25210e4d128bd",
+      "title": "Junior Back-end Developer",
+      "url": "",
+      "location": "Helsinki, Finland",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
+    {
+      "id": "a50ebf76b42ad5f660c09c32e65bb51db0a98d9e",
+      "title": "Trainee Back-end Developer",
+      "url": "",
+      "location": "Helsinki, Finland",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
+    {
+      "id": "4ffc91a76edcaaaa01b0bcdc3a9b72a8870c092b",
+      "title": "Trainee Back-end Developer",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/NzliOWExYTMtMDc3Yy00ZTg1LThhOTEtNjE4NjRmY2VlYWFiIDgx?lang=en",
+      "location": "Finland",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
+    {
+      "id": "1a7569c306adf1d7f45438d4433f1f4302c672d0",
+      "title": "Junior Back-end Developer",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/ZGMxOGM4MGYtOTM0OS00MDQxLTliYWYtZDk3MmE5Mzg4NmQ2IDgx?lang=en",
+      "location": "Finland",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "a94929f489c34133e92285e2b993d016676f3837",
       "title": "Junior Back-end Developer",

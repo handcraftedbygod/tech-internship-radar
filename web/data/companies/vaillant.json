@@ -2,20 +2,25 @@
   "slug": "vaillant",
   "name": "Vaillant Group",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-12-14T20:29:52.402Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7.6,
   "topLocations": [
     {
       "hub": "Katowice",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "biz",
       "label": "Business",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "a2729dd42696551fe6732baab9a12fa9c97fa3ec",
+      "title": "Junior Data Engineer (Katowice, PL, 40-202)",
+      "url": "",
+      "location": "Katowice, Poland",
+      "firstSeenAt": "2026-12-23T11:14:27.180Z"
+    },
     {
       "id": "05e5a249542711137251e685eca1706ce765e38b",
       "title": "Junior Full-Stack Developer – Build Digital Business Tools (Hybrid)",
