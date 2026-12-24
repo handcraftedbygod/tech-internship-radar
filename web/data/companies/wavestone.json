@@ -2,18 +2,18 @@
   "slug": "wavestone",
   "name": "Wavestone",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-09T05:05:05.965Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 10,
   "topLocations": [
     {
-      "hub": "Paris",
+      "hub": "Other",
       "count": 2
     },
     {
-      "hub": "Other",
-      "count": 1
+      "hub": "Paris",
+      "count": 2
     }
   ],
   "topDisciplines": [
@@ -25,7 +25,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -40,9 +40,16 @@
     2,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "663665256d437ccc9f6f6f56b4912e0601f0cfb0",
+      "title": "Undergraduate Cybersecurity Intern",
+      "url": "https://go.vansh.nyc/28y",
+      "location": "Pittsburgh, PA",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "2e80625c5bd95d044e6b36629dcdae05d35ad64b",
       "title": "Account Manager junior | Artificial Intelligence & Digital Transformation",

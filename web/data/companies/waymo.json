@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 1,
   "firstTrackedAt": "2026-09-02T08:26:00.692Z",
-  "totalPostings": 43,
-  "avgPostingDurationDays": 18,
+  "totalPostings": 44,
+  "avgPostingDurationDays": 17.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 21
+      "count": 22
     },
     {
       "hub": "London",
@@ -28,7 +28,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 33
+      "count": 34
     },
     {
       "id": "swe",
@@ -48,9 +48,16 @@
     7,
     23,
     7,
-    6
+    7
   ],
   "recentPostings": [
+    {
+      "id": "1de45af7f2bbd1f9bd8bc9b7cf685e904aedd68f",
+      "title": "2027 Summer Intern,  MS/PhD, Machine Learning Intern",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
+      "location": "Mountain View, CA",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "e7dc5ae7457aef8db58f04ade9bd2810afe0bc2d",
       "title": "Infrastructure Software Engineer Intern, Simulation",
@@ -112,13 +119,6 @@
       "title": "2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations",
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8304574",
       "location": "San Francisco, CA",
-      "firstSeenAt": "2026-11-25T13:55:54.997Z"
-    },
-    {
-      "id": "7ed9d2e440e0aaa4ba96c2c50d32ea03b84fbc35",
-      "title": "2027 Summer Intern, Machine Learning, MS/PhD, Simulation Realism (World Model) ",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8358262",
-      "location": "Mountain View, CA",
       "firstSeenAt": "2026-11-25T13:55:54.997Z"
     }
   ]

@@ -2,21 +2,25 @@
   "slug": "telemedi",
   "name": "Telemedi",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-15T04:30:16.064Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 10.7,
   "topLocations": [
     {
       "hub": "Warsaw",
       "count": 4
+    },
+    {
+      "hub": "Other",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 5
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     2,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "89d8c0557bdbb33d8574d4554a0b3952b2697dd0",
+      "title": "Junior Full-Stack Agentic Developer — Hybrid (Warsaw)",
+      "url": "",
+      "location": "Poland",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "ab8fd57203a7a2cecd7599219ee213f1732cb7b5",
       "title": "Junior Agentic Full-Stack Developer - Hybrid (Warsaw)",

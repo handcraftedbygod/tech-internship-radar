@@ -2,14 +2,14 @@
   "slug": "westinghouse-electric-company",
   "name": "Westinghouse Electric Company",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-21T09:13:09.926Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 9.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "swe",
       "label": "Software",
       "count": 4
+    },
+    {
+      "id": "biz",
+      "label": "Business",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     0,
     4,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "4c58cbb0635498c8757276fb9ad6d631021d3b59",
+      "title": "New Grad 2027: Business Systems and Tools Specialist, Leadership Development Program",
+      "url": "https://go.vansh.nyc/28C",
+      "location": "Cranberry Township, PA",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "b910b6a846eb2ff63d2eed7d4184f7fdb5f2c911",
       "title": "Software Engineering Intern",

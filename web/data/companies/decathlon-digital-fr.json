@@ -2,9 +2,9 @@
   "slug": "decathlon-digital-fr",
   "name": "Decathlon Digital FR",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 18.7,
   "topLocations": [
     {
@@ -13,14 +13,14 @@
     },
     {
       "hub": "Paris",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 3
+      "count": 4
     },
     {
       "id": "swe",
@@ -40,9 +40,16 @@
     3,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "a09caff1a63e149ee48fe348813be24e3da29b91",
+      "title": "Data Scientist - Internship - Downstream Forecast (f/m/d)",
+      "url": "",
+      "location": "Lille, Upline, Nord, France; Paris, Paris, France",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "9a3167eee7ecc055a1e8c67e89b60756d2da92bf",
       "title": "Data analyst Intern (6 months) - Inventory Management - Value Chain (f/m/d)",

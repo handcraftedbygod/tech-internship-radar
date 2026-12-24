@@ -2,21 +2,21 @@
   "slug": "delta-dental",
   "name": "Delta Dental",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-28T10:22:09.805Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 13.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "58b562c73016dab4d203598074da717a43722f96",
+      "title": "Application Development Intern",
+      "url": "https://go.vansh.nyc/28K",
+      "location": "Okemos, MI",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "e2faed568fe8bf47ffe893cfdbf677801d758fdb",
       "title": "Application Development Intern",

@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 4,
   "firstTrackedAt": "2026-10-09T11:10:10.640Z",
-  "totalPostings": 42,
+  "totalPostings": 43,
   "avgPostingDurationDays": 10.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 33
+      "count": 34
     },
     {
       "hub": "Munich",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 25
+      "count": 26
     },
     {
       "id": "design",
@@ -58,9 +58,16 @@
     0,
     24,
     11,
-    7
+    8
   ],
   "recentPostings": [
+    {
+      "id": "e43be31e1a81a7f399985017268374844b5da510",
+      "title": "GPU Software Development Engineer",
+      "url": "https://go.vansh.nyc/28F",
+      "location": "Folsom, CA",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "89ef5d510b14b451f04091cc454171a51389d043",
       "title": "High Speed SerDes Logic Design Intern",
@@ -123,13 +130,6 @@
       "url": "https://go.vansh.nyc/1Ie",
       "location": "Fort Collins, CO, Hillsboro, OR, Santa Clara, CA, Austin, TX",
       "firstSeenAt": "2026-11-25T13:55:54.997Z"
-    },
-    {
-      "id": "cfa63be059a6ba4168e64f83036695acc8918c0b",
-      "title": "AI Software Development Intern",
-      "url": "https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/AI-Software-Development-Intern_JR0288895?utm_source=freehire.me",
-      "location": "Poland, Gdansk",
-      "firstSeenAt": "2026-11-18T12:41:19.497Z"
     }
   ]
 }

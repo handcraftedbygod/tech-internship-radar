@@ -2,14 +2,14 @@
   "slug": "luza",
   "name": "LUZA Group",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-07T10:41:15.202Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 12,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     },
     {
       "hub": "Lisbon",
@@ -21,6 +21,11 @@
       "id": "swe",
       "label": "Software",
       "count": 2
+    },
+    {
+      "id": "biz",
+      "label": "Business",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -35,9 +40,16 @@
     2,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "b375cd7f8787a167e9e8ac30b20038038fcf5557",
+      "title": "Business Developer - Junior",
+      "url": "",
+      "location": "Oliveira de Azemeis, Portugal",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "e14374123f3395a536b6287c68b80964f04c07b5",
       "title": "Junior DevOps / ELK Engineer",

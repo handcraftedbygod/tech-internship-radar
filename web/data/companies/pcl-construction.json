@@ -2,20 +2,25 @@
   "slug": "pcl-construction",
   "name": "PCL Construction",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-25T13:55:54.997Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 13.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "afca79d0fbb55e567bd6fb56623cc88c46e84a7d",
+      "title": "Student AI Developer Intern",
+      "url": "https://go.vansh.nyc/28x",
+      "location": "Edmonton, Canada",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "558f703a3ceb905d829a152a185a5d03bb17942d",
       "title": "Cybersecurity Intern",

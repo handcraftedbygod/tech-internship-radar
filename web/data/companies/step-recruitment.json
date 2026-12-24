@@ -2,21 +2,21 @@
   "slug": "step-recruitment",
   "name": "Step Recruitment Ltd",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-09-26T09:09:02.243Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 5
+      "count": 6
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     },
     {
       "id": "biz",
@@ -41,9 +41,16 @@
     1,
     2,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "31b69d0219a8c2c30b0aebd859990d9e5d5015cd",
+      "title": "Digital Data Analyst Internship",
+      "url": "https://www.adzuna.co.uk/jobs/details/6018750989?utm_medium=api&utm_source=aa2b179f",
+      "location": "Corby, Northamptonshire",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "7f34adb1e2522377ac7442057250bcbf08f1a969",
       "title": "Software Development and Firmware Engineering Intern",

@@ -2,13 +2,17 @@
   "slug": "p-g",
   "name": "P&G",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-12-01T22:17:19.392Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7.8,
   "topLocations": [
     {
       "hub": "Other",
+      "count": 1
+    },
+    {
+      "hub": "Madrid",
       "count": 1
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "62754e08075a602ccfa532f3db2090f24e7697a0",
+      "title": "Data Engineer Internship (M/F/X) - €1.200 A Month",
+      "url": "",
+      "location": "Madrid, Spain",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "b19264de6cb70c319eb9320b828819e86522da17",
       "title": "Data Engineer Internship (M/F/X) - €1.200 A Month",

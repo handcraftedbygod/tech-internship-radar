@@ -2,14 +2,14 @@
   "slug": "glovo",
   "name": "Glovo",
   "tier": null,
-  "currentOpenings": 20,
+  "currentOpenings": 19,
   "firstTrackedAt": "2026-08-24T21:11:48.426Z",
-  "totalPostings": 121,
-  "avgPostingDurationDays": 30.4,
+  "totalPostings": 122,
+  "avgPostingDurationDays": 31.1,
   "topLocations": [
     {
       "hub": "Barcelona",
-      "count": 74
+      "count": 75
     },
     {
       "hub": "Madrid",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 96
+      "count": 97
     },
     {
       "id": "biz",
@@ -58,9 +58,16 @@
     26,
     25,
     24,
-    13
+    14
   ],
   "recentPostings": [
+    {
+      "id": "14bdca31c4382f9ae4f2af0311c259c464220041",
+      "title": "Intern Catalog Content Global HQ",
+      "url": "https://careers.glovoapp.com/job/intern-catalog-content-global-hq-in-barcelona-spain-jid-744000168722981/",
+      "location": "Barcelona, Spain",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "0bddbdece145b238feb88bdf649d5584623038d3",
       "title": "Brand Ads Data Analyst Intern Spain",
@@ -122,13 +129,6 @@
       "title": "Intern Account Manager Regions Spain",
       "url": "https://careers.glovoapp.com/job/intern-account-manager-regions-spain-in-madrid-spain-jid-744000165088499/",
       "location": "Madrid, Spain",
-      "firstSeenAt": "2026-12-04T05:03:26.558Z"
-    },
-    {
-      "id": "9b7ba6b2c2ed634ce9969fac8c3617525f9346bc",
-      "title": "Intern Sales Top Accounts North Portugal",
-      "url": "https://careers.glovoapp.com/job/intern-sales-top-accounts-north-portugal-in-porto-portugal-jid-744000165086369/",
-      "location": "Porto, Portugal",
       "firstSeenAt": "2026-12-04T05:03:26.558Z"
     }
   ]

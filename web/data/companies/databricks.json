@@ -2,9 +2,9 @@
   "slug": "databricks",
   "name": "Databricks",
   "tier": "elite",
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-07-22T22:03:05.155Z",
-  "totalPostings": 35,
+  "totalPostings": 37,
   "avgPostingDurationDays": 52.5,
   "topLocations": [
     {
@@ -42,7 +42,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 4
     },
     {
       "id": "design",
@@ -62,9 +62,23 @@
     0,
     19,
     9,
-    2
+    4
   ],
   "recentPostings": [
+    {
+      "id": "d738bbad93817ef4f4c34020244f70e0066baeec",
+      "title": "New Grad: AI Forward Deployed Engineer",
+      "url": "https://go.vansh.nyc/28l",
+      "location": "San Francisco, CA, New York, NY",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
+    {
+      "id": "a70840cfd583fddfb8ee6ccc492719bbf98362bd",
+      "title": "AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
+      "location": "New York City, New York; San Francisco, California",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "39d849f8f30cd8974cdc0b5188bbbaab844dd74b",
       "title": "Software Engineer - New Grad (2027 Start) - London",
@@ -119,20 +133,6 @@
       "title": "Software Engineer - New Grad (2027 Start) - Berlin",
       "url": "https://www.arbeitnow.com/jobs/companies/databricks/software-engineer-new-grad-2027-start-berlin-199066",
       "location": "Berlin",
-      "firstSeenAt": "2026-11-03T11:39:05.497Z"
-    },
-    {
-      "id": "94d8321bf0bc04420ac04e558922a4b6681d4f6b",
-      "title": "Software Engineer - New Grad (2027 Start) - London",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8847747002",
-      "location": "London, United Kingdom",
-      "firstSeenAt": "2026-11-03T11:39:05.497Z"
-    },
-    {
-      "id": "aa49c1b8a12036f7497a48755d766c34a4c600cd",
-      "title": "Software Engineer - New Grad (2027 Start) - Berlin",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6886281002",
-      "location": "Berlin, Germany",
       "firstSeenAt": "2026-11-03T11:39:05.497Z"
     }
   ]

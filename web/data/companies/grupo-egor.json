@@ -2,14 +2,18 @@
   "slug": "grupo-egor",
   "name": "Grupo Egor",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-30T10:44:41.092Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 7,
   "topLocations": [
     {
       "hub": "Lisbon",
       "count": 2
+    },
+    {
+      "hub": "Other",
+      "count": 1
     }
   ],
   "topDisciplines": [
@@ -17,6 +21,11 @@
       "id": "biz",
       "label": "Business",
       "count": 2
+    },
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +40,16 @@
     0,
     2,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "234fe9e920c81e0516f824ffb26597c57ebae6a5",
+      "title": "Junior QA Engineer (m/f)",
+      "url": "",
+      "location": "Porto",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "a6885e82e1381afdd781424c648a83bd053eb031",
       "title": "Sales Data Analyst Trainee (m/f)",

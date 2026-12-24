@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 2,
   "firstTrackedAt": "2026-11-20T12:32:34.034Z",
-  "totalPostings": 6,
-  "avgPostingDurationDays": 14.1,
+  "totalPostings": 7,
+  "avgPostingDurationDays": 13.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 5
+      "count": 6
     },
     {
       "hub": "Toronto",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     },
     {
       "id": "ai",
@@ -40,9 +40,16 @@
     0,
     0,
     3,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "4b48c2ee11b786f25b25892129df6c7805bada16",
+      "title": "Full Stack Developer (Master's)",
+      "url": "https://go.vansh.nyc/28k",
+      "location": "Remote",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "710bfa4005a37775bb8aa19934c40e26901685e9",
       "title": "AI & ML Engineer (Master's)",

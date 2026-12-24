@@ -2,9 +2,9 @@
   "slug": "snowflake",
   "name": "Snowflake",
   "tier": "notable",
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 27,
+  "totalPostings": 28,
   "avgPostingDurationDays": 15.7,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Warsaw",
-      "count": 6
+      "count": 7
     },
     {
       "hub": "Berlin",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 15
+      "count": 16
     },
     {
       "id": "ai",
@@ -62,9 +62,16 @@
     7,
     5,
     9,
-    5
+    6
   ],
   "recentPostings": [
+    {
+      "id": "51d06b72f4782d8f2e416ce85fb4185aa82afb41",
+      "title": "Software Engineer Intern - Warsaw Security",
+      "url": "https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52",
+      "location": "PL-Warsaw-Lixa C",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "38ba8d692f3a7156859cd65e5aa2a869ea86e169",
       "title": "Applied AI Intern - Warsaw 2027",
@@ -126,13 +133,6 @@
       "title": "Software Engineer Intern, Database Engineering",
       "url": "https://go.vansh.nyc/1Dp",
       "location": "Menlo Park, CA, Bellevue, WA",
-      "firstSeenAt": "2026-11-20T12:32:34.034Z"
-    },
-    {
-      "id": "1f14fcfd903e8a12ed700a3c88a5922ad0ebf06b",
-      "title": "Software Engineer Intern (Core, Infrastructure & Security) — Summer 2027",
-      "url": "https://jobs.ashbyhq.com/snowflake/e194759e-3a20-47c9-868d-f47179613897",
-      "location": "US-CA-Menlo Park",
       "firstSeenAt": "2026-11-20T12:32:34.034Z"
     }
   ]

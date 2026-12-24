@@ -2,21 +2,21 @@
   "slug": "veolia",
   "name": "Veolia",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-04T08:34:08.869Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 8.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     },
     {
       "id": "biz",
@@ -36,9 +36,16 @@
     1,
     1,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "991e8be2c33dff7bbb99e68f023ec12bb42b8332",
+      "title": "Manufacturing Software Engineer Intern",
+      "url": "https://go.vansh.nyc/28p",
+      "location": "Boulder, CO",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "67299dd0150bdd8651ea125dd6512366501455c9",
       "title": "Stagiaire Data Analyst F/H",
