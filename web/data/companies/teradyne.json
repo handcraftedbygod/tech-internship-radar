@@ -4,19 +4,19 @@
   "tier": null,
   "currentOpenings": 2,
   "firstTrackedAt": "2026-12-06T12:58:45.089Z",
-  "totalPostings": 4,
-  "avgPostingDurationDays": 11.3,
+  "totalPostings": 5,
+  "avgPostingDurationDays": 11.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 5
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    4
+    5
   ],
   "recentPostings": [
+    {
+      "id": "908aef526a00c76aac3df7b940e971a56d0b07af",
+      "title": "Software Engineer",
+      "url": "https://go.vansh.nyc/28e",
+      "location": "Agoura Hills, CA",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "e7d7de60609fd8707e8f5f244d0da8cd91b036e5",
       "title": "Software Engineer, Compute Test",

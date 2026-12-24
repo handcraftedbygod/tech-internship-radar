@@ -4,19 +4,19 @@
   "tier": null,
   "currentOpenings": 1,
   "firstTrackedAt": "2026-12-10T19:18:14.641Z",
-  "totalPostings": 1,
-  "avgPostingDurationDays": null,
+  "totalPostings": 2,
+  "avgPostingDurationDays": 13.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "dc75b65af0f57cf4055dc5609ab1a1b692cc40a9",
+      "title": "Data Engineer Intern",
+      "url": "https://go.vansh.nyc/287",
+      "location": "Bethesda, MD",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "ed0ddf9f665e8c2512979d07d3c1b2ed6e5d9bb8",
       "title": "Data Scientist Intern",

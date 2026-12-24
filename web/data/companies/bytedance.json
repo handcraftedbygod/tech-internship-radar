@@ -2,14 +2,14 @@
   "slug": "bytedance",
   "name": "ByteDance",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-05T06:26:39.961Z",
-  "totalPostings": 121,
+  "totalPostings": 122,
   "avgPostingDurationDays": 13,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 92
+      "count": 93
     },
     {
       "hub": "Seattle",
@@ -33,7 +33,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 43
+      "count": 44
     },
     {
       "id": "design",
@@ -53,9 +53,16 @@
     0,
     0,
     108,
-    7
+    8
   ],
   "recentPostings": [
+    {
+      "id": "e334f54fcc11271585f2961ddb1d45382698a23f",
+      "title": "Software Engineer Project Intern, AI Agent Security",
+      "url": "https://go.vansh.nyc/28L",
+      "location": "San Jose, CA",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "46be33e7dea46fe7e87933c613144e54e8e5dafd",
       "title": "New Grad 2027: Software Engineer (GPU Resource Efficiency)",
@@ -118,13 +125,6 @@
       "url": "https://go.vansh.nyc/18Y",
       "location": "San Jose, CA",
       "firstSeenAt": "2026-11-02T12:02:27.024Z"
-    },
-    {
-      "id": "8b93b6f9992e6c105c052138bfe6c844f46139ed",
-      "title": "New Grad 2027: Software Engineer, Traffic Infrastructure",
-      "url": "https://go.vansh.nyc/15D",
-      "location": "San Jose, CA",
-      "firstSeenAt": "2026-11-01T11:04:08.160Z"
     }
   ]
 }

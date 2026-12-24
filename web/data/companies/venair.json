@@ -2,21 +2,21 @@
   "slug": "venair",
   "name": "Venair",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-06T11:51:47.337Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 11,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "biz",
       "label": "Business",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "09794f26584a3d7d0af8ddf364a1d1fef365670f",
+      "title": "Junior Business Developer International",
+      "url": "",
+      "location": "Terrassa, ES",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "fba90034e0e9e815b984ad7949f1d497d63e9ccb",
       "title": "Junior Business Developer International",

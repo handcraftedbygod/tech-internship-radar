@@ -2,21 +2,21 @@
   "slug": "hii",
   "name": "HII",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-27T13:32:33.915Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "df4154b3afb7acbd4e0470f8e028f4b001ff1b33",
+      "title": "Software Engineer, Associate",
+      "url": "https://go.vansh.nyc/28d",
+      "location": "Benjamin Franklin Dr, MD",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "9bd4f447bfb7975bb740f13d395cd9a666a8ae0d",
       "title": "DevOps Engineer Intern",

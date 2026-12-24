@@ -2,9 +2,9 @@
   "slug": "netapp",
   "name": "NetApp",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-21T09:13:09.926Z",
-  "totalPostings": 8,
+  "totalPostings": 9,
   "avgPostingDurationDays": 11.4,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "San Francisco",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
@@ -21,6 +21,11 @@
       "id": "swe",
       "label": "Software",
       "count": 8
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -35,9 +40,16 @@
     0,
     3,
     3,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "d3fc31a96edebcc06298531c62416be449738d67",
+      "title": "AI Intern",
+      "url": "https://go.vansh.nyc/28i",
+      "location": "San Jose, CA",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "36c084599b2777d6c92c5d41c35a2be0551e4548",
       "title": "Software Engineer, Cloud",

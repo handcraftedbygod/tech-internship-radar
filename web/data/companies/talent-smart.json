@@ -4,19 +4,19 @@
   "tier": null,
   "currentOpenings": 2,
   "firstTrackedAt": "2026-12-11T20:28:28.836Z",
-  "totalPostings": 2,
-  "avgPostingDurationDays": null,
+  "totalPostings": 3,
+  "avgPostingDurationDays": 12.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "fcdb6240297071c989a78528e5257c096abf0ee3",
+      "title": "Junior Java Developer",
+      "url": "",
+      "location": "Yorkshire",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "1069acce6e1db35dbd4c3770839a45a6ba03805d",
       "title": "Junior Java Developer",

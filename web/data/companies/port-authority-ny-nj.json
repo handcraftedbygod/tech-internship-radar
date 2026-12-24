@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 8,
   "firstTrackedAt": "2026-12-10T19:18:14.641Z",
-  "totalPostings": 8,
-  "avgPostingDurationDays": null,
+  "totalPostings": 9,
+  "avgPostingDurationDays": 13.7,
   "topLocations": [
     {
       "hub": "New York",
-      "count": 6
+      "count": 7
     },
     {
       "hub": "Other",
@@ -18,13 +18,13 @@
   ],
   "topDisciplines": [
     {
-      "id": "swe",
-      "label": "Software",
-      "count": 4
-    },
-    {
       "id": "ai",
       "label": "Data / AI",
+      "count": 5
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 4
     }
   ],
@@ -40,9 +40,16 @@
     0,
     0,
     0,
-    8
+    9
   ],
   "recentPostings": [
+    {
+      "id": "edd8c3772234d6e748f227146917ea80293892ac",
+      "title": "Roadside Tolling and Data Analytics Intern",
+      "url": "https://go.vansh.nyc/28q",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "a512704e0133a6dfcd4866b4cdb5c5be76308825",
       "title": "Business & Data Analytics Intern",

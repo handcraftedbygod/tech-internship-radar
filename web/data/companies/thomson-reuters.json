@@ -2,21 +2,25 @@
   "slug": "thomson-reuters",
   "name": "Thomson Reuters",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-12T11:42:11.675Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 10.7,
   "topLocations": [
     {
       "hub": "Other",
       "count": 2
+    },
+    {
+      "hub": "Toronto",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     1,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "df3a00da9df012e30df87766f043f3d98a7215ec",
+      "title": "Research Engineer Intern",
+      "url": "https://go.vansh.nyc/28u",
+      "location": "Toronto, Canada",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "fd67efdd1b5707ffebc94a3d6f758e9301a53da7",
       "title": "Junior DevOps Engineer (Graduate, Reuters Imagen)",

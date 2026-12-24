@@ -2,21 +2,25 @@
   "slug": "allianz-technology",
   "name": "Allianz Technology",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-12-01T22:17:19.392Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 7.8,
   "topLocations": [
     {
       "hub": "Barcelona",
       "count": 2
+    },
+    {
+      "hub": "Other",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     0,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "fd10ba7d218fe69b65e8d68fa6966f681257fb22",
+      "title": "61358 - Junior Data Engineer",
+      "url": "",
+      "location": "Spain",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "b0b91d374eec11bceaf80c02f7e6f2f7e70ba0df",
       "title": "61358 - Junior Data Engineer",

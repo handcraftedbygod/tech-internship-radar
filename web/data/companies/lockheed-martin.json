@@ -2,14 +2,14 @@
   "slug": "lockheed-martin",
   "name": "Lockheed Martin",
   "tier": null,
-  "currentOpenings": 10,
+  "currentOpenings": 8,
   "firstTrackedAt": "2026-10-27T09:37:35.915Z",
-  "totalPostings": 20,
+  "totalPostings": 21,
   "avgPostingDurationDays": 12.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 19
+      "count": 20
     },
     {
       "hub": "Hannover",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 14
+      "count": 15
     },
     {
       "id": "ai",
@@ -45,9 +45,16 @@
     0,
     3,
     7,
-    10
+    11
   ],
   "recentPostings": [
+    {
+      "id": "a2741ef2a8d2e62362db189df690a9f45ed44e74",
+      "title": "Cyber Software Engineer Intern",
+      "url": "https://go.vansh.nyc/28v",
+      "location": "Herndon, VA",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "adddd578e19d7a77baaa4ed29bb3a4f99bda75ef",
       "title": "AI Factory Apps Intern",
@@ -110,13 +117,6 @@
       "url": "https://go.vansh.nyc/1Xx",
       "location": "Orlando, FL",
       "firstSeenAt": "2026-12-11T20:28:28.836Z"
-    },
-    {
-      "id": "b514105c26dd177ae616da566282ee21e5c7574f",
-      "title": "AI Intern, IT Health Digital Solutions",
-      "url": "https://go.vansh.nyc/1WM",
-      "location": "Fort Worth, TX, Orlando, FL, Owego, NY, Littleton, CO, Middlebury, CT, Arlington, VA",
-      "firstSeenAt": "2026-12-10T19:18:14.641Z"
     }
   ]
 }

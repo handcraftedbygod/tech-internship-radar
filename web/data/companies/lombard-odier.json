@@ -2,21 +2,21 @@
   "slug": "lombard-odier",
   "name": "Lombard Odier",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 6,
   "firstTrackedAt": "2026-11-17T12:49:11.259Z",
-  "totalPostings": 31,
-  "avgPostingDurationDays": 9.2,
+  "totalPostings": 35,
+  "avgPostingDurationDays": 9.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 31
+      "count": 35
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 24
+      "count": 28
     },
     {
       "id": "swe",
@@ -36,9 +36,37 @@
     0,
     0,
     21,
-    10
+    14
   ],
   "recentPostings": [
+    {
+      "id": "faf5348a694f53b20af1fd6826465dbf32919e7b",
+      "title": "Internship - Data Engineer - Accelerating Adoption Of Microsoft Fabric",
+      "url": "",
+      "location": "Genève, Switzerland",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
+    {
+      "id": "9232b1f577b4abd6dbf8023a36e728c9776d8d83",
+      "title": "Internship – Ai Software Engineer - Ai-Driven Batch-To-Service Migration For Securities Settlement",
+      "url": "",
+      "location": "Genève, Switzerland",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
+    {
+      "id": "573f6ab95c6321b4a63ffd06e0f6969736666bdf",
+      "title": "Internship – Ai Software Engineer - Ai-Powered Non-Regression Test Case Generation",
+      "url": "",
+      "location": "Genève, Switzerland",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
+    {
+      "id": "f1b1388cf915cc6d7f5df5f95c307b94dc69c6a9",
+      "title": "Internship – Software Engineer – Global Markets Services Ai Project",
+      "url": "",
+      "location": "Genève, Switzerland",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "b87844d81e62bdc1b4c9a71fe22142ea92cfb591",
       "title": "Internship - Software Engineer - Application Monitoring & Observability - No Experience Required",
@@ -80,34 +108,6 @@
       "url": "",
       "location": "Geneva",
       "firstSeenAt": "2026-12-16T00:05:43.855Z"
-    },
-    {
-      "id": "86a4f4aa0ece4382bdbed042b89abbff1394e962",
-      "title": "Internship – AI Software Engineer – AI-Powered Non-Regression Tests",
-      "url": "",
-      "location": "Geneva",
-      "firstSeenAt": "2026-12-16T00:05:43.855Z"
-    },
-    {
-      "id": "2d69738401ab342a3a53692225d0c93993a7adac",
-      "title": "Machine Learning Engineer Internship – Action Dashboard Ranking Engine",
-      "url": "",
-      "location": "Geneva",
-      "firstSeenAt": "2026-12-16T00:05:43.855Z"
-    },
-    {
-      "id": "6250236af16ee08ee9be084cb18da1baed4dc0b5",
-      "title": "Internship - Data Engineer - Optimization of Data Delivery",
-      "url": "",
-      "location": "Genève, Switzerland",
-      "firstSeenAt": "2026-12-08T15:15:13.557Z"
-    },
-    {
-      "id": "c5eb1a0b0191f15dd18342a78100413d0bea7ac9",
-      "title": "Internship – Data Engineer - Accelerating Adoption Of Microsoft Fabric",
-      "url": "",
-      "location": "Geneva, Switzerland",
-      "firstSeenAt": "2026-12-08T15:15:13.557Z"
     }
   ]
 }

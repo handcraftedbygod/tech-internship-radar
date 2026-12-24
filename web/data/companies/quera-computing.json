@@ -2,14 +2,14 @@
   "slug": "quera-computing",
   "name": "QuEra Computing",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-25T13:55:54.997Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 13.1,
   "topLocations": [
     {
       "hub": "Boston",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
@@ -21,6 +21,11 @@
     {
       "id": "product",
       "label": "Product",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -36,9 +41,16 @@
     0,
     0,
     3,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "26be0e05c565f5331ec68f209f8ef7f80b737fc5",
+      "title": "Applied AI Engineer Intern",
+      "url": "https://go.vansh.nyc/289",
+      "location": "Boston, MA",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "324ce5c5aea081c77f9f39e23a61302755efe612",
       "title": "Data Management Intern",

@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 1,
   "firstTrackedAt": "2026-10-20T09:09:33.484Z",
-  "totalPostings": 13,
-  "avgPostingDurationDays": 9.5,
+  "totalPostings": 14,
+  "avgPostingDurationDays": 9.8,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 9
+      "count": 10
     },
     {
       "hub": "Other",
@@ -22,13 +22,13 @@
   ],
   "topDisciplines": [
     {
-      "id": "swe",
-      "label": "Software",
-      "count": 6
-    },
-    {
       "id": "ai",
       "label": "Data / AI",
+      "count": 7
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 6
     },
     {
@@ -49,9 +49,16 @@
     0,
     10,
     2,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "0a357def108007d245052f788708cbfe1e733f1e",
+      "title": "GTM AI Engineer Intern",
+      "url": "https://go.vansh.nyc/28D",
+      "location": "San Jose, CA",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "6e0b99a2e4fdae3172f96eb2d3461b8ed63e243f",
       "title": "Design Engineer Intern",
@@ -112,13 +119,6 @@
       "id": "0bf2df139ce3e5322b5f37aec44db9cceb8d47ef",
       "title": "Security Engineer Intern",
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Security-Engineer_R173001",
-      "location": "San Jose, CA",
-      "firstSeenAt": "2026-10-21T09:13:09.926Z"
-    },
-    {
-      "id": "83c2c4c623b0359e70c6bb6e9069e2a74a6e322d",
-      "title": "Data, AI & Innovation Intern",
-      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Data--AI---Innovation_R172997",
       "location": "San Jose, CA",
       "firstSeenAt": "2026-10-21T09:13:09.926Z"
     }

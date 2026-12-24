@@ -2,20 +2,25 @@
   "slug": "evolv-technologies",
   "name": "Evolv Technologies",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-20T10:00:02.220Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "b58f877a3a966787d2c272f85167c8fcbb172e9f",
+      "title": "ML Engineer Intern, Edge AI & Model Optimization",
+      "url": "https://go.vansh.nyc/28B",
+      "location": "Waltham, MA",
+      "firstSeenAt": "2026-12-24T11:15:21.715Z"
+    },
     {
       "id": "981e4610008bd9eb7218e0351fddba16eee1e9e3",
       "title": "Front-End Software Engineering Intern",
