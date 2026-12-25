@@ -4,7 +4,7 @@
   "tier": null,
   "currentOpenings": 23,
   "firstTrackedAt": "2026-08-09T05:05:05.965Z",
-  "totalPostings": 96,
+  "totalPostings": 97,
   "avgPostingDurationDays": 9.5,
   "topLocations": [
     {
@@ -13,14 +13,14 @@
     },
     {
       "hub": "London",
-      "count": 43
+      "count": 44
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 83
+      "count": 84
     },
     {
       "id": "ai",
@@ -40,9 +40,16 @@
     10,
     0,
     43,
-    30
+    31
   ],
   "recentPostings": [
+    {
+      "id": "606a001bf6bb66233a0f6c36f59fa5619235160d",
+      "title": "Cyber Security Engineer - Trainee",
+      "url": "https://www.adzuna.co.uk/jobs/details/6018277562?utm_medium=api&utm_source=aa2b179f",
+      "location": "London, UK",
+      "firstSeenAt": "2026-12-25T11:25:13.907Z"
+    },
     {
       "id": "323bc4dbc6febaf5ae1deb845c2f6f1578fa436e",
       "title": "Cyber Security Engineer - Trainee",
@@ -103,13 +110,6 @@
       "id": "f1dc6fe2b1f977ab64182dd4b557e9733b925cc9",
       "title": "Cyber Security Engineer Trainee",
       "url": "https://www.reed.co.uk/jobs/cyber-security-engineer-trainee/57702286",
-      "location": "London",
-      "firstSeenAt": "2026-12-21T11:35:51.647Z"
-    },
-    {
-      "id": "6a6214b2c7c39db230dad2ff8c5ffed0da59ab66",
-      "title": "AI Developer Trainee",
-      "url": "https://www.reed.co.uk/jobs/ai-developer-trainee/57702290",
       "location": "London",
       "firstSeenAt": "2026-12-21T11:35:51.647Z"
     }

@@ -4,19 +4,19 @@
   "tier": null,
   "currentOpenings": 2,
   "firstTrackedAt": "2026-12-11T20:28:28.836Z",
-  "totalPostings": 3,
-  "avgPostingDurationDays": 12.6,
+  "totalPostings": 4,
+  "avgPostingDurationDays": 9.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "6d5c734684d766e6ff9b0243edc884df6c46c9f0",
+      "title": "Junior Java Developer",
+      "url": "https://www.adzuna.co.uk/jobs/details/6019950521?utm_medium=api&utm_source=aa2b179f",
+      "location": "Sheffield, South Yorkshire",
+      "firstSeenAt": "2026-12-25T11:25:13.907Z"
+    },
     {
       "id": "fcdb6240297071c989a78528e5257c096abf0ee3",
       "title": "Junior Java Developer",

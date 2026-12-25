@@ -2,9 +2,9 @@
   "slug": "tohmo",
   "name": "TOHMO",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-30T10:44:41.092Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 8.4,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Paris",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
@@ -21,6 +21,11 @@
       "id": "biz",
       "label": "Business",
       "count": 3
+    },
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -35,9 +40,16 @@
     0,
     3,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "b71de33af8e399488f9b87bc6e992b4f2efa3ce5",
+      "title": "CDI - Junior Software Engineer",
+      "url": "",
+      "location": "Paris, France",
+      "firstSeenAt": "2026-12-25T11:25:13.907Z"
+    },
     {
       "id": "a67ced95c21b42fe35ca67958a9b7ddebe88bacd",
       "title": "Stage - Business Developer Junior - Mobilité Electrique - H/F",

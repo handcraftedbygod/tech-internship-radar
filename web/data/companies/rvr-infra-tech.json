@@ -2,21 +2,21 @@
   "slug": "rvr-infra-tech",
   "name": "RVR Infra Tech",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-29T10:26:55.144Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 23.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     1,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "24d6cbd78f7cd9b542b510924f099ba0adb13db5",
+      "title": "Cloud Engineer Intern",
+      "url": "",
+      "location": "United Kingdom",
+      "firstSeenAt": "2026-12-25T11:25:13.907Z"
+    },
     {
       "id": "ac764a9bae7ef85e516dc2490c41b698a0d25775",
       "title": "Cloud Engineer Intern",

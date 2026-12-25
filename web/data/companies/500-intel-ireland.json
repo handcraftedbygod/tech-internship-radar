@@ -2,21 +2,21 @@
   "slug": "500-intel-ireland",
   "name": "500 Intel Ireland Ltd.",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-17T08:18:10.076Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 13.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "951ef836eaf56e9d418422493748bf9998649e40",
+      "title": "Intern Software QA Test Engineer",
+      "url": "",
+      "location": "Gdańsk, Poland",
+      "firstSeenAt": "2026-12-25T11:25:13.907Z"
+    },
     {
       "id": "4789fd2721162ffb1b0d6cea072ac115688c4ba3",
       "title": "DevOps Engineering Intern",

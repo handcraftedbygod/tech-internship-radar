@@ -2,9 +2,9 @@
   "slug": "electronic-arts",
   "name": "Electronic Arts",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-03T09:43:01.413Z",
-  "totalPostings": 11,
+  "totalPostings": 12,
   "avgPostingDurationDays": 11,
   "topLocations": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "hub": "Vancouver",
-      "count": 1
+      "count": 2
     },
     {
       "hub": "Austin",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 9
+      "count": 10
     },
     {
       "id": "ai",
@@ -48,9 +48,16 @@
     0,
     10,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "78c55b5438a4591842d91a170f97ec7607571946",
+      "title": "New Grad 2027: Software Engineer Academy",
+      "url": "https://go.vansh.nyc/28Z",
+      "location": "Vancouver, Canada",
+      "firstSeenAt": "2026-12-25T11:25:13.907Z"
+    },
     {
       "id": "3cc3eca09af8da20d4b0f7d3b68f0b45c5789b6f",
       "title": "Anticheat Engineer Intern",
@@ -113,13 +120,6 @@
       "url": "https://jobs.ea.com/en_US/careers/JobDetail/Masters-Thesis-Software-Engineer-Intern-DICE/216300?utm_source=freehire.me",
       "location": "Gothenburg, Sweden",
       "firstSeenAt": "2026-10-06T11:19:20.947Z"
-    },
-    {
-      "id": "8a962ea2578264a25ba23ee88e2cfb2598fdddcf",
-      "title": "Masters Thesis Software Engineer Intern",
-      "url": "https://jobs.ea.com/en_US/careers/JobDetail/Masters-Thesis-Intern-Frostbite/216115?utm_source=freehire.me",
-      "location": "Stockholm, Stockholm County, Sweden",
-      "firstSeenAt": "2026-10-03T09:43:01.413Z"
     }
   ]
 }

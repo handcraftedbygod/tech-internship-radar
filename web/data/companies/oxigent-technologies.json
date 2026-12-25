@@ -2,21 +2,25 @@
   "slug": "oxigent-technologies",
   "name": "Oxigent Technologies",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-11T05:08:26.876Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 9.5,
   "topLocations": [
     {
       "hub": "Barcelona",
       "count": 3
+    },
+    {
+      "hub": "Other",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "f701aebefdb79aff51f534baf12e44705235b545",
+      "title": "Junior Data Analyst (SQL / Power BI) - 100% Remoto",
+      "url": "",
+      "location": "Spain",
+      "firstSeenAt": "2026-12-25T11:25:13.907Z"
+    },
     {
       "id": "93a9078a211574461f1fbaae3e06e83b14951b5e",
       "title": "Devops (Junior)- Platform Migration & Automation Engineer- Barcelona - €30.000 - €50.000 Al Año",

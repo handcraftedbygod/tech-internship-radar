@@ -2,14 +2,14 @@
   "slug": "zendesk",
   "name": "Zendesk",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-08T04:55:09.600Z",
-  "totalPostings": 5,
+  "totalPostings": 7,
   "avgPostingDurationDays": 13.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 5
+      "count": 7
     }
   ],
   "topDisciplines": [
@@ -21,6 +21,11 @@
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 2
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 2
     }
   ],
@@ -36,9 +41,23 @@
     3,
     0,
     0,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "ad3ad5199a3636ac249539f0783ab31a2b5ebb57",
+      "title": "Junior Forward Deployed Engineer",
+      "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Remote-United-Kingdom/Junior-Forward-Deployed-Engineer_R36253",
+      "location": "Remote, United Kingdom",
+      "firstSeenAt": "2026-12-25T11:25:13.907Z"
+    },
+    {
+      "id": "385727597c648f0f5c9d5e8704795be313f8c26d",
+      "title": "Junior Forward Deployed Engineer",
+      "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Remote-Germany/Junior-Forward-Deployed-Engineer_R36260",
+      "location": "Remote, Germany",
+      "firstSeenAt": "2026-12-25T11:25:13.907Z"
+    },
     {
       "id": "3d03f895eac4b178471581dd4abc80ab540b6ef2",
       "title": "Revenue Operations Business Operations Intern",
