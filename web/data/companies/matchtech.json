@@ -2,14 +2,14 @@
   "slug": "matchtech",
   "name": "Matchtech",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-01T10:45:16.393Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 11,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "swe",
       "label": "Software",
       "count": 4
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     0,
     1,
     1,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "872da4537597baff89ec6b18c42cf421f981c908",
+      "title": "Junior Embedded Systems Engineer",
+      "url": "",
+      "location": "Southampton, England, United Kingdom",
+      "firstSeenAt": "2026-12-25T11:25:13.907Z"
+    },
     {
       "id": "8c3370dee632d62070ba2f0af2fda41f0542c1ff",
       "title": "Trainee Systems Engineer - LEAP programme",

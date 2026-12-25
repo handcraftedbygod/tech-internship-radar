@@ -2,13 +2,17 @@
   "slug": "data-story",
   "name": "Data Story",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-12-16T15:08:50.316Z",
-  "totalPostings": 1,
+  "totalPostings": 5,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
+      "count": 4
+    },
+    {
+      "hub": "London",
       "count": 1
     }
   ],
@@ -16,7 +20,12 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 3
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +40,37 @@
     0,
     0,
     0,
-    1
+    5
   ],
   "recentPostings": [
+    {
+      "id": "39bb15bf5331797558e0a2ae89215d078cb142df",
+      "title": "Junior Data Analyst",
+      "url": "https://www.adzuna.co.uk/jobs/details/6020422727?utm_medium=api&utm_source=aa2b179f",
+      "location": "UK",
+      "firstSeenAt": "2026-12-25T11:25:13.907Z"
+    },
+    {
+      "id": "5b364a9c3f633b861a6455cb32ba2c5f6848d3af",
+      "title": "Junior Data Scientist",
+      "url": "https://www.adzuna.co.uk/jobs/details/6020422722?utm_medium=api&utm_source=aa2b179f",
+      "location": "UK",
+      "firstSeenAt": "2026-12-25T11:25:13.907Z"
+    },
+    {
+      "id": "b1da32d04428cffc1b8b949b2b46290db521dc20",
+      "title": "Junior Machine Learning Engineer",
+      "url": "https://www.adzuna.co.uk/jobs/details/6020422702?utm_medium=api&utm_source=aa2b179f",
+      "location": "London, UK",
+      "firstSeenAt": "2026-12-25T11:25:13.907Z"
+    },
+    {
+      "id": "288a5995e929819951f61746cc03638752fa68ff",
+      "title": "Junior BI Developer",
+      "url": "https://www.adzuna.co.uk/jobs/details/6020422707?utm_medium=api&utm_source=aa2b179f",
+      "location": "UK",
+      "firstSeenAt": "2026-12-25T11:25:13.907Z"
+    },
     {
       "id": "f024034fb5c25ae9f86c7fa38c9f8ccf3fa1b434",
       "title": "Junior BI Developer",

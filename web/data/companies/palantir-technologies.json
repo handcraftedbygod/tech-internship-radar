@@ -2,9 +2,9 @@
   "slug": "palantir-technologies",
   "name": "Palantir Technologies",
   "tier": "elite",
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-20T09:09:33.484Z",
-  "totalPostings": 13,
+  "totalPostings": 14,
   "avgPostingDurationDays": 11.3,
   "topLocations": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     },
     {
       "hub": "Warsaw",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 12
+      "count": 13
     },
     {
       "id": "ai",
@@ -48,9 +48,16 @@
     0,
     6,
     6,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "225157cc6bb3320b778d6d96b99830c59fe622cd",
+      "title": "Forward Deployed Software Engineer, New Grad - UK Government",
+      "url": "",
+      "location": "",
+      "firstSeenAt": "2026-12-25T11:25:13.907Z"
+    },
     {
       "id": "da892ddf093f9660af8b60a0ad1e92d942a82223",
       "title": "Forward Deployed Software Engineer, New Grad - Commercial",
@@ -113,13 +120,6 @@
       "url": "https://go.vansh.nyc/fJ",
       "location": "New York, NY",
       "firstSeenAt": "2026-10-25T08:58:32.015Z"
-    },
-    {
-      "id": "d8eaa33877a1fb44c3d750550fe74b863e4855c4",
-      "title": "Software Engineer, Internship - Query Engines",
-      "url": "https://startup.jobs/software-engineer-internship-query-engines-palantir-10514125?utm_source=freehire.me",
-      "location": "London, United Kingdom",
-      "firstSeenAt": "2026-10-21T09:13:09.926Z"
     }
   ]
 }

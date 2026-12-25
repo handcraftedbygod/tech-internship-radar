@@ -2,14 +2,14 @@
   "slug": "non-renseign",
   "name": "Non renseigné",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-08-03T06:58:28.460Z",
-  "totalPostings": 21,
+  "totalPostings": 23,
   "avgPostingDurationDays": 10.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 21
+      "count": 23
     }
   ],
   "topDisciplines": [
@@ -21,7 +21,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 4
     },
     {
       "id": "biz",
@@ -46,9 +46,23 @@
     2,
     3,
     7,
-    5
+    7
   ],
   "recentPostings": [
+    {
+      "id": "8e7ce6c41036abbb479463b5751df06c32aa3c78",
+      "title": "Stagiaire Data Scientist H/F",
+      "url": "",
+      "location": "France",
+      "firstSeenAt": "2026-12-25T11:25:13.907Z"
+    },
+    {
+      "id": "28b64f9fe318570496f4e43751e85855b111fc8e",
+      "title": "Stagiaire Data Scientist H/F",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MDA1NTQ1NCA5?lang=en",
+      "location": "France",
+      "firstSeenAt": "2026-12-25T11:25:13.907Z"
+    },
     {
       "id": "487bcf7294c6b65572f348ed35f22baaa9d6f0ef",
       "title": "EXPERT DEVELOPPEUR FULL STACK JUNIOR H/F/NB",
@@ -104,20 +118,6 @@
       "url": "https://europa.eu/eures/portal/jv-se/jv-details/OTA2NDMzMCA5?lang=en",
       "location": "France",
       "firstSeenAt": "2026-11-22T12:18:53.586Z"
-    },
-    {
-      "id": "ea4c5cebd0c302d5920e4a375c48cc8c4cc852fc",
-      "title": "Data analyst junior H/F",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/ODkyMjQzMyA5?lang=en&utm_source=freehire.me",
-      "location": "France",
-      "firstSeenAt": "2026-11-18T12:41:19.497Z"
-    },
-    {
-      "id": "a641ca7d32757da76e18f6fcc9efdaf7fc7838f3",
-      "title": "Data analyst junior H/F",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/ODkyMjQzMyA5?lang=en",
-      "location": "France",
-      "firstSeenAt": "2026-11-18T12:41:19.497Z"
     }
   ]
 }

@@ -2,20 +2,25 @@
   "slug": "koniag-cyber-solutions",
   "name": "Koniag Cyber Solutions",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-13T11:54:08.620Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "ca566aaaa9c523f01dde3a9aba40b893b2764074",
+      "title": "Cybersecurity Intern",
+      "url": "https://go.vansh.nyc/28S",
+      "location": "Grand Rapids, MI",
+      "firstSeenAt": "2026-12-25T11:25:13.907Z"
+    },
     {
       "id": "a15864b3749a896a0b1764a021ebbeb83a3b66a8",
       "title": "AI Operations Intern",

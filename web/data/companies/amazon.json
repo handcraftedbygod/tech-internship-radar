@@ -2,9 +2,9 @@
   "slug": "amazon",
   "name": "Amazon",
   "tier": "elite",
-  "currentOpenings": 18,
+  "currentOpenings": 17,
   "firstTrackedAt": "2026-09-18T08:48:05.182Z",
-  "totalPostings": 94,
+  "totalPostings": 95,
   "avgPostingDurationDays": 11.1,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Seattle",
-      "count": 18
+      "count": 19
     },
     {
       "hub": "San Francisco",
@@ -42,7 +42,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 9
+      "count": 10
     },
     {
       "id": "biz",
@@ -62,9 +62,16 @@
     1,
     41,
     20,
-    32
+    33
   ],
   "recentPostings": [
+    {
+      "id": "fcb717adc420509ec2b99d94f2eeb80346c0f90a",
+      "title": "New Grad 2027: Software Development Engineer, Machine Learning/Automated Reasoning",
+      "url": "https://go.vansh.nyc/28W",
+      "location": "Seattle, WA",
+      "firstSeenAt": "2026-12-25T11:25:13.907Z"
+    },
     {
       "id": "35e9e44a69e5d182fd8f5dabd4e0513e2d81a9f5",
       "title": "New Grad 2027: Software Development Engineer, AWS Data Services",
@@ -126,13 +133,6 @@
       "title": "Junior Software Development Engineer Intern, Junior Developer Program",
       "url": "https://go.vansh.nyc/25A",
       "location": "Sunnyvale, CA",
-      "firstSeenAt": "2026-12-20T10:00:02.220Z"
-    },
-    {
-      "id": "8cc17bd7652ffcb05eb358ffc10d803e156b89dd",
-      "title": "Junior Software Development Engineer Intern, Junior Developer Program",
-      "url": "https://go.vansh.nyc/25z",
-      "location": "Arlington, VA, Herndon, VA",
       "firstSeenAt": "2026-12-20T10:00:02.220Z"
     }
   ]

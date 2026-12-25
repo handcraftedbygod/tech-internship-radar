@@ -2,17 +2,17 @@
   "slug": "interia",
   "name": "Interia",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-14T11:15:38.078Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 9.1,
   "topLocations": [
     {
-      "hub": "Krakow",
-      "count": 1
+      "hub": "Other",
+      "count": 2
     },
     {
-      "hub": "Other",
+      "hub": "Krakow",
       "count": 1
     }
   ],
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,16 @@
     0,
     0,
     1,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "1b6259402dd64467f42cdd1600d0233bdb9ce57e",
+      "title": "Junior Frontend Developer (Zespół PocztaWeb)",
+      "url": "",
+      "location": "Poland",
+      "firstSeenAt": "2026-12-25T11:25:13.907Z"
+    },
     {
       "id": "685ac6e0f6137711562b9e321eb34de5bdf4c487",
       "title": "Junior Frontend Developer (Zespół PocztaWeb)",

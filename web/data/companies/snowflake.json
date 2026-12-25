@@ -2,9 +2,9 @@
   "slug": "snowflake",
   "name": "Snowflake",
   "tier": "notable",
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 28,
+  "totalPostings": 29,
   "avgPostingDurationDays": 15.7,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Warsaw",
-      "count": 7
+      "count": 8
     },
     {
       "hub": "Berlin",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 16
+      "count": 17
     },
     {
       "id": "ai",
@@ -62,9 +62,16 @@
     7,
     5,
     9,
-    6
+    7
   ],
   "recentPostings": [
+    {
+      "id": "9978090ec40b44ebcddc26917fb2c52aad055398",
+      "title": "Software Engineer Intern - Warsaw Security",
+      "url": "",
+      "location": "PL-Warsaw-Lixa C",
+      "firstSeenAt": "2026-12-25T11:25:13.907Z"
+    },
     {
       "id": "51d06b72f4782d8f2e416ce85fb4185aa82afb41",
       "title": "Software Engineer Intern - Warsaw Security",
@@ -125,13 +132,6 @@
       "id": "6a075e97f2747fe15bfe8335950353546475e430",
       "title": "Software Engineer Intern, Core Infrastructure & Security",
       "url": "https://go.vansh.nyc/1Dq",
-      "location": "Menlo Park, CA, Bellevue, WA",
-      "firstSeenAt": "2026-11-20T12:32:34.034Z"
-    },
-    {
-      "id": "3980a7a23a9d9ff3b19433d06cd0bfdb91b7a51b",
-      "title": "Software Engineer Intern, Database Engineering",
-      "url": "https://go.vansh.nyc/1Dp",
       "location": "Menlo Park, CA, Bellevue, WA",
       "firstSeenAt": "2026-11-20T12:32:34.034Z"
     }

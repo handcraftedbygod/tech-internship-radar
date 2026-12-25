@@ -2,14 +2,14 @@
   "slug": "intel",
   "name": "Intel",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-10-09T11:10:10.640Z",
-  "totalPostings": 43,
+  "totalPostings": 44,
   "avgPostingDurationDays": 10.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 34
+      "count": 35
     },
     {
       "hub": "Munich",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 26
+      "count": 27
     },
     {
       "id": "design",
@@ -58,9 +58,16 @@
     0,
     24,
     11,
-    8
+    9
   ],
   "recentPostings": [
+    {
+      "id": "c6d52de0609acdf52a4ed9b56820241240b588db",
+      "title": "GPU Automation & DevOps Engineering Intern",
+      "url": "",
+      "location": "Gdańsk, Poland",
+      "firstSeenAt": "2026-12-25T11:25:13.907Z"
+    },
     {
       "id": "e43be31e1a81a7f399985017268374844b5da510",
       "title": "GPU Software Development Engineer",
@@ -123,13 +130,6 @@
       "url": "https://go.vansh.nyc/1M3",
       "location": "Austin, TX, Santa Clara, CA, Hillsboro, OR, Fort Collins, CO",
       "firstSeenAt": "2026-11-28T12:46:08.980Z"
-    },
-    {
-      "id": "365fdc96009633a16af38c2ed181e7d2878910c5",
-      "title": "Design Verification Intern",
-      "url": "https://go.vansh.nyc/1Ie",
-      "location": "Fort Collins, CO, Hillsboro, OR, Santa Clara, CA, Austin, TX",
-      "firstSeenAt": "2026-11-25T13:55:54.997Z"
     }
   ]
 }
