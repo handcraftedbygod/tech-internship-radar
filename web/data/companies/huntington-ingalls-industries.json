@@ -2,21 +2,21 @@
   "slug": "huntington-ingalls-industries",
   "name": "Huntington Ingalls Industries",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-11-01T11:04:08.160Z",
-  "totalPostings": 5,
+  "totalPostings": 9,
   "avgPostingDurationDays": 10.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 5
+      "count": 9
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 5
+      "count": 9
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,37 @@
     0,
     0,
     5,
-    0
+    4
   ],
   "recentPostings": [
+    {
+      "id": "6e9232f136e99c55e83113e4743cd8236ab3b1fd",
+      "title": "Associate Software Engineer",
+      "url": "https://go.vansh.nyc/2aB",
+      "location": "Columbia, MD",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "78aede6b2b6c69535749312bf0f118462b725c5d",
+      "title": "Software Engineer",
+      "url": "https://go.vansh.nyc/2aA",
+      "location": "Annapolis Junction, MD",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "a4772cf5e882c738c3d48e0916b9ccdf494aaa61",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/2ar",
+      "location": "Columbia, MD",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "fe1feeafe5200f01ce5170d445fcc9e1c844f11a",
+      "title": "Software Engineer Intern",
+      "url": "https://go.vansh.nyc/2aq",
+      "location": "Crane, IN",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
     {
       "id": "d9bd2ff05e85149a81840d17ee435683c24475bb",
       "title": "Software Development Engineer 1",

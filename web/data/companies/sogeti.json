@@ -2,14 +2,18 @@
   "slug": "sogeti",
   "name": "Sogeti",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-02T08:26:00.692Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 13,
   "topLocations": [
     {
       "hub": "Other",
       "count": 2
+    },
+    {
+      "hub": "Barcelona",
+      "count": 1
     }
   ],
   "topDisciplines": [
@@ -17,6 +21,11 @@
       "id": "swe",
       "label": "Software",
       "count": 2
+    },
+    {
+      "id": "design",
+      "label": "Design",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +40,16 @@
     2,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "4b5e2630ab862392f0ec8f47d854582953f22152",
+      "title": "Junior DevOps Engineer — Linux & CI/CD Automation",
+      "url": "",
+      "location": "Barcelona, Spain",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
     {
       "id": "569fc3efcc6d5b40362f63db848b486da2366527",
       "title": "Junior Java Developer: AI-Driven Cloud Start",

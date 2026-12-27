@@ -2,20 +2,30 @@
   "slug": "mit-lincoln-laboratory",
   "name": "MIT Lincoln Laboratory",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 10,
   "firstTrackedAt": "2026-12-24T11:15:21.715Z",
-  "totalPostings": 1,
+  "totalPostings": 10,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 10
     }
   ],
   "topDisciplines": [
     {
+      "id": "swe",
+      "label": "Software",
+      "count": 5
+    },
+    {
       "id": "ai",
       "label": "Data / AI",
+      "count": 4
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
       "count": 1
     }
   ],
@@ -31,9 +41,72 @@
     0,
     0,
     0,
-    1
+    10
   ],
   "recentPostings": [
+    {
+      "id": "f596871c2d80f7571fe8b707c87f4b4f2bdde918",
+      "title": "Software Engineer",
+      "url": "https://go.vansh.nyc/2az",
+      "location": "Lexington, MA",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "0e8eb49d7b4afae53d94e25346590ce23ce58735",
+      "title": "Data Analyst",
+      "url": "https://go.vansh.nyc/2ay",
+      "location": "Lexington, MA",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "986da86135a9fadb586c4836cde95a7d0b53fa58",
+      "title": "Data Analysts",
+      "url": "https://go.vansh.nyc/2ax",
+      "location": "Lexington, MA",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "2b99820051effbe1cf4ba069db736871b12a509f",
+      "title": "Research Program Intern, AI and Geospatial Analysis for Natural Hazards",
+      "url": "https://go.vansh.nyc/2af",
+      "location": "Lexington, MA",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "62cc7ad4c2e2615391b0439dc2bc3a73ba703f87",
+      "title": "Research Program Intern, Homeland Sensors and Analytics",
+      "url": "https://go.vansh.nyc/2ae",
+      "location": "Lexington, MA",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "fbd85c8b2582d0f7631433c57a8b8c39c60176ce",
+      "title": "Research Program Intern, Air Traffic Control Systems",
+      "url": "https://go.vansh.nyc/2ad",
+      "location": "Lexington, MA",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "c90eccfce81c90ce8d305bf3863fc5c76b9e48c7",
+      "title": "Research Program Intern, AI & Machine Learning Researcher",
+      "url": "https://go.vansh.nyc/2ac",
+      "location": "Lexington, MA",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "36a05a4f00f5221ea4b92593731f8cc581cabb0c",
+      "title": "Research Program Intern, Embedded and AI Systems",
+      "url": "https://go.vansh.nyc/2ab",
+      "location": "Lexington, MA",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "b831bda23786aeac07dd393b1a56b98147b7de9a",
+      "title": "Student Technical Assistant Intern, Computational Scientist/Engineer",
+      "url": "https://go.vansh.nyc/2aa",
+      "location": "Lexington, MA",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
     {
       "id": "1cac0493a2423d9bf8cfc1971130c9efbf8e5e07",
       "title": "Student-Applied AI Engineer Co-op, Group 11-80",

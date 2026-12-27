@@ -4,12 +4,16 @@
   "tier": null,
   "currentOpenings": 1,
   "firstTrackedAt": "2026-11-13T11:54:08.620Z",
-  "totalPostings": 4,
-  "avgPostingDurationDays": 12.1,
+  "totalPostings": 5,
+  "avgPostingDurationDays": 11.9,
   "topLocations": [
     {
       "hub": "San Francisco",
       "count": 4
+    },
+    {
+      "hub": "Other",
+      "count": 1
     }
   ],
   "topDisciplines": [
@@ -21,7 +25,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -36,9 +40,16 @@
     0,
     0,
     3,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "69e7b43aba4a1e171a1b1548c48040fdf1e1da5d",
+      "title": "System Test Engineering Software Intern",
+      "url": "https://go.vansh.nyc/29t",
+      "location": "Fremont, CA",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
     {
       "id": "c30490e3d1a46d2b70203f950218c4cbb688248f",
       "title": "Procurement Data Analyst Intern",

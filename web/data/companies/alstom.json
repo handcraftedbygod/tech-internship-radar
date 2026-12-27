@@ -2,14 +2,14 @@
   "slug": "alstom",
   "name": "Alstom",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-12T11:42:11.675Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 13.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "swe",
       "label": "Software",
       "count": 3
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     0,
     3,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "fe5fbd6b2a0cc4f3f5db1f90ae4e22d5f0b9110d",
+      "title": "Data Science & AI Intern, Quality",
+      "url": "https://go.vansh.nyc/2at",
+      "location": "St-Bruno-de-Montarville, Canada",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
     {
       "id": "1dbb14e1453728d19e422c2394af9ee684518949",
       "title": "Junior Software Developer",

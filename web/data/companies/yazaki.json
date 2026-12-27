@@ -2,21 +2,21 @@
   "slug": "yazaki",
   "name": "Yazaki",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-12-04T05:03:26.558Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 11.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "e0d491170ac48eea0b9b23bc87e02da81cef8977",
+      "title": "Software Engineer Intern, EI Software",
+      "url": "https://go.vansh.nyc/2a7",
+      "location": "Canton, MI",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
     {
       "id": "79bb321da24814312855472e35cc4eb62fc3587e",
       "title": "Software Engineer Intern, EI Software",

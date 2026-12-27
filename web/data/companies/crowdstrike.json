@@ -2,14 +2,14 @@
   "slug": "crowdstrike",
   "name": "CrowdStrike",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-29T10:44:48.298Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 13.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     },
     {
       "hub": "Austin",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 5
     },
     {
       "id": "ai",
@@ -40,9 +40,16 @@
     0,
     1,
     4,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "6651ec6597a75a67856e1f473f6f6bd06d936eef",
+      "title": "Threat Intelligence Launch Intern",
+      "url": "https://go.vansh.nyc/2b5",
+      "location": "Arlington, VA",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
     {
       "id": "3fea0fc4b19915673b328c1f870864082de71ca4",
       "title": "AI Research Launch Intern",

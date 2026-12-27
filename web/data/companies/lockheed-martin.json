@@ -2,14 +2,14 @@
   "slug": "lockheed-martin",
   "name": "Lockheed Martin",
   "tier": null,
-  "currentOpenings": 8,
+  "currentOpenings": 16,
   "firstTrackedAt": "2026-10-27T09:37:35.915Z",
-  "totalPostings": 21,
+  "totalPostings": 29,
   "avgPostingDurationDays": 12.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 20
+      "count": 28
     },
     {
       "hub": "Hannover",
@@ -20,12 +20,12 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 15
+      "count": 22
     },
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 4
+      "count": 5
     },
     {
       "id": "hw",
@@ -45,9 +45,65 @@
     0,
     3,
     7,
-    11
+    19
   ],
   "recentPostings": [
+    {
+      "id": "18f6d9fe94a389a6528597d6acaeddcfa2e85528",
+      "title": "Software Engineer - Modeling & Simulation, RMS Core (Master's)",
+      "url": "https://go.vansh.nyc/29Q",
+      "location": "Mt Laurel Township, NJ",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "9e4f1792707e7ff06e53523fcb36ea3820c70a25",
+      "title": "Software Engineer Intern, Space",
+      "url": "https://go.vansh.nyc/29P",
+      "location": "Huntsville, AL",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "9e87966b63f02ee6045962549d33c90dc028bdcd",
+      "title": "Engineering Intern, RMS Core",
+      "url": "https://go.vansh.nyc/29O",
+      "location": "Mt Laurel, NJ",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "b7ef7d00ace63cf84f6a113d49faca1955c49d1c",
+      "title": "AI Software Engineer Intern, Enterprise Business Services",
+      "url": "https://go.vansh.nyc/29N",
+      "location": "United States",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "2b7af03b37cbb1bc64bda560c0e0e9d9061a38c5",
+      "title": "Software Engineer Intern, Technical Space",
+      "url": "https://go.vansh.nyc/29M",
+      "location": "Herndon, VA",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "948da41e42344fbd8ebdce6b3344e3bac8a89141",
+      "title": "Cyber Software Engineer Intern, Space",
+      "url": "https://go.vansh.nyc/29L",
+      "location": "Herndon, VA",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "fe25ac4fec7f9f93bc2f5a888011eba7fd6c7c8e",
+      "title": "Software Engineer Intern, Space",
+      "url": "https://go.vansh.nyc/29K",
+      "location": "Littleton, CO",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "c4582668dad4c613d05313fb4da0c1e166dfe12a",
+      "title": "Software Engineer Intern, RMS Core",
+      "url": "https://go.vansh.nyc/29J",
+      "location": "Orlando, FL",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
     {
       "id": "a2741ef2a8d2e62362db189df690a9f45ed44e74",
       "title": "Cyber Software Engineer Intern",
@@ -61,62 +117,6 @@
       "url": "https://go.vansh.nyc/27C",
       "location": "Remote, United States",
       "firstSeenAt": "2026-12-23T11:14:27.180Z"
-    },
-    {
-      "id": "dba710cb0782778681f34174480cb9ceb7cc68f9",
-      "title": "College Student Technical Intern",
-      "url": "https://go.vansh.nyc/26C",
-      "location": "Manassas, VA",
-      "firstSeenAt": "2026-12-22T11:04:37.108Z"
-    },
-    {
-      "id": "79bc6ddd07cca807a7b421a1093682ac7194e4f0",
-      "title": "Technical College Student Intern",
-      "url": "https://go.vansh.nyc/25t",
-      "location": "Jupiter, FL",
-      "firstSeenAt": "2026-12-20T10:00:02.220Z"
-    },
-    {
-      "id": "55bab27fd836898e2cfb1ced11ae552a7a9a6f67",
-      "title": "Software Engineer Intern, Cyber",
-      "url": "https://go.vansh.nyc/25k",
-      "location": "Hanover, MD",
-      "firstSeenAt": "2026-12-20T10:00:02.220Z"
-    },
-    {
-      "id": "80560adbcd0929359c480307de327eebb800ff16",
-      "title": "Data Engineer Intern",
-      "url": "https://go.vansh.nyc/22J",
-      "location": "Remote, United States",
-      "firstSeenAt": "2026-12-17T10:50:58.828Z"
-    },
-    {
-      "id": "00bbecab51267e6a8eac09eb340d390e597d6a7e",
-      "title": "Data Engineer Intern",
-      "url": "https://go.vansh.nyc/22C",
-      "location": "Colorado Springs, CO",
-      "firstSeenAt": "2026-12-17T10:50:58.828Z"
-    },
-    {
-      "id": "ee61568ae08f703fc20b3b45ceb7bcf410130c09",
-      "title": "Classified Cyber Security Intern",
-      "url": "https://go.vansh.nyc/208",
-      "location": "Grand Prairie, TX",
-      "firstSeenAt": "2026-12-16T00:05:43.855Z"
-    },
-    {
-      "id": "6fa304b8fb814337cd69b37250ad84d9825d9c26",
-      "title": "Software Engineer Intern, Simulation",
-      "url": "https://go.vansh.nyc/1XB",
-      "location": "Orlando, FL",
-      "firstSeenAt": "2026-12-11T20:28:28.836Z"
-    },
-    {
-      "id": "f436eca17b3de2ad15f006c02713e2ff339e9bf6",
-      "title": "Classified Cyber Security Intern",
-      "url": "https://go.vansh.nyc/1Xx",
-      "location": "Orlando, FL",
-      "firstSeenAt": "2026-12-11T20:28:28.836Z"
     }
   ]
 }

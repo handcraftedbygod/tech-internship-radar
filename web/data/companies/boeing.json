@@ -2,14 +2,14 @@
   "slug": "boeing",
   "name": "Boeing",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-06T06:29:13.112Z",
-  "totalPostings": 16,
+  "totalPostings": 17,
   "avgPostingDurationDays": 10.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 15
+      "count": 16
     },
     {
       "hub": "Seattle",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 11
+      "count": 12
     },
     {
       "id": "design",
@@ -50,9 +50,16 @@
     0,
     6,
     7,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "073796962f114cdb9e466c2c0fff6bc738adcc84",
+      "title": "Entry level Software DevOps Engineer",
+      "url": "",
+      "location": "Gdańsk, Poland",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
     {
       "id": "835965bb53470a60d4bd2a30cc12911a31282e9f",
       "title": "Simulation Software Engineer (Entry level)",
@@ -115,13 +122,6 @@
       "url": "https://go.vansh.nyc/19R",
       "location": "El Segundo, CA",
       "firstSeenAt": "2026-11-03T11:39:05.497Z"
-    },
-    {
-      "id": "5983c116960b7a554e4ec36ea65965dd2652f006",
-      "title": "Software Engineer",
-      "url": "https://go.vansh.nyc/X2",
-      "location": "Maryland Heights, MO",
-      "firstSeenAt": "2026-10-28T10:22:09.805Z"
     }
   ]
 }

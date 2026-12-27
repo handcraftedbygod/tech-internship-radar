@@ -2,14 +2,22 @@
   "slug": "deloitte",
   "name": "Deloitte",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 12,
-  "avgPostingDurationDays": 12.6,
+  "totalPostings": 17,
+  "avgPostingDurationDays": 12.7,
   "topLocations": [
     {
       "hub": "Other",
       "count": 7
+    },
+    {
+      "hub": "Toronto",
+      "count": 4
+    },
+    {
+      "hub": "Montreal",
+      "count": 2
     },
     {
       "hub": "Düsseldorf",
@@ -18,26 +26,18 @@
     {
       "hub": "Berlin",
       "count": 1
-    },
-    {
-      "hub": "London",
-      "count": 1
-    },
-    {
-      "hub": "Madrid",
-      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 7
+      "count": 10
     },
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 4
+      "count": 6
     },
     {
       "id": "biz",
@@ -57,9 +57,44 @@
     4,
     0,
     4,
-    3
+    8
   ],
   "recentPostings": [
+    {
+      "id": "c5a742f0095f51835ab6f7c01949a6f30497babe",
+      "title": "Tech & Transformation Intern, AI & Data, Data Modernization & Migration",
+      "url": "https://go.vansh.nyc/29W",
+      "location": "Montreal, Canada",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "4f021fefa06d0f9c23a6794072a74672bb725352",
+      "title": "Tech & Transformation Co-op, Engineering",
+      "url": "https://go.vansh.nyc/29V",
+      "location": "Montreal, Canada, Toronto, Canada",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "7749d4b50c45e5c195949aea87e44aa17e7e94ee",
+      "title": "Technology and Transformation Intern, AI and Data, Data Modernization and Migration",
+      "url": "https://go.vansh.nyc/29U",
+      "location": "Montreal, Canada",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "6f2722db1f58321ea35321053f82c46ea6772869",
+      "title": "Analyst Intern, Analytic Insights",
+      "url": "https://go.vansh.nyc/29T",
+      "location": "Toronto, Canada",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "e4f0492539f2aa32cfd3338b4753c00dc9f854a5",
+      "title": "Analyst Intern, Financial Engineering & Modeling",
+      "url": "https://go.vansh.nyc/29S",
+      "location": "Toronto, Canada",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
     {
       "id": "63c2f73384d21da3b19b80ce83bfb480c63604bf",
       "title": "New Grad 2027: AI & Data, Data Modernization & Migration (DMM)",
@@ -94,41 +129,6 @@
       "url": "https://empleo.es.deloitte.com/job/Madrid-Junior-Cybersecurity-Tecnologia-&-Transformaci%C3%B3n-Empieza-tu-carrera-con-impacto-Madrid/1436212333/?utm_source=freehire.me",
       "location": "Madrid, ES",
       "firstSeenAt": "2026-11-22T12:18:53.586Z"
-    },
-    {
-      "id": "0338aeb4cbc8a027e4400f379a9f201cf9d2a951",
-      "title": "Trainee Cloud & Data - Dein Einstieg in Artificial Intelligence & Data (m/w/d) (Cloud-Architect)",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTU3OTQtNDcxODYzXzUwNTQxLTEtUyAx?lang=en",
-      "location": "Germany",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "a40b73f742a617530fb53f200e4a19b4135fc307",
-      "title": "New Grad 2027: Tax Technology Services Consultant",
-      "url": "https://go.vansh.nyc/1fO",
-      "location": "Atlanta, GA",
-      "firstSeenAt": "2026-11-04T11:53:30.631Z"
-    },
-    {
-      "id": "f46e4818ce09c73bfd0f14a5c558242ac3e601b2",
-      "title": "Junior Cybersecurity | Tecnologia & Transformación - Empieza tu carrera con impacto | Vigo",
-      "url": "https://empleo.es.deloitte.com/job/Vigo-Junior-Cybersecurity-Tecnologia-&-Transformaci%C3%B3n-Empieza-tu-carrera-con-impacto-Vigo/1438095533/?utm_source=freehire.me",
-      "location": "",
-      "firstSeenAt": "2026-09-21T09:38:26.661Z"
-    },
-    {
-      "id": "a7c341311fe72a0f0876eaf1035607d4083d31d5",
-      "title": "Junior Cybersecurity | Tecnologia & Transformación - Empieza tu carrera con impacto | Barcelona",
-      "url": "https://empleo.es.deloitte.com/job/Barcelona-Junior-Cybersecurity-Tecnologia-&-Transformaci%C3%B3n-Empieza-tu-carrera-con-impacto-Barcelona/1436208933/?utm_source=freehire.me",
-      "location": "",
-      "firstSeenAt": "2026-09-14T09:36:22.352Z"
-    },
-    {
-      "id": "3783e6307381da231032b5e0397157ec41678cf2",
-      "title": "Junior Software Developer",
-      "url": "https://deloitte.zohorecruit.eu/jobs/Careers/43151000027744762?utm_source=freehire.me",
-      "location": "London, United Kingdom",
-      "firstSeenAt": "2026-09-11T08:36:12.324Z"
     }
   ]
 }
