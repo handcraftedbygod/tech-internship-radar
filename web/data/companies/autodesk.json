@@ -2,29 +2,33 @@
   "slug": "autodesk",
   "name": "Autodesk",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-09T05:05:05.965Z",
-  "totalPostings": 15,
+  "totalPostings": 18,
   "avgPostingDurationDays": 12.5,
   "topLocations": [
+    {
+      "hub": "Montreal",
+      "count": 7
+    },
     {
       "hub": "Other",
       "count": 7
     },
     {
-      "hub": "Montreal",
-      "count": 5
-    },
-    {
       "hub": "Krakow",
       "count": 3
+    },
+    {
+      "hub": "Toronto",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 14
+      "count": 17
     },
     {
       "id": "ai",
@@ -44,9 +48,30 @@
     2,
     7,
     3,
-    0
+    3
   ],
   "recentPostings": [
+    {
+      "id": "1ab2014983cf44f589e9455d38d1e9459cd7d91b",
+      "title": "Software Developer Intern",
+      "url": "https://go.vansh.nyc/29H",
+      "location": "Toronto, Canada",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "20b7cc0a5a57c27f0279c30b17421a4fe37b4d0c",
+      "title": "Software Developer Intern, Time Tracking",
+      "url": "https://go.vansh.nyc/29G",
+      "location": "Montreal, Canada",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "247b2441e26ee2b66dae91a6653e1a10ca7a3b5d",
+      "title": "Cloud Developer Intern, Time Tracking",
+      "url": "https://go.vansh.nyc/29F",
+      "location": "Montreal, Canada",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
     {
       "id": "5a8e5a81d9052e4971fe7768e15763affd344996",
       "title": "12‑Month Frontend Engineer Intern (JS/React) – Sheffield",
@@ -95,27 +120,6 @@
       "url": "https://autodesk.wd1.myworkdayjobs.com/uni/job/Krakw-POL/Intern--Software-QA-Engineer---Fusion_26WD101112-1?utm_source=freehire.me",
       "location": "Kraków, POL",
       "firstSeenAt": "2026-10-22T09:11:21.738Z"
-    },
-    {
-      "id": "82a3a59e5ae8471a5a58c80539c5bb9a6452f0d5",
-      "title": "Intern, Software Engineer",
-      "url": "https://autodesk.wd1.myworkdayjobs.com/Ext/job/Birmingham-GBR/Intern--Software-Engineer_26WD101472-1?utm_source=freehire.me",
-      "location": "Birmingham, GBR",
-      "firstSeenAt": "2026-10-20T09:09:33.484Z"
-    },
-    {
-      "id": "724dc8399ad2e86267c8074bbcf5c6caa6db56b9",
-      "title": "Intern, Software Engineer",
-      "url": "https://autodesk.wd1.myworkdayjobs.com/Ext/job/Cambridge-GBR/Intern--Software-Engineer_26WD101105?utm_source=freehire.me",
-      "location": "Cambridge, GBR",
-      "firstSeenAt": "2026-10-20T09:09:33.484Z"
-    },
-    {
-      "id": "fa81827c8ebb07a2194a000387a4e6358a761070",
-      "title": "Intern, Software Engineer",
-      "url": "https://autodesk.wd1.myworkdayjobs.com/uni/job/Krakw-POL/Intern--Software-Engineer_26WD101095?utm_source=freehire.me",
-      "location": "Kraków, POL",
-      "firstSeenAt": "2026-10-12T11:42:11.675Z"
     }
   ]
 }

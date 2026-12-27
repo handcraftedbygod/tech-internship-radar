@@ -4,19 +4,19 @@
   "tier": null,
   "currentOpenings": 4,
   "firstTrackedAt": "2026-11-05T12:11:49.862Z",
-  "totalPostings": 16,
-  "avgPostingDurationDays": 10.8,
+  "totalPostings": 17,
+  "avgPostingDurationDays": 10.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 16
+      "count": 17
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 16
+      "count": 17
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     12,
-    4
+    5
   ],
   "recentPostings": [
+    {
+      "id": "2343188e239090da59e93530562ea83d3e435da3",
+      "title": "Junior Web Developer",
+      "url": "https://www.adzuna.co.uk/jobs/details/6021787301?utm_medium=api&utm_source=aa2b179f",
+      "location": "Nether Worton, Chipping Norton",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
     {
       "id": "4850a693fb7a2bfa29ee4cba9178c244d50c4c06",
       "title": "Junior Web Developer",
@@ -95,13 +102,6 @@
       "title": "Junior Web Developer",
       "url": "https://www.reed.co.uk/jobs/junior-web-developer/57558226?utm_source=freehire.me",
       "location": "Banbury",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "fedc3fb619d4d9c30a7d0634b10b6e7042cc62e0",
-      "title": "Junior Web Developer",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5961783474?se=KIXVHP3d8RG2gvl2oUmJsg&utm_medium=api&v=CCD18D627765E398C684360E2A6E270D98C1720D&utm_source=freehire.me",
-      "location": "Banbury, Oxfordshire",
       "firstSeenAt": "2026-11-13T11:54:08.620Z"
     }
   ]

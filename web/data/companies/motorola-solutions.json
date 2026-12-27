@@ -2,14 +2,14 @@
   "slug": "motorola-solutions",
   "name": "Motorola Solutions",
   "tier": null,
-  "currentOpenings": 13,
+  "currentOpenings": 10,
   "firstTrackedAt": "2026-08-11T05:08:26.876Z",
-  "totalPostings": 49,
-  "avgPostingDurationDays": 10,
+  "totalPostings": 50,
+  "avgPostingDurationDays": 10.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 25
+      "count": 26
     },
     {
       "hub": "Krakow",
@@ -28,7 +28,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 37
+      "count": 38
     },
     {
       "id": "ai",
@@ -63,9 +63,16 @@
     0,
     10,
     13,
-    22
+    23
   ],
   "recentPostings": [
+    {
+      "id": "f7ec116c8e98b1dbe6efb6e9014b551633edf1cd",
+      "title": "Front End Software Engineer - Intern Placement 12 Months - Summer 27",
+      "url": "",
+      "location": "",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
     {
       "id": "15a6444bf543d7a9e460e873ae140092b1fb3935",
       "title": "Junior Product Owner – Command Center Voice Software",
@@ -128,13 +135,6 @@
       "url": "https://go.vansh.nyc/24d",
       "location": "Schaumburg, IL, Plantation, FL",
       "firstSeenAt": "2026-12-18T10:24:29.498Z"
-    },
-    {
-      "id": "37ec377c4a8e58de21890a7a5e0698510a1c75de",
-      "title": "Cybersecurity & AI Analyst Intern   - Intern Placement 12 Months - Summer 27",
-      "url": "",
-      "location": "London, UK",
-      "firstSeenAt": "2026-12-17T10:50:58.828Z"
     }
   ]
 }

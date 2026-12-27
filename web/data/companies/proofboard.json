@@ -2,21 +2,21 @@
   "slug": "proofboard",
   "name": "Proofboard",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-12-01T22:17:19.392Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 14.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "20518e7f111cfb32076acb7c83b2e5defa85529e",
+      "title": "P Forward Deployed Software Engineer, New Grad - Commercial Palantir · Backend · Full-time · Junior Hybrid · Poland JavaScript · TypeScript · Python · Java",
+      "url": "",
+      "location": "Poland",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
     {
       "id": "cc0f680ae5e842f2bf6de2db5218ab382f24ea86",
       "title": "New Grad Backend Engineer: Data Systems & Query Engines",

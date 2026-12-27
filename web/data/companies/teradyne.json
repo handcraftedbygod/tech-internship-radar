@@ -2,14 +2,14 @@
   "slug": "teradyne",
   "name": "Teradyne",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-12-06T12:58:45.089Z",
-  "totalPostings": 5,
+  "totalPostings": 7,
   "avgPostingDurationDays": 11.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 5
+      "count": 7
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,16 @@
       "id": "swe",
       "label": "Software",
       "count": 5
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +41,23 @@
     0,
     0,
     0,
-    5
+    7
   ],
   "recentPostings": [
+    {
+      "id": "71fc2a20a88503e04555d6ba91f73e0aa9379e39",
+      "title": "New Grad: Hardware Verification Engineer",
+      "url": "https://go.vansh.nyc/2aN",
+      "location": "Agoura Hills, CA",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "62f98cd3c3c84d4dc544224b1ddf2bf865c5f988",
+      "title": "AI Engineer Intern",
+      "url": "https://go.vansh.nyc/2aC",
+      "location": "North Reading, MA",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
     {
       "id": "908aef526a00c76aac3df7b940e971a56d0b07af",
       "title": "Software Engineer",

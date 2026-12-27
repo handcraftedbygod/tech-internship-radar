@@ -2,21 +2,25 @@
   "slug": "scalable",
   "name": "Scalable GmbH",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-15T11:47:58.663Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 7.6,
   "topLocations": [
     {
       "hub": "Munich",
       "count": 2
+    },
+    {
+      "hub": "Berlin",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "a22c08ab23c4b9ed1249389eea13fffb8e969831",
+      "title": "Junior Software Engineer - Banking Alliance Hiring Sprint (Clearing & Settlement / Custody)",
+      "url": "",
+      "location": "Berlin, Germany",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
     {
       "id": "16a28c6f9cac286db3274c00bfe7e4613909c256",
       "title": "(Junior) Frontend Engineer — Broker (m/f/x)",

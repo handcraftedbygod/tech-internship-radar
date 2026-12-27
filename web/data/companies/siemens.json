@@ -2,14 +2,14 @@
   "slug": "siemens",
   "name": "Siemens AG",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 12,
   "firstTrackedAt": "2026-08-08T04:55:09.600Z",
-  "totalPostings": 72,
+  "totalPostings": 83,
   "avgPostingDurationDays": 10.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 50
+      "count": 60
     },
     {
       "hub": "Munich",
@@ -22,18 +22,22 @@
     {
       "hub": "Frankfurt",
       "count": 1
+    },
+    {
+      "hub": "Katowice",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 33
+      "count": 41
     },
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 31
+      "count": 32
     },
     {
       "id": "hw",
@@ -44,6 +48,11 @@
       "id": "biz",
       "label": "Business",
       "count": 4
+    },
+    {
+      "id": "product",
+      "label": "Product",
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -58,78 +67,78 @@
     15,
     14,
     15,
-    11
+    22
   ],
   "recentPostings": [
     {
-      "id": "2708554c3a37cb92e414759beb915d2733c76047",
-      "title": "Werkstudent (w/m/d) Data Engineering",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1643618-3-S",
-      "location": "Erlangen",
-      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+      "id": "2d2174e114f272867bf3a224ca71179e438f4d1f",
+      "title": "Software Engineering Intern — C++ & Python, Flexible Work",
+      "url": "",
+      "location": "Katowice, Poland",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
     },
     {
-      "id": "7230a34299b988832b3ddde8348a87b1babb1807",
-      "title": "Working Student (f/m/d) Generative AI & Software Modernization",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1665736-1-S",
-      "location": "Garching an der Alz",
-      "firstSeenAt": "2026-12-18T10:24:29.498Z"
+      "id": "70fce70028d83352f1def5b48561db2203454736",
+      "title": "Software Development Intern, Lifecycle Collaboration Software",
+      "url": "https://go.vansh.nyc/29r",
+      "location": "Troy, MI, Livonia, MI",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
     },
     {
-      "id": "1b10212e942c8e4f2d3d29bd7916b137814cb2ad",
-      "title": "Software Engineer Intern - Strategic Student Program",
-      "url": "https://www.adzuna.co.uk/jobs/details/6002753074?utm_medium=api&utm_source=aa2b179f",
-      "location": "UK",
-      "firstSeenAt": "2026-12-14T20:29:52.402Z"
+      "id": "201b6287d23019a1b16e29136cf0b1650cfa47b5",
+      "title": "AI Software Developer Intern, T&I",
+      "url": "https://go.vansh.nyc/29q",
+      "location": "Mason, OH",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
     },
     {
-      "id": "a62c5f703180d42e3c942aaf8646dfa03b6c0c04",
-      "title": "Software & Quality Assurance Intern, EBS",
-      "url": "https://go.vansh.nyc/1Z7",
+      "id": "fab63c65da6937d534809ece7d578e7c619ef0ed",
+      "title": "Physical Design & Product Engineering Intern, EDA",
+      "url": "https://go.vansh.nyc/29p",
+      "location": "Santa Clara, CA",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "52adf0b9956091bccc1edeaa88bda5d514c03dcf",
+      "title": "Software Development Intern, EDA",
+      "url": "https://go.vansh.nyc/29o",
+      "location": "Burlington, MA",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
+    {
+      "id": "98649a04495327e0ab0997aa6984f10405d91948",
+      "title": "3D Tech Intern",
+      "url": "https://go.vansh.nyc/29n",
       "location": "Huntsville, AL",
-      "firstSeenAt": "2026-12-13T18:56:00.192Z"
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
     },
     {
-      "id": "7c033186acbe8fec872b1f76154ae50208cce10b",
-      "title": "Working Student (f/m/d) Communications for Grid Software",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1662580-1-S",
-      "location": "Erlangen",
-      "firstSeenAt": "2026-12-10T19:18:14.641Z"
+      "id": "5912b5b7a6bc05bc0d2aadb6f0e7b469538aeb6f",
+      "title": "Infrastructure & Security Software Engineer Intern, Electronic Board Systems",
+      "url": "https://go.vansh.nyc/29m",
+      "location": "Remote, United States",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
     },
     {
-      "id": "49e9419b11498948b424e3b0bdf052cbaa3ccd9b",
-      "title": "Werkstudent (w/m/d) Projektsupport, Artificial Intelligence & Digital Tools (Metro-Projekte)",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1662578-1-S",
-      "location": "Erlangen",
-      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+      "id": "9c7575e37a871d3305f86450ee787a48c4a45771",
+      "title": "Software Development Intern, Simulation and Test Solutions",
+      "url": "https://go.vansh.nyc/29l",
+      "location": "Remote, United States",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
     },
     {
-      "id": "d2270e7521a784392942a955396d0786e4eb9326",
-      "title": "Werkstudent (w/m/d) Business Intelligence & Data Analytics",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1603636-2-S",
-      "location": "Erlangen",
-      "firstSeenAt": "2026-12-09T17:42:45.563Z"
+      "id": "754d39983092a98891c65815e787d054da9d2177",
+      "title": "Software Engineer Intern, Product Engineering Software",
+      "url": "https://go.vansh.nyc/29k",
+      "location": "Costa Mesa, CA",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
     },
     {
-      "id": "b24b3b3b15dc2a490b3af5ba2f0695b69209e9af",
-      "title": "Werkstudent (w/m/d) Cybersecurity",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1660860-1-S",
-      "location": "Erlangen",
-      "firstSeenAt": "2026-12-04T05:03:26.558Z"
-    },
-    {
-      "id": "c787eaa560f05f3ea634ae80b72bbc0901a60d3d",
-      "title": "Working Student (f/m/d) Learning & Events for Software Excellence and PLM Transformation",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1660850-1-S",
-      "location": "München",
-      "firstSeenAt": "2026-12-04T05:03:26.558Z"
-    },
-    {
-      "id": "0a3910cf216d894c2b728e1bac3c6ab6bc6f85b3",
-      "title": "Mandatory Internship – Data Science and Deep Learning for Energy Systems",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1659918-1-S",
-      "location": "Erlangen",
-      "firstSeenAt": "2026-12-01T22:17:19.392Z"
+      "id": "ca05607dcd73be307e53ce2782cc58a1f4daeb61",
+      "title": "Software Developer Intern, Lifecycle Collaboration Software",
+      "url": "https://go.vansh.nyc/29j",
+      "location": "Mason, OH",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
     }
   ]
 }

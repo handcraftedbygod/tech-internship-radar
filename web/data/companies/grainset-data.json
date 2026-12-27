@@ -2,9 +2,9 @@
   "slug": "grainset-data",
   "name": "Grainset Data",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-10T14:17:00.003Z",
-  "totalPostings": 19,
+  "totalPostings": 20,
   "avgPostingDurationDays": 7.8,
   "topLocations": [
     {
@@ -21,14 +21,14 @@
     },
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 13
+      "count": 14
     },
     {
       "id": "ai",
@@ -48,9 +48,16 @@
     0,
     0,
     7,
-    12
+    13
   ],
   "recentPostings": [
+    {
+      "id": "92b88949872c441bc8f13cd022c713a2d978990e",
+      "title": "Junior Data Platform Engineer",
+      "url": "https://www.adzuna.de/details/6021504266?utm_medium=api&utm_source=aa2b179f",
+      "location": "Hamburg-Altstadt, Hamburg",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
     {
       "id": "7cca519e1a04c22e1a290de0ac0582b59b773987",
       "title": "Junior Data Engineer",
@@ -112,13 +119,6 @@
       "title": "Junior Database Developer",
       "url": "https://www.adzuna.de/details/5985727750?utm_medium=api&utm_source=aa2b179f",
       "location": "Mitte, Berlin",
-      "firstSeenAt": "2026-12-03T03:29:49.062Z"
-    },
-    {
-      "id": "ea2779317e5c8c76a355aa06cd6b19bcf878cafd",
-      "title": "Junior Data Platform Engineer",
-      "url": "https://www.adzuna.de/details/5985727737?utm_medium=api&utm_source=aa2b179f",
-      "location": "Hamburg-Altstadt, Hamburg",
       "firstSeenAt": "2026-12-03T03:29:49.062Z"
     }
   ]

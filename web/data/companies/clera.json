@@ -2,14 +2,14 @@
   "slug": "clera",
   "name": "Clera",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-19T13:17:09.570Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 11.2,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 2
+      "count": 3
     },
     {
       "hub": "New York",
@@ -24,7 +24,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     },
     {
       "id": "ai",
@@ -49,9 +49,16 @@
     0,
     1,
     2,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "2bf5107d2aff29139666c19e2c5282548330a504",
+      "title": "Founding Member of Technical Staff, Research Engineer, Pre-training",
+      "url": "https://go.vansh.nyc/2b3",
+      "location": "San Francisco, CA",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
     {
       "id": "40fb4733dff1d0eac0a28c3039bf58fefb67dac4",
       "title": "Automation Engineer, Dealership Integrations",

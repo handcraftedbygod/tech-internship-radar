@@ -2,9 +2,9 @@
   "slug": "version-1",
   "name": "Version 1",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-09-15T09:14:39.865Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 8.9,
   "topLocations": [
     {
@@ -12,11 +12,11 @@
       "count": 3
     },
     {
-      "hub": "London",
-      "count": 1
+      "hub": "Dublin",
+      "count": 2
     },
     {
-      "hub": "Dublin",
+      "hub": "London",
       "count": 1
     }
   ],
@@ -24,7 +24,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 5
+      "count": 6
     }
   ],
   "hiringMonths": [
@@ -39,9 +39,16 @@
     1,
     0,
     3,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "955fc00f3c1a0f96c63d63aa9c4bc22c41934956",
+      "title": "Junior Java Developer – Flexible & Remote Options",
+      "url": "",
+      "location": "Dublin, Ireland",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
     {
       "id": "07638e14c0e762d7721dfa8f08d1090a785c3487",
       "title": "Junior Java Developer",

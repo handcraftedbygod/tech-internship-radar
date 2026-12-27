@@ -2,14 +2,14 @@
   "slug": "takeda",
   "name": "Takeda",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-12-08T15:15:13.557Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 12.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
@@ -21,6 +21,11 @@
     {
       "id": "biz",
       "label": "Business",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -36,9 +41,16 @@
     0,
     0,
     0,
-    4
+    5
   ],
   "recentPostings": [
+    {
+      "id": "70565038e4570d8f3183f4c69c69f593c68498c3",
+      "title": "Manufacturing Science AI/ML Intern",
+      "url": "https://go.vansh.nyc/29g",
+      "location": "Round Lake, IL",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
     {
       "id": "18a30dda34df76469530cd645a6ffd31fbfa482a",
       "title": "Business Excellence Intern",

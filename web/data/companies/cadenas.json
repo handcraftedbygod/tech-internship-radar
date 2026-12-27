@@ -2,21 +2,21 @@
   "slug": "cadenas",
   "name": "CADENAS GmbH",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-05T06:26:39.961Z",
-  "totalPostings": 11,
+  "totalPostings": 12,
   "avgPostingDurationDays": 9.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 11
+      "count": 12
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 6
+      "count": 7
     },
     {
       "id": "biz",
@@ -36,9 +36,16 @@
     2,
     0,
     0,
-    5
+    6
   ],
   "recentPostings": [
+    {
+      "id": "d78ace193d59ce9cb1a4781698b1af328c3c9627",
+      "title": "(Junior) Software-Entwickler/in C++ (m/w/d)",
+      "url": "https://www.adzuna.de/details/6020605780?utm_medium=api&utm_source=aa2b179f",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-27T11:03:11.996Z"
+    },
     {
       "id": "b156e855346474d8bae62013dfafd02dbb9a5736",
       "title": "(Junior) Software-Entwickler/in C++ (m/w/d)",
@@ -101,13 +108,6 @@
       "url": "https://www.adzuna.de/details/5854942364?utm_medium=api&utm_source=freehire.me",
       "location": "Deutschland",
       "firstSeenAt": "2026-08-27T15:01:46.813Z"
-    },
-    {
-      "id": "09d986531febf660264be325db143cc3864321c4",
-      "title": "(junior) Erp Developer (m/w/d) Microsoft Business Central",
-      "url": "https://www.adzuna.de/land/ad/5854942364?se=7pP3R_Wg8RGVbc9guSF54w&utm_medium=api&utm_source=freehire.me&v=3D137122D36EF5B9655608672D89C3A9E3415F5D",
-      "location": "Deutschland",
-      "firstSeenAt": "2026-08-26T04:39:57.262Z"
     }
   ]
 }
