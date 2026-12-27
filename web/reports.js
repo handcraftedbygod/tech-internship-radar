@@ -120,9 +120,7 @@ function smartBack(e) {
   }
 }
 const backLink = document.getElementById("back-link");
-const brandLink = document.getElementById("brand-link");
 if (backLink) backLink.addEventListener("click", smartBack);
-if (brandLink) brandLink.addEventListener("click", smartBack);
 
 // "2026-08-16" -> "AUG 16". T00:00:00Z + timeZone:"UTC" so a viewer west of
 // UTC doesn't see the date roll back a day.
