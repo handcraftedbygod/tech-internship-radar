@@ -84,14 +84,8 @@ const OTHER_HUB = "Other";
 const OTHER_EU_HUB = "Other (EU)";
 const OTHER_NA_HUB = "Other (NA)";
 const REAL_HUB_NAMES = new Set(HUBS.map((hub) => hub.name));
-// Keep the hero HUBS count tied to config/locations.json. The chip list also
-// has extra cities, and Other buckets are not configured hubs.
-const CONFIG_HUB_NAMES = new Set([
-  "Tallinn", "Berlin", "Munich", "Amsterdam", "Dublin", "London", "Paris",
-  "Stockholm", "Helsinki", "Warsaw", "Barcelona", "Madrid", "Lisbon", "Zurich",
-  "New York", "San Francisco", "Seattle", "Austin", "Boston", "Los Angeles",
-  "Chicago", "Toronto", "Vancouver", "Montreal",
-]);
+// Filled from data/meta.json, which the pipeline writes from config/locations.json.
+let configuredHubCount = 0;
 
 // Hub name -> region, so the chip renderer can bucket hub names coming back
 // from the listings without re-running the location matcher.
@@ -772,7 +766,7 @@ function render() {
 
   // stat strip
   els.statListings.textContent = pad2(LISTINGS.length);
-  els.statHubs.textContent = pad2(hubNames.filter((h) => CONFIG_HUB_NAMES.has(h)).length);
+  els.statHubs.textContent = pad2(configuredHubCount);
   els.statToday.textContent = pad2(LISTINGS.filter((r) => r.daysAgo === 0).length);
   const stamp = sweepStamp();
   els.statSweep.textContent = stamp;
@@ -927,10 +921,13 @@ if (els.watchingToggle) {
   });
 }
 
-fetch("./data/jobs.json")
-  .then((res) => res.json())
-  .then((data) => {
+Promise.all([
+  fetch("./data/jobs.json").then((res) => res.json()),
+  fetch("./data/meta.json").then((res) => res.json()).catch(() => ({})),
+])
+  .then(([data, meta]) => {
     LISTINGS = data.map(toListing);
+    configuredHubCount = Number(meta.hubCount) || 0;
     render();
     renderWatchBanner();
   })
