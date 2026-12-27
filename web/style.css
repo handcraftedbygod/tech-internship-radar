@@ -50,6 +50,9 @@ input::placeholder{color:rgba(244,247,249,0.3)}
   padding: 20px 0 18px;
   border-bottom: 1px solid rgba(244,247,249,0.1);
 }
+.topbar--nav-end {
+  justify-content: flex-end;
+}
 .brand {
   display: flex;
   align-items: center;
@@ -75,9 +78,15 @@ a.brand { text-decoration: none; }
   display: flex;
   align-items: center;
   gap: 22px;
-  font-size: 10.5px;
+  font-size: 11.5px;
   letter-spacing: 0.16em;
-  color: rgba(244,247,249,0.5);
+  color: rgba(244,247,249,0.92);
+}
+.topnav a {
+  color: inherit;
+}
+.topnav a:hover {
+  color: #FFFFFF;
 }
 .topnav button {
   background: none;
@@ -210,14 +219,6 @@ a.brand { text-decoration: none; }
   margin: 0;
 }
 .hero-title em { font-style: italic; }
-.hero-sup {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 11px;
-  letter-spacing: 0.16em;
-  vertical-align: super;
-  margin-left: 12px;
-  color: rgba(244,247,249,0.5);
-}
 .hero-deck {
   font-size: 13.5px;
   line-height: 1.75;
@@ -311,6 +312,13 @@ a.brand { text-decoration: none; }
   background-image: repeating-linear-gradient(90deg, rgba(244,247,249,0.42) 0 1px, transparent 1px 6px);
 }
 
+#listings {
+  scroll-margin-top: 12px;
+}
+#signal {
+  scroll-margin-top: 230px;
+}
+
 /* sticky toolbar */
 .toolbar {
   position: sticky;
@@ -328,7 +336,7 @@ a.brand { text-decoration: none; }
   flex-wrap: wrap;
   padding: 14px 0 12px;
 }
-.track-tabs { display: flex; gap: 2px; }
+.track-tabs { display: flex; gap: 2px; flex-wrap: wrap; }
 .track-tab {
   border: 1px solid rgba(244,247,249,0.14);
   padding: 9px 16px;
@@ -338,6 +346,7 @@ a.brand { text-decoration: none; }
   display: flex;
   align-items: baseline;
   gap: 7px;
+  white-space: nowrap;
   transition: background 140ms, color 140ms;
   background: transparent;
   color: rgba(244,247,249,0.66);
@@ -403,6 +412,7 @@ a.brand { text-decoration: none; }
   min-width: 26px;
 }
 .chip-row { display: flex; gap: 6px; flex: none; }
+.chip-row--fixed { flex-wrap: wrap; row-gap: 6px; }
 /* Hub groups wrap onto as many lines as they need -- the toolbar used to be a
    single overflow-x strip, which hid most hubs behind a clunky scrollbar. */
 .chip-row--wrap { flex: 1 1 auto; flex-wrap: wrap; row-gap: 6px; min-width: 0; }
@@ -888,11 +898,69 @@ a.brand { text-decoration: none; }
 
 /* responsive: collapse hero + listing rows below ~900px */
 @media (max-width: 900px) {
+  .topbar {
+    gap: 16px;
+    padding: 16px 0 14px;
+  }
+  .topbar--nav-end .topnav {
+    width: 100%;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .eyebrow-row {
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    margin-bottom: 22px;
+  }
+  .eyebrow-row .dotted-rule--short {
+    display: none;
+  }
   .hero {
     grid-template-columns: 1fr;
+    padding: 32px 0 28px;
+  }
+  .hero-deck {
+    margin-top: 22px;
+  }
+  .hero .stat-strip {
+    margin-top: 26px;
+  }
+  .hero .stat-cell {
+    min-width: calc(50% - 1px);
+    padding: 14px 12px 12px 0;
+  }
+  .hero .stat-cell:nth-child(odd) {
+    padding-left: 0;
+    border-left: none;
+  }
+  .hero .stat-cell:nth-child(even) {
+    padding-left: 14px;
   }
   .hero-globe {
     display: none;
+  }
+  #signal {
+    scroll-margin-top: 16px;
+  }
+  .chip-row--fixed {
+    width: 100%;
+  }
+  .toolbar-row--top {
+    padding: 12px 0 10px;
+    gap: 12px;
+  }
+  .track-tab {
+    padding: 8px 12px;
+    font-size: 10px;
+  }
+  .search-field {
+    max-width: none;
+    flex: 1 1 100%;
+  }
+  .result-line {
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 20px 0 10px;
   }
   .table-header {
     display: none;
