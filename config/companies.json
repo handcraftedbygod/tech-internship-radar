@@ -1,5 +1,5 @@
 {
-  "_comment": "Board tokens/company slugs are best-guess starting points, not verified live. A wrong slug just makes that one company's fetch 404 for that run (logged in pipeline-summary.md) — it won't break the rest of the pipeline. Fix by editing the relevant field below; see README 'Adding a company'.",
+  "_comment": "Board tokens/company slugs are best-guess starting points, not verified live. A wrong slug just makes that one company's fetch 404 for that run (logged in pipeline-summary.md). It won't break the rest of the pipeline. Fix by editing the relevant field below; see the Configuring section in the README.",
   "companies": [
     { "name": "Wise", "source": "greenhouse", "boardToken": "wise" },
     { "name": "N26", "source": "greenhouse", "boardToken": "n26" },

@@ -3,442 +3,453 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Tech Internship Radar — RSS Feed</title>
+  <title>RSS Feed, Tech Internship Radar</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="apple-touch-icon" href="favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=IBM+Plex+Mono:wght@400;500&display=swap"
     rel="stylesheet"
   />
-  <link rel="preconnect" href="https://api.fontshare.com" />
-  <link
-    href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap"
-    rel="stylesheet"
-  />
+  <link rel="stylesheet" href="style.css" />
   <style>
-    body { font-family: "General Sans", system-ui, sans-serif; max-width: 40rem; margin: 2.5rem auto; padding: 0 1.25rem; background: #0b0d12; color: #e6e8eb; }
-    a { color: inherit; }
-    h1 { font-family: "Fraunces", "General Sans", system-ui, serif; font-size: 1.6rem; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 0.25rem; }
-    p.back { margin-top: 0; }
-    p.desc { color: #8a90a0; }
-    p.hint { background: #12151c; border: 1px solid #1c2029; border-radius: 8px; padding: 0.75rem 1rem; font-size: 0.9rem; }
-    p.hint code { background: #1c2029; padding: 0.1rem 0.35rem; border-radius: 4px; font-family: "IBM Plex Mono", monospace; }
-    ul { list-style: none; padding: 0; }
-    li { padding: 0.85rem 0; border-bottom: 1px solid #1c2029; }
-    li a { font-weight: 600; text-decoration: none; }
-    li a:hover { text-decoration: underline; }
-    li span { display: block; color: #8a90a0; font-size: 0.85rem; margin-top: 0.15rem; font-family: "IBM Plex Mono", monospace; }
+    .feed-page { padding: clamp(32px,6vw,64px) 0 clamp(48px,7vw,88px); }
+    .feed-page h1 {
+      font-family: "Bodoni Moda", Didot, Georgia, serif;
+      font-weight: 400;
+      font-size: clamp(38px,6vw,72px);
+      letter-spacing: -0.02em;
+      margin: 0 0 16px;
+    }
+    .feed-desc, .feed-hint { font-size: 13px; line-height: 1.7; color: rgba(244,247,249,0.62); max-width: 62ch; }
+    .feed-hint { margin-top: 16px; padding: 14px 16px; border: 1px solid rgba(244,247,249,0.14); }
+    .feed-hint code { font-family: "IBM Plex Mono", monospace; }
+    .feed-list { list-style: none; padding: 28px 0 0; margin: 0; }
+    .feed-list li { padding: 14px 0; border-bottom: 1px solid rgba(244,247,249,0.08); }
+    .feed-list a { border-bottom: 1px solid rgba(244,247,249,0.18); }
+    .feed-list a:hover { border-bottom-color: #FFFFFF; }
+    .feed-list span { display: block; margin-top: 6px; font-size: 11px; letter-spacing: 0.04em; color: rgba(244,247,249,0.45); }
   </style>
 </head>
 <body>
-  <p class="back"><a href="https://handcraftedbygod.github.io/tech-internship-radar/">&larr; Tech Internship Radar</a></p>
-  <h1>RSS Feed</h1>
-  <p class="desc">New internship, new-grad &amp; junior listings across European and North American tech hubs.</p>
-  <p class="hint">To subscribe, add <code>https://handcraftedbygod.github.io/tech-internship-radar/feed.xml</code> to a feed reader (e.g. Feedly). This page is just a human-readable preview of the same 100 most recent listings.</p>
-  <ul>
+  <div class="dot-field" aria-hidden="true"></div>
+  <div class="page">
+    <div class="topbar topbar--nav-end">
+      <nav class="topnav">
+        <a href="index.html">RADAR</a>
+        <a href="feed.xml">XML</a>
+        <a href="https://github.com/handcraftedbygod/tech-internship-radar" target="_blank" rel="noreferrer">GITHUB</a>
+      </nav>
+    </div>
+    <div class="feed-page">
+      <h1>RSS Feed</h1>
+      <p class="feed-desc">New internship, new-grad and junior listings across European and North American tech hubs.</p>
+      <p class="feed-hint">To subscribe, add <code>https://handcraftedbygod.github.io/tech-internship-radar/feed.xml</code> to a feed reader. This page is a preview of the same 100 most recent listings.</p>
+      <ul class="feed-list">
       <li>
         <a href="">Junior C++ Quant Developer - Commodities- Global Hedge Fund</a>
-        <span>Oxford Knight — London, United Kingdom · 12/27/2026</span>
+        <span>Oxford Knight · London, United Kingdom · 12/27/2026</span>
       </li>
       <li>
         <a href="">Front End Software Engineer - Intern Placement 12 Months - Summer 27</a>
-        <span>Motorola Solutions —  · 12/27/2026</span>
+        <span>Motorola Solutions · 12/27/2026</span>
       </li>
       <li>
         <a href="">AI &amp; No-Code Developer Trainee</a>
-        <span>Netcom Online Learning — London · 12/27/2026</span>
+        <span>Netcom Online Learning · London · 12/27/2026</span>
       </li>
       <li>
         <a href="">Data Scientist Junior - CDD H/F</a>
-        <span>Natixis Corporate &amp; Investment Banking — Paris, France · 12/27/2026</span>
+        <span>Natixis Corporate &amp; Investment Banking · Paris, France · 12/27/2026</span>
       </li>
       <li>
         <a href="">Junior Software Engineer</a>
-        <span>Milence — Amsterdam, Noord-Holland, Netherlands · 12/27/2026</span>
+        <span>Milence · Amsterdam, Noord-Holland, Netherlands · 12/27/2026</span>
       </li>
       <li>
         <a href="">Junior DevOps Engineer</a>
-        <span>True Legends IT Professionals — Apeldoorn, Gelderland, Netherlands · 12/27/2026</span>
+        <span>True Legends IT Professionals · Apeldoorn, Gelderland, Netherlands · 12/27/2026</span>
       </li>
       <li>
         <a href="">Junior .NET Developer (f/m)</a>
-        <span>Netcompany Banking Services — Warszawa · 12/27/2026</span>
+        <span>Netcompany Banking Services · Warszawa · 12/27/2026</span>
       </li>
       <li>
         <a href="">Junior Software Engineer - Banking Alliance Hiring Sprint (Clearing &amp; Settlement / Custody)</a>
-        <span>Scalable GmbH — Berlin, Germany · 12/27/2026</span>
+        <span>Scalable GmbH · Berlin, Germany · 12/27/2026</span>
       </li>
       <li>
         <a href="https://www.adzuna.de/details/6020605780?utm_medium=api&amp;utm_source=aa2b179f">(Junior) Software-Entwickler/in C++ (m/w/d)</a>
-        <span>CADENAS GmbH — Deutschland · 12/27/2026</span>
+        <span>CADENAS GmbH · Deutschland · 12/27/2026</span>
       </li>
       <li>
         <a href="https://www.adzuna.de/details/6020613739?utm_medium=api&amp;utm_source=aa2b179f">Junior Consultant Software Integrator, all genders</a>
-        <span>SALT AND PEPPER Technology GmbH &amp; Co. KG — Deutschland · 12/27/2026</span>
+        <span>SALT AND PEPPER Technology GmbH &amp; Co. KG · Deutschland · 12/27/2026</span>
       </li>
       <li>
         <a href="">(Junior) Network Engineer (m/w/d)</a>
-        <span>CMS IT-Consulting — Grasbrunn, Germany · 12/27/2026</span>
+        <span>CMS IT-Consulting · Grasbrunn, Germany · 12/27/2026</span>
       </li>
       <li>
         <a href="">Junior Fullstack Softwareentwickler Go &amp; Angular (m/w/x)</a>
-        <span>Schwarz Digits — Bad Friedrichshall · 12/27/2026</span>
+        <span>Schwarz Digits · Bad Friedrichshall · 12/27/2026</span>
       </li>
       <li>
         <a href="">Business Developer Junior</a>
-        <span>Invivoo — Paris, France · 12/27/2026</span>
+        <span>Invivoo · Paris, France · 12/27/2026</span>
       </li>
       <li>
         <a href="">Junior DevOps / Platform Engineer</a>
-        <span>61n — Tampere, Finland · 12/27/2026</span>
+        <span>61n · Tampere, Finland · 12/27/2026</span>
       </li>
       <li>
         <a href="">Junior Business Application Developer Microsoft 365 &amp; KI</a>
-        <span>benefits-vita-zahnfabrik — Bad Säckingen, Baden-Württemberg, DE · 12/27/2026</span>
+        <span>benefits-vita-zahnfabrik · Bad Säckingen, Baden-Württemberg, DE · 12/27/2026</span>
       </li>
       <li>
         <a href="">Junior Business Application Developer Microsoft 365 &amp; KI</a>
-        <span>vita-zahnfabrik — Bad Säckingen, Baden-Württemberg, DE · 12/27/2026</span>
+        <span>vita-zahnfabrik · Bad Säckingen, Baden-Württemberg, DE · 12/27/2026</span>
       </li>
       <li>
         <a href="">Junior Business Application Developer Microsoft 365 &amp; KI</a>
-        <span>ausbildung-vita-zahnfabrik — Bad Säckingen, Baden-Württemberg, DE · 12/27/2026</span>
+        <span>ausbildung-vita-zahnfabrik · Bad Säckingen, Baden-Württemberg, DE · 12/27/2026</span>
       </li>
       <li>
         <a href="">61358 - Junior Data Engineer</a>
-        <span>AI Startup — Spain · 12/27/2026</span>
+        <span>AI Startup · Spain · 12/27/2026</span>
       </li>
       <li>
         <a href="">Junior Software/Data Engineer</a>
-        <span>Hivemind — Portugal · 12/27/2026</span>
+        <span>Hivemind · Portugal · 12/27/2026</span>
       </li>
       <li>
         <a href="">Junior Software/Data Engineer</a>
-        <span>cyber — Portugal · 12/27/2026</span>
+        <span>cyber · Portugal · 12/27/2026</span>
       </li>
       <li>
         <a href="">Junior Java Developer – Flexible &amp; Remote Options</a>
-        <span>Version 1 — Dublin, Ireland · 12/27/2026</span>
+        <span>Version 1 · Dublin, Ireland · 12/27/2026</span>
       </li>
       <li>
         <a href="">Software Engineer, New Grad</a>
-        <span>QuantMinds, LLC — Dublin, Ireland · 12/27/2026</span>
+        <span>QuantMinds, LLC · Dublin, Ireland · 12/27/2026</span>
       </li>
       <li>
         <a href="">DevOps Engineer Junior</a>
-        <span>Avature — Granada, Spain · 12/27/2026</span>
+        <span>Avature · Granada, Spain · 12/27/2026</span>
       </li>
       <li>
         <a href="">DevOps Engineer Junior</a>
-        <span>Digital55 — Spain · 12/27/2026</span>
+        <span>Digital55 · Spain · 12/27/2026</span>
       </li>
       <li>
         <a href="">Junior Java Full-Stack Developer | 50% Hybrid</a>
-        <span>BNP Paribas Personal Finance — Madrid, Spain · 12/27/2026</span>
+        <span>BNP Paribas Personal Finance · Madrid, Spain · 12/27/2026</span>
       </li>
       <li>
         <a href="">Junior DevOps Engineer | CI/CD &amp; Automation</a>
-        <span>Digital55 — Spain · 12/27/2026</span>
+        <span>Digital55 · Spain · 12/27/2026</span>
       </li>
       <li>
         <a href="">Junior DevOps Engineer — Linux &amp; CI/CD Automation</a>
-        <span>Sogeti — Barcelona, Spain · 12/27/2026</span>
+        <span>Sogeti · Barcelona, Spain · 12/27/2026</span>
       </li>
       <li>
         <a href="">P Forward Deployed Software Engineer, New Grad - Commercial Palantir · Backend · Full-time · Junior Hybrid · Poland JavaScript · TypeScript · Python · Java</a>
-        <span>Proofboard — Poland · 12/27/2026</span>
+        <span>Proofboard · Poland · 12/27/2026</span>
       </li>
       <li>
         <a href="">Entry level Software DevOps Engineer</a>
-        <span>Boeing Co. — Gdańsk, Poland · 12/27/2026</span>
+        <span>Boeing Co. · Gdańsk, Poland · 12/27/2026</span>
       </li>
       <li>
         <a href="">Junior Software Engineer</a>
-        <span>Migros Online — Zürich, ZH, CH · 12/27/2026</span>
+        <span>Migros Online · Zürich, ZH, CH · 12/27/2026</span>
       </li>
       <li>
         <a href="">Junior-Fullstack-Entwickler PHP / JavaScript (m/w/d) | Teilzeit (15–20 Stunden/Woche)</a>
-        <span>Business IT Consulting &amp; Solutions Oliver Burg — Lampertheim, Hessen, HESSEN, DEUTSCHLAND · 12/27/2026</span>
+        <span>Business IT Consulting &amp; Solutions Oliver Burg · Lampertheim, Hessen, HESSEN, DEUTSCHLAND · 12/27/2026</span>
       </li>
       <li>
         <a href="https://www.adzuna.de/details/6021504262?utm_medium=api&amp;utm_source=aa2b179f">Junior Software Engineer</a>
-        <span>Thread &amp; Logic — Mitte, Berlin · 12/27/2026</span>
+        <span>Thread &amp; Logic · Mitte, Berlin · 12/27/2026</span>
       </li>
       <li>
         <a href="https://www.adzuna.de/details/6021504266?utm_medium=api&amp;utm_source=aa2b179f">Junior Data Platform Engineer</a>
-        <span>Grainset Data — Hamburg-Altstadt, Hamburg · 12/27/2026</span>
+        <span>Grainset Data · Hamburg-Altstadt, Hamburg · 12/27/2026</span>
       </li>
       <li>
         <a href="https://www.adzuna.de/details/6021504307?utm_medium=api&amp;utm_source=aa2b179f">Junior Software Developer, Integrations</a>
-        <span>ResolveOps — Altstadt-Lehel, München · 12/27/2026</span>
+        <span>ResolveOps · Altstadt-Lehel, München · 12/27/2026</span>
       </li>
       <li>
         <a href="https://www.adzuna.de/details/6021505504?utm_medium=api&amp;utm_source=aa2b179f">Junior Platform Engineer</a>
-        <span>The Ninth Seat — Innenstadt, Karlsruhe · 12/27/2026</span>
+        <span>The Ninth Seat · Innenstadt, Karlsruhe · 12/27/2026</span>
       </li>
       <li>
         <a href="https://www.adzuna.de/details/6021615255?utm_medium=api&amp;utm_source=aa2b179f">Junior Low-Code Developer (m/w/d)</a>
-        <span>SSV-Kroschke GmbH — Ebenheim, Gotha (Kreis) · 12/27/2026</span>
+        <span>SSV-Kroschke GmbH · Ebenheim, Gotha (Kreis) · 12/27/2026</span>
       </li>
       <li>
         <a href="">P Forward Deployed Software Engineer, New Grad - Commercial Palantir · Warsaw, PL Junior Python Java TypeScript</a>
-        <span>ContentBuffer — Warszawa, Poland · 12/27/2026</span>
+        <span>ContentBuffer · Warszawa, Poland · 12/27/2026</span>
       </li>
       <li>
         <a href="https://www.adzuna.co.uk/jobs/details/6021701406?utm_medium=api&amp;utm_source=aa2b179f">Junior Data Scientist</a>
-        <span>Deluxe — London, UK · 12/27/2026</span>
+        <span>Deluxe · London, UK · 12/27/2026</span>
       </li>
       <li>
         <a href="https://www.adzuna.co.uk/jobs/details/6021787301?utm_medium=api&amp;utm_source=aa2b179f">Junior Web Developer</a>
-        <span>Plus One Recruitment — Nether Worton, Chipping Norton · 12/27/2026</span>
+        <span>Plus One Recruitment · Nether Worton, Chipping Norton · 12/27/2026</span>
       </li>
       <li>
         <a href="">Junior Java Fullstack Developer | 50% Hybrid</a>
-        <span>BNP Paribas Personal Finance — Madrid, Spain · 12/27/2026</span>
+        <span>BNP Paribas Personal Finance · Madrid, Spain · 12/27/2026</span>
       </li>
       <li>
         <a href="">Trainee Frontend Developer</a>
-        <span>WPP Company — Madrid, Spain · 12/27/2026</span>
+        <span>WPP Company · Madrid, Spain · 12/27/2026</span>
       </li>
       <li>
         <a href="">Frontend Development Intern | Flexible Hybrid Learning</a>
-        <span>WPP Company — Madrid, Spain · 12/27/2026</span>
+        <span>WPP Company · Madrid, Spain · 12/27/2026</span>
       </li>
       <li>
         <a href="">Software Engineering Intern — C++ &amp; Python, Flexible Work</a>
-        <span>Siemens AG — Katowice, Poland · 12/27/2026</span>
+        <span>Siemens AG · Katowice, Poland · 12/27/2026</span>
       </li>
       <li>
         <a href="">Cloud Data Engineering &amp; AI Intern — Snowflake, Azure</a>
-        <span>ABB Inc — Zürich, Switzerland · 12/27/2026</span>
+        <span>ABB Inc · Zürich, Switzerland · 12/27/2026</span>
       </li>
       <li>
         <a href="">Optical Systems Test &amp; Data Engineering Intern</a>
-        <span>Meggitt SA — Freiburg, Switzerland · 12/27/2026</span>
+        <span>Meggitt SA · Freiburg, Switzerland · 12/27/2026</span>
       </li>
       <li>
         <a href="">Game Developer Intern</a>
-        <span>PlayMakers — France · 12/27/2026</span>
+        <span>PlayMakers · France · 12/27/2026</span>
       </li>
       <li>
         <a href="https://www.jobboerse-direkt.de/stellenangebote/Werkstudent-%E2%80%93-Software-Development-gn-7666508">Werkstudent – Software Development (gn)</a>
-        <span>Elettronica GmbH — Meckenheim, Rheinland · 12/27/2026</span>
+        <span>Elettronica GmbH · Meckenheim, Rheinland · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2b4">Junior AI Engineer</a>
-        <span>OpenBots — Sunrise, FL · 12/27/2026</span>
+        <span>OpenBots · Sunrise, FL · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2b3">Founding Member of Technical Staff, Research Engineer, Pre-training</a>
-        <span>Clera — San Francisco, CA · 12/27/2026</span>
+        <span>Clera · San Francisco, CA · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2aN">New Grad: Hardware Verification Engineer</a>
-        <span>Teradyne — Agoura Hills, CA · 12/27/2026</span>
+        <span>Teradyne · Agoura Hills, CA · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2aB">Associate Software Engineer</a>
-        <span>Huntington Ingalls Industries — Columbia, MD · 12/27/2026</span>
+        <span>Huntington Ingalls Industries · Columbia, MD · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2aA">Software Engineer</a>
-        <span>Huntington Ingalls Industries — Annapolis Junction, MD · 12/27/2026</span>
+        <span>Huntington Ingalls Industries · Annapolis Junction, MD · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2az">Software Engineer</a>
-        <span>MIT Lincoln Laboratory — Lexington, MA · 12/27/2026</span>
+        <span>MIT Lincoln Laboratory · Lexington, MA · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2ay">Data Analyst</a>
-        <span>MIT Lincoln Laboratory — Lexington, MA · 12/27/2026</span>
+        <span>MIT Lincoln Laboratory · Lexington, MA · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2ax">Data Analysts</a>
-        <span>MIT Lincoln Laboratory — Lexington, MA · 12/27/2026</span>
+        <span>MIT Lincoln Laboratory · Lexington, MA · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/29Q">Software Engineer - Modeling &amp; Simulation, RMS Core (Master&apos;s)</a>
-        <span>Lockheed Martin — Mt Laurel Township, NJ · 12/27/2026</span>
+        <span>Lockheed Martin · Mt Laurel Township, NJ · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/29s">New Grad: Business Analyst, Data &amp; Analytics</a>
-        <span>BDO Canada — Toronto, Canada, Calgary, Canada, Oakville, Canada, Ottawa, Canada, Vancouver, Canada, Halifax Regional Municipality, Canada · 12/27/2026</span>
+        <span>BDO Canada · Toronto, Canada, Calgary, Canada, Oakville, Canada, Ottawa, Canada, Vancouver, Canada, Halifax Regional Municipality, Canada · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2b7">Conversational AI &amp; Member Experience Intern</a>
-        <span>CLEAR — New York, NY · 12/27/2026</span>
+        <span>CLEAR · New York, NY · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2b5">Threat Intelligence Launch Intern</a>
-        <span>CrowdStrike — Arlington, VA · 12/27/2026</span>
+        <span>CrowdStrike · Arlington, VA · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2b2">Software Engineer Intern</a>
-        <span>Ventrilo.ai — Palo Alto, CA · 12/27/2026</span>
+        <span>Ventrilo.ai · Palo Alto, CA · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2b1">Software Engineer Intern</a>
-        <span>ACS Technologies — Florence, SC, Greenville, SC · 12/27/2026</span>
+        <span>ACS Technologies · Florence, SC, Greenville, SC · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2b0">AI &amp; Automation Engineer Intern</a>
-        <span>Advanced Assembly Products — Van Buren Twp, MI · 12/27/2026</span>
+        <span>Advanced Assembly Products · Van Buren Twp, MI · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2aZ">Data Science and AI/Machine Learning Intern</a>
-        <span>Fishbeck — Grand Rapids, MI · 12/27/2026</span>
+        <span>Fishbeck · Grand Rapids, MI · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2aY">IT Intern, EAPS Integration</a>
-        <span>PSEG — United States · 12/27/2026</span>
+        <span>PSEG · United States · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2aX">AI &amp; Automation Intern</a>
-        <span>Sargent &amp; Lundy — Wilmington, DE · 12/27/2026</span>
+        <span>Sargent &amp; Lundy · Wilmington, DE · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2aW">AI &amp; Automation Intern</a>
-        <span>Sargent &amp; Lundy — Chicago, IL · 12/27/2026</span>
+        <span>Sargent &amp; Lundy · Chicago, IL · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2aV">Software Engineer Intern</a>
-        <span>Sargent &amp; Lundy — Chicago, IL · 12/27/2026</span>
+        <span>Sargent &amp; Lundy · Chicago, IL · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2aP">Application Development Intern</a>
-        <span>MonoSol — Chicago, IL · 12/27/2026</span>
+        <span>MonoSol · Chicago, IL · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2aO">AI &amp; ML Intern</a>
-        <span>Trench Group — Scarborough, Canada · 12/27/2026</span>
+        <span>Trench Group · Scarborough, Canada · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2aM">Analytics Intern</a>
-        <span>Arrow Senior Living — St. Charles, MO · 12/27/2026</span>
+        <span>Arrow Senior Living · St. Charles, MO · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2aL">Embedded Software Sensor Algorithm Intern, Algorithm Dev Engineer</a>
-        <span>STMicroelectronics — Santa Clara, CA · 12/27/2026</span>
+        <span>STMicroelectronics · Santa Clara, CA · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2aK">ASIC Design Verification Intern, Mixed Verification Engineering</a>
-        <span>STMicroelectronics — Coppell, TX · 12/27/2026</span>
+        <span>STMicroelectronics · Coppell, TX · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2aJ">Software Algorithm/Embedded Intern, Algorithm Developer Engineer</a>
-        <span>STMicroelectronics — Santa Clara, CA · 12/27/2026</span>
+        <span>STMicroelectronics · Santa Clara, CA · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2aI">Embedded Software Development Intern, Audio DSP Platform, Embedded Software Design &amp; Development</a>
-        <span>STMicroelectronics — Carmel, IN · 12/27/2026</span>
+        <span>STMicroelectronics · Carmel, IN · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2aH">Embedded Software Sensor Algorithm Intern, Algorithm Developer Engineer</a>
-        <span>STMicroelectronics — Santa Clara, CA · 12/27/2026</span>
+        <span>STMicroelectronics · Santa Clara, CA · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2aG">Software Algorithm Embedded Intern, Algorithm Development Engineering</a>
-        <span>STMicroelectronics — Santa Clara, CA · 12/27/2026</span>
+        <span>STMicroelectronics · Santa Clara, CA · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2aF">Software Co-op</a>
-        <span>RevSpring — Boston, MA · 12/27/2026</span>
+        <span>RevSpring · Boston, MA · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2aE">Software Engineer Intern</a>
-        <span>FEG Investment Advisors — Cincinnati, OH · 12/27/2026</span>
+        <span>FEG Investment Advisors · Cincinnati, OH · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2aD">Software Developer Intern</a>
-        <span>Design Ready Controls — Brooklyn Park, MN · 12/27/2026</span>
+        <span>Design Ready Controls · Brooklyn Park, MN · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2aC">AI Engineer Intern</a>
-        <span>Teradyne — North Reading, MA · 12/27/2026</span>
+        <span>Teradyne · North Reading, MA · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2aw">Engineering Intern, Software</a>
-        <span>Hubbell — St. Louis, MO · 12/27/2026</span>
+        <span>Hubbell · St. Louis, MO · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2av">Data Management Intern</a>
-        <span>New York Power Authority — White Plains, NY · 12/27/2026</span>
+        <span>New York Power Authority · White Plains, NY · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2au">AI Engineer Intern</a>
-        <span>New York Power Authority — White Plains, NY · 12/27/2026</span>
+        <span>New York Power Authority · White Plains, NY · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2at">Data Science &amp; AI Intern, Quality</a>
-        <span>Alstom — St-Bruno-de-Montarville, Canada · 12/27/2026</span>
+        <span>Alstom · St-Bruno-de-Montarville, Canada · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2as">Software Development Intern</a>
-        <span>Liebherr — Newport News, VA · 12/27/2026</span>
+        <span>Liebherr · Newport News, VA · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2ar">Software Engineer Intern</a>
-        <span>Huntington Ingalls Industries — Columbia, MD · 12/27/2026</span>
+        <span>Huntington Ingalls Industries · Columbia, MD · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2aq">Software Engineer Intern</a>
-        <span>Huntington Ingalls Industries — Crane, IN · 12/27/2026</span>
+        <span>Huntington Ingalls Industries · Crane, IN · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2ap">Rig Automation Software Engineer Intern</a>
-        <span>Precision Drilling Corporation — Nisku, Canada · 12/27/2026</span>
+        <span>Precision Drilling Corporation · Nisku, Canada · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2ao">Data Engineering Intern</a>
-        <span>CRH — Atlanta, GA · 12/27/2026</span>
+        <span>CRH · Atlanta, GA · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2an">Software Engineering Intern, IoT &amp; Device Data Analytics</a>
-        <span>Landis+Gyr — Alpharetta, GA · 12/27/2026</span>
+        <span>Landis+Gyr · Alpharetta, GA · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2am">Engineering Intern, AI Software</a>
-        <span>Hubbell — Herndon, VA · 12/27/2026</span>
+        <span>Hubbell · Herndon, VA · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2al">Onboard and Network Developer Intern</a>
-        <span>Canadian National Railway — Canada · 12/27/2026</span>
+        <span>Canadian National Railway · Canada · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2ak">Software Engineer Intern</a>
-        <span>Canadian National Railway — Canada · 12/27/2026</span>
+        <span>Canadian National Railway · Canada · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2aj">Software Engineering Developer Intern</a>
-        <span>Canadian National Railway — Canada · 12/27/2026</span>
+        <span>Canadian National Railway · Canada · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2ai">Analytics Intern</a>
-        <span>Arrow Senior Living — St Charles, MO · 12/27/2026</span>
+        <span>Arrow Senior Living · St Charles, MO · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2ah">Software Engineer Intern</a>
-        <span>Lincoln Electric — Hamilton, Canada · 12/27/2026</span>
+        <span>Lincoln Electric · Hamilton, Canada · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2ag">Data Science Intern, R&amp;T</a>
-        <span>TGS — Houston, TX · 12/27/2026</span>
+        <span>TGS · Houston, TX · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2af">Research Program Intern, AI and Geospatial Analysis for Natural Hazards</a>
-        <span>MIT Lincoln Laboratory — Lexington, MA · 12/27/2026</span>
+        <span>MIT Lincoln Laboratory · Lexington, MA · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2ae">Research Program Intern, Homeland Sensors and Analytics</a>
-        <span>MIT Lincoln Laboratory — Lexington, MA · 12/27/2026</span>
+        <span>MIT Lincoln Laboratory · Lexington, MA · 12/27/2026</span>
       </li>
       <li>
         <a href="https://go.vansh.nyc/2ad">Research Program Intern, Air Traffic Control Systems</a>
-        <span>MIT Lincoln Laboratory — Lexington, MA · 12/27/2026</span>
+        <span>MIT Lincoln Laboratory · Lexington, MA · 12/27/2026</span>
       </li>
-  </ul>
+      </ul>
+    </div>
+  </div>
 </body>
 </html>

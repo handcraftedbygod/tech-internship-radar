@@ -198,9 +198,9 @@ function smartBack(e) {
   }
 }
 const backLink = document.getElementById("back-link");
-const brandLink = document.getElementById("brand-link");
+const radarLink = document.getElementById("radar-link");
 if (backLink) backLink.addEventListener("click", smartBack);
-if (brandLink) brandLink.addEventListener("click", smartBack);
+if (radarLink) radarLink.addEventListener("click", smartBack);
 
 const slug = new URLSearchParams(location.search).get("slug");
 
