@@ -939,6 +939,9 @@ a.brand { text-decoration: none; }
   .hero-globe {
     display: none;
   }
+  .toolbar {
+    position: static;
+  }
   #signal {
     scroll-margin-top: 16px;
   }

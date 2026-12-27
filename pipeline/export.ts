@@ -74,7 +74,7 @@ function buildFeedHtml(jobs: FeedJob[]): string {
       (job) => `
       <li>
         <a href="${escapeXml(job.url)}">${escapeXml(job.title)}</a>
-        <span>${escapeXml(job.company)} — ${escapeXml(job.location)} · ${new Date(job.firstSeenAt).toLocaleDateString()}</span>
+        <span>${escapeXml([job.company, job.location].filter(Boolean).join(" · "))} · ${new Date(job.firstSeenAt).toLocaleDateString()}</span>
       </li>`,
     )
     .join("");
@@ -84,43 +84,54 @@ function buildFeedHtml(jobs: FeedJob[]): string {
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Tech Internship Radar — RSS Feed</title>
+  <title>RSS Feed, Tech Internship Radar</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="apple-touch-icon" href="favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=IBM+Plex+Mono:wght@400;500&display=swap"
     rel="stylesheet"
   />
-  <link rel="preconnect" href="https://api.fontshare.com" />
-  <link
-    href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap"
-    rel="stylesheet"
-  />
+  <link rel="stylesheet" href="style.css" />
   <style>
-    body { font-family: "General Sans", system-ui, sans-serif; max-width: 40rem; margin: 2.5rem auto; padding: 0 1.25rem; background: #0b0d12; color: #e6e8eb; }
-    a { color: inherit; }
-    h1 { font-family: "Fraunces", "General Sans", system-ui, serif; font-size: 1.6rem; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 0.25rem; }
-    p.back { margin-top: 0; }
-    p.desc { color: #8a90a0; }
-    p.hint { background: #12151c; border: 1px solid #1c2029; border-radius: 8px; padding: 0.75rem 1rem; font-size: 0.9rem; }
-    p.hint code { background: #1c2029; padding: 0.1rem 0.35rem; border-radius: 4px; font-family: "IBM Plex Mono", monospace; }
-    ul { list-style: none; padding: 0; }
-    li { padding: 0.85rem 0; border-bottom: 1px solid #1c2029; }
-    li a { font-weight: 600; text-decoration: none; }
-    li a:hover { text-decoration: underline; }
-    li span { display: block; color: #8a90a0; font-size: 0.85rem; margin-top: 0.15rem; font-family: "IBM Plex Mono", monospace; }
+    .feed-page { padding: clamp(32px,6vw,64px) 0 clamp(48px,7vw,88px); }
+    .feed-page h1 {
+      font-family: "Bodoni Moda", Didot, Georgia, serif;
+      font-weight: 400;
+      font-size: clamp(38px,6vw,72px);
+      letter-spacing: -0.02em;
+      margin: 0 0 16px;
+    }
+    .feed-desc, .feed-hint { font-size: 13px; line-height: 1.7; color: rgba(244,247,249,0.62); max-width: 62ch; }
+    .feed-hint { margin-top: 16px; padding: 14px 16px; border: 1px solid rgba(244,247,249,0.14); }
+    .feed-hint code { font-family: "IBM Plex Mono", monospace; }
+    .feed-list { list-style: none; padding: 28px 0 0; margin: 0; }
+    .feed-list li { padding: 14px 0; border-bottom: 1px solid rgba(244,247,249,0.08); }
+    .feed-list a { border-bottom: 1px solid rgba(244,247,249,0.18); }
+    .feed-list a:hover { border-bottom-color: #FFFFFF; }
+    .feed-list span { display: block; margin-top: 6px; font-size: 11px; letter-spacing: 0.04em; color: rgba(244,247,249,0.45); }
   </style>
 </head>
 <body>
-  <p class="back"><a href="${SITE_URL}">&larr; Tech Internship Radar</a></p>
-  <h1>RSS Feed</h1>
-  <p class="desc">New internship, new-grad &amp; junior listings across European and North American tech hubs.</p>
-  <p class="hint">To subscribe, add <code>${SITE_URL}feed.xml</code> to a feed reader (e.g. Feedly). This page is just a human-readable preview of the same ${jobs.length > 100 ? 100 : jobs.length} most recent listings.</p>
-  <ul>${items}
-  </ul>
+  <div class="dot-field" aria-hidden="true"></div>
+  <div class="page">
+    <div class="topbar topbar--nav-end">
+      <nav class="topnav">
+        <a href="index.html">RADAR</a>
+        <a href="feed.xml">XML</a>
+        <a href="https://github.com/handcraftedbygod/tech-internship-radar" target="_blank" rel="noreferrer">GITHUB</a>
+      </nav>
+    </div>
+    <div class="feed-page">
+      <h1>RSS Feed</h1>
+      <p class="feed-desc">New internship, new-grad and junior listings across European and North American tech hubs.</p>
+      <p class="feed-hint">To subscribe, add <code>${SITE_URL}feed.xml</code> to a feed reader. This page is a preview of the same ${jobs.length > 100 ? 100 : jobs.length} most recent listings.</p>
+      <ul class="feed-list">${items}
+      </ul>
+    </div>
+  </div>
 </body>
 </html>
 `;
