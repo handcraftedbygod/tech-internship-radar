@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync, rmSync } from "node:fs";
 import path from "node:path";
 import { openDb } from "./store.ts";
-import { loadTiers, tierForCompany, loadCompanyAliases, loadSettings } from "../config/load.ts";
+import { loadTiers, tierForCompany, loadCompanyAliases, loadSettings, loadLocations } from "../config/load.ts";
 import { companySlug, buildCompanySummaries, type CompanyJobRow } from "./company.ts";
 
 const OUT_PATH = path.join(import.meta.dirname, "..", "web", "data", "jobs.json");
@@ -369,7 +369,10 @@ export function exportJson(): number {
     mkdirSync(path.dirname(OUT_PATH), { recursive: true });
     writeFileSync(OUT_PATH, JSON.stringify(jobs, null, 2));
     writeFileSync(CLOSED_PATH, JSON.stringify(closed, null, 2));
-    writeFileSync(META_PATH, JSON.stringify({ generatedAt: new Date().toISOString() }, null, 2));
+    writeFileSync(
+      META_PATH,
+      JSON.stringify({ generatedAt: new Date().toISOString(), hubCount: loadLocations().hubs.length }, null, 2),
+    );
     writeFileSync(FEED_PATH, buildFeed(jobs));
     writeFileSync(FEED_HTML_PATH, buildFeedHtml(jobs));
 
