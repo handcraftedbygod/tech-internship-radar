@@ -2,21 +2,21 @@
   "slug": "huntington-ingalls-industries",
   "name": "Huntington Ingalls Industries",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-11-01T11:04:08.160Z",
-  "totalPostings": 9,
+  "totalPostings": 10,
   "avgPostingDurationDays": 10.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 9
+      "count": 10
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 9
+      "count": 10
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     5,
-    4
+    5
   ],
   "recentPostings": [
+    {
+      "id": "f6aab7a65de7cc342c2a1e23b49477239ee4d3a4",
+      "title": "Software Test Engineer, Associate",
+      "url": "https://go.vansh.nyc/2bf",
+      "location": "Columbia, MD",
+      "firstSeenAt": "2026-12-28T12:53:44.524Z"
+    },
     {
       "id": "6e9232f136e99c55e83113e4743cd8236ab3b1fd",
       "title": "Associate Software Engineer",

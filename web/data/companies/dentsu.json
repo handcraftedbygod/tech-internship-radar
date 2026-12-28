@@ -1,10 +1,10 @@
 {
   "slug": "dentsu",
-  "name": "Dentsu",
+  "name": "dentsu",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-27T15:01:46.813Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 9.3,
   "topLocations": [
     {
@@ -14,9 +14,18 @@
     {
       "hub": "Amsterdam",
       "count": 1
+    },
+    {
+      "hub": "Barcelona",
+      "count": 1
     }
   ],
   "topDisciplines": [
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 2
+    },
     {
       "id": "ai",
       "label": "Data / AI",
@@ -25,11 +34,6 @@
     {
       "id": "biz",
       "label": "Business",
-      "count": 1
-    },
-    {
-      "id": "swe",
-      "label": "Software",
       "count": 1
     }
   ],
@@ -45,9 +49,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "37e7ce95325d9534a430cdacbd1b0c28145fba89",
+      "title": "Junior Java Developer",
+      "url": "",
+      "location": "Barcelona, Spain",
+      "firstSeenAt": "2026-12-28T12:53:44.524Z"
+    },
     {
       "id": "f3c2842747fb0a661c02b41819cda0308534dc7a",
       "title": "Junior Java Developer",

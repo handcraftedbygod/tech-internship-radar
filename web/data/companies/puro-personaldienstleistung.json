@@ -2,21 +2,21 @@
   "slug": "puro-personaldienstleistung",
   "name": "puro Personaldienstleistung GmbH",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-03T06:58:28.460Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 12.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 5
+      "count": 6
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 5
+      "count": 6
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     1,
     1,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "9e63d457cafcb548a1494c35cd53dd02456005c2",
+      "title": "Junior Datacenter Engineer (m/w/d) OSS (Data Engineer)",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTM2NjktTUk5RzhTVTM3RFE4SjNBNC1TIDE?lang=en",
+      "location": "Germany",
+      "firstSeenAt": "2026-12-28T12:53:44.524Z"
+    },
     {
       "id": "21fcf503ab8304cb7e3cfad13c9b6b0901ceaca2",
       "title": "Junior Datacenter Engineer (m/w/d) OSS (Data Engineer)",

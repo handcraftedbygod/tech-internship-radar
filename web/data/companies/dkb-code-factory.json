@@ -2,9 +2,9 @@
   "slug": "dkb-code-factory",
   "name": "DKB Code Factory",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-22T04:33:07.684Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
@@ -21,6 +21,11 @@
       "id": "swe",
       "label": "Software",
       "count": 4
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -35,9 +40,16 @@
     1,
     2,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "2537f81d1451fba44d44f71161eb7595912ddc1f",
+      "title": "Data Engineer Trainee: Azure Databricks & Lakehouse",
+      "url": "",
+      "location": "ALBORAYA, Spain",
+      "firstSeenAt": "2026-12-28T12:53:44.524Z"
+    },
     {
       "id": "7c2ececf19f88fa83a99d1dce81612ebef4ccba2",
       "title": "Junior Android Developer",

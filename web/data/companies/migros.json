@@ -2,20 +2,25 @@
   "slug": "migros",
   "name": "Migros",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-16T08:47:32.449Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
       "hub": "Zurich",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "b6388047fa8a30a82d7691a069efba6159b75a92",
+      "title": "Junior Software Engineer",
+      "url": "",
+      "location": "Zürich, Switzerland",
+      "firstSeenAt": "2026-12-28T12:53:44.524Z"
+    },
     {
       "id": "e5b546585c5c66c6a8231c395fcf9771fbc7acbf",
       "title": "Junior Data Engineer – People & Culture (Remote)",

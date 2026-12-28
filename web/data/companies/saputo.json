@@ -2,20 +2,25 @@
   "slug": "saputo",
   "name": "Saputo",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-26T13:34:44.534Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "biz",
+      "label": "Business",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "e07da3d62f81bb940527800146f615afc9ec526e",
+      "title": "Intern, Trade Promotion Management Business and Data Analyst",
+      "url": "https://www.adzuna.co.uk/jobs/details/6022839150?utm_medium=api&utm_source=aa2b179f",
+      "location": "UK",
+      "firstSeenAt": "2026-12-28T12:53:44.524Z"
+    },
     {
       "id": "52af31a00c0aa7750b363f521b4fe4e6892804d0",
       "title": "Data Engineer Intern, Enterprise Analytics",

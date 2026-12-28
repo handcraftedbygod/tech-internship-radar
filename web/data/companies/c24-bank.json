@@ -2,14 +2,14 @@
   "slug": "c24-bank",
   "name": "C24 Bank GmbH",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-04T08:34:08.869Z",
-  "totalPostings": 20,
+  "totalPostings": 21,
   "avgPostingDurationDays": 9.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 12
+      "count": 13
     },
     {
       "hub": "Frankfurt",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 20
+      "count": 21
     }
   ],
   "hiringMonths": [
@@ -35,9 +35,16 @@
     6,
     3,
     5,
-    6
+    7
   ],
   "recentPostings": [
+    {
+      "id": "31e60a0242e1761ce3110773f257571375cc6dda",
+      "title": "(junior) Mobile App Developer (m/w/d) Ios",
+      "url": "https://www.adzuna.de/details/6022586966?utm_medium=api&utm_source=aa2b179f",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-28T12:53:44.524Z"
+    },
     {
       "id": "a3a6f157de63c71a18e63eef296ac9f2fdd6a8fc",
       "title": "(junior) Mobile App Developer (m/w/d) Ios",
@@ -100,13 +107,6 @@
       "url": "https://www.adzuna.de/details/5964965402?utm_medium=api&utm_source=freehire.me",
       "location": "Deutschland",
       "firstSeenAt": "2026-11-14T11:15:38.078Z"
-    },
-    {
-      "id": "82ee1e59241d888c004734faf97b7bd129b5d32b",
-      "title": "(Junior) Mobile App Developer (m/w/d) Android",
-      "url": "https://www.adzuna.de/land/ad/5962211557?se=kgQQsmHe8RGIjojrlXgcyg&utm_medium=api&v=89ACA26847E3FD82244ABA6855F9C269A4173050&utm_source=freehire.me",
-      "location": "Frankfurt am Main, Hessen",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
     }
   ]
 }

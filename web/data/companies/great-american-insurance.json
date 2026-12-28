@@ -2,20 +2,25 @@
   "slug": "great-american-insurance",
   "name": "Great American Insurance Group",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-28T10:22:09.805Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     1,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "54db568c66bc629e3c70c4bb19f87fb456412cb9",
+      "title": "New Grad 2027: Associate Data Scientist",
+      "url": "https://go.vansh.nyc/2bl",
+      "location": "Richfield, OH",
+      "firstSeenAt": "2026-12-28T12:53:44.524Z"
+    },
     {
       "id": "252e4cf0a52a78cf6cba2b4e9cad09f3b7c8a0f6",
       "title": "Cloud Data Platform Intern",
