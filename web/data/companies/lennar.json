@@ -1,0 +1,64 @@
+{
+  "slug": "lennar",
+  "name": "Lennar",
+  "tier": null,
+  "currentOpenings": 3,
+  "firstTrackedAt": "2026-12-29T12:05:28.940Z",
+  "totalPostings": 3,
+  "avgPostingDurationDays": null,
+  "topLocations": [
+    {
+      "hub": "Other",
+      "count": 3
+    }
+  ],
+  "topDisciplines": [
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 2
+    },
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 1
+    }
+  ],
+  "hiringMonths": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3
+  ],
+  "recentPostings": [
+    {
+      "id": "2786fe4aaa1fe467004ffca69e185b930ceb825f",
+      "title": "Security Engineer Intern",
+      "url": "https://go.vansh.nyc/2c6",
+      "location": "Irving, TX",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
+    {
+      "id": "3b7ef7e4bb2237d352543a17094cc7963fc7c287",
+      "title": "AI Engineering Intern",
+      "url": "https://go.vansh.nyc/2c5",
+      "location": "Irving, TX",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
+    {
+      "id": "113d29293b6a41d1e707698649474a33808a04b5",
+      "title": "Data Engineering Intern",
+      "url": "https://go.vansh.nyc/2c2",
+      "location": "Miami, FL",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    }
+  ]
+}

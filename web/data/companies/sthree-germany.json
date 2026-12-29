@@ -2,21 +2,21 @@
   "slug": "sthree-germany",
   "name": "SThree Germany",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-08-09T05:05:05.965Z",
-  "totalPostings": 7,
+  "totalPostings": 11,
   "avgPostingDurationDays": 9,
   "topLocations": [
     {
       "hub": "Frankfurt",
-      "count": 7
+      "count": 11
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 7
+      "count": 11
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,37 @@
     0,
     0,
     3,
-    3
+    7
   ],
   "recentPostings": [
+    {
+      "id": "c29f881e38f147550ec78dbc044dcc5c796ece1b",
+      "title": "Junior PHP Backend Entwickler (m/w/d) 55.000€",
+      "url": "https://www.adzuna.de/details/6024135062?utm_medium=api&utm_source=aa2b179f",
+      "location": "Flughafen, Frankfurt am Main",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
+    {
+      "id": "e8dfb356c2f7fa28b40a2a83225d74c94eab0216",
+      "title": "Junior PHP/KI Fullstack Developer (m/w/d) 55.000€",
+      "url": "https://www.adzuna.de/details/6024135072?utm_medium=api&utm_source=aa2b179f",
+      "location": "Fechenheim, Frankfurt am Main",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
+    {
+      "id": "c245f403b3cce1256c3542f59537cb35a5305bee",
+      "title": "Junior Native App Developer (m/w/d) 55.000€",
+      "url": "https://www.adzuna.de/details/6024135068?utm_medium=api&utm_source=aa2b179f",
+      "location": "Hausen, Frankfurt am Main",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
+    {
+      "id": "60ebb34b646d7b9203222df381236b1c91e09c9b",
+      "title": "Junior PHP/TypeScript Fullstack Developer (m/w/d) 55.000€",
+      "url": "https://www.adzuna.de/details/6024135084?utm_medium=api&utm_source=aa2b179f",
+      "location": "Niederrad, Frankfurt am Main",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
     {
       "id": "17b653bb53f0498bae6adad9a1a47d1d36622c30",
       "title": "Junior PHP/KI Fullstack Developer (m/w/d) 55.000€",
@@ -75,13 +103,6 @@
       "url": "https://www.adzuna.de/details/5965191742?utm_medium=api&utm_source=freehire.me",
       "location": "Flughafen, Frankfurt am Main",
       "firstSeenAt": "2026-11-14T11:15:38.078Z"
-    },
-    {
-      "id": "18ea61dc16ff7632f588718a7510699641dd8f5b",
-      "title": "Junior Mobile Developer (m/w/d) 55.000€",
-      "url": "https://www.adzuna.de/details/5832761663?utm_medium=api&utm_source=freehire.me",
-      "location": "Hausen, Frankfurt am Main",
-      "firstSeenAt": "2026-08-09T05:05:05.965Z"
     }
   ]
 }

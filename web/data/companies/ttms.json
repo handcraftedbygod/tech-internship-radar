@@ -1,22 +1,22 @@
 {
   "slug": "ttms",
-  "name": "TTMS Inc",
+  "name": "TTMS Group",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-12-20T10:00:02.220Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 8.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "35465226231bb7b7787b2607fb68b868fcd95036",
+      "title": "Data Engineer (Snowflake / Azure) – Junior / Regular",
+      "url": "",
+      "location": "Poland",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
     {
       "id": "05b53b75efcaa9372d70c483bcfde728f292ff8c",
       "title": "Data Engineer (Snowflake / Azure) – Junior / Regular",

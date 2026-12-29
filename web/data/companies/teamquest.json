@@ -2,21 +2,21 @@
   "slug": "teamquest",
   "name": "TeamQuest",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-09T08:39:56.533Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 14,
   "topLocations": [
     {
       "hub": "Warsaw",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     2,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "c2a6db8f1c67748b3264d53f3251e9e18bdc686c",
+      "title": "Junior DevOps Engineer",
+      "url": "",
+      "location": "Warszawa, Poland",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
     {
       "id": "59c05425b0fda60859ba0fdd0b13b7bab949fd88",
       "title": "Junior DevOps Engineer",

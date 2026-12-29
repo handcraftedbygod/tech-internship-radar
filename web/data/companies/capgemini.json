@@ -2,14 +2,14 @@
   "slug": "capgemini",
   "name": "Capgemini",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 44,
+  "totalPostings": 45,
   "avgPostingDurationDays": 18.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 26
+      "count": 27
     },
     {
       "hub": "Katowice",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 27
+      "count": 28
     },
     {
       "id": "ai",
@@ -57,9 +57,16 @@
     10,
     9,
     9,
-    4
+    5
   ],
   "recentPostings": [
+    {
+      "id": "a4a04578708e158036347c631811bf99df2b9c98",
+      "title": "Werkstudent DevOps Engineering (w/m/d) - System Engineering / Admin, Ingenieur - Dortmund",
+      "url": "",
+      "location": "Dortmund",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
     {
       "id": "834af0efc98bdc1729ca34b684b27c7646f13d9c",
       "title": "Junior Cloud & Agentic AI Software Engineer — AWS/GCP",
@@ -121,13 +128,6 @@
       "title": "Junior SAS Data Engineer",
       "url": "https://pt.whatjobs.com/pub_api__cpl__16846835__7145?utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
       "location": "Portugal",
-      "firstSeenAt": "2026-11-17T12:49:11.259Z"
-    },
-    {
-      "id": "2f9f7fdc98f1e5cf504537964507639c3243e15e",
-      "title": "Data Engineering Intern: Pipelines & Data Quality",
-      "url": "https://es.whatjobs.com/pub_api__cpl__370834238__7107?utm_campaign=publisher&utm_medium=api&geoID=3665&utm_source=freehire.me",
-      "location": "Madrid, Spain",
       "firstSeenAt": "2026-11-17T12:49:11.259Z"
     }
   ]

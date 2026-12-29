@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 3,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 58,
+  "totalPostings": 59,
   "avgPostingDurationDays": 9.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 44
+      "count": 45
     },
     {
       "hub": "Stuttgart",
@@ -37,7 +37,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 25
+      "count": 26
     },
     {
       "id": "hw",
@@ -62,9 +62,16 @@
     5,
     13,
     8,
-    14
+    15
   ],
   "recentPostings": [
+    {
+      "id": "515e04c3ad5306fa1b0d4dc3f946389268b58a09",
+      "title": "Extracurricular Internship: AI & Automation Developer, Procurement  Quality (m/f/div)",
+      "url": "",
+      "location": "Aveiro, pt",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
     {
       "id": "8dc32f17679afe3ebea117dc02091254f449c29b",
       "title": "Software Engineer Intern, Agentic AI Platform",
@@ -127,13 +134,6 @@
       "url": "",
       "location": "Stuttgart, BW, de",
       "firstSeenAt": "2026-12-14T20:29:52.402Z"
-    },
-    {
-      "id": "67cb954ea5a8bec81a284f19089fd51e094503b9",
-      "title": "A.I. Integration Intern",
-      "url": "https://go.vansh.nyc/1X8",
-      "location": "Albion, IN",
-      "firstSeenAt": "2026-12-11T20:28:28.836Z"
     }
   ]
 }

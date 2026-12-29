@@ -2,20 +2,25 @@
   "slug": "rbc",
   "name": "RBC",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-23T11:14:27.180Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "biz",
       "label": "Business",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "d66acc8d57cf7d9463d7ecb54817f0f0c8dbe5de",
+      "title": "Data Analyst Intern",
+      "url": "https://www.adzuna.co.uk/jobs/details/6023675202?utm_medium=api&utm_source=aa2b179f",
+      "location": "UK",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
     {
       "id": "8b2618db930414555d8f069429b8656730ee2b88",
       "title": "Summer Intern - Business Intelligence Developer/Engineer",

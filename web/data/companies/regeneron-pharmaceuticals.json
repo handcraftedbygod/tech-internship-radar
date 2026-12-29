@@ -2,21 +2,21 @@
   "slug": "regeneron-pharmaceuticals",
   "name": "Regeneron Pharmaceuticals",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-29T10:44:48.298Z",
-  "totalPostings": 10,
+  "totalPostings": 11,
   "avgPostingDurationDays": 12.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 10
+      "count": 11
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 9
+      "count": 10
     },
     {
       "id": "swe",
@@ -36,9 +36,16 @@
     0,
     5,
     5,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "79f7ba9f878285c7bdce9eb12ced7f7db72900b4",
+      "title": "Workplace Strategy & Planning Analytics Intern",
+      "url": "https://go.vansh.nyc/2c0",
+      "location": "Tarrytown, NY",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
     {
       "id": "21d3f1d04407cf52468edc8eab58c4bf70d1bc61",
       "title": "2027 Summer Intern AI/ML & Data Engineering",
@@ -100,13 +107,6 @@
       "title": "Data Analytics Intern, Dashboards & Business Process Automation",
       "url": "https://go.vansh.nyc/Yr",
       "location": "Armonk, NY, Warren, NJ, Tarrytown, NY",
-      "firstSeenAt": "2026-10-29T10:44:48.298Z"
-    },
-    {
-      "id": "db5c2724fe0e785767960893c35461282e0fc4c2",
-      "title": "Data Science & Digital Innovation Intern, Industrial Operations and Product Supply",
-      "url": "https://go.vansh.nyc/Yq",
-      "location": "Rensselaer, NY",
       "firstSeenAt": "2026-10-29T10:44:48.298Z"
     }
   ]

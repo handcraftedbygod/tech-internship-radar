@@ -2,18 +2,18 @@
   "slug": "reply-deutschland",
   "name": "Reply Deutschland SE",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 6,
   "firstTrackedAt": "2026-08-27T15:01:46.813Z",
-  "totalPostings": 28,
+  "totalPostings": 31,
   "avgPostingDurationDays": 8.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 19
+      "count": 20
     },
     {
       "hub": "Berlin",
-      "count": 5
+      "count": 6
     },
     {
       "hub": "Munich",
@@ -22,18 +22,22 @@
     {
       "hub": "Düsseldorf",
       "count": 1
+    },
+    {
+      "hub": "Hannover",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 23
+      "count": 25
     },
     {
       "id": "swe",
       "label": "Software",
-      "count": 5
+      "count": 6
     }
   ],
   "hiringMonths": [
@@ -48,9 +52,30 @@
     0,
     11,
     12,
-    4
+    7
   ],
   "recentPostings": [
+    {
+      "id": "8be2c35093640e5f3c2b124eea415b861ae2f9c7",
+      "title": "(Junior) Forward Deployed Engineer - AI & Software Engineering (m/w/d) - System Engineering / Admin,",
+      "url": "https://www.adzuna.de/details/6023789870?utm_medium=api&utm_source=aa2b179f",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
+    {
+      "id": "2ef6a18ed02fdf6433555f79ce9804aea39b8643",
+      "title": "Junior Azure Platform Engineer (m/w/d)",
+      "url": "",
+      "location": "Berlin",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
+    {
+      "id": "13830011c13976bbde6fc3235eca667ac239e18c",
+      "title": "(Junior) Forward Deployed Engineer – AI & Software Engineering (m/w/d) - Hanover",
+      "url": "",
+      "location": "Hanover",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
     {
       "id": "fc3abd0d4a91526c8f1d7226db54e76a2508d1bd",
       "title": "Junior Cybersecurity Engineer (m/w/d) Network & Infrastructure",
@@ -99,27 +124,6 @@
       "url": "https://www.adzuna.de/details/5958957379?utm_medium=api&utm_source=freehire.me",
       "location": "Deutschland",
       "firstSeenAt": "2026-11-10T14:17:00.003Z"
-    },
-    {
-      "id": "84f31288c22c6ef86e95a9ec557c56cbfad40a03",
-      "title": "Junior Data Engineer (m/w/d) - Datenbankentwicklung/BI, Ingenieur",
-      "url": "https://www.adzuna.de/details/5958957432?utm_medium=api&utm_source=freehire.me",
-      "location": "Deutschland",
-      "firstSeenAt": "2026-11-10T14:17:00.003Z"
-    },
-    {
-      "id": "6a368efc212ca4daf412216cff86f069fa42ab09",
-      "title": "(Junior) Data Scientist (m/w/d) - Datenbankentwicklung/BI, Ingenieur",
-      "url": "https://www.adzuna.de/details/5958957552?utm_medium=api&utm_source=freehire.me",
-      "location": "Deutschland",
-      "firstSeenAt": "2026-11-10T14:17:00.003Z"
-    },
-    {
-      "id": "05b5b8c5d341878fbcd16c099427f50cfcc67d95",
-      "title": "(Junior) Agentic AI Software Engineer (m/w/d) - Anwendungsentwicklung, Ingenieur",
-      "url": "https://de.whatjobs.com/pub_api__cpl__503852694__7078?utm_campaign=publisher&utm_medium=api&geoID=1122&utm_source=freehire.me",
-      "location": "Berlin, Germany",
-      "firstSeenAt": "2026-11-09T12:33:55.591Z"
     }
   ]
 }

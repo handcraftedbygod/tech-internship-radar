@@ -2,20 +2,25 @@
   "slug": "miller-industries",
   "name": "Miller Industries, LLC",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-27T11:03:11.996Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "design",
       "label": "Design",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "d8d44a85dd09ba9d241b1655e20d6297deecbea6",
+      "title": "Software Development Intern",
+      "url": "https://go.vansh.nyc/2bM",
+      "location": "Fenton, MI",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
     {
       "id": "b63d2534a4b2c598217be9d7d6e824c5244b6377",
       "title": "Design Automation Development Intern",

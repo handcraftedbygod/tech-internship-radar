@@ -2,14 +2,14 @@
   "slug": "port-authority-ny-nj",
   "name": "Port Authority NY NJ",
   "tier": null,
-  "currentOpenings": 6,
+  "currentOpenings": 8,
   "firstTrackedAt": "2026-12-10T19:18:14.641Z",
-  "totalPostings": 9,
+  "totalPostings": 11,
   "avgPostingDurationDays": 12.3,
   "topLocations": [
     {
       "hub": "New York",
-      "count": 7
+      "count": 9
     },
     {
       "hub": "Other",
@@ -20,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 5
+      "count": 7
     },
     {
       "id": "swe",
@@ -40,9 +40,23 @@
     0,
     0,
     0,
-    9
+    11
   ],
   "recentPostings": [
+    {
+      "id": "5bc28704fdcff28ef4d3e7564d740d4378da4ee8",
+      "title": "Customer Service & Data Analytics Intern, E-ZPass",
+      "url": "https://go.vansh.nyc/2cg",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
+    {
+      "id": "b0c7984c8e504e3cae8e3cee46c156099964ddbb",
+      "title": "Technology & Data Analytics Intern",
+      "url": "https://go.vansh.nyc/2bz",
+      "location": "New York, NY",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
     {
       "id": "edd8c3772234d6e748f227146917ea80293892ac",
       "title": "Roadside Tolling and Data Analytics Intern",
@@ -98,13 +112,6 @@
       "url": "https://go.vansh.nyc/1YZ",
       "location": "Jersey City, NJ",
       "firstSeenAt": "2026-12-13T18:56:00.192Z"
-    },
-    {
-      "id": "bbe4236d246c112347b785e1158ecefee55008e4",
-      "title": "Regional Planning Intern",
-      "url": "https://go.vansh.nyc/1WX",
-      "location": "New York, NY",
-      "firstSeenAt": "2026-12-10T19:18:14.641Z"
     }
   ]
 }

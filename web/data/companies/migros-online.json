@@ -2,21 +2,21 @@
   "slug": "migros-online",
   "name": "Migros Online",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-27T11:03:11.996Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Zurich",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "081553305b6138107314e592008bdaa7ddebec0b",
+      "title": "Junior Software Engineer",
+      "url": "",
+      "location": "Zürich, Kanton Zürich",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
     {
       "id": "334a35e3cc40cc8ab7d8309d31f92eb444550810",
       "title": "Junior Software Engineer",

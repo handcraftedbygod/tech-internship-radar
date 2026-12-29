@@ -2,21 +2,21 @@
   "slug": "alpha-engineering",
   "name": "ALPHA-ENGINEERING",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-27T15:01:46.813Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "7a4968c7458edcdbe38c5abb7ba1ccf8973ceca1",
+      "title": "(Junior) Softwareentwickler Backend C++ (m/w/d) - Anwendungsentwicklung, Ingenieur",
+      "url": "https://www.adzuna.de/details/6023790321?utm_medium=api&utm_source=aa2b179f",
+      "location": "Deutschland",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
     {
       "id": "e5a7074649d0678684971597e61c5bb99f7f60f3",
       "title": "(Junior) Softwareentwickler Backend C++ (m/w/d) - Anwendungsentwicklung, Ingenieur",

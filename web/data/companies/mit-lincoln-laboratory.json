@@ -2,21 +2,21 @@
   "slug": "mit-lincoln-laboratory",
   "name": "MIT Lincoln Laboratory",
   "tier": null,
-  "currentOpenings": 10,
+  "currentOpenings": 12,
   "firstTrackedAt": "2026-12-24T11:15:21.715Z",
-  "totalPostings": 10,
+  "totalPostings": 12,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 10
+      "count": 12
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 5
+      "count": 7
     },
     {
       "id": "ai",
@@ -41,9 +41,23 @@
     0,
     0,
     0,
-    10
+    12
   ],
   "recentPostings": [
+    {
+      "id": "8eaf647a2ad2afde9bcc5f45a3777be7f78c6599",
+      "title": "Cyber Security Co-op",
+      "url": "https://go.vansh.nyc/2be",
+      "location": "Lexington, MA",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
+    {
+      "id": "cb24f2de8f7f6c998ac1ddd6aa8569b60199ea19",
+      "title": "Research Program Intern, CI Cybersecurity, Energy Systems",
+      "url": "https://go.vansh.nyc/2bd",
+      "location": "Lexington, MA",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
     {
       "id": "f596871c2d80f7571fe8b707c87f4b4f2bdde918",
       "title": "Software Engineer",
@@ -99,20 +113,6 @@
       "url": "https://go.vansh.nyc/2ab",
       "location": "Lexington, MA",
       "firstSeenAt": "2026-12-27T11:03:11.996Z"
-    },
-    {
-      "id": "b831bda23786aeac07dd393b1a56b98147b7de9a",
-      "title": "Student Technical Assistant Intern, Computational Scientist/Engineer",
-      "url": "https://go.vansh.nyc/2aa",
-      "location": "Lexington, MA",
-      "firstSeenAt": "2026-12-27T11:03:11.996Z"
-    },
-    {
-      "id": "1cac0493a2423d9bf8cfc1971130c9efbf8e5e07",
-      "title": "Student-Applied AI Engineer Co-op, Group 11-80",
-      "url": "https://go.vansh.nyc/285",
-      "location": "Lexington, MA",
-      "firstSeenAt": "2026-12-24T11:15:21.715Z"
     }
   ]
 }

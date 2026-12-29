@@ -2,21 +2,21 @@
   "slug": "senacor",
   "name": "Senacor",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-04T08:34:08.869Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 9.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 5
+      "count": 6
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 5
+      "count": 6
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     1,
     1,
     3,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "422576f17a2781889d3130f6c3cc4852193761b4",
+      "title": "Junior Java Developer (m/w/d) Anwendungsentwicklung",
+      "url": "",
+      "location": "Nuremberg",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
     {
       "id": "b92f37e3a12bebd26879ce1ed75023fd30a52ef4",
       "title": "Junior Java Developer (m/w/d) - Anwendungsentwicklung, Ingenieur",

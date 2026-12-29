@@ -2,13 +2,17 @@
   "slug": "bitdeer",
   "name": "Bitdeer",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-20T12:32:34.034Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 13.7,
   "topLocations": [
     {
       "hub": "San Francisco",
+      "count": 1
+    },
+    {
+      "hub": "Austin",
       "count": 1
     }
   ],
@@ -16,6 +20,11 @@
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -31,9 +40,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "7405a6352de23ddc64ea1d5d762ee5454f68a94f",
+      "title": "Research Engineer Intern, Model Efficiency",
+      "url": "https://go.vansh.nyc/2cd",
+      "location": "Austin, TX",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
     {
       "id": "2639f9d232334520a0d41ee9b03419b760e43967",
       "title": "New Grad 2027: AI Engineering",

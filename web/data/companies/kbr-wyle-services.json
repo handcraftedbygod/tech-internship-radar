@@ -2,21 +2,21 @@
   "slug": "kbr-wyle-services",
   "name": "KBR Wyle Services",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-14T11:15:38.078Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 13.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     3,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "f06e645dce0b91ea9db2eff4f26d03b6b7bd80a4",
+      "title": "Software Application Developer Intern for GOES-R Series Satellites",
+      "url": "https://go.vansh.nyc/2br",
+      "location": "Remote, United States, Silver Spring, MD",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
     {
       "id": "5aa5b57b7d8f6a181073a90e072a52dc6734d928",
       "title": "Software Engineering Intern, Defense & Intel (D&I)",

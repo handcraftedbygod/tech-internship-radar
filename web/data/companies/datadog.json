@@ -2,14 +2,14 @@
   "slug": "datadog",
   "name": "Datadog",
   "tier": "notable",
-  "currentOpenings": 4,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-08-19T04:37:06.222Z",
-  "totalPostings": 15,
+  "totalPostings": 16,
   "avgPostingDurationDays": 42,
   "topLocations": [
     {
       "hub": "Paris",
-      "count": 8
+      "count": 9
     },
     {
       "hub": "New York",
@@ -24,7 +24,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 13
+      "count": 14
     },
     {
       "id": "product",
@@ -44,9 +44,16 @@
     9,
     0,
     2,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "f1161028788b131bc15b9c091453a83e2d2f044c",
+      "title": "Software Engineering Intern",
+      "url": "https://www.arbeitnow.fr/jobs/companies/datadog/software-engineering-intern-paris-483815",
+      "location": "Paris",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
     {
       "id": "02ec16503cadd726ac438999679d1877d258d9e8",
       "title": "Software Engineering Intern",
@@ -108,13 +115,6 @@
       "title": "Software Engineering Intern",
       "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
       "location": "Paris, France",
-      "firstSeenAt": "2026-09-09T08:39:56.533Z"
-    },
-    {
-      "id": "97ef482d0679ac4efff782fc24f3d2e48970898f",
-      "title": "Software Engineering Intern",
-      "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
-      "location": "Madrid, Spain",
       "firstSeenAt": "2026-09-09T08:39:56.533Z"
     }
   ]

@@ -2,21 +2,21 @@
   "slug": "wellmark",
   "name": "Wellmark",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 11.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     },
     {
       "id": "ai",
@@ -36,9 +36,16 @@
     0,
     2,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "024fd1e70afcc9ce5dfdf0b6f4925a43e5d6217f",
+      "title": "Data Wrangler",
+      "url": "https://go.vansh.nyc/2cc",
+      "location": "Des Moines, IA",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
     {
       "id": "660c85463d4fb3dffd44d2018dd72355b3521861",
       "title": "Data Science Associate - FEP",

@@ -1,0 +1,45 @@
+{
+  "slug": "united-airlines",
+  "name": "United Airlines",
+  "tier": null,
+  "currentOpenings": 1,
+  "firstTrackedAt": "2026-12-29T12:05:28.940Z",
+  "totalPostings": 1,
+  "avgPostingDurationDays": null,
+  "topLocations": [
+    {
+      "hub": "Chicago",
+      "count": 1
+    }
+  ],
+  "topDisciplines": [
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 1
+    }
+  ],
+  "hiringMonths": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+  ],
+  "recentPostings": [
+    {
+      "id": "d2b336c778d9b8090fc40002b763e7fc2cec1d9e",
+      "title": "Junior Full Stack Developer",
+      "url": "https://go.vansh.nyc/2c9",
+      "location": "Chicago, IL",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    }
+  ]
+}

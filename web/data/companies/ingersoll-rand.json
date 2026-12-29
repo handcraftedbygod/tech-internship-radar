@@ -2,21 +2,21 @@
   "slug": "ingersoll-rand",
   "name": "Ingersoll Rand",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-13T11:54:08.620Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 11.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     },
     {
       "id": "swe",
@@ -36,9 +36,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "af6067fbcd235244b807bffd31a1f7742f1a8eb0",
+      "title": "AI SAP Intern, Center of Excellence",
+      "url": "https://go.vansh.nyc/2bB",
+      "location": "Davidson, NC",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
     {
       "id": "1f55ca7d3c837d8158dc9b9c9e44d62d72be1c3d",
       "title": "Cybersecurity Intern",

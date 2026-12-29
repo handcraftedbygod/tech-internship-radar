@@ -2,14 +2,14 @@
   "slug": "roche",
   "name": "Roche",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 15,
+  "totalPostings": 16,
   "avgPostingDurationDays": 9.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 12
+      "count": 13
     },
     {
       "hub": "Barcelona",
@@ -22,14 +22,14 @@
   ],
   "topDisciplines": [
     {
-      "id": "ai",
-      "label": "Data / AI",
+      "id": "swe",
+      "label": "Software",
       "count": 8
     },
     {
-      "id": "swe",
-      "label": "Software",
-      "count": 7
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 8
     }
   ],
   "hiringMonths": [
@@ -44,9 +44,16 @@
     0,
     5,
     2,
-    4
+    5
   ],
   "recentPostings": [
+    {
+      "id": "89ae76c43c10bac9eea8f9c49c5a9a52d46dd38e",
+      "title": "Scientific Software Engineering Intern — Data & AI",
+      "url": "",
+      "location": "Basel, Switzerland",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
     {
       "id": "9a6a505a5ee7586d85289a2f4c5f4ef05195432a",
       "title": "Software Engineering Intern | 12 Months",
@@ -109,13 +116,6 @@
       "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Sant-Cugat-del-Valls/Workforce-Optimization---Strategies--Data-Science--Intern_202610-125516?utm_source=freehire.me",
       "location": "Sant Cugat del Vallès",
       "firstSeenAt": "2026-10-09T11:10:10.640Z"
-    },
-    {
-      "id": "3f6b416e47e0dcbff1ab3fcb2083171ed1e0dd00",
-      "title": "Workforce Optimization / Strategies (Data Science) Intern",
-      "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Workforce-Optimization---Strategies--Data-Science--Intern_202609-124186?utm_source=freehire.me",
-      "location": "Basel",
-      "firstSeenAt": "2026-10-06T11:19:20.947Z"
     }
   ]
 }

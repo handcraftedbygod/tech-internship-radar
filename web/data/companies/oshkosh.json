@@ -2,21 +2,21 @@
   "slug": "oshkosh",
   "name": "Oshkosh",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 11.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     },
     {
       "id": "ai",
@@ -36,9 +36,16 @@
     0,
     2,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "1d092b8600a7626c293dd5ac0148b8621164d3bc",
+      "title": "Digital Technology Intern, Application Development",
+      "url": "https://go.vansh.nyc/2ck",
+      "location": "Roy, UT",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
     {
       "id": "6d479028ef755cc53fa2070b80a7b872dbfdc76d",
       "title": "Software Engineer Intern",

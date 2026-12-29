@@ -2,21 +2,25 @@
   "slug": "check24-insurtech",
   "name": "CHECK24 - InsurTech",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-08-04T06:27:05.825Z",
-  "totalPostings": 6,
+  "totalPostings": 10,
   "avgPostingDurationDays": 10.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 6
+      "count": 9
+    },
+    {
+      "hub": "Frankfurt",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 6
+      "count": 10
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,37 @@
     0,
     0,
     2,
-    0
+    4
   ],
   "recentPostings": [
+    {
+      "id": "23c3cca65393f130a0cd90f2925a63566b919d75",
+      "title": "Junior Fullstack Developer (m/w/d) KI-Fokus, CHECK24 Versicherungen Sachbereich/Vorsorgebereich (Fullstack-Entwickler/in)",
+      "url": "",
+      "location": "Frankfurt am Main, Germany",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
+    {
+      "id": "b4e4e0400463fc58efcba4256e521605965ddb70",
+      "title": "Junior Software Engineer (m/w/d) Fullstack, CHECK24 Versicherungen Gesundheit (Softwareentwickler/in)",
+      "url": "",
+      "location": "Hamburg, Germany",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
+    {
+      "id": "9c7c1062c3292d149e1ddb131874f508ee103db1",
+      "title": "Junior Fullstack Developer (m/w/d) KI-Fokus, CHECK24 Versicherungen Sachbereich/Vorsorgebereich (Fullstack-Entwickler/in)",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTI4MTEtMjQwMzk5OS1TIDE?lang=en",
+      "location": "Germany",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
+    {
+      "id": "44e1fb2ea99fe097279c264efc2709b04f9b57bb",
+      "title": "Junior Software Engineer (m/w/d) Fullstack, CHECK24 Versicherungen Gesundheit (Softwareentwickler/in)",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTI4MTEtMjQwNDA0NS1TIDE?lang=en",
+      "location": "Germany",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
     {
       "id": "3c95084d107341630ccefb265d471f5950d9737f",
       "title": "Junior Software Engineer (m/w/d) Fullstack, InsurTech, CHECK24 Versicherungen Gesundheit (Softwareentwickler/in)",

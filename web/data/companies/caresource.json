@@ -2,21 +2,21 @@
   "slug": "caresource",
   "name": "CareSource",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-30T10:44:41.092Z",
-  "totalPostings": 7,
+  "totalPostings": 8,
   "avgPostingDurationDays": 11.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 7
+      "count": 8
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 5
     },
     {
       "id": "ai",
@@ -36,9 +36,16 @@
     0,
     2,
     5,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "858d0193d272a7b58a5cb0d9d2a8d017c28bc2c2",
+      "title": "IT Encounter Modernization and Automation Intern",
+      "url": "https://go.vansh.nyc/2bs",
+      "location": "Remote, United States",
+      "firstSeenAt": "2026-12-29T12:05:28.940Z"
+    },
     {
       "id": "46687837b164b3437148bea46d4d27e2f3f78078",
       "title": "Software Engineer Intern",
