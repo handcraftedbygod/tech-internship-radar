@@ -2,14 +2,14 @@
   "slug": "canopee",
   "name": "Canopee Group",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-18T12:41:19.497Z",
-  "totalPostings": 6,
+  "totalPostings": 7,
   "avgPostingDurationDays": 7.7,
   "topLocations": [
     {
       "hub": "Paris",
-      "count": 5
+      "count": 6
     },
     {
       "hub": "Other",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 5
+      "count": 6
     },
     {
       "id": "biz",
@@ -40,9 +40,16 @@
     0,
     0,
     5,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "7accbb191137ea801f14436d7387796aef92d2b9",
+      "title": "Développeur Python Junior - Backend",
+      "url": "",
+      "location": "Paris, France",
+      "firstSeenAt": "2026-12-30T11:38:42.017Z"
+    },
     {
       "id": "904ef89d20b0c3c18478ff524ceb59d30f66cac1",
       "title": "Développeur Python Junior - Backend - Canopee Group",

@@ -2,34 +2,39 @@
   "slug": "woven-by-toyota",
   "name": "Woven by Toyota",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-12-08T15:15:13.557Z",
-  "totalPostings": 7,
+  "totalPostings": 9,
   "avgPostingDurationDays": 12.9,
   "topLocations": [
+    {
+      "hub": "San Francisco",
+      "count": 4
+    },
     {
       "hub": "London",
       "count": 3
     },
     {
-      "hub": "San Francisco",
-      "count": 3
-    },
-    {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 5
     },
     {
       "id": "ai",
       "label": "Data / AI",
       "count": 3
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -44,9 +49,23 @@
     0,
     0,
     0,
-    7
+    9
   ],
   "recentPostings": [
+    {
+      "id": "07b520e295f5635dc9ab4f6d0280eb47c0103667",
+      "title": "Software Engineer Intern, Embedded",
+      "url": "https://go.vansh.nyc/2cr",
+      "location": "Palo Alto, CA, Ann Arbor, MI",
+      "firstSeenAt": "2026-12-30T11:38:42.017Z"
+    },
+    {
+      "id": "bccb65eb3a68b501457e97add39dbf06e4451e3f",
+      "title": "Software Engineer Intern, Tooling",
+      "url": "https://go.vansh.nyc/2cq",
+      "location": "Ann Arbor, MI",
+      "firstSeenAt": "2026-12-30T11:38:42.017Z"
+    },
     {
       "id": "02865f25b04798e23a03bc866fce38404aef5022",
       "title": "Software Engineer, Data Search (Internship)",

@@ -2,14 +2,14 @@
   "slug": "qualcomm",
   "name": "Qualcomm",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-19T13:17:09.570Z",
-  "totalPostings": 46,
+  "totalPostings": 47,
   "avgPostingDurationDays": 11.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 33
+      "count": 34
     },
     {
       "hub": "Vancouver",
@@ -33,7 +33,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 12
+      "count": 13
     },
     {
       "id": "hw",
@@ -58,9 +58,16 @@
     0,
     28,
     14,
-    4
+    5
   ],
   "recentPostings": [
+    {
+      "id": "fec9f969024fb94860928c1e439de6b17de5c9fe",
+      "title": "Machine Learning / AI Engineer Intern, Government Technologies",
+      "url": "https://go.vansh.nyc/2cC",
+      "location": "Boulder, CO, San Diego, CA",
+      "firstSeenAt": "2026-12-30T11:38:42.017Z"
+    },
     {
       "id": "efc38d3d09d4241043efc3fac790514c785d85b2",
       "title": "Machine Learning Engineer",
@@ -123,13 +130,6 @@
       "url": "https://go.vansh.nyc/1Cy",
       "location": "Markham, Canada",
       "firstSeenAt": "2026-11-19T12:32:20.459Z"
-    },
-    {
-      "id": "864809e0aa45791f7b6a5a88f61f573c3328b162",
-      "title": "AI/Machine Learning Intern",
-      "url": "https://go.vansh.nyc/1Bt",
-      "location": "Markham, Canada",
-      "firstSeenAt": "2026-11-18T12:41:19.497Z"
     }
   ]
 }

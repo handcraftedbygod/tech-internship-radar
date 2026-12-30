@@ -2,21 +2,21 @@
   "slug": "l3harris-technologies",
   "name": "L3Harris Technologies",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-21T09:13:09.926Z",
-  "totalPostings": 37,
+  "totalPostings": 38,
   "avgPostingDurationDays": 11.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 37
+      "count": 38
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 34
+      "count": 35
     },
     {
       "id": "hw",
@@ -36,9 +36,16 @@
     0,
     19,
     14,
-    4
+    5
   ],
   "recentPostings": [
+    {
+      "id": "de6c1dcf93b0bced6f676c160dfb79d577d0c14e",
+      "title": "Software Engineering Intern",
+      "url": "https://go.vansh.nyc/2cU",
+      "location": "Lynchburg, VA",
+      "firstSeenAt": "2026-12-30T11:38:42.017Z"
+    },
     {
       "id": "6adbd12b67af3df3585343f29cf5772226ae6913",
       "title": "New Grad: Associate Software Engineer",
@@ -101,13 +108,6 @@
       "url": "https://go.vansh.nyc/1EI",
       "location": "Fort Wayne, IN",
       "firstSeenAt": "2026-11-21T12:08:56.322Z"
-    },
-    {
-      "id": "052fd72e5b3a5e6ec4f4cdf5a9af518a41790af3",
-      "title": "Associate, Application Development",
-      "url": "https://go.vansh.nyc/1yb",
-      "location": "Melbourne, FL",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
     }
   ]
 }

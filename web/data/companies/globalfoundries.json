@@ -2,14 +2,14 @@
   "slug": "globalfoundries",
   "name": "GlobalFoundries",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-21T09:13:09.926Z",
-  "totalPostings": 26,
+  "totalPostings": 28,
   "avgPostingDurationDays": 10.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 20
+      "count": 22
     },
     {
       "hub": "Austin",
@@ -27,14 +27,14 @@
       "count": 8
     },
     {
+      "id": "design",
+      "label": "Design",
+      "count": 8
+    },
+    {
       "id": "swe",
       "label": "Software",
       "count": 7
-    },
-    {
-      "id": "design",
-      "label": "Design",
-      "count": 6
     },
     {
       "id": "biz",
@@ -59,9 +59,23 @@
     0,
     13,
     11,
-    2
+    4
   ],
   "recentPostings": [
+    {
+      "id": "fcfe7f9e3e2ba22f6590070c80cd126f92e7a395",
+      "title": "New Grad 2027: CPU IP Design Engineer",
+      "url": "https://go.vansh.nyc/2cJ",
+      "location": "Santa Clara, CA",
+      "firstSeenAt": "2026-12-30T11:38:42.017Z"
+    },
+    {
+      "id": "9997af8b4ec79dec63e52fc006082e55662ad1ca",
+      "title": "Design Engineer Intern, CPU IP Engineering",
+      "url": "https://go.vansh.nyc/2cv",
+      "location": "Santa Clara, CA",
+      "firstSeenAt": "2026-12-30T11:38:42.017Z"
+    },
     {
       "id": "7f41df2cf64604f4a6bd5747f20239cda9a6edc4",
       "title": "Werkstudent*in im Bereich TCAD – Machine Learning & KI",
@@ -116,20 +130,6 @@
       "title": "New Grad 2027: Tapeout Biz Products & Engineering",
       "url": "https://go.vansh.nyc/1w3",
       "location": "Austin, TX",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "15c7111370a2d560c8467bed5ae7660618fce978",
-      "title": "New Grad 2027: AI Processor Hardware/Software Integration Engineer",
-      "url": "https://go.vansh.nyc/1uA",
-      "location": "Richardson, TX",
-      "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "31649986b190f087f196b349d012d7e56e1e75b6",
-      "title": "AI Processor Hardware/Software Integration Engineer Intern",
-      "url": "https://go.vansh.nyc/1uH",
-      "location": "Richardson, TX",
       "firstSeenAt": "2026-11-13T11:54:08.620Z"
     }
   ]

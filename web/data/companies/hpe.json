@@ -2,25 +2,25 @@
   "slug": "hpe",
   "name": "HPE",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-18T12:41:19.497Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 10.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
-      "id": "ai",
-      "label": "Data / AI",
-      "count": 1
-    },
-    {
       "id": "swe",
       "label": "Software",
+      "count": 2
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -36,9 +36,16 @@
     0,
     0,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "2df05c52607abc7a06db0b793e26d2bff6eac572",
+      "title": "Software Development Intern",
+      "url": "https://www.adzuna.co.uk/jobs/details/6024567864?utm_medium=api&utm_source=aa2b179f",
+      "location": "UK",
+      "firstSeenAt": "2026-12-30T11:38:42.017Z"
+    },
     {
       "id": "f6f4bb3745d4e9a01d1f909b432b3dd3994d51dd",
       "title": "Systems / Software Engineer I",

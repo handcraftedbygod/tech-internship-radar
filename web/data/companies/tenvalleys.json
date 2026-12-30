@@ -2,21 +2,21 @@
   "slug": "tenvalleys",
   "name": "Tenvalleys",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-29T10:26:55.144Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 9.5,
   "topLocations": [
     {
       "hub": "Warsaw",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     },
     {
       "id": "ai",
@@ -36,9 +36,16 @@
     1,
     1,
     1,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "7275bc3a3b24e7122bd0d2b8ecd87aa44588d80c",
+      "title": "Junior Backend Developer | Build AI-Powered Products",
+      "url": "",
+      "location": "Warszawa, Poland",
+      "firstSeenAt": "2026-12-30T11:38:42.017Z"
+    },
     {
       "id": "48e670ba3932c35c7be181249c016cb482741bf0",
       "title": "Junior Backend Developer — Build Real-World AI Features",

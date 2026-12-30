@@ -2,14 +2,14 @@
   "slug": "univativ-schweiz",
   "name": "univativ Schweiz AG",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-21T12:08:56.322Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 9.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
@@ -17,6 +17,11 @@
       "id": "swe",
       "label": "Software",
       "count": 4
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,16 @@
     0,
     0,
     4,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "e37f76423fee787a0586253510cf5560a66f48f7",
+      "title": "Junior AI Developer (m/w) 60 - 100 %",
+      "url": "",
+      "location": "Basel",
+      "firstSeenAt": "2026-12-30T11:38:42.017Z"
+    },
     {
       "id": "2c79e39420f0fbb0f5e6a235df864f86a7c44e1d",
       "title": "Junior Software Tester beim Bund (m/w) 50 - 60%",

@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 8,
   "firstTrackedAt": "2026-08-11T05:08:26.876Z",
-  "totalPostings": 50,
-  "avgPostingDurationDays": 10.2,
+  "totalPostings": 51,
+  "avgPostingDurationDays": 10.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 26
+      "count": 27
     },
     {
       "hub": "Krakow",
@@ -38,7 +38,7 @@
     {
       "id": "hw",
       "label": "Hardware",
-      "count": 3
+      "count": 4
     },
     {
       "id": "biz",
@@ -63,9 +63,16 @@
     0,
     10,
     13,
-    23
+    24
   ],
   "recentPostings": [
+    {
+      "id": "1defb7712c0b0fd43a4246176ce59ee61dfcc6ba",
+      "title": "Embedded Software Engineer",
+      "url": "https://go.vansh.nyc/2cY",
+      "location": "Allen, TX",
+      "firstSeenAt": "2026-12-30T11:38:42.017Z"
+    },
     {
       "id": "f7ec116c8e98b1dbe6efb6e9014b551633edf1cd",
       "title": "Front End Software Engineer - Intern Placement 12 Months - Summer 27",
@@ -127,13 +134,6 @@
       "title": "Intern Frontend Developer",
       "url": "",
       "location": "Kraków, Poland",
-      "firstSeenAt": "2026-12-18T10:24:29.498Z"
-    },
-    {
-      "id": "c8cafe8426c20c7e544f30c4d1b490dd14266abc",
-      "title": "Android Platform Software Engineer Intern",
-      "url": "https://go.vansh.nyc/24d",
-      "location": "Schaumburg, IL, Plantation, FL",
       "firstSeenAt": "2026-12-18T10:24:29.498Z"
     }
   ]

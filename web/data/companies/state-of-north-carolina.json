@@ -2,21 +2,21 @@
   "slug": "state-of-north-carolina",
   "name": "State of North Carolina",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-12-08T15:15:13.557Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 13.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     },
     {
       "id": "ai",
@@ -36,9 +36,16 @@
     0,
     0,
     0,
-    2
+    3
   ],
   "recentPostings": [
+    {
+      "id": "c036c991643dc0de6f1bd1e086aae1caa8f2dead",
+      "title": "Cloud System Engineer",
+      "url": "https://go.vansh.nyc/2cu",
+      "location": "Wake County, NC",
+      "firstSeenAt": "2026-12-30T11:38:42.017Z"
+    },
     {
       "id": "4ec637f7ad71abd71b4870acc3263a5cf54ed3c9",
       "title": "From Pixels to Populations Intern, Computer Vision and Camera Traps for Mammal Reproduction",

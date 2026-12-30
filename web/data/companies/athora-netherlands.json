@@ -2,17 +2,26 @@
   "slug": "athora-netherlands",
   "name": "Athora Netherlands",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-23T09:07:55.300Z",
-  "totalPostings": 1,
+  "totalPostings": 3,
   "avgPostingDurationDays": 10.1,
   "topLocations": [
+    {
+      "hub": "Amsterdam",
+      "count": 2
+    },
     {
       "hub": "Other",
       "count": 1
     }
   ],
   "topDisciplines": [
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 2
+    },
     {
       "id": "swe",
       "label": "Software",
@@ -31,9 +40,23 @@
     0,
     1,
     0,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "ac1cd723d97ce4fc3de5c7ecbb8b70890a1ee966",
+      "title": "Werkstudent Pricing & Data Analytics",
+      "url": "",
+      "location": "Amsterdam, Noord-Holland, Nederland",
+      "firstSeenAt": "2026-12-30T11:38:42.017Z"
+    },
+    {
+      "id": "db6e739236786709ff57a0d00b7d736e2ba895c4",
+      "title": "Werkstudent Pricing & Data Analytics",
+      "url": "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/werkstudent-pricing-data-analytics-amsterdam-481598",
+      "location": "Amsterdam, Noord-Holland, Nederland",
+      "firstSeenAt": "2026-12-30T11:38:42.017Z"
+    },
     {
       "id": "a34909c0933dcac4f113011f9292fbde30da54fa",
       "title": "(Junior) Full Stack Developer - €3.820,9 - €5.780,7 Per Maand",

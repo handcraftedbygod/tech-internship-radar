@@ -2,21 +2,21 @@
   "slug": "sthree-germany",
   "name": "SThree Germany",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-08-09T05:05:05.965Z",
-  "totalPostings": 11,
+  "totalPostings": 12,
   "avgPostingDurationDays": 9,
   "topLocations": [
     {
       "hub": "Frankfurt",
-      "count": 11
+      "count": 12
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 11
+      "count": 12
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     3,
-    7
+    8
   ],
   "recentPostings": [
+    {
+      "id": "e44301102dfeb27762715c38314a4b77afdb32b1",
+      "title": "Junior PHP/TypeScript Fullstack Developer (m/w/d) 55.000€",
+      "url": "https://www.adzuna.de/details/6024135083?utm_medium=api&utm_source=aa2b179f",
+      "location": "Griesheim, Frankfurt am Main",
+      "firstSeenAt": "2026-12-30T11:38:42.017Z"
+    },
     {
       "id": "c29f881e38f147550ec78dbc044dcc5c796ece1b",
       "title": "Junior PHP Backend Entwickler (m/w/d) 55.000€",
@@ -95,13 +102,6 @@
       "title": "Junior Mobile Developer (m/w/d) 55.000€",
       "url": "https://www.adzuna.de/details/5965191751?utm_medium=api&utm_source=freehire.me",
       "location": "Hausen, Frankfurt am Main",
-      "firstSeenAt": "2026-11-14T11:15:38.078Z"
-    },
-    {
-      "id": "2a9a878bef87dd7493256721f84f72d215c7ce41",
-      "title": "Junior PHP Backend Entwickler (m/w/d) 55.000€",
-      "url": "https://www.adzuna.de/details/5965191742?utm_medium=api&utm_source=freehire.me",
-      "location": "Flughafen, Frankfurt am Main",
       "firstSeenAt": "2026-11-14T11:15:38.078Z"
     }
   ]

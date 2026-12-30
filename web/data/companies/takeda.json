@@ -4,12 +4,12 @@
   "tier": null,
   "currentOpenings": 3,
   "firstTrackedAt": "2026-12-08T15:15:13.557Z",
-  "totalPostings": 5,
-  "avgPostingDurationDays": 12.3,
+  "totalPostings": 6,
+  "avgPostingDurationDays": 12.2,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 5
+      "count": 6
     }
   ],
   "topDisciplines": [
@@ -19,13 +19,13 @@
       "count": 3
     },
     {
-      "id": "biz",
-      "label": "Business",
-      "count": 1
-    },
-    {
       "id": "swe",
       "label": "Software",
+      "count": 2
+    },
+    {
+      "id": "biz",
+      "label": "Business",
       "count": 1
     }
   ],
@@ -41,9 +41,16 @@
     0,
     0,
     0,
-    5
+    6
   ],
   "recentPostings": [
+    {
+      "id": "d366892081b32a84e306ee6c05ed878f0996c3da",
+      "title": "AI/ML for Drug Discovery Intern",
+      "url": "https://go.vansh.nyc/2cT",
+      "location": "Cambridge, MA",
+      "firstSeenAt": "2026-12-30T11:38:42.017Z"
+    },
     {
       "id": "70565038e4570d8f3183f4c69c69f593c68498c3",
       "title": "Manufacturing Science AI/ML Intern",

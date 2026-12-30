@@ -2,21 +2,21 @@
   "slug": "redwire",
   "name": "Redwire",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-29T12:05:28.940Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "654d8acdd36d9f472115a2e37c13bae7b00daff9",
+      "title": "Simulation Software Engineer Intern",
+      "url": "https://go.vansh.nyc/2cz",
+      "location": "Denver, CO",
+      "firstSeenAt": "2026-12-30T11:38:42.017Z"
+    },
     {
       "id": "6a1f3151e16764d332fd4db7e38a02d3153fd8c0",
       "title": "Software Engineer Intern",

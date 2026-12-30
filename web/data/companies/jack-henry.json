@@ -2,20 +2,25 @@
   "slug": "jack-henry",
   "name": "Jack Henry",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-20T10:00:02.220Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "c7be49de5a18d20ca95be1efb825747820124a00",
+      "title": "AI Platform Support Engineer Intern",
+      "url": "https://go.vansh.nyc/2cp",
+      "location": "Allen, TX, Springfield, MO",
+      "firstSeenAt": "2026-12-30T11:38:42.017Z"
+    },
     {
       "id": "7d9713a5d5ea0487200177c8b411b6adfc1c0af6",
       "title": "Software Engineer",

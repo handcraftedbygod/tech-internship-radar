@@ -2,21 +2,21 @@
   "slug": "blablacar",
   "name": "BlaBlaCar",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-07-31T06:42:23.386Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 13.2,
   "topLocations": [
     {
       "hub": "Paris",
-      "count": 5
+      "count": 6
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     },
     {
       "id": "design",
@@ -41,9 +41,16 @@
     2,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "6d4350b2fe47a6b3bad93266e4da9f605c41beee",
+      "title": "Content Associate (6-Month Internship)",
+      "url": "https://jobs.lever.co/blablacar/793b1ba4-6f62-4730-88d4-8f9805a35f6b",
+      "location": "Paris, France",
+      "firstSeenAt": "2026-12-30T11:38:42.017Z"
+    },
     {
       "id": "6b14c38e7e4424cf8c7c1a1c120b6c6c7716d763",
       "title": "Paid Acquisition Intern (Western Europe)",

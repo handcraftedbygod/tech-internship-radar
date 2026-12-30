@@ -2,26 +2,26 @@
   "slug": "parsons",
   "name": "Parsons",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-22T09:11:21.738Z",
-  "totalPostings": 8,
+  "totalPostings": 9,
   "avgPostingDurationDays": 10.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 8
+      "count": 9
     }
   ],
   "topDisciplines": [
     {
-      "id": "swe",
-      "label": "Software",
+      "id": "ai",
+      "label": "Data / AI",
       "count": 4
     },
     {
-      "id": "ai",
-      "label": "Data / AI",
-      "count": 3
+      "id": "swe",
+      "label": "Software",
+      "count": 4
     },
     {
       "id": "hw",
@@ -41,9 +41,16 @@
     0,
     1,
     4,
-    3
+    4
   ],
   "recentPostings": [
+    {
+      "id": "209e54a61e13260837645bc8b21fbfa07d0e0555",
+      "title": "Electro-Optical Systems / Computer Vision Intern",
+      "url": "https://go.vansh.nyc/2cB",
+      "location": "Westminster, CO",
+      "firstSeenAt": "2026-12-30T11:38:42.017Z"
+    },
     {
       "id": "ca410da571d6d90c4eb614371eb5d4537f362470",
       "title": "Computer Engineer Intern",

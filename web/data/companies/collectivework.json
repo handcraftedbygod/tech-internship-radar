@@ -2,21 +2,21 @@
   "slug": "collectivework",
   "name": "Collective.work",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-09-18T08:48:05.182Z",
-  "totalPostings": 34,
+  "totalPostings": 35,
   "avgPostingDurationDays": 10.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 34
+      "count": 35
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 17
+      "count": 18
     },
     {
       "id": "swe",
@@ -41,9 +41,16 @@
     4,
     8,
     21,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "a5f4978a1f1b0bf3331bbb90bec3be5cdaf0e971",
+      "title": "Commando Developer - IA Agentique, GenAI & Process Automation (Junior / Confirmé - Freelance (H/F)",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MDE1ODgxMSA5?lang=en",
+      "location": "France",
+      "firstSeenAt": "2026-12-30T11:38:42.017Z"
+    },
     {
       "id": "e4110edd34c9f503c2b4bb65e8744e3e599e9561",
       "title": "Data Analyst Junior - Freelance (H/F)",
@@ -104,13 +111,6 @@
       "id": "c4102f4de200871530f60e7aa7d2cb69f398a36d",
       "title": "Junior Développeur Fullstack IA (H/F) - Freelance",
       "url": "https://europa.eu/eures/portal/jv-se/jv-details/ODkxNTkyNiA5?lang=en&utm_source=freehire.me",
-      "location": "France",
-      "firstSeenAt": "2026-11-17T12:49:11.259Z"
-    },
-    {
-      "id": "7ec53c850becefcca2423faddfe1b3b7989c487d",
-      "title": "Ingénieur DevOps Junior - Systèmes & Réseaux (F/H) - Freelance",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/ODkxNTkzNiA5?lang=en&utm_source=freehire.me",
       "location": "France",
       "firstSeenAt": "2026-11-17T12:49:11.259Z"
     }

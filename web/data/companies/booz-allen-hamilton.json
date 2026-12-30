@@ -2,21 +2,21 @@
   "slug": "booz-allen-hamilton",
   "name": "Booz Allen Hamilton",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 19,
+  "totalPostings": 20,
   "avgPostingDurationDays": 10.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 19
+      "count": 20
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 13
+      "count": 14
     },
     {
       "id": "ai",
@@ -51,9 +51,16 @@
     0,
     10,
     8,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "f64ba4f2135ca5bd5182c8b54b8cd67782193ccb",
+      "title": "New Grad 2027: Systems Engineer",
+      "url": "https://go.vansh.nyc/2cx",
+      "location": "McLean, VA, Charleston, SC, Honolulu, HI, Panama City, FL, Huntsville, AL",
+      "firstSeenAt": "2026-12-30T11:38:42.017Z"
+    },
     {
       "id": "fab86e0d23948a681515ed65b6eb853aa97113d8",
       "title": "Hardware Test Engineer Intern",
@@ -116,13 +123,6 @@
       "url": "https://go.vansh.nyc/19s",
       "location": "Detroit, MI",
       "firstSeenAt": "2026-11-03T11:39:05.497Z"
-    },
-    {
-      "id": "852aef2af2b7645db2286495478f13bf7e0014a9",
-      "title": "Design and Verification Engineer Intern",
-      "url": "https://go.vansh.nyc/Yk",
-      "location": "Beavercreek, OH",
-      "firstSeenAt": "2026-10-29T10:44:48.298Z"
     }
   ]
 }
