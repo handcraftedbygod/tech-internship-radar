@@ -2,21 +2,21 @@
   "slug": "ing-bank",
   "name": "ING Bank",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-13T05:41:36.924Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 30.8,
   "topLocations": [
     {
       "hub": "Amsterdam",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     },
     {
       "id": "ai",
@@ -36,9 +36,16 @@
     1,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "9d58bdd538c15a5491e2f29ce3f7f3a6f684ba03",
+      "title": "Internship - Azure Devops CICD",
+      "url": "",
+      "location": "Amsterdam, NL",
+      "firstSeenAt": "2026-12-31T12:00:40.915Z"
+    },
     {
       "id": "6641526a9a0b782717597a4bd1fbf6370e1569ad",
       "title": "Internship Software Development – Java & AI",

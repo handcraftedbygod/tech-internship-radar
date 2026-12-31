@@ -2,20 +2,25 @@
   "slug": "green-bay-packaging",
   "name": "Green Bay Packaging",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-13T11:54:08.620Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12.1,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
+      "count": 1
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
       "count": 1
     }
   ],
@@ -31,9 +36,16 @@
     0,
     0,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "d0145436155f2fdec0e19a757f99ef4d0fe9a3ad",
+      "title": "Data Analytics Intern",
+      "url": "https://go.vansh.nyc/2d6",
+      "location": "Green Bay, WI",
+      "firstSeenAt": "2026-12-31T12:00:40.915Z"
+    },
     {
       "id": "c2f17e0e6fdd29de637164383194d22096ad6848",
       "title": "Cybersecurity Intern",

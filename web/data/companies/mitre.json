@@ -2,35 +2,35 @@
   "slug": "mitre",
   "name": "MITRE",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-10-21T09:13:09.926Z",
-  "totalPostings": 16,
+  "totalPostings": 19,
   "avgPostingDurationDays": 11.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 16
+      "count": 19
     }
   ],
   "topDisciplines": [
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 9
+    },
     {
       "id": "ai",
       "label": "Data / AI",
       "count": 7
     },
     {
-      "id": "swe",
-      "label": "Software",
-      "count": 7
+      "id": "biz",
+      "label": "Business",
+      "count": 2
     },
     {
       "id": "hw",
       "label": "Hardware",
-      "count": 1
-    },
-    {
-      "id": "biz",
-      "label": "Business",
       "count": 1
     }
   ],
@@ -46,9 +46,30 @@
     0,
     6,
     10,
-    0
+    3
   ],
   "recentPostings": [
+    {
+      "id": "a80ff7efc594ece2b6a73fe565474faa836d1dfc",
+      "title": "Operations Research Analyst",
+      "url": "https://go.vansh.nyc/2dv",
+      "location": "Colorado Springs, CO, McLean, VA, Bedford, MA, Huntsville, AL",
+      "firstSeenAt": "2026-12-31T12:00:40.915Z"
+    },
+    {
+      "id": "e859da4ba9c8251a8763daaeb38c6836db18ca21",
+      "title": "New Grad 2027: Intermediate Complex Systems Modeler (Master's)",
+      "url": "https://go.vansh.nyc/2du",
+      "location": "McLean, VA, Bedford, MA",
+      "firstSeenAt": "2026-12-31T12:00:40.915Z"
+    },
+    {
+      "id": "a5359178aa0d083edf09dd7a3b3a09a045515eab",
+      "title": "Modeling and Simulation Engineer - Associate",
+      "url": "https://go.vansh.nyc/2dt",
+      "location": "McLean, VA",
+      "firstSeenAt": "2026-12-31T12:00:40.915Z"
+    },
     {
       "id": "6b5c0dfc8e65a6c92fe9e84b59fba1076b8b7d93",
       "title": "Associate Wireless Security Engineer",
@@ -97,27 +118,6 @@
       "url": "https://go.vansh.nyc/1w5",
       "location": "Clarksburg, WV",
       "firstSeenAt": "2026-11-13T11:54:08.620Z"
-    },
-    {
-      "id": "7bcbf74e1d65308317be8972a70c7e350da014da",
-      "title": "Computer Science or Software Engineering Intern",
-      "url": "https://go.vansh.nyc/1lX",
-      "location": "McLean, VA",
-      "firstSeenAt": "2026-11-07T10:55:40.226Z"
-    },
-    {
-      "id": "c8a0f54fb4df85452c503f1e9e073b84948e7a86",
-      "title": "Data Science Intern",
-      "url": "https://go.vansh.nyc/1lR",
-      "location": "McLean, VA",
-      "firstSeenAt": "2026-11-07T10:55:40.226Z"
-    },
-    {
-      "id": "7698d5cd0176b6d70af34f46e2f1dc62e7eb196f",
-      "title": "AI Solutions Architect Intern",
-      "url": "https://go.vansh.nyc/13Y",
-      "location": "McLean, VA",
-      "firstSeenAt": "2026-11-01T11:04:08.160Z"
     }
   ]
 }

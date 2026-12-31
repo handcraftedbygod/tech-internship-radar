@@ -2,25 +2,25 @@
   "slug": "dps-business-solutions",
   "name": "DPS Business Solutions GmbH",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-03T06:58:28.460Z",
-  "totalPostings": 4,
+  "totalPostings": 5,
   "avgPostingDurationDays": 10.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 4
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
-      "id": "biz",
-      "label": "Business",
-      "count": 2
-    },
-    {
       "id": "swe",
       "label": "Software",
+      "count": 3
+    },
+    {
+      "id": "biz",
+      "label": "Business",
       "count": 2
     }
   ],
@@ -36,9 +36,16 @@
     0,
     0,
     2,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "97c34f85fce97b951254489831a132c3b35d6b3b",
+      "title": "Trainee Consulting HR/HCM Software (m/w/d) (Personalreferent/in)",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTE5NTYtMTYyNTU4MTc5ODU4NTIwMS1TIDE?lang=en",
+      "location": "Germany",
+      "firstSeenAt": "2026-12-31T12:00:40.915Z"
+    },
     {
       "id": "da8744e89976a65524b3b4c172664b0627e73126",
       "title": "Trainee Consulting HR/HCM Software (m/w/d) (Personalreferent/in)",

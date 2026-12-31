@@ -2,14 +2,14 @@
   "slug": "skydio",
   "name": "Skydio",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-10-18T08:35:22.194Z",
-  "totalPostings": 21,
+  "totalPostings": 22,
   "avgPostingDurationDays": 11.7,
   "topLocations": [
     {
       "hub": "San Francisco",
-      "count": 21
+      "count": 22
     }
   ],
   "topDisciplines": [
@@ -21,7 +21,7 @@
     {
       "id": "hw",
       "label": "Hardware",
-      "count": 5
+      "count": 6
     },
     {
       "id": "ai",
@@ -46,9 +46,16 @@
     0,
     18,
     2,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "09dca147184c6170fd3fee5819bc06beb300fbe8",
+      "title": "Embedded Software Engineer Intern",
+      "url": "https://go.vansh.nyc/2dd",
+      "location": "San Mateo, CA",
+      "firstSeenAt": "2026-12-31T12:00:40.915Z"
+    },
     {
       "id": "d7740c0f2bf373a11ad07653da99c44a13046b61",
       "title": "Wireless Software Engineer Intern",
@@ -109,13 +116,6 @@
       "id": "8c133871be64da3d87a1446c6c99deaad8ffbe8b",
       "title": "Process Engineering Intern",
       "url": "https://go.vansh.nyc/BC",
-      "location": "San Mateo, CA",
-      "firstSeenAt": "2026-10-25T08:58:32.015Z"
-    },
-    {
-      "id": "89b1f10ed1da7339d616306ac968d85ce32421e2",
-      "title": "Product Design Engineer Intern",
-      "url": "https://go.vansh.nyc/BB",
       "location": "San Mateo, CA",
       "firstSeenAt": "2026-10-25T08:58:32.015Z"
     }

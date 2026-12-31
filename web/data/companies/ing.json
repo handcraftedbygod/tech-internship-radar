@@ -2,14 +2,14 @@
   "slug": "ing",
   "name": "ING",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-09T05:05:05.965Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 9,
   "topLocations": [
     {
       "hub": "Amsterdam",
-      "count": 3
+      "count": 4
     },
     {
       "hub": "Katowice",
@@ -24,7 +24,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     },
     {
       "id": "ai",
@@ -49,9 +49,16 @@
     0,
     1,
     2,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "792efaf3f30641080e95d3ba74cc29b8872683f7",
+      "title": "Internship - Azure Devops CICD",
+      "url": "",
+      "location": "HBP (Amsterdam - Haarlerbergpark)",
+      "firstSeenAt": "2026-12-31T12:00:40.915Z"
+    },
     {
       "id": "44a490ef2cd87301c9195b94db42451f116f6105",
       "title": "Junior ALM Model Developer | Hybrid, Growth & Python",

@@ -2,14 +2,14 @@
   "slug": "rabobank",
   "name": "rabobank",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-13T05:41:36.924Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 10,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 5
+      "count": 6
     }
   ],
   "topDisciplines": [
@@ -21,7 +21,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -36,9 +36,16 @@
     1,
     2,
     1,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "b094f4edb3e8e743e3997aa593868525b7d156f6",
+      "title": "Junior DevOps Engineer - Early Career Program IT",
+      "url": "",
+      "location": "Utrecht Leidseveer 50",
+      "firstSeenAt": "2026-12-31T12:00:40.915Z"
+    },
     {
       "id": "90f9c33e0e02614effdc82d4206e2984d9edfe16",
       "title": "Junior DevOps Engineer | Azure Platform Engineering |IT Early career program",

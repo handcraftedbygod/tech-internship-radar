@@ -4,7 +4,7 @@
   "tier": null,
   "currentOpenings": 1,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 88,
+  "totalPostings": 89,
   "avgPostingDurationDays": 11.5,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Stuttgart",
-      "count": 15
+      "count": 16
     },
     {
       "hub": "Berlin",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 49
+      "count": 50
     },
     {
       "id": "ai",
@@ -57,9 +57,16 @@
     10,
     14,
     22,
-    23
+    24
   ],
   "recentPostings": [
+    {
+      "id": "fe0774a702418348f03c048b987ce6a3808a16b9",
+      "title": "Praktikant*in Produktmanagement Software-Updates (Pflicht-Praktikum)",
+      "url": "https://www.adzuna.de/details/6025716730?utm_medium=api&utm_source=aa2b179f",
+      "location": "Stuttgart, Baden-Württemberg",
+      "firstSeenAt": "2026-12-31T12:00:40.915Z"
+    },
     {
       "id": "df3a1b1b00f474ad851d01ff8ba63767c73512a7",
       "title": "Praktikant*in Digitalisierung und Data Analytics mit Power BI, Process Mining und Automation...",
@@ -121,13 +128,6 @@
       "title": "Praktikant*in Software Base Layer & Digital Content",
       "url": "https://www.adzuna.de/land/ad/6005366483?se=ujlHtBn58RG5bK-i6wAoLA&utm_medium=api&utm_source=aa2b179f&v=DDCA59A453814559EEAB8E796707C57F11F9812A",
       "location": "Sindelfingen, Böblingen (Kreis)",
-      "firstSeenAt": "2026-12-16T15:08:50.316Z"
-    },
-    {
-      "id": "da9383d97a6400c833ae47e290391a5481c4624f",
-      "title": "Praktikant*in Software Engineering und Development",
-      "url": "",
-      "location": "Sindelfingen, Germany",
       "firstSeenAt": "2026-12-16T15:08:50.316Z"
     }
   ]

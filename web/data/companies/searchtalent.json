@@ -2,13 +2,17 @@
   "slug": "searchtalent",
   "name": "Searchtalent GmbH",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-28T15:57:00.356Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12.7,
   "topLocations": [
     {
       "hub": "Other",
+      "count": 1
+    },
+    {
+      "hub": "Frankfurt",
       "count": 1
     }
   ],
@@ -16,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +35,16 @@
     0,
     0,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "654d2322eae30af944878dac153a583b44994f4a",
+      "title": "Junior Fullstack Developer (m/w/d) KI-Fokus",
+      "url": "",
+      "location": "Frankfurt am Main, Germany",
+      "firstSeenAt": "2026-12-31T12:00:40.915Z"
+    },
     {
       "id": "0d78b12d9e8ffdf8cc386f2396c449678a683ebd",
       "title": "Junior Fullstack Developer (m/w/d) InsurTech",

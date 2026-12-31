@@ -2,21 +2,21 @@
   "slug": "united-airlines",
   "name": "United Airlines",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-29T12:05:28.940Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Chicago",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "9ab3e84787b70b9319c1b0101c92c5f7d170e5d3",
+      "title": "Digital Technology Intern",
+      "url": "https://go.vansh.nyc/2dh",
+      "location": "Houston, TX, Chicago, IL",
+      "firstSeenAt": "2026-12-31T12:00:40.915Z"
+    },
     {
       "id": "d2b336c778d9b8090fc40002b763e7fc2cec1d9e",
       "title": "Junior Full Stack Developer",

@@ -2,9 +2,9 @@
   "slug": "woven-by-toyota",
   "name": "Woven by Toyota",
   "tier": null,
-  "currentOpenings": 3,
+  "currentOpenings": 4,
   "firstTrackedAt": "2026-12-08T15:15:13.557Z",
-  "totalPostings": 9,
+  "totalPostings": 10,
   "avgPostingDurationDays": 12.9,
   "topLocations": [
     {
@@ -17,14 +17,14 @@
     },
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 5
+      "count": 6
     },
     {
       "id": "ai",
@@ -49,9 +49,16 @@
     0,
     0,
     0,
-    9
+    10
   ],
   "recentPostings": [
+    {
+      "id": "f2da0746b47e98fa622e95c9a20a9bcc8094b9b4",
+      "title": "Software Engineer, Full Stack Intern",
+      "url": "https://go.vansh.nyc/2ds",
+      "location": "Ann Arbor, MI",
+      "firstSeenAt": "2026-12-31T12:00:40.915Z"
+    },
     {
       "id": "07b520e295f5635dc9ab4f6d0280eb47c0103667",
       "title": "Software Engineer Intern, Embedded",

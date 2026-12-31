@@ -2,14 +2,14 @@
   "slug": "teradyne",
   "name": "Teradyne",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-12-06T12:58:45.089Z",
-  "totalPostings": 7,
+  "totalPostings": 8,
   "avgPostingDurationDays": 11.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 7
+      "count": 8
     }
   ],
   "topDisciplines": [
@@ -27,6 +27,11 @@
       "id": "hw",
       "label": "Hardware",
       "count": 1
+    },
+    {
+      "id": "design",
+      "label": "Design",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -41,9 +46,16 @@
     0,
     0,
     0,
-    7
+    8
   ],
   "recentPostings": [
+    {
+      "id": "a6657dcb42efe9ac8379f9c0ca8c011788d3f030",
+      "title": "Design and Verification Engineer Co-op",
+      "url": "https://go.vansh.nyc/2dk",
+      "location": "North Reading, MA",
+      "firstSeenAt": "2026-12-31T12:00:40.915Z"
+    },
     {
       "id": "71fc2a20a88503e04555d6ba91f73e0aa9379e39",
       "title": "New Grad: Hardware Verification Engineer",

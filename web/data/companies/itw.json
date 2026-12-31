@@ -2,21 +2,21 @@
   "slug": "itw",
   "name": "ITW",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-12-25T11:25:13.907Z",
-  "totalPostings": 1,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 1
+      "count": 3
     }
   ],
   "hiringMonths": [
@@ -31,9 +31,23 @@
     0,
     0,
     0,
-    1
+    3
   ],
   "recentPostings": [
+    {
+      "id": "e840f9c350b1e66ef5d65bfd983c20b6f7c33fcd",
+      "title": "DevOps Summer Intern",
+      "url": "https://www.adzuna.co.uk/jobs/details/6025721812?utm_medium=api&utm_source=aa2b179f",
+      "location": "UK",
+      "firstSeenAt": "2026-12-31T12:00:40.915Z"
+    },
+    {
+      "id": "a561ee7aa626e720d895bdb6c4b2b2546ee1b024",
+      "title": "Software Development Intern",
+      "url": "https://www.adzuna.co.uk/jobs/details/6025721821?utm_medium=api&utm_source=aa2b179f",
+      "location": "UK",
+      "firstSeenAt": "2026-12-31T12:00:40.915Z"
+    },
     {
       "id": "08d32df46578f8df227976a4af72d88bd14731b5",
       "title": "Software Consultant- Summer 2027 Intern",

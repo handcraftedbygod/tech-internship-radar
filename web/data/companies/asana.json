@@ -4,8 +4,8 @@
   "tier": null,
   "currentOpenings": 1,
   "firstTrackedAt": "2026-12-11T20:28:28.836Z",
-  "totalPostings": 4,
-  "avgPostingDurationDays": 14,
+  "totalPostings": 5,
+  "avgPostingDurationDays": 15.4,
   "topLocations": [
     {
       "hub": "Vancouver",
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Warsaw",
-      "count": 1
+      "count": 2
     },
     {
       "hub": "Other",
@@ -24,7 +24,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 4
+      "count": 5
     }
   ],
   "hiringMonths": [
@@ -39,9 +39,16 @@
     0,
     0,
     0,
-    4
+    5
   ],
   "recentPostings": [
+    {
+      "id": "a56f13e278777aa4b915954b1b63d0f8a7f971c9",
+      "title": "Software Engineer Intern",
+      "url": "",
+      "location": "Warszawa",
+      "firstSeenAt": "2026-12-31T12:00:40.915Z"
+    },
     {
       "id": "a3e325755056dc8eea98ceca3f9c0bf609e71dba",
       "title": "Software Engineer Intern",

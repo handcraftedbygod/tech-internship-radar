@@ -2,21 +2,26 @@
   "slug": "genmab",
   "name": "Genmab",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-10-01T10:45:16.393Z",
-  "totalPostings": 3,
+  "totalPostings": 5,
   "avgPostingDurationDays": 11.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 3
+      "count": 4
+    },
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 1
     }
   ],
   "hiringMonths": [
@@ -31,9 +36,23 @@
     0,
     3,
     0,
-    0
+    2
   ],
   "recentPostings": [
+    {
+      "id": "68655ba00b011fa2212e541074e159ec24d568cb",
+      "title": "Data Engineer and Analyst Intern, Databricks",
+      "url": "https://go.vansh.nyc/2dm",
+      "location": "Princeton, NJ",
+      "firstSeenAt": "2026-12-31T12:00:40.915Z"
+    },
+    {
+      "id": "479b71b0297115d27e48ace5de13aaf6dbc3f491",
+      "title": "US Market Data & Technology Intern",
+      "url": "https://go.vansh.nyc/2dl",
+      "location": "Princeton, NJ",
+      "firstSeenAt": "2026-12-31T12:00:40.915Z"
+    },
     {
       "id": "6c2b5844900ac064a3b6ddb214c0adb433b72b01",
       "title": "Intern, Translational Data Science (Project: Agentic AI and Scientific Writing)",

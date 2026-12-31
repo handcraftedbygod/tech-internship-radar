@@ -2,14 +2,14 @@
   "slug": "lidl-stiftung-co-kg",
   "name": "Lidl Stiftung & Co KG",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-11T05:08:26.876Z",
-  "totalPostings": 43,
+  "totalPostings": 45,
   "avgPostingDurationDays": 8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 42
+      "count": 44
     },
     {
       "hub": "Karlsruhe",
@@ -20,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 41
+      "count": 43
     },
     {
       "id": "swe",
@@ -40,9 +40,23 @@
     0,
     12,
     25,
-    4
+    6
   ],
   "recentPostings": [
+    {
+      "id": "5603837496c897afef55f25f23e650e1a4280051",
+      "title": "Praktikum Data Science M/F/X",
+      "url": "https://www.adzuna.de/details/6025229115?utm_medium=api&utm_source=aa2b179f",
+      "location": "Bad Mergentheim, Main-Tauber-Kreis",
+      "firstSeenAt": "2026-12-31T12:00:40.915Z"
+    },
+    {
+      "id": "0d78dd3ae912f122ab132bb5793e80e36ba78d9e",
+      "title": "Praktikum Data Science & AI",
+      "url": "https://www.adzuna.de/details/6025229327?utm_medium=api&utm_source=aa2b179f",
+      "location": "Böhlitz-Ehrenberg, Leipzig",
+      "firstSeenAt": "2026-12-31T12:00:40.915Z"
+    },
     {
       "id": "a04503e769de6bd7c915a0c49c8c4b3d8bc7ab03",
       "title": "Praktikum Data Science",
@@ -98,20 +112,6 @@
       "url": "https://de.whatjobs.com/pub_api__cpl__501816041__7078?utm_campaign=publisher&utm_medium=api&geoID=672&utm_source=freehire.me",
       "location": "Bad Mergentheim, Germany",
       "firstSeenAt": "2026-11-05T12:11:49.862Z"
-    },
-    {
-      "id": "affafe488e0b176a41faf3d0edb8663705d32479",
-      "title": "Praktikum Data Analytics & Digitalisierung",
-      "url": "https://www.adzuna.de/land/ad/5951385262?se=BPLeZYHX8RGlPcJxtqMb2Q&utm_medium=api&v=307E6F124866E72B06E0CED25DFEE67C458704B2&utm_source=freehire.me",
-      "location": "Deutschland",
-      "firstSeenAt": "2026-11-04T11:53:30.631Z"
-    },
-    {
-      "id": "12daa6694cb2a49f26cbb12cb4e6e2aa5996cb73",
-      "title": "Praktikum Data Science",
-      "url": "https://www.adzuna.de/land/ad/5951385340?se=BPLeZYHX8RGlPcJxtqMb2Q&utm_medium=api&v=3B0A0AAE4434912860CE0881C37B31D4D8DFBECD&utm_source=freehire.me",
-      "location": "Deutschland",
-      "firstSeenAt": "2026-11-04T11:53:30.631Z"
     }
   ]
 }

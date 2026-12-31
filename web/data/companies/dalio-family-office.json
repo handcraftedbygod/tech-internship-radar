@@ -2,13 +2,17 @@
   "slug": "dalio-family-office",
   "name": "Dalio Family Office",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-27T11:03:11.996Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "New York",
+      "count": 1
+    },
+    {
+      "hub": "Other",
       "count": 1
     }
   ],
@@ -16,6 +20,11 @@
     {
       "id": "ai",
       "label": "Data / AI",
+      "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
@@ -31,9 +40,16 @@
     0,
     0,
     0,
-    1
+    2
   ],
   "recentPostings": [
+    {
+      "id": "b1afba2fdffab5ef57a579f8b24ee2442977acf9",
+      "title": "Data Intern",
+      "url": "https://go.vansh.nyc/2dr",
+      "location": "Westport, CT",
+      "firstSeenAt": "2026-12-31T12:00:40.915Z"
+    },
     {
       "id": "3e54880ebf3ea94432d6ef3fafc759a08525113d",
       "title": "Data & AI Intern",

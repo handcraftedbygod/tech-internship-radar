@@ -2,21 +2,21 @@
   "slug": "sap",
   "name": "SAP",
   "tier": "notable",
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 17,
+  "totalPostings": 18,
   "avgPostingDurationDays": 11.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 17
+      "count": 18
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 8
+      "count": 9
     },
     {
       "id": "ai",
@@ -41,9 +41,16 @@
     7,
     2,
     0,
-    0
+    1
   ],
   "recentPostings": [
+    {
+      "id": "c746cfab570edc82e9dc02681dcd68c206418b90",
+      "title": "Working Student (f/m/d) – Software Developer | Customer Industry Solutions (CIS)",
+      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004212658-S",
+      "location": "Walldorf, Baden",
+      "firstSeenAt": "2026-12-31T12:00:40.915Z"
+    },
     {
       "id": "130a27244513ce394e6a579e5392ae9c4ff670fd",
       "title": "Working Student (f/m/d) - Software Engineering / AI Solutions",
@@ -106,13 +113,6 @@
       "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTEwNzAtMTYyNTI4OS0xLVMgMQ?lang=en",
       "location": "Germany",
       "firstSeenAt": "2026-09-01T09:11:49.631Z"
-    },
-    {
-      "id": "7f5863ee5cd2258f56637472c1d845bd4b14377a",
-      "title": "Working Student (f/m/d) - AI Engineering & Data Science",
-      "url": "https://www.jobstairs.de/de/stellenangebot-working-student-fmd-ai-engineering-data-science-sap-69190-walldorf--2403836.html",
-      "location": "Walldorf, Baden",
-      "firstSeenAt": "2026-08-27T15:01:46.813Z"
     }
   ]
 }
