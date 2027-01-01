@@ -2,9 +2,9 @@
   "slug": "primeit",
   "name": "PrimeIT",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-17T04:41:48.092Z",
-  "totalPostings": 13,
+  "totalPostings": 14,
   "avgPostingDurationDays": 8.8,
   "topLocations": [
     {
@@ -18,6 +18,10 @@
     {
       "hub": "Madrid",
       "count": 3
+    },
+    {
+      "hub": "Barcelona",
+      "count": 1
     }
   ],
   "topDisciplines": [
@@ -29,7 +33,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 3
+      "count": 4
     },
     {
       "id": "biz",
@@ -38,7 +42,7 @@
     }
   ],
   "hiringMonths": [
-    0,
+    1,
     0,
     0,
     0,
@@ -52,6 +56,13 @@
     0
   ],
   "recentPostings": [
+    {
+      "id": "664993070cf40fc4a5367ca2ec78fa6cf6e41002",
+      "title": "Junior Data Engineer | Personalized Career Growth",
+      "url": "",
+      "location": "Barcelona, Spain",
+      "firstSeenAt": "2027-01-01T12:15:00.383Z"
+    },
     {
       "id": "ea76bb913f84e732ee4fd630db8d4cbc84ef5c69",
       "title": "Java Developer Junior | Híbrido em Lisboa",
@@ -112,13 +123,6 @@
       "id": "5c1d5f0bcf8b41aa3998dd0e9f06ecf395dcc6f3",
       "title": "Junior Java Developer – Aveiro, Growth & Benefits",
       "url": "https://pt.whatjobs.com/pub_api__cpl__16819186__7145?utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
-      "location": "Portugal",
-      "firstSeenAt": "2026-10-23T09:07:55.300Z"
-    },
-    {
-      "id": "ade5db7091499188dbdf0c55fbf5e76ef8214c96",
-      "title": "Junior Java Developer - Hybrid (Aveiro) with Benefits",
-      "url": "https://pt.whatjobs.com/pub_api__cpl__16819731__7145?utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
       "location": "Portugal",
       "firstSeenAt": "2026-10-23T09:07:55.300Z"
     }

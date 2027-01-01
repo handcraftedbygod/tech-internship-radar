@@ -2,14 +2,14 @@
   "slug": "ibm",
   "name": "IBM",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-09-01T09:11:49.631Z",
-  "totalPostings": 10,
+  "totalPostings": 11,
   "avgPostingDurationDays": 10.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 9
+      "count": 10
     },
     {
       "hub": "Krakow",
@@ -25,7 +25,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     },
     {
       "id": "quant",
@@ -39,7 +39,7 @@
     }
   ],
   "hiringMonths": [
-    0,
+    1,
     0,
     0,
     0,
@@ -53,6 +53,13 @@
     2
   ],
   "recentPostings": [
+    {
+      "id": "7aa619c0c84f22303939cad1d8d61a04c81d0a40",
+      "title": "Internship AI Quality Software Engineer (f/m/x)",
+      "url": "",
+      "location": "Ehningen, Germany",
+      "firstSeenAt": "2027-01-01T12:15:00.383Z"
+    },
     {
       "id": "5189374fcf75323a8e85d21e1f46a1e4191536c6",
       "title": "Working Student – Software Dependency Management (f/m/x)",
@@ -114,13 +121,6 @@
       "title": "Backend Developer Intern — Build Real-World Systems",
       "url": "https://uk.whatjobs.com/pub_api__cpl__517104619__7082?geoID=499&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
       "location": "Winchester, United Kingdom",
-      "firstSeenAt": "2026-09-01T09:11:49.631Z"
-    },
-    {
-      "id": "9ee5e78328e88bf75aabae60d2cb534eee5d5431",
-      "title": "Hybrid Backend Engineer Intern - Learn & Build",
-      "url": "https://uk.whatjobs.com/pub_api__cpl__509668396__7082?geoID=15476&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
-      "location": "Hursley, United Kingdom",
       "firstSeenAt": "2026-09-01T09:11:49.631Z"
     }
   ]

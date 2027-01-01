@@ -2,14 +2,14 @@
   "slug": "sngular",
   "name": "Sngular",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-08-23T04:36:48.924Z",
-  "totalPostings": 45,
+  "totalPostings": 47,
   "avgPostingDurationDays": 12.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 44
+      "count": 46
     },
     {
       "hub": "Barcelona",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 35
+      "count": 37
     },
     {
       "id": "biz",
@@ -29,7 +29,7 @@
     }
   ],
   "hiringMonths": [
-    0,
+    2,
     0,
     0,
     0,
@@ -43,6 +43,20 @@
     3
   ],
   "recentPostings": [
+    {
+      "id": "03862eb88fa9469902d198699f6c59ecab02db02",
+      "title": "Junior Multi-Cloud DevOps Engineer | Flexible & Remote",
+      "url": "",
+      "location": "Galicia, Spain",
+      "firstSeenAt": "2027-01-01T12:15:00.383Z"
+    },
+    {
+      "id": "1f75d5d3cf4195f3ef61ba842b62250a9a4074b7",
+      "title": "Junior Multi-Cloud DevOps Engineer | Flexible & Remote",
+      "url": "",
+      "location": "Huelva, Spain",
+      "firstSeenAt": "2027-01-01T12:15:00.383Z"
+    },
     {
       "id": "bb534fc9e63c9e965889e8027a727fb422112c5a",
       "title": "Junior Devops & Cloud Engineer - €20.000 - €25.000 Al Año",
@@ -98,20 +112,6 @@
       "url": "https://es.whatjobs.com/pub_api__cpl__355307211__7107?geoID=2246&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
       "location": "Ciudad Real, Spain",
       "firstSeenAt": "2026-09-26T09:09:02.243Z"
-    },
-    {
-      "id": "ae43e3687ff88eec4fb08af86d3116a058728d79",
-      "title": "Junior Devops & Cloud Engineer",
-      "url": "https://es.whatjobs.com/pub_api__cpl__353764587__7107?geoID=82&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
-      "location": "Las Palmas de Gran Canaria, Spain",
-      "firstSeenAt": "2026-09-21T09:38:26.661Z"
-    },
-    {
-      "id": "afa3f835723d61ba664951b07d08c5054d5f8f72",
-      "title": "Junior DevOps & Cloud Engineer — Remote & Multi-Cloud Growth",
-      "url": "https://es.whatjobs.com/pub_api__cpl__352721513__7107?utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
-      "location": "Spain",
-      "firstSeenAt": "2026-09-21T09:38:26.661Z"
     }
   ]
 }

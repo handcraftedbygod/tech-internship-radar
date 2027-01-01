@@ -2,14 +2,14 @@
   "slug": "dis-ag-germany",
   "name": "DIS AG Germany",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-09-25T09:25:18.654Z",
-  "totalPostings": 18,
-  "avgPostingDurationDays": 10.8,
+  "totalPostings": 19,
+  "avgPostingDurationDays": 11,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 15
+      "count": 16
     },
     {
       "hub": "Frankfurt",
@@ -24,11 +24,11 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 18
+      "count": 19
     }
   ],
   "hiringMonths": [
-    0,
+    1,
     0,
     0,
     0,
@@ -42,6 +42,13 @@
     5
   ],
   "recentPostings": [
+    {
+      "id": "e2f500e94d87576e695493a5af758bdde54ca010",
+      "title": "Junior Software Developer (m/w/d) (Softwareentwickler/in)",
+      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyODgtNTAzODE2MDE5Ny1TIDE?lang=en",
+      "location": "Germany",
+      "firstSeenAt": "2027-01-01T12:15:00.383Z"
+    },
     {
       "id": "58ce5261516470ef225072676e7e40699f04176e",
       "title": "Junior Java Developer (m/w/d) (Softwareentwickler/in)",
@@ -103,13 +110,6 @@
       "title": "Junior Software Developer (m/w/d) (Softwareentwickler/in)",
       "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyODgtNDk5MjkwODIwNi1TIDE?lang=en&utm_source=freehire.me",
       "location": "Dresden, Germany",
-      "firstSeenAt": "2026-11-10T14:17:00.003Z"
-    },
-    {
-      "id": "6438e3b541cd09d81ce037d0ed9674f4b85a13fb",
-      "title": "Junior Software Developer (m/w/d) (Softwareentwickler/in)",
-      "url": "https://europa.eu/eures/portal/jv-se/jv-details/MTIyODgtNDk5MjkwODIwNi1TIDE?lang=en",
-      "location": "Germany",
       "firstSeenAt": "2026-11-10T14:17:00.003Z"
     }
   ]

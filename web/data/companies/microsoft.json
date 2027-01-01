@@ -2,14 +2,14 @@
   "slug": "microsoft",
   "name": "Microsoft",
   "tier": "elite",
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-05T06:26:39.961Z",
-  "totalPostings": 28,
+  "totalPostings": 29,
   "avgPostingDurationDays": 11.6,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 26
+      "count": 27
     },
     {
       "hub": "Dublin",
@@ -24,7 +24,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 19
+      "count": 20
     },
     {
       "id": "ai",
@@ -48,7 +48,7 @@
     }
   ],
   "hiringMonths": [
-    0,
+    1,
     0,
     0,
     0,
@@ -62,6 +62,13 @@
     4
   ],
   "recentPostings": [
+    {
+      "id": "fd3366fd0c29a78591f77e7964520470bc163eb9",
+      "title": "Research Intern, Azure Research - Systems",
+      "url": "https://go.vansh.nyc/2dO",
+      "location": "Redmond, WA",
+      "firstSeenAt": "2027-01-01T12:15:00.383Z"
+    },
     {
       "id": "7d356e59854e5021fccc744d904e28a70947f650",
       "title": "Security Research Intern, SPEAR Team",
@@ -124,13 +131,6 @@
       "url": "https://go.vansh.nyc/1BR",
       "location": "Redmond, WA",
       "firstSeenAt": "2026-11-18T12:41:19.497Z"
-    },
-    {
-      "id": "f577546045bc86fb2ba238ef47607440dbc72da6",
-      "title": "Applied Sciences",
-      "url": "https://go.vansh.nyc/1A4",
-      "location": "Remote",
-      "firstSeenAt": "2026-11-16T12:28:17.000Z"
     }
   ]
 }

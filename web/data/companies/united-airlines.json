@@ -2,25 +2,29 @@
   "slug": "united-airlines",
   "name": "United Airlines",
   "tier": null,
-  "currentOpenings": 2,
+  "currentOpenings": 3,
   "firstTrackedAt": "2026-12-29T12:05:28.940Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Chicago",
       "count": 2
+    },
+    {
+      "hub": "Other",
+      "count": 1
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
-    0,
+    1,
     0,
     0,
     0,
@@ -34,6 +38,13 @@
     2
   ],
   "recentPostings": [
+    {
+      "id": "2c00ab0653075dc312ec131d49aba6427799f95e",
+      "title": "Junior Full Stack Developer",
+      "url": "https://www.adzuna.co.uk/jobs/details/6026596072?utm_medium=api&utm_source=aa2b179f",
+      "location": "UK",
+      "firstSeenAt": "2027-01-01T12:15:00.383Z"
+    },
     {
       "id": "9ab3e84787b70b9319c1b0101c92c5f7d170e5d3",
       "title": "Digital Technology Intern",

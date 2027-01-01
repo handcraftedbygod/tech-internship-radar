@@ -2,25 +2,25 @@
   "slug": "voodoo",
   "name": "Voodoo",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-11-27T13:32:33.915Z",
-  "totalPostings": 3,
+  "totalPostings": 5,
   "avgPostingDurationDays": 11.2,
   "topLocations": [
     {
       "hub": "Paris",
-      "count": 3
+      "count": 5
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 5
     }
   ],
   "hiringMonths": [
-    0,
+    2,
     0,
     0,
     0,
@@ -34,6 +34,20 @@
     0
   ],
   "recentPostings": [
+    {
+      "id": "f77395c5fb425ba237b6c38bbf2ede3a16d4c8c5",
+      "title": "Game Developer - Junior profile (0-2 years experience) ",
+      "url": "",
+      "location": "Paris",
+      "firstSeenAt": "2027-01-01T12:15:00.383Z"
+    },
+    {
+      "id": "f4afb1377184e4a768738da72b34854810b5ac4f",
+      "title": "Game Developer - Junior profile (0-2 years experience)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/voodoo/game-developer-junior-profile-0-2-years-experience-paris-285066",
+      "location": "Paris",
+      "firstSeenAt": "2027-01-01T12:15:00.383Z"
+    },
     {
       "id": "89498f217ab54b0ef1b2a6c990f75b83694aed18",
       "title": "Product Data Analyst - Midcore & Puzzle Games - Internship",

@@ -1,18 +1,18 @@
 {
   "slug": "adidas",
-  "name": "adidas",
+  "name": "Adidas",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-30T09:46:54.503Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 10.5,
   "topLocations": [
     {
-      "hub": "Amsterdam",
-      "count": 1
+      "hub": "Other",
+      "count": 2
     },
     {
-      "hub": "Other",
+      "hub": "Amsterdam",
       "count": 1
     }
   ],
@@ -20,7 +20,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     },
     {
       "id": "swe",
@@ -29,7 +29,7 @@
     }
   ],
   "hiringMonths": [
-    0,
+    1,
     0,
     0,
     0,
@@ -43,6 +43,13 @@
     0
   ],
   "recentPostings": [
+    {
+      "id": "c179119d438c45ece1c75f162e792ff719173518",
+      "title": "AI & Automation Engineering Intern, Software Engineering",
+      "url": "https://go.vansh.nyc/2e3",
+      "location": "Portland, OR",
+      "firstSeenAt": "2027-01-01T12:15:00.383Z"
+    },
     {
       "id": "5783ef00caacfd21086bd1ff7a9d9e5ce1e8247a",
       "title": "Intern - Software Engineer",

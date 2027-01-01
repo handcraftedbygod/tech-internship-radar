@@ -2,9 +2,9 @@
   "slug": "doctolib",
   "name": "Doctolib",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-08-23T04:36:48.924Z",
-  "totalPostings": 42,
+  "totalPostings": 44,
   "avgPostingDurationDays": 18.7,
   "topLocations": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "hub": "Paris",
-      "count": 11
+      "count": 13
     },
     {
       "hub": "Amsterdam",
@@ -32,21 +32,21 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 32
+      "count": 33
+    },
+    {
+      "id": "ai",
+      "label": "Data / AI",
+      "count": 6
     },
     {
       "id": "biz",
       "label": "Business",
       "count": 5
-    },
-    {
-      "id": "ai",
-      "label": "Data / AI",
-      "count": 5
     }
   ],
   "hiringMonths": [
-    0,
+    2,
     0,
     0,
     0,
@@ -60,6 +60,20 @@
     0
   ],
   "recentPostings": [
+    {
+      "id": "c3072a64a3438644bfd0adbafd77b9dcc55d343f",
+      "title": "Software Engineering Intern - Fullstack (x/f/m) - Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/software-engineering-intern-fullstack-paris-levallois-perret-421587",
+      "location": "Paris",
+      "firstSeenAt": "2027-01-01T12:15:00.383Z"
+    },
+    {
+      "id": "7d2b9ac0d63d59e15f0f881578bfa1f358009db8",
+      "title": "Machine Learning Engineer Intern (x/f/m)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/machine-learning-engineer-intern-levallois-perret-127935",
+      "location": "Paris",
+      "firstSeenAt": "2027-01-01T12:15:00.383Z"
+    },
     {
       "id": "6cc9cafc9f1d09c45da455ee5b67e80c75d7d21c",
       "title": "Software Engineer Intern - Fullstack (x/f/m) - Berlin - March 2027",
@@ -115,20 +129,6 @@
       "url": "https://job-boards.greenhouse.io/doctolib/jobs/8042707003",
       "location": "Berlin, Berlin, Germany",
       "firstSeenAt": "2026-10-24T08:40:19.613Z"
-    },
-    {
-      "id": "a9faeb32e37488e16dccaef92d71803f51071f11",
-      "title": "Praktikum Product Marketing (x/f/m)",
-      "url": "https://job-boards.greenhouse.io/doctolib/jobs/8037214003",
-      "location": "Berlin, Berlin, Germany",
-      "firstSeenAt": "2026-10-20T09:09:33.484Z"
-    },
-    {
-      "id": "7db7ca6fe0d95be9f658194e702141f81e8d7411",
-      "title": "Praktikum/Werkstudent:in Partnership Management (x/f/m)",
-      "url": "https://job-boards.greenhouse.io/doctolib/jobs/8034356003",
-      "location": "München",
-      "firstSeenAt": "2026-10-15T08:53:46.789Z"
     }
   ]
 }

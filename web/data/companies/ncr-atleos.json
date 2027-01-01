@@ -2,14 +2,14 @@
   "slug": "ncr-atleos",
   "name": "NCR Atleos",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-05T12:11:49.862Z",
-  "totalPostings": 6,
+  "totalPostings": 7,
   "avgPostingDurationDays": 10.5,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 6
+      "count": 7
     }
   ],
   "topDisciplines": [
@@ -21,11 +21,11 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 2
+      "count": 3
     }
   ],
   "hiringMonths": [
-    0,
+    1,
     0,
     0,
     0,
@@ -39,6 +39,13 @@
     3
   ],
   "recentPostings": [
+    {
+      "id": "eb2fcc7ed236284d535ab9321d7e68f521d4d00b",
+      "title": "Junior Software Engineer, Data Analytics & Insights",
+      "url": "https://www.adzuna.co.uk/jobs/details/6026596200?utm_medium=api&utm_source=aa2b179f",
+      "location": "Dundee, Scotland",
+      "firstSeenAt": "2027-01-01T12:15:00.383Z"
+    },
     {
       "id": "b73142db57864fb62ecefa3a372f5e9891183fef",
       "title": "Junior Software Engineer",

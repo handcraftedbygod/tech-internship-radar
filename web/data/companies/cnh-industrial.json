@@ -2,14 +2,14 @@
   "slug": "cnh-industrial",
   "name": "CNH Industrial",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-12-16T15:08:50.316Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 8.3,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
@@ -17,10 +17,15 @@
       "id": "ai",
       "label": "Data / AI",
       "count": 2
+    },
+    {
+      "id": "hw",
+      "label": "Hardware",
+      "count": 1
     }
   ],
   "hiringMonths": [
-    0,
+    1,
     0,
     0,
     0,
@@ -34,6 +39,13 @@
     2
   ],
   "recentPostings": [
+    {
+      "id": "14db015beb8b6176c0375b36c8b740dd3eb4ee19",
+      "title": "Firmware Software Intern",
+      "url": "https://go.vansh.nyc/2dQ",
+      "location": "Oak Brook, IL",
+      "firstSeenAt": "2027-01-01T12:15:00.383Z"
+    },
     {
       "id": "5f40a055372d292e5b8171c3a8e261ceeae2f4ee",
       "title": "Data Engineer/Data Analyst Intern",
