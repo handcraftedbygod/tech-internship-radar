@@ -2,14 +2,14 @@
   "slug": "rocken",
   "name": "Rocken®",
   "tier": null,
-  "currentOpenings": 4,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-10-30T10:44:41.092Z",
-  "totalPostings": 10,
+  "totalPostings": 11,
   "avgPostingDurationDays": 7.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 8
+      "count": 9
     },
     {
       "hub": "Zurich",
@@ -20,7 +20,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 9
+      "count": 10
     },
     {
       "id": "biz",
@@ -29,7 +29,7 @@
     }
   ],
   "hiringMonths": [
-    2,
+    3,
     0,
     0,
     0,
@@ -43,6 +43,13 @@
     5
   ],
   "recentPostings": [
+    {
+      "id": "49c4ab14ce59356ac14891ecef6a0697df4c4c4d",
+      "title": "Junior Cloud Engineer – Microsoft Azure (m/w/d)",
+      "url": "",
+      "location": "Baden AG, Kanton Aargau",
+      "firstSeenAt": "2027-01-02T11:09:52.734Z"
+    },
     {
       "id": "feca050b8989b5b32a2f4309fc34cd3c7f95a86f",
       "title": "Junior IT Cloud Engineer (m/w/d)",
@@ -104,13 +111,6 @@
       "title": "Junior Cloud & DevOps Engineer (m/w/d)",
       "url": "https://www.xing.com/jobs/zuerich-junior-cloud-devops-engineer-158866797?utm_source=freehire.me",
       "location": "Zürich, Kanton Zürich",
-      "firstSeenAt": "2026-10-30T10:44:41.092Z"
-    },
-    {
-      "id": "02da87bf29bbb8d6dda4ac89ea9efaacbc63501e",
-      "title": "Junior Platform Engineer / DevOps (m/w/d)",
-      "url": "https://www.xing.com/jobs/luzern-junior-platform-engineer-devops-158866807?utm_source=freehire.me",
-      "location": "Luzern, Kanton Luzern",
       "firstSeenAt": "2026-10-30T10:44:41.092Z"
     }
   ]

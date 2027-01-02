@@ -2,14 +2,14 @@
   "slug": "applied-technical-services",
   "name": "Applied Technical Services",
   "tier": null,
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-12-29T12:05:28.940Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": null,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
@@ -17,10 +17,15 @@
       "id": "ai",
       "label": "Data / AI",
       "count": 1
+    },
+    {
+      "id": "swe",
+      "label": "Software",
+      "count": 1
     }
   ],
   "hiringMonths": [
-    0,
+    1,
     0,
     0,
     0,
@@ -34,6 +39,13 @@
     1
   ],
   "recentPostings": [
+    {
+      "id": "d0bf092e05042dbf040176e78be5e92d56ac9783",
+      "title": "Cyber Security Intern",
+      "url": "https://go.vansh.nyc/2e9",
+      "location": "Colorado Springs, CO",
+      "firstSeenAt": "2027-01-02T11:09:52.734Z"
+    },
     {
       "id": "89e4e843951927d6d6edd164fd64a8f404b7c006",
       "title": "Agentic AI Developer Intern",

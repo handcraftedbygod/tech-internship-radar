@@ -2,25 +2,25 @@
   "slug": "tennet",
   "name": "TenneT",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-09T12:33:55.591Z",
-  "totalPostings": 3,
+  "totalPostings": 4,
   "avgPostingDurationDays": 8.4,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 3
+      "count": 4
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 3
+      "count": 4
     }
   ],
   "hiringMonths": [
-    0,
+    1,
     0,
     0,
     0,
@@ -34,6 +34,13 @@
     0
   ],
   "recentPostings": [
+    {
+      "id": "2ae630aa5eadea167d8f3d4e7856ba0c8a33c89c",
+      "title": "Junior Data Engineer – Build the Data Backbone for Energy",
+      "url": "",
+      "location": "Netherlands",
+      "firstSeenAt": "2027-01-02T11:09:52.734Z"
+    },
     {
       "id": "ea19c7e92ee557eb8c6959f0914f0a4e49ceb39c",
       "title": "Junior Data Engineer",

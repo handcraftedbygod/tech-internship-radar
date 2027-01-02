@@ -2,21 +2,21 @@
   "slug": "medly-ai",
   "name": "Medly AI",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-15T04:30:16.064Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 11.7,
   "topLocations": [
     {
       "hub": "London",
-      "count": 5
+      "count": 6
     }
   ],
   "topDisciplines": [
     {
       "id": "swe",
       "label": "Software",
-      "count": 3
+      "count": 4
     },
     {
       "id": "ai",
@@ -25,7 +25,7 @@
     }
   ],
   "hiringMonths": [
-    0,
+    1,
     0,
     0,
     0,
@@ -39,6 +39,13 @@
     1
   ],
   "recentPostings": [
+    {
+      "id": "b14057709f761299b45fd54cbbae17714c578ea6",
+      "title": "Junior Fullstack Engineer",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6028031844?se=1gDEm0IG8hGg5O-jNNuD-Q&utm_medium=api&utm_source=aa2b179f&v=B4B2E3C58B71A0AF3B1049F9DE7DA8E4B12654FE",
+      "location": "London, UK",
+      "firstSeenAt": "2027-01-02T11:09:52.734Z"
+    },
     {
       "id": "3274bbe8e06451ff7daf9c04fd90446f048cc816",
       "title": "Junior Fullstack Engineer",

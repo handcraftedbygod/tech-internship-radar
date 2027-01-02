@@ -2,30 +2,30 @@
   "slug": "ti-m",
   "name": "ti&m AG",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-24T14:35:41.877Z",
-  "totalPostings": 2,
+  "totalPostings": 3,
   "avgPostingDurationDays": 7.3,
   "topLocations": [
     {
       "hub": "Zurich",
-      "count": 2
+      "count": 3
     }
   ],
   "topDisciplines": [
     {
-      "id": "swe",
-      "label": "Software",
-      "count": 1
-    },
-    {
       "id": "ai",
       "label": "Data / AI",
+      "count": 2
+    },
+    {
+      "id": "swe",
+      "label": "Software",
       "count": 1
     }
   ],
   "hiringMonths": [
-    0,
+    1,
     0,
     0,
     0,
@@ -39,6 +39,13 @@
     1
   ],
   "recentPostings": [
+    {
+      "id": "1aaf99b17ef497e76b9a122662ea135ab63ed00f",
+      "title": "Software & Data Engineering Praktikum – Moderne Produkte entwickeln",
+      "url": "",
+      "location": "Zürich, Switzerland",
+      "firstSeenAt": "2027-01-02T11:09:52.734Z"
+    },
     {
       "id": "7a6687ec22e65f51cbbcb7b0e1c51d601f15915c",
       "title": "Software & Data Engineering Praktikum – Code im Einsatz",

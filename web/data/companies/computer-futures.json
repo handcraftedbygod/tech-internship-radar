@@ -2,14 +2,14 @@
   "slug": "computer-futures",
   "name": "Computer Futures",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-18T12:41:19.497Z",
-  "totalPostings": 5,
+  "totalPostings": 6,
   "avgPostingDurationDays": 7.4,
   "topLocations": [
     {
       "hub": "Frankfurt",
-      "count": 4
+      "count": 5
     },
     {
       "hub": "Other",
@@ -20,11 +20,11 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 5
+      "count": 6
     }
   ],
   "hiringMonths": [
-    0,
+    1,
     0,
     0,
     0,
@@ -38,6 +38,13 @@
     0
   ],
   "recentPostings": [
+    {
+      "id": "aacdd312e5f918fa3a8eb0b2f113a6beb28f8892",
+      "title": "Junior Native App Developer (m/w/d) 55.000€",
+      "url": "",
+      "location": "Frankfurt am Main, Hesse, Germany",
+      "firstSeenAt": "2027-01-02T11:09:52.734Z"
+    },
     {
       "id": "f721353a9210912fb4ff497ee7b7bae38ccdaf94",
       "title": "Junior PHP/KI Fullstack Developer (m/w/d) 55.000€",

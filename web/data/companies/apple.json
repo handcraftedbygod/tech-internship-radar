@@ -2,9 +2,9 @@
   "slug": "apple",
   "name": "Apple",
   "tier": "elite",
-  "currentOpenings": 1,
+  "currentOpenings": 2,
   "firstTrackedAt": "2026-09-18T08:48:05.182Z",
-  "totalPostings": 43,
+  "totalPostings": 44,
   "avgPostingDurationDays": 11.8,
   "topLocations": [
     {
@@ -12,12 +12,12 @@
       "count": 13
     },
     {
-      "hub": "London",
+      "hub": "Munich",
       "count": 9
     },
     {
-      "hub": "Munich",
-      "count": 8
+      "hub": "London",
+      "count": 9
     },
     {
       "hub": "Zurich",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 24
+      "count": 25
     },
     {
       "id": "ai",
@@ -46,7 +46,7 @@
     }
   ],
   "hiringMonths": [
-    1,
+    2,
     0,
     0,
     0,
@@ -60,6 +60,13 @@
     6
   ],
   "recentPostings": [
+    {
+      "id": "8b6838b63559fc71b2284540107b282f2b60ff54",
+      "title": "Internship - Software Engineering - AI-Assisted Baseband Debugging Evaluation, WTE",
+      "url": "https://www.adzuna.de/details/6026712514?utm_medium=api&utm_source=aa2b179f",
+      "location": "Altstadt-Lehel, München",
+      "firstSeenAt": "2027-01-02T11:09:52.734Z"
+    },
     {
       "id": "215158ec6846e1c01680fdb929d3b7b71a1b9ed9",
       "title": "Software Engineering Intern, Apple Services - Dublin, Ireland",
@@ -122,13 +129,6 @@
       "url": "https://go.vansh.nyc/1Kc",
       "location": "Cupertino, CA, New York, NY, Seattle, WA",
       "firstSeenAt": "2026-11-26T13:34:44.534Z"
-    },
-    {
-      "id": "bbd0c482ae527217ac7cd7702475aab54e3d2bc1",
-      "title": "Software Engineering Intern — Dublin (Hybrid, Mentored & Impactful)",
-      "url": "https://www.jobleads.com/ie/job/software-engineering-intern-dublin-hybrid-mentored-impactful--dublin--e14a4d2ee3212c554e33edb30f8f8cd00?utm_source=freehire.me",
-      "location": "Dublin, County Dublin",
-      "firstSeenAt": "2026-11-22T12:18:53.586Z"
     }
   ]
 }

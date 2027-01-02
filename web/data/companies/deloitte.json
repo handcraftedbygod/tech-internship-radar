@@ -2,14 +2,14 @@
   "slug": "deloitte",
   "name": "Deloitte",
   "tier": null,
-  "currentOpenings": 5,
+  "currentOpenings": 7,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 17,
+  "totalPostings": 19,
   "avgPostingDurationDays": 12.7,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 7
+      "count": 8
     },
     {
       "hub": "Toronto",
@@ -37,7 +37,7 @@
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 6
+      "count": 8
     },
     {
       "id": "biz",
@@ -46,7 +46,7 @@
     }
   ],
   "hiringMonths": [
-    0,
+    2,
     0,
     0,
     0,
@@ -60,6 +60,20 @@
     8
   ],
   "recentPostings": [
+    {
+      "id": "b0b8f84aa9f3f73eabe5a3cea1a7b439f6caaebf",
+      "title": "Junior Snowflake Data Engineer | Engineering Team",
+      "url": "",
+      "location": "Gdańsk, Poland",
+      "firstSeenAt": "2027-01-02T11:09:52.734Z"
+    },
+    {
+      "id": "78393500abfeefef2d0719fbb8c8f43316663ab0",
+      "title": "Data Engineering & AI Analytics Intern – Zürich",
+      "url": "",
+      "location": "Zürich, Switzerland",
+      "firstSeenAt": "2027-01-02T11:09:52.734Z"
+    },
     {
       "id": "c5a742f0095f51835ab6f7c01949a6f30497babe",
       "title": "Tech & Transformation Intern, AI & Data, Data Modernization & Migration",
@@ -115,20 +129,6 @@
       "url": "https://go.vansh.nyc/1WT",
       "location": "M5H, Canada",
       "firstSeenAt": "2026-12-10T19:18:14.641Z"
-    },
-    {
-      "id": "44500797be04261c014bf72467e3f2f912cbfcc3",
-      "title": "Software Engineer",
-      "url": "https://go.vansh.nyc/1IT",
-      "location": "Nashville, TN",
-      "firstSeenAt": "2026-11-25T13:55:54.997Z"
-    },
-    {
-      "id": "f33c61cfa020e0a0607cc45b807a94917c33ba9e",
-      "title": "Junior Cybersecurity | Tecnologia & Transformación - Empieza tu carrera con impacto | Madrid",
-      "url": "https://empleo.es.deloitte.com/job/Madrid-Junior-Cybersecurity-Tecnologia-&-Transformaci%C3%B3n-Empieza-tu-carrera-con-impacto-Madrid/1436212333/?utm_source=freehire.me",
-      "location": "Madrid, ES",
-      "firstSeenAt": "2026-11-22T12:18:53.586Z"
     }
   ]
 }

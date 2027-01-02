@@ -2,14 +2,14 @@
   "slug": "zeiss",
   "name": "ZEISS",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 29,
+  "totalPostings": 30,
   "avgPostingDurationDays": 7.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 22
+      "count": 23
     },
     {
       "hub": "Munich",
@@ -33,7 +33,7 @@
     {
       "id": "hw",
       "label": "Hardware",
-      "count": 2
+      "count": 3
     },
     {
       "id": "swe",
@@ -42,7 +42,7 @@
     }
   ],
   "hiringMonths": [
-    0,
+    1,
     0,
     0,
     0,
@@ -56,6 +56,13 @@
     4
   ],
   "recentPostings": [
+    {
+      "id": "52fc54dca83fb05a47bf31fec5428563c4a53d2e",
+      "title": "Praktikum Embedded Software (m/w/x)",
+      "url": "https://www.adzuna.de/land/ad/6028614117?se=Rn0hBnUG8hGgq_bYTR95VQ&utm_medium=api&utm_source=aa2b179f&v=38E674759D64A1ED028911AB100CCD95583FC5FA",
+      "location": "Deutschland",
+      "firstSeenAt": "2027-01-02T11:09:52.734Z"
+    },
     {
       "id": "9dcbd54fc4fa8db8d5dc650e1aa6d2afec693ac7",
       "title": "Praktikum Embedded Software (m/w/x)",
@@ -116,13 +123,6 @@
       "id": "abe1625e10f90e99ba8a148712d0a753cb755024",
       "title": "Internship in AI & Machine Learning (f/m/x)",
       "url": "https://www.adzuna.de/land/ad/5950196749?se=QkWs1LTW8RGzkfY_QG7FnA&utm_medium=api&utm_source=9141e2e6&v=1FD0DC569BCF414CF93F801E92F04CB274AF4B93",
-      "location": "Deutschland",
-      "firstSeenAt": "2026-11-02T12:02:27.024Z"
-    },
-    {
-      "id": "ba77f32b56d0007e81570240693e12e24a59c622",
-      "title": "Internship in AI & Machine Learning (f/m/x)",
-      "url": "https://www.adzuna.de/land/ad/5943666776?se=QkWs1LTW8RGzkfY_QG7FnA&utm_medium=api&utm_source=9141e2e6&v=5E713B48313715C3984F1D0CEC135402413DA296",
       "location": "Deutschland",
       "firstSeenAt": "2026-11-02T12:02:27.024Z"
     }

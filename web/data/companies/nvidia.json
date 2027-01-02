@@ -2,14 +2,14 @@
   "slug": "nvidia",
   "name": "NVIDIA",
   "tier": "elite",
-  "currentOpenings": 4,
+  "currentOpenings": 5,
   "firstTrackedAt": "2026-08-07T05:39:42.829Z",
-  "totalPostings": 79,
+  "totalPostings": 80,
   "avgPostingDurationDays": 11.9,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 61
+      "count": 62
     },
     {
       "hub": "Austin",
@@ -32,7 +32,7 @@
     {
       "id": "swe",
       "label": "Software",
-      "count": 49
+      "count": 50
     },
     {
       "id": "ai",
@@ -56,7 +56,7 @@
     }
   ],
   "hiringMonths": [
-    0,
+    1,
     0,
     0,
     0,
@@ -70,6 +70,13 @@
     19
   ],
   "recentPostings": [
+    {
+      "id": "057bf4f61dc4d84c4866be1ab77770b33c24a5eb",
+      "title": "Technical Program Management Intern",
+      "url": "https://go.vansh.nyc/2e5",
+      "location": "Santa Clara, CA",
+      "firstSeenAt": "2027-01-02T11:09:52.734Z"
+    },
     {
       "id": "99197ef79da3126a78a3fdc9746b2aa970bd33c1",
       "title": "Software Engineering Intern, AI Inference Systems",
@@ -131,13 +138,6 @@
       "title": "Systems Software Engineer (Master's)",
       "url": "https://go.vansh.nyc/22f",
       "location": "Hillsboro, OR",
-      "firstSeenAt": "2026-12-16T15:08:50.316Z"
-    },
-    {
-      "id": "8fa35fb995cf29d16406548920c27053a5965301",
-      "title": "Industrial Automation and Simulation Intern, Omniverse Product Management",
-      "url": "https://go.vansh.nyc/22b",
-      "location": "Canada, Santa Clara, CA, United States",
       "firstSeenAt": "2026-12-16T15:08:50.316Z"
     }
   ]

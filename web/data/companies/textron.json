@@ -2,14 +2,14 @@
   "slug": "textron",
   "name": "Textron",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-12-08T15:15:13.557Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 12.8,
   "topLocations": [
     {
       "hub": "Other",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
@@ -17,10 +17,15 @@
       "id": "swe",
       "label": "Software",
       "count": 1
+    },
+    {
+      "id": "biz",
+      "label": "Business",
+      "count": 1
     }
   ],
   "hiringMonths": [
-    0,
+    1,
     0,
     0,
     0,
@@ -34,6 +39,13 @@
     1
   ],
   "recentPostings": [
+    {
+      "id": "3e8b075f0b65f90461869ae45d6e1748fbc4ea52",
+      "title": "Data Analyst Intern, Sales",
+      "url": "https://go.vansh.nyc/2ed",
+      "location": "Wichita, KS",
+      "firstSeenAt": "2027-01-02T11:09:52.734Z"
+    },
     {
       "id": "1502442958613a2f9084a0e9d5f275e91ffa3a76",
       "title": "Software Engineer 1 Intern",

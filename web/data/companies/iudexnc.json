@@ -2,25 +2,25 @@
   "slug": "iudexnc",
   "name": "iudexnc AG",
   "tier": null,
-  "currentOpenings": 0,
+  "currentOpenings": 1,
   "firstTrackedAt": "2026-11-16T12:28:17.000Z",
-  "totalPostings": 1,
+  "totalPostings": 2,
   "avgPostingDurationDays": 7.1,
   "topLocations": [
     {
       "hub": "Zurich",
-      "count": 1
+      "count": 2
     }
   ],
   "topDisciplines": [
     {
       "id": "ai",
       "label": "Data / AI",
-      "count": 1
+      "count": 2
     }
   ],
   "hiringMonths": [
-    0,
+    1,
     0,
     0,
     0,
@@ -34,6 +34,13 @@
     0
   ],
   "recentPostings": [
+    {
+      "id": "35f20eb5f609545fce77394943ca346c31e2392a",
+      "title": "AI/Data Engineer Intern — Build Production LLM Pipelines",
+      "url": "",
+      "location": "Zürich, Switzerland",
+      "firstSeenAt": "2027-01-02T11:09:52.734Z"
+    },
     {
       "id": "19ed96cb531d0dcf87b3d0d3e790b7311ed436d9",
       "title": "AI/Data Engineer Intern — Build Production LLM Pipelines",
